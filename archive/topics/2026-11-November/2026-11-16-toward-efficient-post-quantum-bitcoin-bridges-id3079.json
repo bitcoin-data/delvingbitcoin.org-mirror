@@ -1,0 +1,57 @@
+{
+  "id": 3079,
+  "title": "Toward Efficient Post-Quantum Bitcoin Bridges",
+  "fancy_title": "Toward Efficient Post-Quantum Bitcoin Bridges",
+  "slug": "toward-efficient-post-quantum-bitcoin-bridges",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 40,
+      "name": "scaling",
+      "slug": "scaling"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-11-16T12:21:10.412Z",
+  "last_posted_at": "2026-11-16T12:21:10.506Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 4,
+  "views": 180,
+  "participant_count": 1,
+  "word_count": 1750,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1398,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1398,
+      "username": "eigmax",
+      "name": "Stephen Duan",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/eigmax/{size}/2315_2.png"
+    },
+    "last_poster": {
+      "id": 1398,
+      "username": "eigmax",
+      "name": "Stephen Duan",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/eigmax/{size}/2315_2.png"
+    },
+    "participants": [
+      {
+        "id": 1398,
+        "username": "eigmax",
+        "name": "Stephen Duan",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/eigmax/{size}/2315_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

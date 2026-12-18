@@ -1,0 +1,57 @@
+{
+  "id": 2152,
+  "title": "Bitcoin Lightning Wallets as Abstracted Accounts in EVM Protocols",
+  "fancy_title": "Bitcoin Lightning Wallets as Abstracted Accounts in EVM Protocols",
+  "slug": "bitcoin-lightning-wallets-as-abstracted-accounts-in-evm-protocols",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-12-09T12:20:01.168Z",
+  "last_posted_at": "2025-12-09T12:20:01.251Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 291,
+  "participant_count": 1,
+  "word_count": 1979,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/2X/1/1f15df6c1663960f3112dad1ac6422d9c61c9c00.jpeg",
+  "user_id": 710,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 710,
+      "username": "evd0kim",
+      "name": "Ilya Evdokimov",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png"
+    },
+    "last_poster": {
+      "id": 710,
+      "username": "evd0kim",
+      "name": "Ilya Evdokimov",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png"
+    },
+    "participants": [
+      {
+        "id": 710,
+        "username": "evd0kim",
+        "name": "Ilya Evdokimov",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

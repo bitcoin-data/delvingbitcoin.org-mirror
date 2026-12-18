@@ -1,0 +1,67 @@
+{
+  "id": 2142,
+  "title": "Vanadium: A Virtualized Secure Enclave for Hardware Signing Devices",
+  "fancy_title": "Vanadium: A Virtualized Secure Enclave for Hardware Signing Devices",
+  "slug": "vanadium-a-virtualized-secure-enclave-for-hardware-signing-devices",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 25,
+      "name": "cryptography",
+      "slug": "cryptography"
+    },
+    {
+      "id": 66,
+      "name": "developer-tools",
+      "slug": "developer-tools"
+    },
+    {
+      "id": 65,
+      "name": "signing-devices",
+      "slug": "signing-devices"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-12-03T14:19:10.782Z",
+  "last_posted_at": "2025-12-03T14:19:10.864Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 10,
+  "views": 369,
+  "participant_count": 1,
+  "word_count": 1261,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/b/b03aa2135064557fecb738a09a129e27f35020e5_2_1024x768.svg",
+  "user_id": 81,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 81,
+      "username": "salvatoshi",
+      "name": "salvatoshi",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/salvatoshi/{size}/72_2.png"
+    },
+    "last_poster": {
+      "id": 81,
+      "username": "salvatoshi",
+      "name": "salvatoshi",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/salvatoshi/{size}/72_2.png"
+    },
+    "participants": [
+      {
+        "id": 81,
+        "username": "salvatoshi",
+        "name": "salvatoshi",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/salvatoshi/{size}/72_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 1328,
+  "title": "Security soft fork deployments arent risky",
+  "fancy_title": "Security soft fork deployments arent risky",
+  "slug": "security-soft-fork-deployments-arent-risky",
+  "category_id": 5,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-12-18T17:43:35.409Z",
+  "last_posted_at": "2024-12-23T14:55:04.638Z",
+  "posts_count": 6,
+  "reply_count": 3,
+  "like_count": 1,
+  "views": 328,
+  "participant_count": 3,
+  "word_count": 1042,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 193,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 193,
+      "username": "Chris_Stewart_5",
+      "name": "Chris Stewart",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/chris_stewart_5/{size}/296_2.png"
+    },
+    "last_poster": {
+      "id": 193,
+      "username": "Chris_Stewart_5",
+      "name": "Chris Stewart",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/chris_stewart_5/{size}/296_2.png"
+    },
+    "participants": [
+      {
+        "id": 193,
+        "username": "Chris_Stewart_5",
+        "name": "Chris Stewart",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/chris_stewart_5/{size}/296_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 6,
+        "username": "harding",
+        "name": "David A. Harding",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/harding/{size}/925_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

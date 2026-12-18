@@ -1,0 +1,51 @@
+{
+  "id": 2604,
+  "title": "Encoding art into the satoshi value field, and the unfilterable floor",
+  "fancy_title": "Encoding art into the satoshi value field, and the unfilterable floor",
+  "slug": "encoding-art-into-the-satoshi-value-field-and-the-unfilterable-floor",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-06-07T06:33:05.844Z",
+  "last_posted_at": "2026-06-07T06:33:05.923Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 163,
+  "participant_count": 1,
+  "word_count": 586,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/2X/d/df3e7993cb16431a912c03d81a54dcd98ac43b70.png",
+  "user_id": 1281,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1281,
+      "username": "softmatsg",
+      "name": "Nikodem Tomczak",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/softmatsg/{size}/2118_2.png"
+    },
+    "last_poster": {
+      "id": 1281,
+      "username": "softmatsg",
+      "name": "Nikodem Tomczak",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/softmatsg/{size}/2118_2.png"
+    },
+    "participants": [
+      {
+        "id": 1281,
+        "username": "softmatsg",
+        "name": "Nikodem Tomczak",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/softmatsg/{size}/2118_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

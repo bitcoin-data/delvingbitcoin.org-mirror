@@ -1,0 +1,86 @@
+{
+  "id": 2201,
+  "title": "Hornet UTXO(1): A custom, constant-time, highly parallel UTXO database",
+  "fancy_title": "Hornet UTXO(1): A custom, constant-time, highly parallel UTXO database",
+  "slug": "hornet-utxo-1-a-custom-constant-time-highly-parallel-utxo-database",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-01-11T21:22:23.436Z",
+  "last_posted_at": "2026-02-26T17:02:07.264Z",
+  "posts_count": 11,
+  "reply_count": 6,
+  "like_count": 33,
+  "views": 948,
+  "participant_count": 6,
+  "word_count": 1956,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1037,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1037,
+      "username": "tobysharp",
+      "name": "Toby Sharp",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/t/dbc845/{size}.png"
+    },
+    "last_poster": {
+      "id": 1103,
+      "username": "shrec",
+      "name": "vano",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/shrec/{size}/1856_2.png"
+    },
+    "participants": [
+      {
+        "id": 1037,
+        "username": "tobysharp",
+        "name": "Toby Sharp",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/t/dbc845/{size}.png",
+        "post_count": 5
+      },
+      {
+        "id": 1103,
+        "username": "shrec",
+        "name": "vano",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/shrec/{size}/1856_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 174,
+        "username": "stickies-v",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/s/a9adbd/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 435,
+        "username": "setavenger",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/setavenger/{size}/573_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 659,
+        "username": "jsarenik",
+        "name": "J\u00e1n S\u00e1ren\u00edk",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jsarenik/{size}/1021_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1001,
+        "username": "optout",
+        "name": "Opt Out",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/optout/{size}/1693_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

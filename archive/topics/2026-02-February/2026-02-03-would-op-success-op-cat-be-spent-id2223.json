@@ -1,0 +1,95 @@
+{
+  "id": 2223,
+  "title": "Would OP_SUCCESS (OP_CAT) be spent?",
+  "fancy_title": "Would OP_SUCCESS (OP_CAT) be spent?",
+  "slug": "would-op-success-op-cat-be-spent",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    },
+    {
+      "id": 11,
+      "name": "mempool",
+      "slug": "mempool"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-02-03T19:02:34.391Z",
+  "last_posted_at": "2026-02-13T20:17:27.451Z",
+  "posts_count": 16,
+  "reply_count": 11,
+  "like_count": 20,
+  "views": 693,
+  "participant_count": 5,
+  "word_count": 2838,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 758,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 758,
+      "username": "Nuh",
+      "name": "Nuh",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/nuh/{size}/1201_2.png"
+    },
+    "last_poster": {
+      "id": 758,
+      "username": "Nuh",
+      "name": "Nuh",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/nuh/{size}/1201_2.png"
+    },
+    "participants": [
+      {
+        "id": 758,
+        "username": "Nuh",
+        "name": "Nuh",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/nuh/{size}/1201_2.png",
+        "post_count": 9
+      },
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 58,
+        "username": "murch",
+        "name": "Murch",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/murch/{size}/139_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

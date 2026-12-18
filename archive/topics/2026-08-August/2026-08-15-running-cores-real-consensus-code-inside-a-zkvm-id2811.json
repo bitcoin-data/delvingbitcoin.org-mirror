@@ -1,0 +1,64 @@
+{
+  "id": 2811,
+  "title": "Running Core's real consensus code inside a zkVM",
+  "fancy_title": "Running Core&rsquo;s real consensus code inside a zkVM",
+  "slug": "running-cores-real-consensus-code-inside-a-zkvm",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 31,
+      "name": "zkp",
+      "slug": "zkp"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-08-15T15:05:36.595Z",
+  "last_posted_at": "2026-08-17T07:10:43.902Z",
+  "posts_count": 10,
+  "reply_count": 7,
+  "like_count": 10,
+  "views": 729,
+  "participant_count": 2,
+  "word_count": 10028,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1345,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1345,
+      "username": "defenwycke",
+      "name": "Defenwcyke",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/defenwycke/{size}/2228_2.png"
+    },
+    "last_poster": {
+      "id": 1345,
+      "username": "defenwycke",
+      "name": "Defenwcyke",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/defenwycke/{size}/2228_2.png"
+    },
+    "participants": [
+      {
+        "id": 1345,
+        "username": "defenwycke",
+        "name": "Defenwcyke",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/defenwycke/{size}/2228_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 758,
+        "username": "Nuh",
+        "name": "Nuh",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/nuh/{size}/1201_2.png",
+        "post_count": 4
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": 2624,
+  "title": "Fountain Codes: a way to reduce blockchain storage costs",
+  "fancy_title": "Fountain Codes: a way to reduce blockchain storage costs",
+  "slug": "fountain-codes-a-way-to-reduce-blockchain-storage-costs",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-06-20T10:31:20.126Z",
+  "last_posted_at": "2026-07-10T20:50:28.526Z",
+  "posts_count": 12,
+  "reply_count": 7,
+  "like_count": 11,
+  "views": 738,
+  "participant_count": 4,
+  "word_count": 3352,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1167,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1167,
+      "username": "lucasdbr05",
+      "name": "Lucas Lima",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/lucasdbr05/{size}/1968_2.png"
+    },
+    "last_poster": {
+      "id": 699,
+      "username": "gmaxwell",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 699,
+        "username": "gmaxwell",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+        "post_count": 4
+      },
+      {
+        "id": 1167,
+        "username": "lucasdbr05",
+        "name": "Lucas Lima",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/lucasdbr05/{size}/1968_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 2,
+        "username": "RubenSomsen",
+        "name": "Ruben Somsen",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/rubensomsen/{size}/188_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

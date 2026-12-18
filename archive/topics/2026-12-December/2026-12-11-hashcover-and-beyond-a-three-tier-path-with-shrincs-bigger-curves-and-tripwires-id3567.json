@@ -1,0 +1,58 @@
+{
+  "id": 3567,
+  "title": "Hashcover and beyond: a three-tier path with SHRINCS, bigger curves, and tripwires",
+  "fancy_title": "Hashcover and beyond: a three-tier path with SHRINCS, bigger curves, and tripwires",
+  "slug": "hashcover-and-beyond-a-three-tier-path-with-shrincs-bigger-curves-and-tripwires",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-11T22:23:27.069Z",
+  "last_posted_at": "2026-12-12T20:55:39.453Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 353,
+  "participant_count": 2,
+  "word_count": 3504,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 30,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 30,
+      "username": "reardencode",
+      "name": "Brandon Black",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/reardencode/{size}/27_2.png"
+    },
+    "last_poster": {
+      "id": 2027,
+      "username": "zipadoodlez",
+      "name": "Khaled J",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/zipadoodlez/{size}/2892_2.png"
+    },
+    "participants": [
+      {
+        "id": 30,
+        "username": "reardencode",
+        "name": "Brandon Black",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/reardencode/{size}/27_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 2027,
+        "username": "zipadoodlez",
+        "name": "Khaled J",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/zipadoodlez/{size}/2892_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

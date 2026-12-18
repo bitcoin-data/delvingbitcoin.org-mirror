@@ -1,0 +1,84 @@
+{
+  "id": 2767,
+  "title": "PQ-single-address-backup - BIP-38 for P2MR (bc1z) - 104-char encrypted backup format",
+  "fancy_title": "PQ-single-address-backup - BIP-38 for P2MR (bc1z) - 104-char encrypted backup format",
+  "slug": "pq-single-address-backup-bip-38-for-p2mr-bc1z-104-char-encrypted-backup-format",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    },
+    {
+      "id": 43,
+      "name": "backup",
+      "slug": "backup"
+    },
+    {
+      "id": 64,
+      "name": "vault",
+      "slug": "vault"
+    },
+    {
+      "id": 16,
+      "name": "address",
+      "slug": "address"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-08-04T17:30:31.272Z",
+  "last_posted_at": "2026-08-23T08:57:28.729Z",
+  "posts_count": 9,
+  "reply_count": 4,
+  "like_count": 7,
+  "views": 379,
+  "participant_count": 2,
+  "word_count": 1379,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1362,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1362,
+      "username": "coldtest-berlin",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/coldtest-berlin/{size}/2255_2.png"
+    },
+    "last_poster": {
+      "id": 1362,
+      "username": "coldtest-berlin",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/coldtest-berlin/{size}/2255_2.png"
+    },
+    "participants": [
+      {
+        "id": 1362,
+        "username": "coldtest-berlin",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/coldtest-berlin/{size}/2255_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 1377,
+        "username": "Anzus_GemWallet",
+        "name": "Anzus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png",
+        "post_count": 3
+      }
+    ]
+  }
+}

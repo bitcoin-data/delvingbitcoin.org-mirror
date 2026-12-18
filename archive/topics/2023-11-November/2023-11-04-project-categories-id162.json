@@ -1,0 +1,72 @@
+{
+  "id": 162,
+  "title": "Project categories?",
+  "fancy_title": "Project categories?",
+  "slug": "project-categories",
+  "category_id": 2,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2023-11-04T11:20:07.893Z",
+  "last_posted_at": "2024-05-28T12:25:42.955Z",
+  "posts_count": 11,
+  "reply_count": 4,
+  "like_count": 10,
+  "views": 1014,
+  "participant_count": 4,
+  "word_count": 996,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 3,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "last_poster": {
+      "id": 92,
+      "username": "josibake",
+      "name": "josie",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/josibake/{size}/83_2.png"
+    },
+    "participants": [
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 6,
+        "username": "harding",
+        "name": "David A. Harding",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/harding/{size}/925_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 85,
+        "username": "dgpv",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/dgpv/{size}/75_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 92,
+        "username": "josibake",
+        "name": "josie",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/josibake/{size}/83_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

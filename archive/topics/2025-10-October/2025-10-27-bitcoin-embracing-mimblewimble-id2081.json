@@ -1,0 +1,93 @@
+{
+  "id": 2081,
+  "title": "Bitcoin Embracing MimbleWimble",
+  "fancy_title": "Bitcoin Embracing MimbleWimble",
+  "slug": "bitcoin-embracing-mimblewimble",
+  "category_id": 5,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-10-27T12:04:16.157Z",
+  "last_posted_at": "2025-12-22T08:58:45.643Z",
+  "posts_count": 14,
+  "reply_count": 7,
+  "like_count": 5,
+  "views": 1108,
+  "participant_count": 7,
+  "word_count": 2595,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 963,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 963,
+      "username": "REDBaron",
+      "name": "Redbaron",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/redbaron/{size}/1618_2.png"
+    },
+    "last_poster": {
+      "id": 710,
+      "username": "evd0kim",
+      "name": "Ilya Evdokimov",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png"
+    },
+    "participants": [
+      {
+        "id": 963,
+        "username": "REDBaron",
+        "name": "Redbaron",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/redbaron/{size}/1618_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 449,
+        "username": "vazertuche",
+        "name": "Vazertuche",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/vazertuche/{size}/593_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 969,
+        "username": "el_mcmurphy",
+        "name": "Enrique",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/e/bc79bd/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1009,
+        "username": "coinjoinkillua",
+        "name": "Killua",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/coinjoinkillua/{size}/1708_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 710,
+        "username": "evd0kim",
+        "name": "Ilya Evdokimov",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 372,
+        "username": "garlonicon",
+        "name": "Garlo Nicon",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/278dde/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 3710,
+  "title": "Could someone run a paired SHRINCS benchmark on a Jade Plus?",
+  "fancy_title": "Could someone run a paired SHRINCS benchmark on a Jade Plus?",
+  "slug": "could-someone-run-a-paired-shrincs-benchmark-on-a-jade-plus",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-15T13:06:52.355Z",
+  "last_posted_at": "2026-12-15T13:06:52.424Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 70,
+  "participant_count": 1,
+  "word_count": 213,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 2155,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2155,
+      "username": "bruce-104",
+      "name": "Bruce",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bruce-104/{size}/3081_2.png"
+    },
+    "last_poster": {
+      "id": 2155,
+      "username": "bruce-104",
+      "name": "Bruce",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bruce-104/{size}/3081_2.png"
+    },
+    "participants": [
+      {
+        "id": 2155,
+        "username": "bruce-104",
+        "name": "Bruce",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bruce-104/{size}/3081_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

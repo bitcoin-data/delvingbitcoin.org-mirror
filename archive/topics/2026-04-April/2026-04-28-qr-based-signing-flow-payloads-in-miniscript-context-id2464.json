@@ -1,0 +1,72 @@
+{
+  "id": 2464,
+  "title": "QR-based signing flow payloads in Miniscript context",
+  "fancy_title": "QR-based signing flow payloads in Miniscript context",
+  "slug": "qr-based-signing-flow-payloads-in-miniscript-context",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-04-28T11:35:37.610Z",
+  "last_posted_at": "2026-05-29T16:33:25.497Z",
+  "posts_count": 5,
+  "reply_count": 1,
+  "like_count": 8,
+  "views": 553,
+  "participant_count": 4,
+  "word_count": 1774,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 834,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 834,
+      "username": "pyth",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/p/e99b99/{size}.png"
+    },
+    "last_poster": {
+      "id": 738,
+      "username": "benk10",
+      "name": "benk10",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/benk10/{size}/1146_2.png"
+    },
+    "participants": [
+      {
+        "id": 834,
+        "username": "pyth",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/p/e99b99/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 738,
+        "username": "benk10",
+        "name": "benk10",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/benk10/{size}/1146_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1154,
+        "username": "scarlin90",
+        "name": "Sean Carlin",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/scarlin90/{size}/1944_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1200,
+        "username": "odudex",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/o/ecccb3/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

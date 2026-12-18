@@ -1,0 +1,64 @@
+{
+  "id": 2166,
+  "title": "ZK-Statechains Without States",
+  "fancy_title": "ZK-Statechains Without States",
+  "slug": "zk-statechains-without-states",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 31,
+      "name": "zkp",
+      "slug": "zkp"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-12-16T19:42:11.380Z",
+  "last_posted_at": "2025-12-17T21:15:50.360Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 0,
+  "views": 502,
+  "participant_count": 2,
+  "word_count": 4522,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/2X/0/075b02a34b23623d44911931fdce62896604392b.png",
+  "user_id": 710,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 710,
+      "username": "evd0kim",
+      "name": "Ilya Evdokimov",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png"
+    },
+    "last_poster": {
+      "id": 710,
+      "username": "evd0kim",
+      "name": "Ilya Evdokimov",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png"
+    },
+    "participants": [
+      {
+        "id": 710,
+        "username": "evd0kim",
+        "name": "Ilya Evdokimov",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

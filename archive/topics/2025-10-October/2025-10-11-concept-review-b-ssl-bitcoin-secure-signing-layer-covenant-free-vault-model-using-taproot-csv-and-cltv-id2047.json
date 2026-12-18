@@ -1,0 +1,86 @@
+{
+  "id": 2047,
+  "title": "Concept Review: B-SSL (Bitcoin Secure Signing Layer) \u2014 Covenant-Free Vault Model Using Taproot, CSV, and CLTV",
+  "fancy_title": "Concept Review: B-SSL (Bitcoin Secure Signing Layer) \u2014 Covenant-Free Vault Model Using Taproot, CSV, and CLTV",
+  "slug": "concept-review-b-ssl-bitcoin-secure-signing-layer-covenant-free-vault-model-using-taproot-csv-and-cltv",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-10-11T11:42:34.672Z",
+  "last_posted_at": "2026-09-01T10:11:54.465Z",
+  "posts_count": 14,
+  "reply_count": 8,
+  "like_count": 8,
+  "views": 1131,
+  "participant_count": 6,
+  "word_count": 2111,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 938,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 938,
+      "username": "ilghan",
+      "name": "Ilghan",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ilghan/{size}/1570_2.png"
+    },
+    "last_poster": {
+      "id": 1408,
+      "username": "rafaelturon",
+      "name": "Rafael Turon",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/rafaelturon/{size}/2327_2.png"
+    },
+    "participants": [
+      {
+        "id": 938,
+        "username": "ilghan",
+        "name": "Ilghan",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ilghan/{size}/1570_2.png",
+        "post_count": 7
+      },
+      {
+        "id": 526,
+        "username": "marathon-gary",
+        "name": "average_gary",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/marathon-gary/{size}/796_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 949,
+        "username": "scoresby",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/scoresby/{size}/1649_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 930,
+        "username": "Bicaru20",
+        "name": "Biel Castellarnau Ruiz",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bicaru20/{size}/1552_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1408,
+        "username": "rafaelturon",
+        "name": "Rafael Turon",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/rafaelturon/{size}/2327_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

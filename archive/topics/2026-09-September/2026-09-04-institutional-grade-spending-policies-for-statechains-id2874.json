@@ -1,0 +1,51 @@
+{
+  "id": 2874,
+  "title": "Institutional Grade Spending Policies for Statechains",
+  "fancy_title": "Institutional Grade Spending Policies for Statechains",
+  "slug": "institutional-grade-spending-policies-for-statechains",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-09-04T16:17:32.661Z",
+  "last_posted_at": "2026-09-04T16:17:32.847Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 146,
+  "participant_count": 1,
+  "word_count": 1466,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 710,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 710,
+      "username": "evd0kim",
+      "name": "Ilya Evdokimov",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png"
+    },
+    "last_poster": {
+      "id": 710,
+      "username": "evd0kim",
+      "name": "Ilya Evdokimov",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png"
+    },
+    "participants": [
+      {
+        "id": 710,
+        "username": "evd0kim",
+        "name": "Ilya Evdokimov",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

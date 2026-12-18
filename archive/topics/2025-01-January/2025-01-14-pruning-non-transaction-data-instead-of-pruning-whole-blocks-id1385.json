@@ -1,0 +1,65 @@
+{
+  "id": 1385,
+  "title": "Pruning non-transaction data instead of pruning whole blocks?",
+  "fancy_title": "Pruning non-transaction data instead of pruning whole blocks?",
+  "slug": "pruning-non-transaction-data-instead-of-pruning-whole-blocks",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-01-14T10:34:48.784Z",
+  "last_posted_at": "2025-01-15T23:37:40.550Z",
+  "posts_count": 4,
+  "reply_count": 2,
+  "like_count": 2,
+  "views": 356,
+  "participant_count": 3,
+  "word_count": 483,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 642,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 642,
+      "username": "cooltexture",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/c/edb3f5/{size}.png"
+    },
+    "last_poster": {
+      "id": 549,
+      "username": "GaloisField2718",
+      "name": "Galois Field",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/galoisfield2718/{size}/824_2.png"
+    },
+    "participants": [
+      {
+        "id": 549,
+        "username": "GaloisField2718",
+        "name": "Galois Field",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/galoisfield2718/{size}/824_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 71,
+        "username": "sjors",
+        "name": "Sjors Provoost",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sjors/{size}/59_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 642,
+        "username": "cooltexture",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/c/edb3f5/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

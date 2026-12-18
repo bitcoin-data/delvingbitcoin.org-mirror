@@ -1,0 +1,57 @@
+{
+  "id": 3368,
+  "title": "End-to-End Encrypted Payer Notes for LNURL-pay and BOLT12",
+  "fancy_title": "End-to-End Encrypted Payer Notes for LNURL-pay and BOLT12",
+  "slug": "end-to-end-encrypted-payer-notes-for-lnurl-pay-and-bolt12",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-08T09:52:43.213Z",
+  "last_posted_at": "2026-12-08T09:52:43.369Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 62,
+  "participant_count": 1,
+  "word_count": 184,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1353,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1353,
+      "username": "4xvgal",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/4/94ad74/{size}.png"
+    },
+    "last_poster": {
+      "id": 1353,
+      "username": "4xvgal",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/4/94ad74/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 1353,
+        "username": "4xvgal",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/4/94ad74/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

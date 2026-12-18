@@ -1,0 +1,85 @@
+{
+  "id": 875,
+  "title": "Stable Channels - peer-to-peer dollar balances on Lightning",
+  "fancy_title": "Stable Channels - peer-to-peer dollar balances on Lightning",
+  "slug": "stable-channels-peer-to-peer-dollar-balances-on-lightning",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-05-16T17:15:01.042Z",
+  "last_posted_at": "2024-08-12T04:18:19.154Z",
+  "posts_count": 12,
+  "reply_count": 7,
+  "like_count": 9,
+  "views": 2342,
+  "participant_count": 5,
+  "word_count": 4220,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 362,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 362,
+      "username": "tony",
+      "name": "Tony",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/t/ee7513/{size}.png"
+    },
+    "last_poster": {
+      "id": 247,
+      "username": "1440000bytes",
+      "name": "/dev/fd0",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png"
+    },
+    "participants": [
+      {
+        "id": 362,
+        "username": "tony",
+        "name": "Tony",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/t/ee7513/{size}.png",
+        "post_count": 4
+      },
+      {
+        "id": 275,
+        "username": "cryptorevue",
+        "name": "cryptorevue",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/c/278dde/{size}.png",
+        "post_count": 3
+      },
+      {
+        "id": 103,
+        "username": "cdecker",
+        "name": "Christian Decker",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cdecker/{size}/99_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 406,
+        "username": "mcelrath",
+        "name": "Bob McElrath",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/mcelrath/{size}/521_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

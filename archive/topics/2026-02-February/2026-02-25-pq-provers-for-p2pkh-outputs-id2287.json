@@ -1,0 +1,65 @@
+{
+  "id": 2287,
+  "title": "PQ provers for P2PKH outputs",
+  "fancy_title": "PQ provers for P2PKH outputs",
+  "slug": "pq-provers-for-p2pkh-outputs",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-02-25T11:20:42.200Z",
+  "last_posted_at": "2026-03-12T21:26:22.275Z",
+  "posts_count": 7,
+  "reply_count": 3,
+  "like_count": 4,
+  "views": 533,
+  "participant_count": 3,
+  "word_count": 1890,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 246,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 246,
+      "username": "olkurbatov",
+      "name": "Oleks",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/olkurbatov/{size}/299_2.png"
+    },
+    "last_poster": {
+      "id": 129,
+      "username": "conduition",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png"
+    },
+    "participants": [
+      {
+        "id": 129,
+        "username": "conduition",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 246,
+        "username": "olkurbatov",
+        "name": "Oleks",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/olkurbatov/{size}/299_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 289,
+        "username": "light",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/light/{size}/350_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

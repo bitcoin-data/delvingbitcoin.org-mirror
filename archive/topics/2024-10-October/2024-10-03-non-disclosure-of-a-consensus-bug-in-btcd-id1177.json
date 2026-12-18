@@ -1,0 +1,92 @@
+{
+  "id": 1177,
+  "title": "Non-disclosure of a consensus bug in btcd",
+  "fancy_title": "Non-disclosure of a consensus bug in btcd",
+  "slug": "non-disclosure-of-a-consensus-bug-in-btcd",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-10-03T14:19:37.709Z",
+  "last_posted_at": "2024-10-23T20:35:37.116Z",
+  "posts_count": 8,
+  "reply_count": 3,
+  "like_count": 8,
+  "views": 1138,
+  "participant_count": 6,
+  "word_count": 1572,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 12,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 12,
+      "username": "AntoineP",
+      "name": "Antoine Poinsot",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png"
+    },
+    "last_poster": {
+      "id": 340,
+      "username": "real-or-random",
+      "name": "Tim Ruffing",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/real-or-random/{size}/413_2.png"
+    },
+    "participants": [
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 5,
+        "username": "ariard",
+        "name": "Antoine Riard",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 92,
+        "username": "josibake",
+        "name": "josie",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/josibake/{size}/83_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 143,
+        "username": "roasbeef",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 340,
+        "username": "real-or-random",
+        "name": "Tim Ruffing",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/real-or-random/{size}/413_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

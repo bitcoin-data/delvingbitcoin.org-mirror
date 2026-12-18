@@ -1,0 +1,72 @@
+{
+  "id": 1912,
+  "title": "Krux: KEF Encryption Format",
+  "fancy_title": "Krux: KEF Encryption Format",
+  "slug": "krux-kef-encryption-format",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    },
+    {
+      "id": 21,
+      "name": "psbt",
+      "slug": "psbt"
+    },
+    {
+      "id": 42,
+      "name": "descriptors",
+      "slug": "descriptors"
+    },
+    {
+      "id": 43,
+      "name": "backup",
+      "slug": "backup"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-08-08T16:50:44.810Z",
+  "last_posted_at": "2025-08-08T16:50:44.889Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 270,
+  "participant_count": 1,
+  "word_count": 405,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 684,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 684,
+      "username": "jdlcdl",
+      "name": "Jean Do",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jdlcdl/{size}/1061_2.png"
+    },
+    "last_poster": {
+      "id": 684,
+      "username": "jdlcdl",
+      "name": "Jean Do",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jdlcdl/{size}/1061_2.png"
+    },
+    "participants": [
+      {
+        "id": 684,
+        "username": "jdlcdl",
+        "name": "Jean Do",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jdlcdl/{size}/1061_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

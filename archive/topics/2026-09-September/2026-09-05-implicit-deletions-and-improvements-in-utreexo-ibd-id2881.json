@@ -1,0 +1,65 @@
+{
+  "id": 2881,
+  "title": "Implicit Deletions and Improvements in Utreexo IBD",
+  "fancy_title": "Implicit Deletions and Improvements in Utreexo IBD",
+  "slug": "implicit-deletions-and-improvements-in-utreexo-ibd",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-09-05T01:16:35.789Z",
+  "last_posted_at": "2026-10-19T07:46:25.894Z",
+  "posts_count": 4,
+  "reply_count": 1,
+  "like_count": 10,
+  "views": 406,
+  "participant_count": 3,
+  "word_count": 3010,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/3/30292a438bee9aaac84eff53fc90fa39d5738ab1_2_1024x576.jpeg",
+  "user_id": 74,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 74,
+      "username": "Davidson",
+      "name": "Davidson",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/d/9d8465/{size}.png"
+    },
+    "last_poster": {
+      "id": 2,
+      "username": "RubenSomsen",
+      "name": "Ruben Somsen",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/rubensomsen/{size}/188_2.png"
+    },
+    "participants": [
+      {
+        "id": 1001,
+        "username": "optout",
+        "name": "Opt Out",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/optout/{size}/1693_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 2,
+        "username": "RubenSomsen",
+        "name": "Ruben Somsen",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/rubensomsen/{size}/188_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 74,
+        "username": "Davidson",
+        "name": "Davidson",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/d/9d8465/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

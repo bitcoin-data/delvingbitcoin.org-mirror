@@ -1,0 +1,76 @@
+{
+  "id": 862,
+  "title": "Anonymous usage tokens from curve trees or autct",
+  "fancy_title": "Anonymous usage tokens from curve trees or autct",
+  "slug": "anonymous-usage-tokens-from-curve-trees-or-autct",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-05-10T14:45:08.936Z",
+  "last_posted_at": "2024-05-30T05:09:35.180Z",
+  "posts_count": 11,
+  "reply_count": 7,
+  "like_count": 15,
+  "views": 2647,
+  "participant_count": 3,
+  "word_count": 4544,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 343,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 343,
+      "username": "AdamISZ",
+      "name": "Adam Gibson",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png"
+    },
+    "last_poster": {
+      "id": 440,
+      "username": "kayabaNerve",
+      "name": "Luke Parker",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/kayabanerve/{size}/577_2.png"
+    },
+    "participants": [
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 440,
+        "username": "kayabaNerve",
+        "name": "Luke Parker",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/kayabanerve/{size}/577_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

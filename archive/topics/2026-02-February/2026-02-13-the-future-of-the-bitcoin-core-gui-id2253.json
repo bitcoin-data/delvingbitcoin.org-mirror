@@ -1,0 +1,141 @@
+{
+  "id": 2253,
+  "title": "The future of the Bitcoin Core GUI",
+  "fancy_title": "The future of the Bitcoin Core GUI",
+  "slug": "the-future-of-the-bitcoin-core-gui",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-02-13T15:04:59.510Z",
+  "last_posted_at": "2026-04-22T04:02:11.739Z",
+  "posts_count": 24,
+  "reply_count": 10,
+  "like_count": 47,
+  "views": 1744,
+  "participant_count": 13,
+  "word_count": 8315,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 12,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 12,
+      "username": "AntoineP",
+      "name": "Antoine Poinsot",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "participants": [
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 637,
+        "username": "adys",
+        "name": "Ady Shimony",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adys/{size}/1071_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 686,
+        "username": "janb84",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/janb84/{size}/1063_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 1082,
+        "username": "neonrooks",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/n/9de0a6/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 61,
+        "username": "willcl-ark",
+        "name": "will",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/willcl-ark/{size}/165_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1118,
+        "username": "Christoph",
+        "name": null,
+        "avatar_template": "/user_avatar/delvingbitcoin.org/christoph/{size}/1894_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1135,
+        "username": "KurtisStirling",
+        "name": "Kurtis Stirling ",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/kurtisstirling/{size}/1930_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 290,
+        "username": "redundant",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/r/ccd318/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 532,
+        "username": "andyschroder",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/c57346/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 596,
+        "username": "TheCharlatan",
+        "name": "sedited",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/thecharlatan/{size}/885_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 888,
+        "username": "ArmchairCryptologist",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/8e8cbc/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

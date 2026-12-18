@@ -1,0 +1,79 @@
+{
+  "id": 2935,
+  "title": "Descriptor syntax for hash preimages",
+  "fancy_title": "Descriptor syntax for hash preimages",
+  "slug": "descriptor-syntax-for-hash-preimages",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    },
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    },
+    {
+      "id": 42,
+      "name": "descriptors",
+      "slug": "descriptors"
+    },
+    {
+      "id": 6,
+      "name": "miniscript",
+      "slug": "miniscript"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-10-04T08:45:03.124Z",
+  "last_posted_at": "2026-10-27T17:39:56.421Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 4,
+  "views": 252,
+  "participant_count": 2,
+  "word_count": 901,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 646,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 646,
+      "username": "jaonoctus",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jaonoctus/{size}/985_2.png"
+    },
+    "last_poster": {
+      "id": 1507,
+      "username": "fametrano",
+      "name": "Ferdinando Ametrano",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/fametrano/{size}/2456_2.png"
+    },
+    "participants": [
+      {
+        "id": 646,
+        "username": "jaonoctus",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jaonoctus/{size}/985_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1507,
+        "username": "fametrano",
+        "name": "Ferdinando Ametrano",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/fametrano/{size}/2456_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

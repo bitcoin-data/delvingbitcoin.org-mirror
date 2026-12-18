@@ -1,0 +1,71 @@
+{
+  "id": 749,
+  "title": "Payjoin-in-Potentiam: Externally fund an LSP channel open with one transaction",
+  "fancy_title": "Payjoin-in-Potentiam: Externally fund an LSP channel open with one transaction",
+  "slug": "payjoin-in-potentiam-externally-fund-an-lsp-channel-open-with-one-transaction",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-03-29T20:49:14.584Z",
+  "last_posted_at": "2024-04-02T14:52:25.784Z",
+  "posts_count": 6,
+  "reply_count": 3,
+  "like_count": 6,
+  "views": 2078,
+  "participant_count": 3,
+  "word_count": 2868,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/1X/4e5fd810e839a3087eab9cbc332a3468aee0aaf2.png",
+  "user_id": 17,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 17,
+      "username": "bitgould",
+      "name": "Dan Gould",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bitgould/{size}/482_2.png"
+    },
+    "last_poster": {
+      "id": 17,
+      "username": "bitgould",
+      "name": "Dan Gould",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bitgould/{size}/482_2.png"
+    },
+    "participants": [
+      {
+        "id": 17,
+        "username": "bitgould",
+        "name": "Dan Gould",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bitgould/{size}/482_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 104,
+        "username": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 377,
+        "username": "doglegs",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/doglegs/{size}/468_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 2241,
+  "title": "Algorithm agility to defeat quantum and classical attacks on Bitcoin's signature algorithms",
+  "fancy_title": "Algorithm agility to defeat quantum and classical attacks on Bitcoin&rsquo;s signature algorithms",
+  "slug": "algorithm-agility-to-defeat-quantum-and-classical-attacks-on-bitcoins-signature-algorithms",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-02-09T18:59:40.715Z",
+  "last_posted_at": "2026-02-09T18:59:40.785Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 3,
+  "views": 235,
+  "participant_count": 1,
+  "word_count": 1351,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 267,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 267,
+      "username": "EthanHeilman",
+      "name": "Ethan Heilman",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ethanheilman/{size}/328_2.png"
+    },
+    "last_poster": {
+      "id": 267,
+      "username": "EthanHeilman",
+      "name": "Ethan Heilman",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ethanheilman/{size}/328_2.png"
+    },
+    "participants": [
+      {
+        "id": 267,
+        "username": "EthanHeilman",
+        "name": "Ethan Heilman",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ethanheilman/{size}/328_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

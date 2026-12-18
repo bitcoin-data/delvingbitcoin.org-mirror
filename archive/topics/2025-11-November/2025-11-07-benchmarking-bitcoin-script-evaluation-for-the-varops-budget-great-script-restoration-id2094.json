@@ -1,0 +1,85 @@
+{
+  "id": 2094,
+  "title": "Benchmarking Bitcoin Script Evaluation for the Varops Budget (Great Script Restoration)",
+  "fancy_title": "Benchmarking Bitcoin Script Evaluation for the Varops Budget (Great Script Restoration)",
+  "slug": "benchmarking-bitcoin-script-evaluation-for-the-varops-budget-great-script-restoration",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-11-07T15:14:37.048Z",
+  "last_posted_at": "2026-02-08T15:07:23.373Z",
+  "posts_count": 17,
+  "reply_count": 12,
+  "like_count": 10,
+  "views": 747,
+  "participant_count": 5,
+  "word_count": 5515,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 962,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 962,
+      "username": "Julian",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/j/74df32/{size}.png"
+    },
+    "last_poster": {
+      "id": 962,
+      "username": "Julian",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/j/74df32/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 962,
+        "username": "Julian",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/j/74df32/{size}.png",
+        "post_count": 7
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 137,
+        "username": "rustyrussell",
+        "name": "Rusty Russell",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/rustyrussell/{size}/154_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

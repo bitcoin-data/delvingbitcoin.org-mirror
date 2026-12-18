@@ -1,0 +1,64 @@
+{
+  "id": 2422,
+  "title": "[BIP Draft] Witness Version 3: ML-DSA-65 Post-Quantum Key-Path Spending",
+  "fancy_title": "[BIP Draft] Witness Version 3: ML-DSA-65 Post-Quantum Key-Path Spending",
+  "slug": "bip-draft-witness-version-3-ml-dsa-65-post-quantum-key-path-spending",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-04-16T08:23:37.700Z",
+  "last_posted_at": "2026-06-01T17:41:52.443Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 491,
+  "participant_count": 2,
+  "word_count": 1055,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1179,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1179,
+      "username": "echelonresearch",
+      "name": "echelonresearch",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/echelonresearch/{size}/2016_2.png"
+    },
+    "last_poster": {
+      "id": 129,
+      "username": "conduition",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png"
+    },
+    "participants": [
+      {
+        "id": 129,
+        "username": "conduition",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1179,
+        "username": "echelonresearch",
+        "name": "echelonresearch",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/echelonresearch/{size}/2016_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

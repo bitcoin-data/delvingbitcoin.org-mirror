@@ -1,0 +1,190 @@
+{
+  "id": 2367,
+  "title": "Consensus Cleanup: demo of slow blocks on Signet",
+  "fancy_title": "Consensus Cleanup: demo of slow blocks on Signet",
+  "slug": "consensus-cleanup-demo-of-slow-blocks-on-signet",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-04-02T18:49:48.340Z",
+  "last_posted_at": "2026-04-15T14:53:22.160Z",
+  "posts_count": 46,
+  "reply_count": 14,
+  "like_count": 113,
+  "views": 1851,
+  "participant_count": 20,
+  "word_count": 11807,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/3/3effca671d1470762b0406ce32fd1f052c364b81_2_981x1024.jpeg",
+  "user_id": 12,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 12,
+      "username": "AntoineP",
+      "name": "Antoine Poinsot",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png"
+    },
+    "last_poster": {
+      "id": 16,
+      "username": "0xB10C",
+      "name": "0xB10C",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png"
+    },
+    "participants": [
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 12
+      },
+      {
+        "id": 16,
+        "username": "0xB10C",
+        "name": "0xB10C",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 1169,
+        "username": "xyzconstant",
+        "name": "Xyzconstant",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/xyzconstant/{size}/1972_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 134,
+        "username": "m3dwards",
+        "name": "Max Edwards",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/m3dwards/{size}/148_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 1151,
+        "username": "0300dbdd1b",
+        "name": "LesLie",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0300dbdd1b/{size}/748_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1153,
+        "username": "shinobi",
+        "name": "Shinobi",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/shinobi/{size}/1994_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1156,
+        "username": "xstoicunicornx",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/x/f9ae1b/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 1170,
+        "username": "openoms",
+        "name": "openoms",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/openoms/{size}/1977_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1138,
+        "username": "ViniciusCestarii",
+        "name": "Vinicius Cestari",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/viniciuscestarii/{size}/1934_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1172,
+        "username": "guibressan",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/439d5e/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1174,
+        "username": "octaviolucca",
+        "name": "Octavio Lucca",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/octaviolucca/{size}/1998_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 5,
+        "username": "ariard",
+        "name": "Antoine Riard",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 438,
+        "username": "andrewtoth",
+        "name": "Andrew Toth",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/andrewtoth/{size}/576_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 545,
+        "username": "Emzy",
+        "name": "Stephan Oeste",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/emzy/{size}/820_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 646,
+        "username": "jaonoctus",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jaonoctus/{size}/985_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1005,
+        "username": "ekzyis",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ekzyis/{size}/1694_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1036,
+        "username": "santochibtc",
+        "name": "Santochi Nacamocho",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/santochibtc/{size}/1756_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1080,
+        "username": "svanstaa",
+        "name": "Sebastian van Staa",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/svanstaa/{size}/1826_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

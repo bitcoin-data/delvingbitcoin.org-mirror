@@ -1,0 +1,65 @@
+{
+  "id": 2023,
+  "title": "Optimal Threshold Signatures in Bitcoin",
+  "fancy_title": "Optimal Threshold Signatures in Bitcoin",
+  "slug": "optimal-threshold-signatures-in-bitcoin",
+  "category_id": 6,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-10-02T03:47:45.238Z",
+  "last_posted_at": "2025-10-03T18:30:21.135Z",
+  "posts_count": 4,
+  "reply_count": 1,
+  "like_count": 7,
+  "views": 493,
+  "participant_count": 3,
+  "word_count": 2358,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/2X/7/76b7cd3aa14cff7c8487092b040ab119fe7b353b.png",
+  "user_id": 680,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 680,
+      "username": "sindurasaraswathi",
+      "name": "Sindura Saraswathi",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sindurasaraswathi/{size}/1058_2.png"
+    },
+    "last_poster": {
+      "id": 680,
+      "username": "sindurasaraswathi",
+      "name": "Sindura Saraswathi",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sindurasaraswathi/{size}/1058_2.png"
+    },
+    "participants": [
+      {
+        "id": 680,
+        "username": "sindurasaraswathi",
+        "name": "Sindura Saraswathi",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sindurasaraswathi/{size}/1058_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 834,
+        "username": "pyth",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/p/e99b99/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

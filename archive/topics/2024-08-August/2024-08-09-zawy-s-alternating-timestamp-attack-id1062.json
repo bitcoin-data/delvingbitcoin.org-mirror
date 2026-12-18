@@ -1,0 +1,93 @@
+{
+  "id": 1062,
+  "title": "Zawy\u2019s Alternating Timestamp Attack",
+  "fancy_title": "Zawy\u2019s Alternating Timestamp Attack",
+  "slug": "zawy-s-alternating-timestamp-attack",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-08-09T14:21:27.839Z",
+  "last_posted_at": "2024-08-22T20:55:19.895Z",
+  "posts_count": 28,
+  "reply_count": 16,
+  "like_count": 17,
+  "views": 1446,
+  "participant_count": 7,
+  "word_count": 7660,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 58,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 58,
+      "username": "murch",
+      "name": "Murch",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/murch/{size}/139_2.png"
+    },
+    "last_poster": {
+      "id": 58,
+      "username": "murch",
+      "name": "Murch",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/murch/{size}/139_2.png"
+    },
+    "participants": [
+      {
+        "id": 58,
+        "username": "murch",
+        "name": "Murch",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/murch/{size}/139_2.png",
+        "post_count": 10
+      },
+      {
+        "id": 502,
+        "username": "zawy",
+        "name": "Zawy",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/zawy/{size}/750_2.png",
+        "post_count": 9
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 71,
+        "username": "sjors",
+        "name": "Sjors Provoost",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sjors/{size}/59_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 6,
+        "username": "harding",
+        "name": "David A. Harding",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/harding/{size}/925_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 265,
+        "username": "MentalNomad",
+        "name": "Edward  Iskra",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/76d3ee/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

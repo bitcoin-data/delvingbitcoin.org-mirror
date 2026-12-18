@@ -1,0 +1,71 @@
+{
+  "id": 979,
+  "title": "DoS Disclosure: LND Onion Bomb",
+  "fancy_title": "DoS Disclosure: LND Onion Bomb",
+  "slug": "dos-disclosure-lnd-onion-bomb",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-06-18T17:48:35.623Z",
+  "last_posted_at": "2024-06-18T23:38:56.939Z",
+  "posts_count": 4,
+  "reply_count": 1,
+  "like_count": 10,
+  "views": 2120,
+  "participant_count": 3,
+  "word_count": 424,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 47,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 47,
+      "username": "morehouse",
+      "name": "Matt Morehouse",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/m/df705f/{size}.png"
+    },
+    "last_poster": {
+      "id": 5,
+      "username": "ariard",
+      "name": "Antoine Riard",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 5,
+        "username": "ariard",
+        "name": "Antoine Riard",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 47,
+        "username": "morehouse",
+        "name": "Matt Morehouse",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/df705f/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 143,
+        "username": "roasbeef",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

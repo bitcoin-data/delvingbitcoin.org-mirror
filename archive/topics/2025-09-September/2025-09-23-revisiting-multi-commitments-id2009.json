@@ -1,0 +1,57 @@
+{
+  "id": 2009,
+  "title": "Revisiting Multi-Commitments",
+  "fancy_title": "Revisiting Multi-Commitments",
+  "slug": "revisiting-multi-commitments",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-09-23T11:55:30.507Z",
+  "last_posted_at": "2025-09-23T11:55:30.574Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 118,
+  "participant_count": 1,
+  "word_count": 517,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 48,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 48,
+      "username": "moonsettler",
+      "name": "moonsettler",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+    },
+    "last_poster": {
+      "id": 48,
+      "username": "moonsettler",
+      "name": "moonsettler",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+    },
+    "participants": [
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

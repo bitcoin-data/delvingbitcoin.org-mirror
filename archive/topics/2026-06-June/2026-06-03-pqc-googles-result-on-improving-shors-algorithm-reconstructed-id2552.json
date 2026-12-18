@@ -1,0 +1,62 @@
+{
+  "id": 2552,
+  "title": "PQC: Google's result on improving Shor's algorithm reconstructed",
+  "fancy_title": "PQC: Google&rsquo;s result on improving Shor&rsquo;s algorithm reconstructed",
+  "slug": "pqc-googles-result-on-improving-shors-algorithm-reconstructed",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 25,
+      "name": "cryptography",
+      "slug": "cryptography"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-06-03T15:19:03.406Z",
+  "last_posted_at": "2026-06-03T15:19:03.488Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 2,
+  "views": 179,
+  "participant_count": 1,
+  "word_count": 127,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1208,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1208,
+      "username": "nkaretnikov",
+      "name": "Nikita Karetnikov",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/n/ecd19e/{size}.png"
+    },
+    "last_poster": {
+      "id": 1208,
+      "username": "nkaretnikov",
+      "name": "Nikita Karetnikov",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/n/ecd19e/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 1208,
+        "username": "nkaretnikov",
+        "name": "Nikita Karetnikov",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/n/ecd19e/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": 698,
+  "title": "Leaf Version as Flags",
+  "fancy_title": "Leaf Version as Flags",
+  "slug": "leaf-version-as-flags",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-03-20T03:59:20.037Z",
+  "last_posted_at": "2024-04-15T19:16:34.946Z",
+  "posts_count": 5,
+  "reply_count": 2,
+  "like_count": 2,
+  "views": 789,
+  "participant_count": 4,
+  "word_count": 356,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 178,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 178,
+      "username": "benthecarman",
+      "name": "benthecarman",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/benthecarman/{size}/1098_2.png"
+    },
+    "last_poster": {
+      "id": 138,
+      "username": "ProofOfKeags",
+      "name": "ProofOfKeags",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/proofofkeags/{size}/2035_2.png"
+    },
+    "participants": [
+      {
+        "id": 227,
+        "username": "vostrnad",
+        "name": "Vojt\u011bch Strnad",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/vostrnad/{size}/422_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 138,
+        "username": "ProofOfKeags",
+        "name": "ProofOfKeags",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/proofofkeags/{size}/2035_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 178,
+        "username": "benthecarman",
+        "name": "benthecarman",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/benthecarman/{size}/1098_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 193,
+        "username": "Chris_Stewart_5",
+        "name": "Chris Stewart",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/chris_stewart_5/{size}/296_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": 1599,
+  "title": "How CSFS+PAIRCOMMIT enables mass delegated introspection",
+  "fancy_title": "How CSFS+PAIRCOMMIT enables mass delegated introspection",
+  "slug": "how-csfs-paircommit-enables-mass-delegated-introspection",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-04-14T20:59:01.961Z",
+  "last_posted_at": "2025-04-15T17:13:25.275Z",
+  "posts_count": 5,
+  "reply_count": 1,
+  "like_count": 6,
+  "views": 301,
+  "participant_count": 4,
+  "word_count": 1492,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 98,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 98,
+      "username": "josh",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/josh/{size}/95_2.png"
+    },
+    "last_poster": {
+      "id": 48,
+      "username": "moonsettler",
+      "name": "moonsettler",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+    },
+    "participants": [
+      {
+        "id": 98,
+        "username": "josh",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/josh/{size}/95_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 76,
+        "username": "stevenroose",
+        "name": "Steven Roose",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/stevenroose/{size}/1087_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 290,
+        "username": "redundant",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/r/ccd318/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 2955,
+  "title": "[BIP Draft] Co-signer Spending Policies",
+  "fancy_title": "[BIP Draft] Co-signer Spending Policies",
+  "slug": "bip-draft-co-signer-spending-policies",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-10-10T04:40:58.757Z",
+  "last_posted_at": "2026-11-10T17:34:47.333Z",
+  "posts_count": 12,
+  "reply_count": 2,
+  "like_count": 2,
+  "views": 384,
+  "participant_count": 3,
+  "word_count": 2350,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1457,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1457,
+      "username": "lukecarriere",
+      "name": "nonAnon",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/lukecarriere/{size}/2409_2.png"
+    },
+    "last_poster": {
+      "id": 1457,
+      "username": "lukecarriere",
+      "name": "nonAnon",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/lukecarriere/{size}/2409_2.png"
+    },
+    "participants": [
+      {
+        "id": 1457,
+        "username": "lukecarriere",
+        "name": "nonAnon",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/lukecarriere/{size}/2409_2.png",
+        "post_count": 10
+      },
+      {
+        "id": 1486,
+        "username": "PREDGE",
+        "name": "PREDGE",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/predge/{size}/2433_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1518,
+        "username": "tehiyadu",
+        "name": null,
+        "avatar_template": "/user_avatar/delvingbitcoin.org/tehiyadu/{size}/2468_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

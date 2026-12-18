@@ -1,0 +1,97 @@
+{
+  "id": 1703,
+  "title": "On the possibility of evil covenants and implications for soft fork proposals",
+  "fancy_title": "On the possibility of evil covenants and implications for soft fork proposals",
+  "slug": "on-the-possibility-of-evil-covenants-and-implications-for-soft-fork-proposals",
+  "category_id": 5,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 35,
+      "name": "covenants",
+      "slug": "covenants"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-05-17T21:32:58.902Z",
+  "last_posted_at": "2025-07-29T03:57:32.391Z",
+  "posts_count": 12,
+  "reply_count": 9,
+  "like_count": 10,
+  "views": 831,
+  "participant_count": 6,
+  "word_count": 2682,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 289,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 289,
+      "username": "light",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/light/{size}/350_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "participants": [
+      {
+        "id": 699,
+        "username": "gmaxwell",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+        "post_count": 4
+      },
+      {
+        "id": 238,
+        "username": "CubicEarth",
+        "name": "Corey Haddad",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cubicearth/{size}/278_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 9,
+        "username": "jamesob",
+        "name": "James O'Beirne",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jamesob/{size}/271_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 289,
+        "username": "light",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/light/{size}/350_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 2069,
+  "title": "Outgoing Reputation: Simulation Results and Updates",
+  "fancy_title": "Outgoing Reputation: Simulation Results and Updates",
+  "slug": "outgoing-reputation-simulation-results-and-updates",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-10-17T18:20:51.889Z",
+  "last_posted_at": "2025-12-01T14:50:24.203Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 8,
+  "views": 416,
+  "participant_count": 2,
+  "word_count": 826,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 124,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 124,
+      "username": "carla",
+      "name": "Carla Kirk-Cohen",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/carla/{size}/119_2.png"
+    },
+    "last_poster": {
+      "id": 310,
+      "username": "ClaraShk",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/clarashk/{size}/370_2.png"
+    },
+    "participants": [
+      {
+        "id": 124,
+        "username": "carla",
+        "name": "Carla Kirk-Cohen",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/carla/{size}/119_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 310,
+        "username": "ClaraShk",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/clarashk/{size}/370_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

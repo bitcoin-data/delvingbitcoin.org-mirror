@@ -1,0 +1,72 @@
+{
+  "id": 2750,
+  "title": "Does Bitcoin's fee market price permanence, or just congestion?",
+  "fancy_title": "Does Bitcoin&rsquo;s fee market price permanence, or just congestion?",
+  "slug": "does-bitcoins-fee-market-price-permanence-or-just-congestion",
+  "category_id": 6,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    },
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    },
+    {
+      "id": 29,
+      "name": "mining",
+      "slug": "mining"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-07-28T05:17:49.184Z",
+  "last_posted_at": "2026-07-28T05:17:49.314Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 116,
+  "participant_count": 1,
+  "word_count": 487,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1355,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1355,
+      "username": "prateekposwal",
+      "name": "Prateek",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/prateekposwal/{size}/2248_2.png"
+    },
+    "last_poster": {
+      "id": 1355,
+      "username": "prateekposwal",
+      "name": "Prateek",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/prateekposwal/{size}/2248_2.png"
+    },
+    "participants": [
+      {
+        "id": 1355,
+        "username": "prateekposwal",
+        "name": "Prateek",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/prateekposwal/{size}/2248_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

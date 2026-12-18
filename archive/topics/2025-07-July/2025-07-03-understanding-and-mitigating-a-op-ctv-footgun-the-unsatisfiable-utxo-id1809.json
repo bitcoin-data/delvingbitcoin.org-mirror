@@ -1,0 +1,121 @@
+{
+  "id": 1809,
+  "title": "Understanding and Mitigating a OP_CTV Footgun: The Unsatisfiable UTXO",
+  "fancy_title": "Understanding and Mitigating a OP_CTV Footgun: The Unsatisfiable UTXO",
+  "slug": "understanding-and-mitigating-a-op-ctv-footgun-the-unsatisfiable-utxo",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-07-03T20:04:19.318Z",
+  "last_posted_at": "2025-12-30T19:01:23.115Z",
+  "posts_count": 19,
+  "reply_count": 11,
+  "like_count": 9,
+  "views": 933,
+  "participant_count": 11,
+  "word_count": 2446,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 193,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 193,
+      "username": "Chris_Stewart_5",
+      "name": "Chris Stewart",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/chris_stewart_5/{size}/296_2.png"
+    },
+    "last_poster": {
+      "id": 30,
+      "username": "reardencode",
+      "name": "Brandon Black",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/reardencode/{size}/27_2.png"
+    },
+    "participants": [
+      {
+        "id": 81,
+        "username": "salvatoshi",
+        "name": "salvatoshi",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/salvatoshi/{size}/72_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 193,
+        "username": "Chris_Stewart_5",
+        "name": "Chris Stewart",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/chris_stewart_5/{size}/296_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 699,
+        "username": "gmaxwell",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 1008,
+        "username": "simul",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/simul/{size}/1704_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 9,
+        "username": "jamesob",
+        "name": "James O'Beirne",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jamesob/{size}/271_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 98,
+        "username": "josh",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/josh/{size}/95_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 30,
+        "username": "reardencode",
+        "name": "Brandon Black",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/reardencode/{size}/27_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 104,
+        "username": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+# BIP Q-Day discussion draft: Can Bitcoin’s block history serve as a second factor?
+
+Q-Day | 2026-12-17 19:13:07 UTC | #1
+
+If an attacker could forge a Bitcoin signature, could Bitcoin’s own block history still help protect a payment? BIP Q-Day explores an opt-in output that requires both a conventional signature and a payment-specific second factor authorization recorded before the corresponding secret is disclosed and such secret's validity depending on the block-height. The draft considers a standalone registration transaction or an OP_RETURN commitment carried by another transaction.
+
+**The Core Idea**
+
+Imagine needing a second factor to validate a bitcoin transaction. That factor being a hash derived from inter alia a set of secrets that are inscribed into a bitcoin UTXO. The set of secrets will “rotate“ with the block height so that only one of the secrets will be eligible for a predefined block-height-window.
+
+Once the sender has anchored the hash of the eligible secret and the information of the planned transaction into the blockchain and the eligibility period for the secret has passed (plus maybe 1 or 2 blocks to defend against Re-org attacks), the actual transaction C will be spent. Beforehand the wallet checks that the second factor, that is now anchored into the blockchain, is correct, I.e. not manipulated. If it is manipulated, the wallet alerts the user. He will then have to anchor another second factor and try again.
+
+An AI- or Quantum-attacker may forge a signature — but that alone should not enable the theft of the protected bitcoin.
+
+ •   If Transaction A is compromised, Transaction C is never disclosed by the      wallet.
+
+•    If Transaction A is correctly anchored and the authorization window securely closed, compromising the signing key should no longer enable the redirection of funds. And the disclosed secret is no longer valid for the block height at that time. And since the second factor is linked to the receiver, an attacker cannot make use of the anchored authorisation hash.
+
+Therefore, both stages are linked by the precommitted, block-height-dependent secret.
+
+Bitcoin’s own blockchain becomes part of its defense mechanism.
+
+Side note: Using the second factor will be optional by the wallet. A user spending a small UTXO only to pay for a coffee will not have to rely on this complex set up. He can simply opt out.
+
+Sundial was brought to my attention late in drafting, and I would welcome a closer comparison. My first question for reviewers is whether the timing and payment-binding rules are sufficient to prevent a forged signature from redirecting the payment after the secret is revealed.
+
+Discussion draft: https://github.com/QDAI-bip/BTC-Quantum-and-AI-Attacks
+
+-------------------------
+

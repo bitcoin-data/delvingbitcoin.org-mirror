@@ -1,0 +1,58 @@
+{
+  "id": 2316,
+  "title": "Writing Fuzz Targets for Wallets: Avoiding Known Issues",
+  "fancy_title": "Writing Fuzz Targets for Wallets: Avoiding Known Issues",
+  "slug": "writing-fuzz-targets-for-wallets-avoiding-known-issues",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-03-03T22:32:15.003Z",
+  "last_posted_at": "2026-03-05T19:49:03.407Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 9,
+  "views": 299,
+  "participant_count": 2,
+  "word_count": 2085,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 72,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 72,
+      "username": "bruno",
+      "name": "Bruno Garcia",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bruno/{size}/60_2.png"
+    },
+    "last_poster": {
+      "id": 72,
+      "username": "bruno",
+      "name": "Bruno Garcia",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bruno/{size}/60_2.png"
+    },
+    "participants": [
+      {
+        "id": 72,
+        "username": "bruno",
+        "name": "Bruno Garcia",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bruno/{size}/60_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1111,
+        "username": "benalleng",
+        "name": "Ben Allen",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/benalleng/{size}/1879_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

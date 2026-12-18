@@ -1,0 +1,69 @@
+{
+  "id": 1728,
+  "title": "Sybil resistance in coinjoin implementations",
+  "fancy_title": "Sybil resistance in coinjoin implementations",
+  "slug": "sybil-resistance-in-coinjoin-implementations",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 45,
+      "name": "privacy",
+      "slug": "privacy"
+    },
+    {
+      "id": 46,
+      "name": "coinjoin",
+      "slug": "coinjoin"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-05-27T20:02:03.457Z",
+  "last_posted_at": "2025-05-28T10:28:12.033Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 168,
+  "participant_count": 2,
+  "word_count": 475,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/c/c9e77ec2fc8325d8504634a0912de5129c7c8d3a_2_1024x682.jpeg",
+  "user_id": 247,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 247,
+      "username": "1440000bytes",
+      "name": "/dev/fd0",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png"
+    },
+    "last_poster": {
+      "id": 603,
+      "username": "securitybrahh",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/securitybrahh/{size}/2015_2.png"
+    },
+    "participants": [
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 603,
+        "username": "securitybrahh",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/securitybrahh/{size}/2015_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

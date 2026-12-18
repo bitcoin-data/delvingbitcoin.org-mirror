@@ -1,0 +1,57 @@
+{
+  "id": 2648,
+  "title": "Can Fun, Human-Readable Data Drive Mainstream Adoption? OP_Return revival! Blockonomics new updates referenced",
+  "fancy_title": "Can Fun, Human-Readable Data Drive Mainstream Adoption? OP_Return revival! Blockonomics new updates referenced",
+  "slug": "can-fun-human-readable-data-drive-mainstream-adoption-op-return-revival-blockonomics-new-updates-referenced",
+  "category_id": 5,
+  "tags": [
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-06-24T22:57:45.978Z",
+  "last_posted_at": "2026-06-24T22:57:46.064Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 118,
+  "participant_count": 1,
+  "word_count": 296,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1304,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1304,
+      "username": "planetpluto163",
+      "name": "Plaski pluto",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/planetpluto163/{size}/2167_2.png"
+    },
+    "last_poster": {
+      "id": 1304,
+      "username": "planetpluto163",
+      "name": "Plaski pluto",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/planetpluto163/{size}/2167_2.png"
+    },
+    "participants": [
+      {
+        "id": 1304,
+        "username": "planetpluto163",
+        "name": "Plaski pluto",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/planetpluto163/{size}/2167_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

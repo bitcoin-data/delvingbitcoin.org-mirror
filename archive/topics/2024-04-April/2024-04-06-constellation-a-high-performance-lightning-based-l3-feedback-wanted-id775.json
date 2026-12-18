@@ -1,0 +1,69 @@
+{
+  "id": 775,
+  "title": "Constellation - a high performance Lightning-based L3. Feedback wanted",
+  "fancy_title": "Constellation - a high performance Lightning-based L3. Feedback wanted",
+  "slug": "constellation-a-high-performance-lightning-based-l3-feedback-wanted",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-04-06T13:53:54.218Z",
+  "last_posted_at": "2024-04-11T09:54:59.648Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 4,
+  "views": 1082,
+  "participant_count": 2,
+  "word_count": 2022,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 334,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 334,
+      "username": "azz",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/azz/{size}/405_2.png"
+    },
+    "last_poster": {
+      "id": 358,
+      "username": "ion_minus",
+      "name": "ion-",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ion_minus/{size}/2082_2.png"
+    },
+    "participants": [
+      {
+        "id": 334,
+        "username": "azz",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/azz/{size}/405_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 358,
+        "username": "ion_minus",
+        "name": "ion-",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ion_minus/{size}/2082_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

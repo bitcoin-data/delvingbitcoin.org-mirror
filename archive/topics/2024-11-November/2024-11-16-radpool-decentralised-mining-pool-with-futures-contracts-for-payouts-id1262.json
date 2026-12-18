@@ -1,0 +1,71 @@
+{
+  "id": 1262,
+  "title": "Radpool: Decentralised Mining Pool With Futures Contracts For Payouts",
+  "fancy_title": "Radpool: Decentralised Mining Pool With Futures Contracts For Payouts",
+  "slug": "radpool-decentralised-mining-pool-with-futures-contracts-for-payouts",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 28,
+      "name": "mining-pools",
+      "slug": "mining-pools"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-11-16T14:58:04.292Z",
+  "last_posted_at": "2024-12-07T17:22:11.992Z",
+  "posts_count": 22,
+  "reply_count": 16,
+  "like_count": 10,
+  "views": 825,
+  "participant_count": 3,
+  "word_count": 7044,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 102,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 102,
+      "username": "jungly",
+      "name": "jungly",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jungly/{size}/289_2.png"
+    },
+    "last_poster": {
+      "id": 102,
+      "username": "jungly",
+      "name": "jungly",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jungly/{size}/289_2.png"
+    },
+    "participants": [
+      {
+        "id": 102,
+        "username": "jungly",
+        "name": "jungly",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jungly/{size}/289_2.png",
+        "post_count": 11
+      },
+      {
+        "id": 406,
+        "username": "mcelrath",
+        "name": "Bob McElrath",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/mcelrath/{size}/521_2.png",
+        "post_count": 7
+      },
+      {
+        "id": 526,
+        "username": "marathon-gary",
+        "name": "average_gary",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/marathon-gary/{size}/796_2.png",
+        "post_count": 4
+      }
+    ]
+  }
+}

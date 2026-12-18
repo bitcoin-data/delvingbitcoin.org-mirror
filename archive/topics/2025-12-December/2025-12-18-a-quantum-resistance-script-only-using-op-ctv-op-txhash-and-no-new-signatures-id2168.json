@@ -1,0 +1,64 @@
+{
+  "id": 2168,
+  "title": "A quantum resistance script only using op_ctv/op_txhash and no new signatures",
+  "fancy_title": "A quantum resistance script only using op_ctv/op_txhash and no new signatures",
+  "slug": "a-quantum-resistance-script-only-using-op-ctv-op-txhash-and-no-new-signatures",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-12-18T22:38:10.651Z",
+  "last_posted_at": "2026-02-20T18:51:46.393Z",
+  "posts_count": 5,
+  "reply_count": 4,
+  "like_count": 5,
+  "views": 738,
+  "participant_count": 2,
+  "word_count": 1157,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1008,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1008,
+      "username": "simul",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/simul/{size}/1704_2.png"
+    },
+    "last_poster": {
+      "id": 1008,
+      "username": "simul",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/simul/{size}/1704_2.png"
+    },
+    "participants": [
+      {
+        "id": 1008,
+        "username": "simul",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/simul/{size}/1704_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 30,
+        "username": "reardencode",
+        "name": "Brandon Black",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/reardencode/{size}/27_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

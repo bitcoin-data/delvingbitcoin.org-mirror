@@ -1,0 +1,97 @@
+{
+  "id": 877,
+  "title": "BIP352: PSBT support",
+  "fancy_title": "BIP352: PSBT support",
+  "slug": "bip352-psbt-support",
+  "category_id": 12,
+  "tags": [
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    },
+    {
+      "id": 21,
+      "name": "psbt",
+      "slug": "psbt"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-05-17T11:48:32.876Z",
+  "last_posted_at": "2026-01-16T13:40:24.859Z",
+  "posts_count": 30,
+  "reply_count": 24,
+  "like_count": 9,
+  "views": 2625,
+  "participant_count": 6,
+  "word_count": 7255,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 92,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 92,
+      "username": "josibake",
+      "name": "josie",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/josibake/{size}/83_2.png"
+    },
+    "last_poster": {
+      "id": 595,
+      "username": "nymius",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/nymius/{size}/884_2.png"
+    },
+    "participants": [
+      {
+        "id": 438,
+        "username": "andrewtoth",
+        "name": "Andrew Toth",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/andrewtoth/{size}/576_2.png",
+        "post_count": 15
+      },
+      {
+        "id": 92,
+        "username": "josibake",
+        "name": "josie",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/josibake/{size}/83_2.png",
+        "post_count": 9
+      },
+      {
+        "id": 165,
+        "username": "achow101",
+        "name": "Ava Chow",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/achow101/{size}/200_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 595,
+        "username": "nymius",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/nymius/{size}/884_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 375,
+        "username": "Sosthene",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/s/ed655f/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 449,
+        "username": "vazertuche",
+        "name": "Vazertuche",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/vazertuche/{size}/593_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

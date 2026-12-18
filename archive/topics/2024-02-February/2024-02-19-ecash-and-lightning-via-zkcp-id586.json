@@ -1,0 +1,74 @@
+{
+  "id": 586,
+  "title": "Ecash and lightning via ZKCP",
+  "fancy_title": "Ecash and lightning via ZKCP",
+  "slug": "ecash-and-lightning-via-zkcp",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 13,
+      "name": "ecash",
+      "slug": "ecash"
+    },
+    {
+      "id": 14,
+      "name": "cashu",
+      "slug": "cashu"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-02-19T11:57:37.329Z",
+  "last_posted_at": "2024-02-20T01:47:06.506Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 6,
+  "views": 1440,
+  "participant_count": 2,
+  "word_count": 1286,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 3,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "participants": [
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 93,
+        "username": "calle",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/calle/{size}/84_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

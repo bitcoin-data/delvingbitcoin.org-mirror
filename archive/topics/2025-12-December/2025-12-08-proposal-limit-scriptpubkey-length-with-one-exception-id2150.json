@@ -1,0 +1,64 @@
+{
+  "id": 2150,
+  "title": "Proposal: Limit ScriptPubKey length, with one exception",
+  "fancy_title": "Proposal: Limit ScriptPubKey length, with one exception",
+  "slug": "proposal-limit-scriptpubkey-length-with-one-exception",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-12-08T18:33:59.997Z",
+  "last_posted_at": "2025-12-10T12:49:33.195Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 1,
+  "views": 232,
+  "participant_count": 2,
+  "word_count": 295,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1007,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1007,
+      "username": "billymcbip",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/billymcbip/{size}/1696_2.png"
+    },
+    "last_poster": {
+      "id": 1007,
+      "username": "billymcbip",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/billymcbip/{size}/1696_2.png"
+    },
+    "participants": [
+      {
+        "id": 1007,
+        "username": "billymcbip",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/billymcbip/{size}/1696_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 218,
+        "username": "Rob1Ham",
+        "name": "Rob Hamilton",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/rob1ham/{size}/1097_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

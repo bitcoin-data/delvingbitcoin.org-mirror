@@ -1,0 +1,72 @@
+{
+  "id": 2165,
+  "title": "BMAX: pricing \u201csats now vs sats later\u201d via a mining sharechain (no L1 changes, no custodians, no oracles)",
+  "fancy_title": "BMAX: pricing \u201csats now vs sats later\u201d via a mining sharechain (no L1 changes, no custodians, no oracles)",
+  "slug": "bmax-pricing-sats-now-vs-sats-later-via-a-mining-sharechain-no-l1-changes-no-custodians-no-oracles",
+  "category_id": 6,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-12-16T19:00:26.105Z",
+  "last_posted_at": "2026-01-20T17:57:12.749Z",
+  "posts_count": 9,
+  "reply_count": 5,
+  "like_count": 2,
+  "views": 458,
+  "participant_count": 4,
+  "word_count": 5706,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 125,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 125,
+      "username": "VzxPLnHqr",
+      "name": "VzxPLnHqr",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/vzxplnhqr/{size}/121_2.png"
+    },
+    "last_poster": {
+      "id": 1009,
+      "username": "coinjoinkillua",
+      "name": "Killua",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/coinjoinkillua/{size}/1708_2.png"
+    },
+    "participants": [
+      {
+        "id": 125,
+        "username": "VzxPLnHqr",
+        "name": "VzxPLnHqr",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/vzxplnhqr/{size}/121_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1009,
+        "username": "coinjoinkillua",
+        "name": "Killua",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/coinjoinkillua/{size}/1708_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1001,
+        "username": "optout",
+        "name": "Opt Out",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/optout/{size}/1693_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

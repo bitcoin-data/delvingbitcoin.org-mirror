@@ -1,0 +1,90 @@
+{
+  "id": 2217,
+  "title": "BLISK: Boolean circuit Logic Integrated into the Single Key",
+  "fancy_title": "BLISK: Boolean circuit Logic Integrated into the Single Key",
+  "slug": "blisk-boolean-circuit-logic-integrated-into-the-single-key",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    },
+    {
+      "id": 7,
+      "name": "musig2",
+      "slug": "musig2"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-01-26T23:23:43.859Z",
+  "last_posted_at": "2026-02-16T20:53:40.683Z",
+  "posts_count": 15,
+  "reply_count": 10,
+  "like_count": 11,
+  "views": 720,
+  "participant_count": 5,
+  "word_count": 3345,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/6/6ea241ba5b1e32bdb0b4a7643141cc3da5d142d8_2_632x1024.png",
+  "user_id": 246,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 246,
+      "username": "olkurbatov",
+      "name": "Oleks",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/olkurbatov/{size}/299_2.png"
+    },
+    "last_poster": {
+      "id": 246,
+      "username": "olkurbatov",
+      "name": "Oleks",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/olkurbatov/{size}/299_2.png"
+    },
+    "participants": [
+      {
+        "id": 246,
+        "username": "olkurbatov",
+        "name": "Oleks",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/olkurbatov/{size}/299_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 104,
+        "username": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png",
+        "post_count": 5
+      },
+      {
+        "id": 1056,
+        "username": "nkohen",
+        "name": "Nadav Kohen",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/nkohen/{size}/1792_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 710,
+        "username": "evd0kim",
+        "name": "Ilya Evdokimov",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1065,
+        "username": "juja256",
+        "name": "Yevhen Hrubiian",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/juja256/{size}/1802_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

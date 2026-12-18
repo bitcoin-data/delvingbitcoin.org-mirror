@@ -1,0 +1,90 @@
+{
+  "id": 1527,
+  "title": "OP_CHECKCONTRACTVERIFY and its amount semantic",
+  "fancy_title": "OP_CHECKCONTRACTVERIFY and its amount semantic",
+  "slug": "op-checkcontractverify-and-its-amount-semantic",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-03-17T05:57:39.347Z",
+  "last_posted_at": "2025-06-13T13:12:08.835Z",
+  "posts_count": 13,
+  "reply_count": 8,
+  "like_count": 12,
+  "views": 1052,
+  "participant_count": 5,
+  "word_count": 5256,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/0/0988bb23f47f54ddecbae76333d58992f236c97c_2_1024x341.png",
+  "user_id": 81,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 81,
+      "username": "salvatoshi",
+      "name": "salvatoshi",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/salvatoshi/{size}/72_2.png"
+    },
+    "last_poster": {
+      "id": 12,
+      "username": "AntoineP",
+      "name": "Antoine Poinsot",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png"
+    },
+    "participants": [
+      {
+        "id": 81,
+        "username": "salvatoshi",
+        "name": "salvatoshi",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/salvatoshi/{size}/72_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 193,
+        "username": "Chris_Stewart_5",
+        "name": "Chris Stewart",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/chris_stewart_5/{size}/296_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 163,
+        "username": "halseth",
+        "name": "Johan T. Halseth",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/halseth/{size}/198_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

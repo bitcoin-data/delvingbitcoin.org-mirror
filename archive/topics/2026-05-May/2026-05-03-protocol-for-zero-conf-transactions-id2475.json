@@ -1,0 +1,78 @@
+{
+  "id": 2475,
+  "title": "Protocol for zero-conf transactions",
+  "fancy_title": "Protocol for zero-conf transactions",
+  "slug": "protocol-for-zero-conf-transactions",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 69,
+      "name": "payments",
+      "slug": "payments"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-05-03T04:12:15.704Z",
+  "last_posted_at": "2026-05-07T09:00:42.400Z",
+  "posts_count": 4,
+  "reply_count": 0,
+  "like_count": 3,
+  "views": 398,
+  "participant_count": 4,
+  "word_count": 408,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 131,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 131,
+      "username": "RobinLinus",
+      "name": "Robin Linus",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/robinlinus/{size}/130_2.png"
+    },
+    "last_poster": {
+      "id": 920,
+      "username": "polespinasa",
+      "name": "Pol Espinasa",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/polespinasa/{size}/1535_2.png"
+    },
+    "participants": [
+      {
+        "id": 131,
+        "username": "RobinLinus",
+        "name": "Robin Linus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/robinlinus/{size}/130_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 661,
+        "username": "Laz1m0v",
+        "name": "Laz1m0v",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/laz1m0v/{size}/1951_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 710,
+        "username": "evd0kim",
+        "name": "Ilya Evdokimov",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 920,
+        "username": "polespinasa",
+        "name": "Pol Espinasa",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/polespinasa/{size}/1535_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": 2816,
+  "title": "Improving the Security of lArk OOR Channels with Equivocation Bonds",
+  "fancy_title": "Improving the Security of lArk OOR Channels with Equivocation Bonds",
+  "slug": "improving-the-security-of-lark-oor-channels-with-equivocation-bonds",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 37,
+      "name": "ark",
+      "slug": "ark"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-08-18T17:23:37.656Z",
+  "last_posted_at": "2026-08-25T20:43:01.768Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 4,
+  "views": 285,
+  "participant_count": 2,
+  "word_count": 4257,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 276,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 276,
+      "username": "ademan",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ademan/{size}/337_2.png"
+    },
+    "last_poster": {
+      "id": 276,
+      "username": "ademan",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ademan/{size}/337_2.png"
+    },
+    "participants": [
+      {
+        "id": 276,
+        "username": "ademan",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ademan/{size}/337_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 144,
+        "username": "GeorgeTsagk",
+        "name": "George Tsagkarelis",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/georgetsagk/{size}/162_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

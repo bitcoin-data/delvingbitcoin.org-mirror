@@ -1,0 +1,71 @@
+{
+  "id": 1351,
+  "title": "Analyzing Mining Pool Behavior to Address Bitcoin Core's Double Coinbase Reservation Issue",
+  "fancy_title": "Analyzing Mining Pool Behavior to Address Bitcoin Core&rsquo;s Double Coinbase Reservation Issue",
+  "slug": "analyzing-mining-pool-behavior-to-address-bitcoin-cores-double-coinbase-reservation-issue",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 29,
+      "name": "mining",
+      "slug": "mining"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-01-01T18:53:06.787Z",
+  "last_posted_at": "2025-01-16T18:43:50.295Z",
+  "posts_count": 7,
+  "reply_count": 3,
+  "like_count": 16,
+  "views": 718,
+  "participant_count": 3,
+  "word_count": 2521,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/1X/cf05d75ca26418d68fbad2ac530e700ab699572b_2_1024x620.png",
+  "user_id": 135,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 135,
+      "username": "ismaelsadeeq",
+      "name": "Abubakar Sadiq Ismail",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ismaelsadeeq/{size}/151_2.png"
+    },
+    "last_poster": {
+      "id": 135,
+      "username": "ismaelsadeeq",
+      "name": "Abubakar Sadiq Ismail",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ismaelsadeeq/{size}/151_2.png"
+    },
+    "participants": [
+      {
+        "id": 16,
+        "username": "0xB10C",
+        "name": "0xB10C",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 135,
+        "username": "ismaelsadeeq",
+        "name": "Abubakar Sadiq Ismail",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ismaelsadeeq/{size}/151_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 453,
+        "username": "everythingSats",
+        "name": "Everything Satoshi",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/everythingsats/{size}/969_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

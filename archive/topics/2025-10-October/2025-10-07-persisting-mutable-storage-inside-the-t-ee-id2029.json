@@ -1,0 +1,62 @@
+{
+  "id": 2029,
+  "title": "Persisting Mutable Storage Inside The \"T\"EE",
+  "fancy_title": "Persisting Mutable Storage Inside The &ldquo;T&rdquo;EE",
+  "slug": "persisting-mutable-storage-inside-the-t-ee",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 60,
+      "name": "persistence",
+      "slug": "persistence"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-10-07T17:50:26.066Z",
+  "last_posted_at": "2025-10-10T06:21:59.582Z",
+  "posts_count": 4,
+  "reply_count": 1,
+  "like_count": 0,
+  "views": 283,
+  "participant_count": 1,
+  "word_count": 6920,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 104,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 104,
+      "username": "ZmnSCPxj",
+      "name": "ZmnSCPxj jxPCSnmZ",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png"
+    },
+    "last_poster": {
+      "id": 104,
+      "username": "ZmnSCPxj",
+      "name": "ZmnSCPxj jxPCSnmZ",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 104,
+        "username": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png",
+        "post_count": 4
+      }
+    ]
+  }
+}

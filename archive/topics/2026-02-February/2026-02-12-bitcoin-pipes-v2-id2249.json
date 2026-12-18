@@ -1,0 +1,93 @@
+{
+  "id": 2249,
+  "title": "Bitcoin PIPEs v2",
+  "fancy_title": "Bitcoin PIPEs v2",
+  "slug": "bitcoin-pipes-v2",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 25,
+      "name": "cryptography",
+      "slug": "cryptography"
+    },
+    {
+      "id": 35,
+      "name": "covenants",
+      "slug": "covenants"
+    },
+    {
+      "id": 31,
+      "name": "zkp",
+      "slug": "zkp"
+    },
+    {
+      "id": 64,
+      "name": "vault",
+      "slug": "vault"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-02-12T16:51:45.520Z",
+  "last_posted_at": "2026-07-27T09:37:45.088Z",
+  "posts_count": 14,
+  "reply_count": 7,
+  "like_count": 11,
+  "views": 1100,
+  "participant_count": 4,
+  "word_count": 6386,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/4/4a1e82767db7ba893f11f4080783110e0b51910c_2_1024x546.png",
+  "user_id": 514,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 514,
+      "username": "nemothenoone",
+      "name": "Misha Komarov",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/nemothenoone/{size}/768_2.png"
+    },
+    "last_poster": {
+      "id": 104,
+      "username": "ZmnSCPxj",
+      "name": "ZmnSCPxj jxPCSnmZ",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 514,
+        "username": "nemothenoone",
+        "name": "Misha Komarov",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/nemothenoone/{size}/768_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 104,
+        "username": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png",
+        "post_count": 3
+      },
+      {
+        "id": 898,
+        "username": "cmp_ancp",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/c/b3f665/{size}.png",
+        "post_count": 3
+      }
+    ]
+  }
+}

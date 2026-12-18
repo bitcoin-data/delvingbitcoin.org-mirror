@@ -1,0 +1,65 @@
+{
+  "id": 576,
+  "title": "Basic vault prototype using OP_CAT",
+  "fancy_title": "Basic vault prototype using OP_CAT",
+  "slug": "basic-vault-prototype-using-op-cat",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-02-15T22:13:48.106Z",
+  "last_posted_at": "2024-05-04T10:57:30.019Z",
+  "posts_count": 19,
+  "reply_count": 10,
+  "like_count": 12,
+  "views": 2697,
+  "participant_count": 3,
+  "word_count": 2363,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 288,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 288,
+      "username": "rijndael",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/r/8797f3/{size}.png"
+    },
+    "last_poster": {
+      "id": 424,
+      "username": "wade-liwei",
+      "name": "wade",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/wade-liwei/{size}/550_2.png"
+    },
+    "participants": [
+      {
+        "id": 85,
+        "username": "dgpv",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/dgpv/{size}/75_2.png",
+        "post_count": 12
+      },
+      {
+        "id": 288,
+        "username": "rijndael",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/r/8797f3/{size}.png",
+        "post_count": 6
+      },
+      {
+        "id": 424,
+        "username": "wade-liwei",
+        "name": "wade",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/wade-liwei/{size}/550_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

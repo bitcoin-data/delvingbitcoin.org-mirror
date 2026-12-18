@@ -1,0 +1,72 @@
+{
+  "id": 2715,
+  "title": "What does \"post-quantum\" actually mean for a Bitcoin L2 when settlement still happens on a non-PQ L1?",
+  "fancy_title": "What does &ldquo;post-quantum&rdquo; actually mean for a Bitcoin L2 when settlement still happens on a non-PQ L1?",
+  "slug": "what-does-post-quantum-actually-mean-for-a-bitcoin-l2-when-settlement-still-happens-on-a-non-pq-l1",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-07-14T19:01:51.115Z",
+  "last_posted_at": "2026-10-26T08:51:38.235Z",
+  "posts_count": 12,
+  "reply_count": 9,
+  "like_count": 4,
+  "views": 368,
+  "participant_count": 4,
+  "word_count": 3421,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1229,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1229,
+      "username": "Hal_03",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/hal_03/{size}/2124_2.png"
+    },
+    "last_poster": {
+      "id": 104,
+      "username": "ZmnSCPxj",
+      "name": "ZmnSCPxj jxPCSnmZ",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 1229,
+        "username": "Hal_03",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/hal_03/{size}/2124_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 104,
+        "username": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png",
+        "post_count": 4
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1424,
+        "username": "ahmet-kurt",
+        "name": "user1",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/4da419/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

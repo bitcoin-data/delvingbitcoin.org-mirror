@@ -1,0 +1,102 @@
+{
+  "id": 630,
+  "title": "Revisiting BIP21",
+  "fancy_title": "Revisiting BIP21",
+  "slug": "revisiting-bip21",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    },
+    {
+      "id": 16,
+      "name": "address",
+      "slug": "address"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-03-01T13:48:06.781Z",
+  "last_posted_at": "2024-05-09T09:18:52.743Z",
+  "posts_count": 20,
+  "reply_count": 14,
+  "like_count": 2,
+  "views": 2265,
+  "participant_count": 6,
+  "word_count": 4674,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 92,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 92,
+      "username": "josibake",
+      "name": "josie",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/josibake/{size}/83_2.png"
+    },
+    "last_poster": {
+      "id": 190,
+      "username": "urza",
+      "name": "Urza",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/urza/{size}/234_2.png"
+    },
+    "participants": [
+      {
+        "id": 92,
+        "username": "josibake",
+        "name": "josie",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/josibake/{size}/83_2.png",
+        "post_count": 8
+      },
+      {
+        "id": 50,
+        "username": "MattCorallo",
+        "name": "Matt Corallo",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/e47c2d/{size}.png",
+        "post_count": 6
+      },
+      {
+        "id": 2,
+        "username": "RubenSomsen",
+        "name": "Ruben Somsen",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/rubensomsen/{size}/188_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 220,
+        "username": "john",
+        "name": "John",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/j/a3d4f5/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 190,
+        "username": "urza",
+        "name": "Urza",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/urza/{size}/234_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 329,
+        "username": "juscamarena",
+        "name": "Justin Camarena",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/juscamarena/{size}/396_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

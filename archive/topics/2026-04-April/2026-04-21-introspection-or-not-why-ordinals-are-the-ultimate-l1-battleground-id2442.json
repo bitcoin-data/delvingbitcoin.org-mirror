@@ -1,0 +1,84 @@
+{
+  "id": 2442,
+  "title": "Introspection or Not? Why Ordinals Are the Ultimate L1 Battleground",
+  "fancy_title": "Introspection or Not? Why Ordinals Are the Ultimate L1 Battleground",
+  "slug": "introspection-or-not-why-ordinals-are-the-ultimate-l1-battleground",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    },
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 11,
+      "name": "mempool",
+      "slug": "mempool"
+    },
+    {
+      "id": 52,
+      "name": "simplicity",
+      "slug": "simplicity"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-04-21T20:25:00.697Z",
+  "last_posted_at": "2026-04-23T01:40:15.478Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 292,
+  "participant_count": 2,
+  "word_count": 519,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 661,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 661,
+      "username": "Laz1m0v",
+      "name": "Laz1m0v",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/laz1m0v/{size}/1951_2.png"
+    },
+    "last_poster": {
+      "id": 1127,
+      "username": "Tsua00021",
+      "name": "Thomas Suau",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/tsua00021/{size}/1919_2.png"
+    },
+    "participants": [
+      {
+        "id": 661,
+        "username": "Laz1m0v",
+        "name": "Laz1m0v",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/laz1m0v/{size}/1951_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1127,
+        "username": "Tsua00021",
+        "name": "Thomas Suau",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/tsua00021/{size}/1919_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

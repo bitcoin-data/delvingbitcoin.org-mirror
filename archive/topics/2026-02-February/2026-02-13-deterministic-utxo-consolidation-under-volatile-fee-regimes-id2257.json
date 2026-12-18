@@ -1,0 +1,74 @@
+{
+  "id": 2257,
+  "title": "Deterministic UTXO consolidation under volatile fee regimes",
+  "fancy_title": "Deterministic UTXO consolidation under volatile fee regimes",
+  "slug": "deterministic-utxo-consolidation-under-volatile-fee-regimes",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    },
+    {
+      "id": 21,
+      "name": "psbt",
+      "slug": "psbt"
+    },
+    {
+      "id": 9,
+      "name": "coinselection",
+      "slug": "coinselection"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-02-13T19:46:52.943Z",
+  "last_posted_at": "2026-08-17T15:48:29.692Z",
+  "posts_count": 5,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 219,
+  "participant_count": 2,
+  "word_count": 907,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1081,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1081,
+      "username": "babyblueviper1",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/babyblueviper1/{size}/1827_2.png"
+    },
+    "last_poster": {
+      "id": 1081,
+      "username": "babyblueviper1",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/babyblueviper1/{size}/1827_2.png"
+    },
+    "participants": [
+      {
+        "id": 1081,
+        "username": "babyblueviper1",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/babyblueviper1/{size}/1827_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 1377,
+        "username": "Anzus_GemWallet",
+        "name": "Anzus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

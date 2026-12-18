@@ -1,0 +1,79 @@
+{
+  "id": 3056,
+  "title": "Should wallets default to Taproot or SegWit receive addresses while some services still reject bc1p?",
+  "fancy_title": "Should wallets default to Taproot or SegWit receive addresses while some services still reject bc1p?",
+  "slug": "should-wallets-default-to-taproot-or-segwit-receive-addresses-while-some-services-still-reject-bc1p",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-11-08T13:33:13.020Z",
+  "last_posted_at": "2026-11-13T06:03:11.320Z",
+  "posts_count": 9,
+  "reply_count": 2,
+  "like_count": 14,
+  "views": 350,
+  "participant_count": 5,
+  "word_count": 1427,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1377,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1377,
+      "username": "Anzus_GemWallet",
+      "name": "Anzus",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png"
+    },
+    "last_poster": {
+      "id": 1377,
+      "username": "Anzus_GemWallet",
+      "name": "Anzus",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png"
+    },
+    "participants": [
+      {
+        "id": 1377,
+        "username": "Anzus_GemWallet",
+        "name": "Anzus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 58,
+        "username": "murch",
+        "name": "Murch",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/murch/{size}/139_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 333,
+        "username": "edil.medeiros",
+        "name": "Edil Medeiros",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/edil.medeiros/{size}/403_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

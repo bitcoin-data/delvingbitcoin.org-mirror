@@ -1,0 +1,57 @@
+{
+  "id": 2119,
+  "title": "Raw\u20bfit \u2014 the visual raw transaction builder & script debugger",
+  "fancy_title": "Raw\u20bfit \u2014 the visual raw transaction builder &amp; script debugger",
+  "slug": "raw-it-the-visual-raw-transaction-builder-script-debugger",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-11-20T11:38:03.281Z",
+  "last_posted_at": "2025-11-20T11:38:03.345Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 9,
+  "views": 432,
+  "participant_count": 1,
+  "word_count": 198,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/7/7d37afcd24b360256607233ef38198cd76b54bab_2_1024x587.jpeg",
+  "user_id": 990,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 990,
+      "username": "rawBit",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/rawbit/{size}/1667_2.png"
+    },
+    "last_poster": {
+      "id": 990,
+      "username": "rawBit",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/rawbit/{size}/1667_2.png"
+    },
+    "participants": [
+      {
+        "id": 990,
+        "username": "rawBit",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/rawbit/{size}/1667_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

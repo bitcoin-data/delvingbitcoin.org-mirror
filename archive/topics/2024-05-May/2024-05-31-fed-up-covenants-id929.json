@@ -1,0 +1,58 @@
+{
+  "id": 929,
+  "title": "FE'd Up Covenants",
+  "fancy_title": "FE&rsquo;d Up Covenants",
+  "slug": "fed-up-covenants",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-05-31T11:37:32.840Z",
+  "last_posted_at": "2024-05-31T19:04:25.220Z",
+  "posts_count": 8,
+  "reply_count": 5,
+  "like_count": 4,
+  "views": 977,
+  "participant_count": 2,
+  "word_count": 658,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 224,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 224,
+      "username": "JeremyRubin",
+      "name": "Jeremy Rubin",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png"
+    },
+    "last_poster": {
+      "id": 224,
+      "username": "JeremyRubin",
+      "name": "Jeremy Rubin",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png"
+    },
+    "participants": [
+      {
+        "id": 224,
+        "username": "JeremyRubin",
+        "name": "Jeremy Rubin",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 3
+      }
+    ]
+  }
+}

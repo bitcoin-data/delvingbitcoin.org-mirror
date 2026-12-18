@@ -1,0 +1,74 @@
+{
+  "id": 2530,
+  "title": "P2WOTS: Post Quantum UTXO Winternitz Signatures",
+  "fancy_title": "P2WOTS: Post Quantum UTXO Winternitz Signatures",
+  "slug": "p2wots-post-quantum-utxo-winternitz-signatures",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-05-24T23:08:14.905Z",
+  "last_posted_at": "2026-05-28T23:17:20.579Z",
+  "posts_count": 6,
+  "reply_count": 4,
+  "like_count": 2,
+  "views": 425,
+  "participant_count": 2,
+  "word_count": 1110,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1233,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1233,
+      "username": "opus-lux",
+      "name": "opus lux",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/opus-lux/{size}/2071_2.png"
+    },
+    "last_poster": {
+      "id": 1233,
+      "username": "opus-lux",
+      "name": "opus lux",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/opus-lux/{size}/2071_2.png"
+    },
+    "participants": [
+      {
+        "id": 1233,
+        "username": "opus-lux",
+        "name": "opus lux",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/opus-lux/{size}/2071_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 58,
+        "username": "murch",
+        "name": "Murch",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/murch/{size}/139_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

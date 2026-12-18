@@ -1,0 +1,71 @@
+{
+  "id": 2969,
+  "title": "Best critiques of BIP300/drivechains?",
+  "fancy_title": "Best critiques of BIP300/drivechains?",
+  "slug": "best-critiques-of-bip300-drivechains",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 13,
+      "name": "ecash",
+      "slug": "ecash"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-10-23T08:05:14.635Z",
+  "last_posted_at": "2026-10-25T13:15:46.827Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 159,
+  "participant_count": 3,
+  "word_count": 794,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1501,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1501,
+      "username": "andrewclicks",
+      "name": "user3",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/a/96bed5/{size}.png"
+    },
+    "last_poster": {
+      "id": 372,
+      "username": "garlonicon",
+      "name": "Garlo Nicon",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/g/278dde/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 120,
+        "username": "pinheadmz",
+        "name": "Matthew Zipkin",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/pinheadmz/{size}/115_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 372,
+        "username": "garlonicon",
+        "name": "Garlo Nicon",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/278dde/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1501,
+        "username": "andrewclicks",
+        "name": "user3",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/96bed5/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

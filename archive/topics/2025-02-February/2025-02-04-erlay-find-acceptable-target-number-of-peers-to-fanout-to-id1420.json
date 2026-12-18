@@ -1,0 +1,67 @@
+{
+  "id": 1420,
+  "title": "Erlay: Find acceptable target number of peers to fanout to",
+  "fancy_title": "Erlay: Find acceptable target number of peers to fanout to",
+  "slug": "erlay-find-acceptable-target-number-of-peers-to-fanout-to",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 33,
+      "name": "p2p",
+      "slug": "p2p"
+    },
+    {
+      "id": 32,
+      "name": "erlay",
+      "slug": "erlay"
+    },
+    {
+      "id": 34,
+      "name": "simulation",
+      "slug": "simulation"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-02-04T19:15:09.490Z",
+  "last_posted_at": "2025-02-04T19:15:09.546Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 144,
+  "participant_count": 1,
+  "word_count": 1357,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/2X/f/f3958de3462370b39580569a545da21795048cd3.png",
+  "user_id": 122,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 122,
+      "username": "sr-gi",
+      "name": "Sergi Delgado",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sr-gi/{size}/117_2.png"
+    },
+    "last_poster": {
+      "id": 122,
+      "username": "sr-gi",
+      "name": "Sergi Delgado",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sr-gi/{size}/117_2.png"
+    },
+    "participants": [
+      {
+        "id": 122,
+        "username": "sr-gi",
+        "name": "Sergi Delgado",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sr-gi/{size}/117_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

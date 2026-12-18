@@ -1,0 +1,85 @@
+{
+  "id": 958,
+  "title": "Drivechain with and without BIP 300/301",
+  "fancy_title": "Drivechain with and without BIP 300/301",
+  "slug": "drivechain-with-and-without-bip-300-301",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-06-10T00:15:19.976Z",
+  "last_posted_at": "2024-08-20T20:07:31.558Z",
+  "posts_count": 6,
+  "reply_count": 5,
+  "like_count": 5,
+  "views": 1175,
+  "participant_count": 5,
+  "word_count": 1305,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/1X/ee5907e257477ecfb90b82e48f9edb744314ca75.jpeg",
+  "user_id": 247,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 247,
+      "username": "1440000bytes",
+      "name": "/dev/fd0",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png"
+    },
+    "last_poster": {
+      "id": 48,
+      "username": "moonsettler",
+      "name": "moonsettler",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+    },
+    "participants": [
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 49,
+        "username": "ursuscamp",
+        "name": "Ryan Breen",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ursuscamp/{size}/39_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 81,
+        "username": "salvatoshi",
+        "name": "salvatoshi",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/salvatoshi/{size}/72_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 138,
+        "username": "ProofOfKeags",
+        "name": "ProofOfKeags",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/proofofkeags/{size}/2035_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

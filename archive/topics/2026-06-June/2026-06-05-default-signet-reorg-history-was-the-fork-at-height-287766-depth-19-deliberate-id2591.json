@@ -1,0 +1,71 @@
+{
+  "id": 2591,
+  "title": "Default signet reorg history \u2014 was the fork at height 287766 (depth 19) deliberate?",
+  "fancy_title": "Default signet reorg history \u2014 was the fork at height 287766 (depth 19) deliberate?",
+  "slug": "default-signet-reorg-history-was-the-fork-at-height-287766-depth-19-deliberate",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 22,
+      "name": "signet",
+      "slug": "signet"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-06-05T11:46:26.205Z",
+  "last_posted_at": "2026-06-08T06:55:43.610Z",
+  "posts_count": 9,
+  "reply_count": 4,
+  "like_count": 1,
+  "views": 306,
+  "participant_count": 3,
+  "word_count": 891,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1247,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1247,
+      "username": "pramodkandel",
+      "name": "Pramod Kandel",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/pramodkandel/{size}/2109_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "participants": [
+      {
+        "id": 1247,
+        "username": "pramodkandel",
+        "name": "Pramod Kandel",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/pramodkandel/{size}/2109_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 16,
+        "username": "0xB10C",
+        "name": "0xB10C",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

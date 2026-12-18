@@ -1,0 +1,78 @@
+{
+  "id": 1419,
+  "title": "Spanning-forest cluster linearization",
+  "fancy_title": "Spanning-forest cluster linearization",
+  "slug": "spanning-forest-cluster-linearization",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 11,
+      "name": "mempool",
+      "slug": "mempool"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-02-04T14:31:21.314Z",
+  "last_posted_at": "2026-07-28T03:22:56.948Z",
+  "posts_count": 14,
+  "reply_count": 3,
+  "like_count": 23,
+  "views": 1277,
+  "participant_count": 4,
+  "word_count": 8656,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 96,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 96,
+      "username": "sipa",
+      "name": "Pieter Wuille",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png"
+    },
+    "last_poster": {
+      "id": 96,
+      "username": "sipa",
+      "name": "Pieter Wuille",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png"
+    },
+    "participants": [
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 10
+      },
+      {
+        "id": 780,
+        "username": "blockchainhao",
+        "name": "HowHsu",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/blockchainhao/{size}/1246_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 699,
+        "username": "gmaxwell",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1131,
+        "username": "isadofschi",
+        "name": "Ivan Sadofschi",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/isadofschi/{size}/1928_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": 1291,
+  "title": "Implementing a Bridge Covenant on OP_CAT-Enabled Bitcoin: A Proof of Concept",
+  "fancy_title": "Implementing a Bridge Covenant on OP_CAT-Enabled Bitcoin: A Proof of Concept",
+  "slug": "implementing-a-bridge-covenant-on-op-cat-enabled-bitcoin-a-proof-of-concept",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-11-30T09:29:54.693Z",
+  "last_posted_at": "2024-11-30T09:29:54.742Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 287,
+  "participant_count": 1,
+  "word_count": 3611,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/1X/6237184880cae03e6432132350e41e4410af8e78_2_1024x576.png",
+  "user_id": 477,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 477,
+      "username": "sCrypt-ts",
+      "name": "sCrypt",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/scrypt-ts/{size}/746_2.png"
+    },
+    "last_poster": {
+      "id": 477,
+      "username": "sCrypt-ts",
+      "name": "sCrypt",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/scrypt-ts/{size}/746_2.png"
+    },
+    "participants": [
+      {
+        "id": 477,
+        "username": "sCrypt-ts",
+        "name": "sCrypt",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/scrypt-ts/{size}/746_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": 466,
+  "title": "MEOW: Mint eCash On Will",
+  "fancy_title": "MEOW: Mint eCash On Will",
+  "slug": "meow-mint-ecash-on-will",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-01-23T04:12:24.099Z",
+  "last_posted_at": "2024-01-26T22:14:36.639Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 1,
+  "views": 1193,
+  "participant_count": 2,
+  "word_count": 971,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/1X/99d8d6e861b83ab893f7950e073ba4e8652eba42.png",
+  "user_id": 247,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 247,
+      "username": "1440000bytes",
+      "name": "/dev/fd0",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png"
+    },
+    "last_poster": {
+      "id": 247,
+      "username": "1440000bytes",
+      "name": "/dev/fd0",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png"
+    },
+    "participants": [
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 49,
+        "username": "ursuscamp",
+        "name": "Ryan Breen",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ursuscamp/{size}/39_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

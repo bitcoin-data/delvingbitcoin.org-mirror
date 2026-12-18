@@ -1,0 +1,79 @@
+{
+  "id": 2833,
+  "title": "Silent Payments coinbase",
+  "fancy_title": "Silent Payments coinbase",
+  "slug": "silent-payments-coinbase",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-08-24T19:42:41.148Z",
+  "last_posted_at": "2026-10-26T20:38:20.336Z",
+  "posts_count": 8,
+  "reply_count": 2,
+  "like_count": 10,
+  "views": 3116,
+  "participant_count": 5,
+  "word_count": 2412,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 526,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 526,
+      "username": "marathon-gary",
+      "name": "average_gary",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/marathon-gary/{size}/796_2.png"
+    },
+    "last_poster": {
+      "id": 1521,
+      "username": "jenonoke",
+      "name": null,
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jenonoke/{size}/2471_2.png"
+    },
+    "participants": [
+      {
+        "id": 526,
+        "username": "marathon-gary",
+        "name": "average_gary",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/marathon-gary/{size}/796_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 1001,
+        "username": "optout",
+        "name": "Opt Out",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/optout/{size}/1693_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1377,
+        "username": "Anzus_GemWallet",
+        "name": "Anzus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1400,
+        "username": "Seldenthuis",
+        "name": "Guus Seldenthuis",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/seldenthuis/{size}/2320_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1521,
+        "username": "jenonoke",
+        "name": null,
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jenonoke/{size}/2471_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

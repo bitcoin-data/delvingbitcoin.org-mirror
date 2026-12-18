@@ -1,0 +1,64 @@
+{
+  "id": 2795,
+  "title": "Libshrincs: A C implementation with a machine-checked security proof",
+  "fancy_title": "Libshrincs: A C implementation with a machine-checked security proof",
+  "slug": "libshrincs-a-c-implementation-with-a-machine-checked-security-proof",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 25,
+      "name": "cryptography",
+      "slug": "cryptography"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-08-11T20:31:42.601Z",
+  "last_posted_at": "2026-10-27T15:11:37.610Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 10,
+  "views": 574,
+  "participant_count": 2,
+  "word_count": 1608,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 632,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 632,
+      "username": "jonasnick",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jonasnick/{size}/1518_2.png"
+    },
+    "last_poster": {
+      "id": 1508,
+      "username": "nofetiko",
+      "name": null,
+      "avatar_template": "/user_avatar/delvingbitcoin.org/nofetiko/{size}/2458_2.png"
+    },
+    "participants": [
+      {
+        "id": 632,
+        "username": "jonasnick",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jonasnick/{size}/1518_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1508,
+        "username": "nofetiko",
+        "name": null,
+        "avatar_template": "/user_avatar/delvingbitcoin.org/nofetiko/{size}/2458_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": 2355,
+  "title": "SHRIMPS: 2.5 KB post-quantum signatures across multiple stateful devices",
+  "fancy_title": "SHRIMPS: 2.5 KB post-quantum signatures across multiple stateful devices",
+  "slug": "shrimps-2-5-kb-post-quantum-signatures-across-multiple-stateful-devices",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 25,
+      "name": "cryptography",
+      "slug": "cryptography"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-03-27T21:57:32.232Z",
+  "last_posted_at": "2026-04-08T15:46:29.697Z",
+  "posts_count": 7,
+  "reply_count": 3,
+  "like_count": 11,
+  "views": 2433,
+  "participant_count": 4,
+  "word_count": 2289,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 632,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 632,
+      "username": "jonasnick",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jonasnick/{size}/1518_2.png"
+    },
+    "last_poster": {
+      "id": 31,
+      "username": "instagibbs",
+      "name": "Gregory Sanders",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png"
+    },
+    "participants": [
+      {
+        "id": 632,
+        "username": "jonasnick",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jonasnick/{size}/1518_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 129,
+        "username": "conduition",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1148,
+        "username": "niklaus",
+        "name": "Niklo",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/n/5f8ce5/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

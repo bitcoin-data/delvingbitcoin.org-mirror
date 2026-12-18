@@ -1,0 +1,65 @@
+{
+  "id": 150,
+  "title": "Using OP_VAULT for recovery",
+  "fancy_title": "Using OP_VAULT for recovery",
+  "slug": "using-op-vault-for-recovery",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2023-10-12T15:06:22.149Z",
+  "last_posted_at": "2023-10-13T10:58:30.646Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 3,
+  "views": 932,
+  "participant_count": 3,
+  "word_count": 1832,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 12,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 12,
+      "username": "AntoineP",
+      "name": "Antoine Poinsot",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "participants": [
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 76,
+        "username": "stevenroose",
+        "name": "Steven Roose",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/stevenroose/{size}/1087_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

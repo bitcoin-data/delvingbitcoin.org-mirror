@@ -1,0 +1,100 @@
+{
+  "id": 2875,
+  "title": "Block-wide Signature Aggregation via SNARKs",
+  "fancy_title": "Block-wide Signature Aggregation via SNARKs",
+  "slug": "block-wide-signature-aggregation-via-snarks",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 25,
+      "name": "cryptography",
+      "slug": "cryptography"
+    },
+    {
+      "id": 53,
+      "name": "block-relay",
+      "slug": "block-relay"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-09-04T18:08:40.996Z",
+  "last_posted_at": "2026-09-16T16:40:16.999Z",
+  "posts_count": 10,
+  "reply_count": 5,
+  "like_count": 8,
+  "views": 727,
+  "participant_count": 5,
+  "word_count": 4148,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 129,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 129,
+      "username": "conduition",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png"
+    },
+    "last_poster": {
+      "id": 129,
+      "username": "conduition",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png"
+    },
+    "participants": [
+      {
+        "id": 129,
+        "username": "conduition",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 104,
+        "username": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 29,
+        "username": "EthnTuttle",
+        "name": "Ethan Tuttle",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ethntuttle/{size}/26_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 632,
+        "username": "jonasnick",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jonasnick/{size}/1518_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 710,
+        "username": "evd0kim",
+        "name": "Ilya Evdokimov",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": 2098,
+  "title": "Private Key Handover",
+  "fancy_title": "Private Key Handover",
+  "slug": "private-key-handover",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 62,
+      "name": "htlc",
+      "slug": "htlc"
+    },
+    {
+      "id": 61,
+      "name": "swap",
+      "slug": "swap"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-11-11T04:06:55.631Z",
+  "last_posted_at": "2025-11-12T00:15:13.806Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 386,
+  "participant_count": 1,
+  "word_count": 4064,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 104,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 104,
+      "username": "ZmnSCPxj",
+      "name": "ZmnSCPxj jxPCSnmZ",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png"
+    },
+    "last_poster": {
+      "id": 104,
+      "username": "ZmnSCPxj",
+      "name": "ZmnSCPxj jxPCSnmZ",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 104,
+        "username": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

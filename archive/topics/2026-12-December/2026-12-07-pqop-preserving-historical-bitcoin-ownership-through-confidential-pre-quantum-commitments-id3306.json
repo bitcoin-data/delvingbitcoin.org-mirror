@@ -1,0 +1,78 @@
+{
+  "id": 3306,
+  "title": "PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments",
+  "fancy_title": "PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments",
+  "slug": "pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-07T06:03:03.265Z",
+  "last_posted_at": "2026-12-08T08:07:05.888Z",
+  "posts_count": 5,
+  "reply_count": 1,
+  "like_count": 0,
+  "views": 394,
+  "participant_count": 4,
+  "word_count": 2659,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1901,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1901,
+      "username": "besiktaspokemon",
+      "name": "x.com/besiktaspokemon",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/besiktaspokemon/{size}/2741_2.png"
+    },
+    "last_poster": {
+      "id": 65,
+      "username": "cryptoquick",
+      "name": "Hunter Beast",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/cryptoquick/{size}/977_2.png"
+    },
+    "participants": [
+      {
+        "id": 1901,
+        "username": "besiktaspokemon",
+        "name": "x.com/besiktaspokemon",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/besiktaspokemon/{size}/2741_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 65,
+        "username": "cryptoquick",
+        "name": "Hunter Beast",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cryptoquick/{size}/977_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1863,
+        "username": "fairsayan",
+        "name": "DP",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/fairsayan/{size}/2707_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1880,
+        "username": "hellostranger",
+        "name": "Louise Bishop, Stranger",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/h/a4c791/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

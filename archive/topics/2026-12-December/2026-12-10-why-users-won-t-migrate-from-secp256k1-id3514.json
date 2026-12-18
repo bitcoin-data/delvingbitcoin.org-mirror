@@ -1,0 +1,58 @@
+{
+  "id": 3514,
+  "title": "Why users won\u2019t migrate from secp256k1",
+  "fancy_title": "Why users won\u2019t migrate from secp256k1",
+  "slug": "why-users-won-t-migrate-from-secp256k1",
+  "category_id": 6,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-10T21:38:24.940Z",
+  "last_posted_at": "2026-12-11T11:48:32.932Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 244,
+  "participant_count": 2,
+  "word_count": 815,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1365,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1365,
+      "username": "seed-cat",
+      "name": "Seed Cat",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/seed-cat/{size}/2260_2.png"
+    },
+    "last_poster": {
+      "id": 1365,
+      "username": "seed-cat",
+      "name": "Seed Cat",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/seed-cat/{size}/2260_2.png"
+    },
+    "participants": [
+      {
+        "id": 1365,
+        "username": "seed-cat",
+        "name": "Seed Cat",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/seed-cat/{size}/2260_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1959,
+        "username": "cykros",
+        "name": "Cykros",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cykros/{size}/3045_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

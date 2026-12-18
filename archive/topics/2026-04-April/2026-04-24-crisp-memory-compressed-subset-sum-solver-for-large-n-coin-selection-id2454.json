@@ -1,0 +1,62 @@
+{
+  "id": 2454,
+  "title": " CRISP \u2014 memory-compressed subset-sum solver for large-n coin selection",
+  "fancy_title": " CRISP \u2014 memory-compressed subset-sum solver for large-n coin selection",
+  "slug": "crisp-memory-compressed-subset-sum-solver-for-large-n-coin-selection",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    },
+    {
+      "id": 9,
+      "name": "coinselection",
+      "slug": "coinselection"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-04-24T13:25:20.199Z",
+  "last_posted_at": "2026-04-24T13:25:20.282Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 140,
+  "participant_count": 1,
+  "word_count": 1228,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1193,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1193,
+      "username": "prashanshan6",
+      "name": "Prashan",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/prashanshan6/{size}/2030_2.png"
+    },
+    "last_poster": {
+      "id": 1193,
+      "username": "prashanshan6",
+      "name": "Prashan",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/prashanshan6/{size}/2030_2.png"
+    },
+    "participants": [
+      {
+        "id": 1193,
+        "username": "prashanshan6",
+        "name": "Prashan",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/prashanshan6/{size}/2030_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

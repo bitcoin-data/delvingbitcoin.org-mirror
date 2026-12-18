@@ -1,0 +1,57 @@
+{
+  "id": 2049,
+  "title": "Introducing Bitcoin Guard",
+  "fancy_title": "Introducing Bitcoin Guard",
+  "slug": "introducing-bitcoin-guard",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-10-12T07:48:15.677Z",
+  "last_posted_at": "2025-10-12T07:48:15.752Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 325,
+  "participant_count": 1,
+  "word_count": 1244,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/0/020b886854fb52d678c76bce5fb5318090d1fb2a_2_591x1024.jpeg",
+  "user_id": 925,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 925,
+      "username": "guardian",
+      "name": "Bitcoin Guardian",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/guardian/{size}/1543_2.png"
+    },
+    "last_poster": {
+      "id": 925,
+      "username": "guardian",
+      "name": "Bitcoin Guardian",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/guardian/{size}/1543_2.png"
+    },
+    "participants": [
+      {
+        "id": 925,
+        "username": "guardian",
+        "name": "Bitcoin Guardian",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/guardian/{size}/1543_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 1980,
+  "title": "Bitcoin Core v30.0 release candidate is available",
+  "fancy_title": "Bitcoin Core v30.0 release candidate is available",
+  "slug": "bitcoin-core-v30-0-release-candidate-is-available",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-09-12T10:10:56.594Z",
+  "last_posted_at": "2025-10-08T09:33:06.112Z",
+  "posts_count": 4,
+  "reply_count": 1,
+  "like_count": 5,
+  "views": 449,
+  "participant_count": 3,
+  "word_count": 383,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 188,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 188,
+      "username": "fanquake",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/f/ad7895/{size}.png"
+    },
+    "last_poster": {
+      "id": 188,
+      "username": "fanquake",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/f/ad7895/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 188,
+        "username": "fanquake",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/f/ad7895/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 205,
+        "username": "fjahr",
+        "name": "Fabian",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/f/ea5d25/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 659,
+        "username": "jsarenik",
+        "name": "J\u00e1n S\u00e1ren\u00edk",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jsarenik/{size}/1021_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

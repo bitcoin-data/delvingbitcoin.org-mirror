@@ -1,0 +1,65 @@
+{
+  "id": 1989,
+  "title": "Measuring minrelaytxfee across the Bitcoin network",
+  "fancy_title": "Measuring minrelaytxfee across the Bitcoin network",
+  "slug": "measuring-minrelaytxfee-across-the-bitcoin-network",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-09-17T13:22:50.570Z",
+  "last_posted_at": "2025-12-18T14:31:07.447Z",
+  "posts_count": 6,
+  "reply_count": 0,
+  "like_count": 17,
+  "views": 642,
+  "participant_count": 3,
+  "word_count": 1685,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 186,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 186,
+      "username": "danielabrozzoni",
+      "name": "Daniela",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/danielabrozzoni/{size}/1300_2.png"
+    },
+    "last_poster": {
+      "id": 186,
+      "username": "danielabrozzoni",
+      "name": "Daniela",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/danielabrozzoni/{size}/1300_2.png"
+    },
+    "participants": [
+      {
+        "id": 186,
+        "username": "danielabrozzoni",
+        "name": "Daniela",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/danielabrozzoni/{size}/1300_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 16,
+        "username": "0xB10C",
+        "name": "0xB10C",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

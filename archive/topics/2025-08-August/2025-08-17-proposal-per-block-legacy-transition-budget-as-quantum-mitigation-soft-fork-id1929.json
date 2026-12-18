@@ -1,0 +1,62 @@
+{
+  "id": 1929,
+  "title": "Proposal: Per-Block Legacy Transition Budget as Quantum Mitigation (Soft Fork)",
+  "fancy_title": "Proposal: Per-Block Legacy Transition Budget as Quantum Mitigation (Soft Fork)",
+  "slug": "proposal-per-block-legacy-transition-budget-as-quantum-mitigation-soft-fork",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-08-17T02:03:40.624Z",
+  "last_posted_at": "2025-08-17T02:03:40.679Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 156,
+  "participant_count": 1,
+  "word_count": 407,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 891,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 891,
+      "username": "MartinS84",
+      "name": "Martin",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/m/c2a13f/{size}.png"
+    },
+    "last_poster": {
+      "id": 891,
+      "username": "MartinS84",
+      "name": "Martin",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/m/c2a13f/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 891,
+        "username": "MartinS84",
+        "name": "Martin",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/c2a13f/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

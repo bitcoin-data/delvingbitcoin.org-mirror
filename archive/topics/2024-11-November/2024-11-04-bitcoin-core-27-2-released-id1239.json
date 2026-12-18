@@ -1,0 +1,62 @@
+{
+  "id": 1239,
+  "title": "Bitcoin Core 27.2 Released",
+  "fancy_title": "Bitcoin Core 27.2 Released",
+  "slug": "bitcoin-core-27-2-released",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    },
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-11-04T10:50:46.880Z",
+  "last_posted_at": "2024-11-04T10:50:46.936Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 4,
+  "views": 186,
+  "participant_count": 1,
+  "word_count": 502,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 188,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 188,
+      "username": "fanquake",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/f/ad7895/{size}.png"
+    },
+    "last_poster": {
+      "id": 188,
+      "username": "fanquake",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/f/ad7895/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 188,
+        "username": "fanquake",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/f/ad7895/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

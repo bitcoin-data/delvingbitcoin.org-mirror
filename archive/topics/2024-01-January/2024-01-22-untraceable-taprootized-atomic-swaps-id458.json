@@ -1,0 +1,64 @@
+{
+  "id": 458,
+  "title": "Untraceable Taprootized Atomic Swaps",
+  "fancy_title": "Untraceable Taprootized Atomic Swaps",
+  "slug": "untraceable-taprootized-atomic-swaps",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-01-22T18:30:22.436Z",
+  "last_posted_at": "2024-01-27T19:48:39.383Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 5,
+  "views": 924,
+  "participant_count": 2,
+  "word_count": 1052,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/1X/161acdec5a28c9f318d7e08fbff81370e5ce7aaa.png",
+  "user_id": 246,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 246,
+      "username": "olkurbatov",
+      "name": "Oleks",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/olkurbatov/{size}/299_2.png"
+    },
+    "last_poster": {
+      "id": 246,
+      "username": "olkurbatov",
+      "name": "Oleks",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/olkurbatov/{size}/299_2.png"
+    },
+    "participants": [
+      {
+        "id": 246,
+        "username": "olkurbatov",
+        "name": "Oleks",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/olkurbatov/{size}/299_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 6,
+        "username": "harding",
+        "name": "David A. Harding",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/harding/{size}/925_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

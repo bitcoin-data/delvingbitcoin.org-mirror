@@ -1,0 +1,71 @@
+{
+  "id": 2918,
+  "title": "Bitcoin-rs: an independent Bitcoin full node written in Rust",
+  "fancy_title": "Bitcoin-rs: an independent Bitcoin full node written in Rust",
+  "slug": "bitcoin-rs-an-independent-bitcoin-full-node-written-in-rust",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-09-28T08:58:51.866Z",
+  "last_posted_at": "2026-12-05T05:08:22.995Z",
+  "posts_count": 5,
+  "reply_count": 1,
+  "like_count": 5,
+  "views": 502,
+  "participant_count": 3,
+  "word_count": 785,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/d/d45abc0fa4bc50aa824bc487f132110558644244_2_1024x512.png",
+  "user_id": 1447,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1447,
+      "username": "gosunuts",
+      "name": "Gosunuts",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/gosunuts/{size}/2399_2.png"
+    },
+    "last_poster": {
+      "id": 1447,
+      "username": "gosunuts",
+      "name": "Gosunuts",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/gosunuts/{size}/2399_2.png"
+    },
+    "participants": [
+      {
+        "id": 1447,
+        "username": "gosunuts",
+        "name": "Gosunuts",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/gosunuts/{size}/2399_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 829,
+        "username": "alexanderwiederin",
+        "name": "Alex Wiederin",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/alexanderwiederin/{size}/1374_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1520,
+        "username": "poyuholu",
+        "name": null,
+        "avatar_template": "/user_avatar/delvingbitcoin.org/poyuholu/{size}/2470_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

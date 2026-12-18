@@ -1,0 +1,79 @@
+{
+  "id": 1364,
+  "title": "[BROKEN] Multi-Party Eltoo with bounded settlement",
+  "fancy_title": "[BROKEN] Multi-Party Eltoo with bounded settlement",
+  "slug": "broken-multi-party-eltoo-with-bounded-settlement",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-01-04T22:35:51.161Z",
+  "last_posted_at": "2025-01-07T14:20:15.500Z",
+  "posts_count": 7,
+  "reply_count": 3,
+  "like_count": 4,
+  "views": 506,
+  "participant_count": 5,
+  "word_count": 3481,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/1X/ffc4476a064760f7446588759c203f7115598b7b_2_1024x592.png",
+  "user_id": 276,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 276,
+      "username": "ademan",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ademan/{size}/337_2.png"
+    },
+    "last_poster": {
+      "id": 31,
+      "username": "instagibbs",
+      "name": "Gregory Sanders",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png"
+    },
+    "participants": [
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 103,
+        "username": "cdecker",
+        "name": "Christian Decker",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cdecker/{size}/99_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 5,
+        "username": "ariard",
+        "name": "Antoine Riard",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 276,
+        "username": "ademan",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ademan/{size}/337_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

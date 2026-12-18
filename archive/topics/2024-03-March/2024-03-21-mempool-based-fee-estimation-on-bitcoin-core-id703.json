@@ -1,0 +1,86 @@
+{
+  "id": 703,
+  "title": "Mempool Based Fee Estimation on Bitcoin Core",
+  "fancy_title": "Mempool Based Fee Estimation on Bitcoin Core",
+  "slug": "mempool-based-fee-estimation-on-bitcoin-core",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-03-21T14:45:23.976Z",
+  "last_posted_at": "2024-04-09T15:00:56.110Z",
+  "posts_count": 13,
+  "reply_count": 9,
+  "like_count": 22,
+  "views": 3086,
+  "participant_count": 6,
+  "word_count": 4712,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/1X/9e660698b675bcea974308841f39db24822faeb0_2_1024x633.png",
+  "user_id": 135,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 135,
+      "username": "ismaelsadeeq",
+      "name": "Abubakar Sadiq Ismail",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ismaelsadeeq/{size}/151_2.png"
+    },
+    "last_poster": {
+      "id": 310,
+      "username": "ClaraShk",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/clarashk/{size}/370_2.png"
+    },
+    "participants": [
+      {
+        "id": 135,
+        "username": "ismaelsadeeq",
+        "name": "Abubakar Sadiq Ismail",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ismaelsadeeq/{size}/151_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 6,
+        "username": "harding",
+        "name": "David A. Harding",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/harding/{size}/925_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 310,
+        "username": "ClaraShk",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/clarashk/{size}/370_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 8,
+        "username": "renepickhardt",
+        "name": "Rene Pickhardt",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/renepickhardt/{size}/7_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 58,
+        "username": "murch",
+        "name": "Murch",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/murch/{size}/139_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

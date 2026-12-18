@@ -1,0 +1,65 @@
+{
+  "id": 1058,
+  "title": "Onion Messaging DoS Threat Mitigations",
+  "fancy_title": "Onion Messaging DoS Threat Mitigations",
+  "slug": "onion-messaging-dos-threat-mitigations",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-08-07T06:47:09.147Z",
+  "last_posted_at": "2026-07-30T17:39:49.048Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 7,
+  "views": 691,
+  "participant_count": 3,
+  "word_count": 825,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 501,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 501,
+      "username": "gijswijs",
+      "name": "Gijs van Dam",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/gijswijs/{size}/749_2.png"
+    },
+    "last_poster": {
+      "id": 558,
+      "username": "brh28",
+      "name": "Brh28",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/brh28/{size}/836_2.png"
+    },
+    "participants": [
+      {
+        "id": 50,
+        "username": "MattCorallo",
+        "name": "Matt Corallo",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/e47c2d/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 501,
+        "username": "gijswijs",
+        "name": "Gijs van Dam",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/gijswijs/{size}/749_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 558,
+        "username": "brh28",
+        "name": "Brh28",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/brh28/{size}/836_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

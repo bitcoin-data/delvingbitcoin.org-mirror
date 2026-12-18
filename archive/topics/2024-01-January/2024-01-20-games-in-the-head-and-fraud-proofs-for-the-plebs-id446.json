@@ -1,0 +1,51 @@
+{
+  "id": 446,
+  "title": "Games in the head (and fraud proofs for the plebs)",
+  "fancy_title": "Games in the head (and fraud proofs for the plebs)",
+  "slug": "games-in-the-head-and-fraud-proofs-for-the-plebs",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-01-20T12:25:51.800Z",
+  "last_posted_at": "2024-01-20T12:25:51.865Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 1012,
+  "participant_count": 1,
+  "word_count": 1309,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 81,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 81,
+      "username": "salvatoshi",
+      "name": "salvatoshi",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/salvatoshi/{size}/72_2.png"
+    },
+    "last_poster": {
+      "id": 81,
+      "username": "salvatoshi",
+      "name": "salvatoshi",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/salvatoshi/{size}/72_2.png"
+    },
+    "participants": [
+      {
+        "id": 81,
+        "username": "salvatoshi",
+        "name": "salvatoshi",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/salvatoshi/{size}/72_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

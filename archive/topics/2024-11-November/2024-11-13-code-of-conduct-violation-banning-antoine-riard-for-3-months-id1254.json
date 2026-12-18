@@ -1,0 +1,71 @@
+{
+  "id": 1254,
+  "title": "Code of Conduct Violation: Banning Antoine Riard for 3 months",
+  "fancy_title": "Code of Conduct Violation: Banning Antoine Riard for 3 months",
+  "slug": "code-of-conduct-violation-banning-antoine-riard-for-3-months",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-11-13T03:09:29.301Z",
+  "last_posted_at": "2025-01-10T02:35:03.664Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 3,
+  "views": 925,
+  "participant_count": 3,
+  "word_count": 1004,
+  "archetype": "regular",
+  "visible": true,
+  "closed": true,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 137,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 137,
+      "username": "rustyrussell",
+      "name": "Rusty Russell",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/rustyrussell/{size}/154_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "participants": [
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 5,
+        "username": "ariard",
+        "name": "Antoine Riard",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 137,
+        "username": "rustyrussell",
+        "name": "Rusty Russell",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/rustyrussell/{size}/154_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

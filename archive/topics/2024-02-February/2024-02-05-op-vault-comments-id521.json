@@ -1,0 +1,71 @@
+{
+  "id": 521,
+  "title": "OP_VAULT comments",
+  "fancy_title": "OP_VAULT comments",
+  "slug": "op-vault-comments",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-02-05T23:45:12.836Z",
+  "last_posted_at": "2024-02-06T14:10:20.445Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 2,
+  "views": 1975,
+  "participant_count": 3,
+  "word_count": 1412,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 6,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 6,
+      "username": "harding",
+      "name": "David A. Harding",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/harding/{size}/925_2.png"
+    },
+    "last_poster": {
+      "id": 31,
+      "username": "instagibbs",
+      "name": "Gregory Sanders",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png"
+    },
+    "participants": [
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 6,
+        "username": "harding",
+        "name": "David A. Harding",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/harding/{size}/925_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

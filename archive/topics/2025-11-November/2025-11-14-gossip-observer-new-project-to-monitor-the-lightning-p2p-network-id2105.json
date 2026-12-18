@@ -1,0 +1,97 @@
+{
+  "id": 2105,
+  "title": "Gossip Observer: New project to monitor the Lightning P2P network",
+  "fancy_title": "Gossip Observer: New project to monitor the Lightning P2P network",
+  "slug": "gossip-observer-new-project-to-monitor-the-lightning-p2p-network",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-11-14T20:48:38.092Z",
+  "last_posted_at": "2026-11-09T21:06:12.765Z",
+  "posts_count": 24,
+  "reply_count": 18,
+  "like_count": 10,
+  "views": 1592,
+  "participant_count": 6,
+  "word_count": 14071,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 982,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 982,
+      "username": "jonhbit",
+      "name": "Jonathan Harvey-Buschel",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jonhbit/{size}/1661_2.png"
+    },
+    "last_poster": {
+      "id": 982,
+      "username": "jonhbit",
+      "name": "Jonathan Harvey-Buschel",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jonhbit/{size}/1661_2.png"
+    },
+    "participants": [
+      {
+        "id": 982,
+        "username": "jonhbit",
+        "name": "Jonathan Harvey-Buschel",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jonhbit/{size}/1661_2.png",
+        "post_count": 12
+      },
+      {
+        "id": 137,
+        "username": "rustyrussell",
+        "name": "Rusty Russell",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/rustyrussell/{size}/154_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 699,
+        "username": "gmaxwell",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 749,
+        "username": "jpjuni0r",
+        "name": "Jan-Philipp",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jpjuni0r/{size}/1719_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 141,
+        "username": "endothermicdev",
+        "name": "Alex",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/endothermicdev/{size}/1720_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1028,
+        "username": "fabian.kraus",
+        "name": "Fabian Kraus",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/f/e68b1a/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

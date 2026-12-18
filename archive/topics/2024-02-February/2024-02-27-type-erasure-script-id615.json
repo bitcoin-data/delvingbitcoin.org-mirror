@@ -1,0 +1,65 @@
+{
+  "id": 615,
+  "title": "Type Erasure & Script",
+  "fancy_title": "Type Erasure &amp; Script",
+  "slug": "type-erasure-script",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-02-27T18:44:54.672Z",
+  "last_posted_at": "2024-03-12T22:42:56.886Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 8,
+  "views": 765,
+  "participant_count": 3,
+  "word_count": 907,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 224,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 224,
+      "username": "JeremyRubin",
+      "name": "Jeremy Rubin",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png"
+    },
+    "last_poster": {
+      "id": 138,
+      "username": "ProofOfKeags",
+      "name": "ProofOfKeags",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/proofofkeags/{size}/2035_2.png"
+    },
+    "participants": [
+      {
+        "id": 138,
+        "username": "ProofOfKeags",
+        "name": "ProofOfKeags",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/proofofkeags/{size}/2035_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 193,
+        "username": "Chris_Stewart_5",
+        "name": "Chris Stewart",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/chris_stewart_5/{size}/296_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 224,
+        "username": "JeremyRubin",
+        "name": "Jeremy Rubin",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

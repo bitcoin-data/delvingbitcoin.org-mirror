@@ -1,0 +1,58 @@
+{
+  "id": 184,
+  "title": "Glad to see another bitcoin forum",
+  "fancy_title": "Glad to see another bitcoin forum",
+  "slug": "glad-to-see-another-bitcoin-forum",
+  "category_id": 2,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2023-11-12T03:20:54.454Z",
+  "last_posted_at": "2023-11-13T00:53:42.484Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 572,
+  "participant_count": 2,
+  "word_count": 90,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 113,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 113,
+      "username": "YuckFou",
+      "name": "Yuck Fou",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/yuckfou/{size}/105_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "participants": [
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 113,
+        "username": "YuckFou",
+        "name": "Yuck Fou",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/yuckfou/{size}/105_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

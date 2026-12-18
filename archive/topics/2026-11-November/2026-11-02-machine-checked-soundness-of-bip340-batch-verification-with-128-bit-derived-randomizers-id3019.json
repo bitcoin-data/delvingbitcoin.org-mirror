@@ -1,0 +1,57 @@
+{
+  "id": 3019,
+  "title": "Machine-checked soundness of BIP340 batch verification with 128-bit derived randomizers",
+  "fancy_title": "Machine-checked soundness of BIP340 batch verification with 128-bit derived randomizers",
+  "slug": "machine-checked-soundness-of-bip340-batch-verification-with-128-bit-derived-randomizers",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-11-02T08:53:43.495Z",
+  "last_posted_at": "2026-11-02T08:53:43.583Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 123,
+  "participant_count": 1,
+  "word_count": 580,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1555,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1555,
+      "username": "dni",
+      "name": "dni \u26a1",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/dni/{size}/2504_2.png"
+    },
+    "last_poster": {
+      "id": 1555,
+      "username": "dni",
+      "name": "dni \u26a1",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/dni/{size}/2504_2.png"
+    },
+    "participants": [
+      {
+        "id": 1555,
+        "username": "dni",
+        "name": "dni \u26a1",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/dni/{size}/2504_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

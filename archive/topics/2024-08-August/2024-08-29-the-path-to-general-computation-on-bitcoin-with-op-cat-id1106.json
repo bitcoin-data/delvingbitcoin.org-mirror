@@ -1,0 +1,81 @@
+{
+  "id": 1106,
+  "title": "The path to general computation on Bitcoin (with OP_CAT)",
+  "fancy_title": "The path to general computation on Bitcoin (with OP_CAT)",
+  "slug": "the-path-to-general-computation-on-bitcoin-with-op-cat",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 25,
+      "name": "cryptography",
+      "slug": "cryptography"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-08-29T11:00:08.017Z",
+  "last_posted_at": "2025-04-29T11:11:55.925Z",
+  "posts_count": 8,
+  "reply_count": 5,
+  "like_count": 7,
+  "views": 854,
+  "participant_count": 3,
+  "word_count": 6507,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/1X/266cd200baba5f0c8f16e291164988caf2966d4e_2_1024x576.jpeg",
+  "user_id": 517,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 517,
+      "username": "victorkstarkware",
+      "name": "Victor Kolobov",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/victorkstarkware/{size}/772_2.png"
+    },
+    "last_poster": {
+      "id": 661,
+      "username": "Laz1m0v",
+      "name": "Laz1m0v",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/laz1m0v/{size}/1951_2.png"
+    },
+    "participants": [
+      {
+        "id": 517,
+        "username": "victorkstarkware",
+        "name": "Victor Kolobov",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/victorkstarkware/{size}/772_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 661,
+        "username": "Laz1m0v",
+        "name": "Laz1m0v",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/laz1m0v/{size}/1951_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

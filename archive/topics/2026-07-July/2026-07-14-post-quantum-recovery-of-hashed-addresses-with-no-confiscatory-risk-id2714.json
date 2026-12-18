@@ -1,0 +1,57 @@
+{
+  "id": 2714,
+  "title": "Post Quantum Recovery Of Hashed Addresses With No Confiscatory Risk",
+  "fancy_title": "Post Quantum Recovery Of Hashed Addresses With No Confiscatory Risk",
+  "slug": "post-quantum-recovery-of-hashed-addresses-with-no-confiscatory-risk",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-07-14T16:55:27.069Z",
+  "last_posted_at": "2026-07-24T00:40:51.157Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 5,
+  "views": 736,
+  "participant_count": 1,
+  "word_count": 1597,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1153,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1153,
+      "username": "shinobi",
+      "name": "Shinobi",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/shinobi/{size}/1994_2.png"
+    },
+    "last_poster": {
+      "id": 1153,
+      "username": "shinobi",
+      "name": "Shinobi",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/shinobi/{size}/1994_2.png"
+    },
+    "participants": [
+      {
+        "id": 1153,
+        "username": "shinobi",
+        "name": "Shinobi",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/shinobi/{size}/1994_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

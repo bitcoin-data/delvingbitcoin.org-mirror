@@ -1,0 +1,65 @@
+{
+  "id": 3088,
+  "title": "How much BTC sits behind keys or scripts already on chain (block 975,019)",
+  "fancy_title": "How much BTC sits behind keys or scripts already on chain (block 975,019)",
+  "slug": "how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-11-18T03:27:06.745Z",
+  "last_posted_at": "2026-12-12T14:25:54.338Z",
+  "posts_count": 6,
+  "reply_count": 3,
+  "like_count": 4,
+  "views": 697,
+  "participant_count": 3,
+  "word_count": 2073,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1406,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1406,
+      "username": "duncan0k",
+      "name": "Duncan0k",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/d/a587f6/{size}.png"
+    },
+    "last_poster": {
+      "id": 1406,
+      "username": "duncan0k",
+      "name": "Duncan0k",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/d/a587f6/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 1406,
+        "username": "duncan0k",
+        "name": "Duncan0k",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/d/a587f6/{size}.png",
+        "post_count": 3
+      },
+      {
+        "id": 1824,
+        "username": "shridlock",
+        "name": "Shridlock",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/shridlock/{size}/2718_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 270,
+        "username": "sorukumar",
+        "name": "Saurabh Kumar",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sorukumar/{size}/332_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": 1416,
+  "title": "Erlay: Filter fanout candidates based on transaction knowledge",
+  "fancy_title": "Erlay: Filter fanout candidates based on transaction knowledge",
+  "slug": "erlay-filter-fanout-candidates-based-on-transaction-knowledge",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 33,
+      "name": "p2p",
+      "slug": "p2p"
+    },
+    {
+      "id": 32,
+      "name": "erlay",
+      "slug": "erlay"
+    },
+    {
+      "id": 34,
+      "name": "simulation",
+      "slug": "simulation"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-01-31T21:14:30.382Z",
+  "last_posted_at": "2025-02-04T15:33:09.601Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 1,
+  "views": 226,
+  "participant_count": 2,
+  "word_count": 4463,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 122,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 122,
+      "username": "sr-gi",
+      "name": "Sergi Delgado",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sr-gi/{size}/117_2.png"
+    },
+    "last_poster": {
+      "id": 122,
+      "username": "sr-gi",
+      "name": "Sergi Delgado",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sr-gi/{size}/117_2.png"
+    },
+    "participants": [
+      {
+        "id": 122,
+        "username": "sr-gi",
+        "name": "Sergi Delgado",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sr-gi/{size}/117_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 6,
+        "username": "harding",
+        "name": "David A. Harding",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/harding/{size}/925_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

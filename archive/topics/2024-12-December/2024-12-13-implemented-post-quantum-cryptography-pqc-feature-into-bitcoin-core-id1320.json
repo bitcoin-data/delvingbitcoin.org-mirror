@@ -1,0 +1,64 @@
+{
+  "id": 1320,
+  "title": "Implemented Post-Quantum Cryptography (PQC) Feature into Bitcoin Core!",
+  "fancy_title": "Implemented Post-Quantum Cryptography (PQC) Feature into Bitcoin Core!",
+  "slug": "implemented-post-quantum-cryptography-pqc-feature-into-bitcoin-core",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 25,
+      "name": "cryptography",
+      "slug": "cryptography"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-12-13T10:57:34.011Z",
+  "last_posted_at": "2025-04-29T23:42:53.979Z",
+  "posts_count": 5,
+  "reply_count": 2,
+  "like_count": 9,
+  "views": 603,
+  "participant_count": 2,
+  "word_count": 410,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/1X/a06032465df0c92822b5200956d940941d96fe51_2_1024x512.png",
+  "user_id": 613,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 613,
+      "username": "QbitsCode",
+      "name": "Qbits",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/qbitscode/{size}/918_2.png"
+    },
+    "last_poster": {
+      "id": 65,
+      "username": "cryptoquick",
+      "name": "Hunter Beast",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/cryptoquick/{size}/977_2.png"
+    },
+    "participants": [
+      {
+        "id": 613,
+        "username": "QbitsCode",
+        "name": "Qbits",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/qbitscode/{size}/918_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 65,
+        "username": "cryptoquick",
+        "name": "Hunter Beast",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cryptoquick/{size}/977_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

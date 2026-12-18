@@ -1,0 +1,57 @@
+{
+  "id": 314,
+  "title": "Denial-of-service bugs in LND's channel update gossip handling",
+  "fancy_title": "Denial-of-service bugs in LND&rsquo;s channel update gossip handling",
+  "slug": "denial-of-service-bugs-in-lnds-channel-update-gossip-handling",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2023-12-21T16:39:35.314Z",
+  "last_posted_at": "2023-12-21T16:39:35.378Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 5,
+  "views": 1165,
+  "participant_count": 1,
+  "word_count": 575,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 15,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 15,
+      "username": "dergoegge",
+      "name": "Niklas G\u00f6gge",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/dergoegge/{size}/14_2.png"
+    },
+    "last_poster": {
+      "id": 15,
+      "username": "dergoegge",
+      "name": "Niklas G\u00f6gge",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/dergoegge/{size}/14_2.png"
+    },
+    "participants": [
+      {
+        "id": 15,
+        "username": "dergoegge",
+        "name": "Niklas G\u00f6gge",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/dergoegge/{size}/14_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 2086,
+  "title": "Miniscript Studio - a fulll IDE based on Rust Miniscript",
+  "fancy_title": "Miniscript Studio - a fulll IDE based on Rust Miniscript",
+  "slug": "miniscript-studio-a-fulll-ide-based-on-rust-miniscript",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 6,
+      "name": "miniscript",
+      "slug": "miniscript"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-10-30T22:46:22.409Z",
+  "last_posted_at": "2025-10-31T12:14:03.837Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 12,
+  "views": 471,
+  "participant_count": 2,
+  "word_count": 247,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/0/052d75993e4a35d8b1b531f595824c01ad086cc0_2_1024x874.png",
+  "user_id": 637,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 637,
+      "username": "adys",
+      "name": "Ady Shimony",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/adys/{size}/1071_2.png"
+    },
+    "last_poster": {
+      "id": 637,
+      "username": "adys",
+      "name": "Ady Shimony",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/adys/{size}/1071_2.png"
+    },
+    "participants": [
+      {
+        "id": 637,
+        "username": "adys",
+        "name": "Ady Shimony",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adys/{size}/1071_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 72,
+        "username": "bruno",
+        "name": "Bruno Garcia",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bruno/{size}/60_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": 553,
+  "title": "Mempool Incentive Compatibility",
+  "fancy_title": "Mempool Incentive Compatibility",
+  "slug": "mempool-incentive-compatibility",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-02-13T02:06:15.635Z",
+  "last_posted_at": "2024-03-30T05:09:07.658Z",
+  "posts_count": 42,
+  "reply_count": 37,
+  "like_count": 46,
+  "views": 5254,
+  "participant_count": 7,
+  "word_count": 18243,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/1X/011276e923c2448873e567a29c3e4da44d78b897.png",
+  "user_id": 95,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 95,
+      "username": "sdaftuar",
+      "name": "Suhas Daftuar",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/s/0ea827/{size}.png"
+    },
+    "last_poster": {
+      "id": 378,
+      "username": "ganava",
+      "name": "ganava",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/g/f14d63/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 137,
+        "username": "rustyrussell",
+        "name": "Rusty Russell",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/rustyrussell/{size}/154_2.png",
+        "post_count": 16
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 8
+      },
+      {
+        "id": 95,
+        "username": "sdaftuar",
+        "name": "Suhas Daftuar",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/s/0ea827/{size}.png",
+        "post_count": 6
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 58,
+        "username": "murch",
+        "name": "Murch",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/murch/{size}/139_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 378,
+        "username": "ganava",
+        "name": "ganava",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/f14d63/{size}.png",
+        "post_count": 3
+      },
+      {
+        "id": 14,
+        "username": "sanket1729",
+        "name": "Sanket Kanjalkar",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sanket1729/{size}/13_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

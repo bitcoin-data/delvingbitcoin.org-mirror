@@ -1,0 +1,93 @@
+{
+  "id": 1465,
+  "title": "Best-(Worst-)Case MEVil Response",
+  "fancy_title": "Best-(Worst-)Case MEVil Response",
+  "slug": "best-worst-case-mevil-response",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-02-20T16:02:26.025Z",
+  "last_posted_at": "2025-05-21T13:55:10.580Z",
+  "posts_count": 10,
+  "reply_count": 3,
+  "like_count": 7,
+  "views": 686,
+  "participant_count": 7,
+  "word_count": 4106,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 50,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 50,
+      "username": "MattCorallo",
+      "name": "Matt Corallo",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/m/e47c2d/{size}.png"
+    },
+    "last_poster": {
+      "id": 71,
+      "username": "sjors",
+      "name": "Sjors Provoost",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sjors/{size}/59_2.png"
+    },
+    "participants": [
+      {
+        "id": 50,
+        "username": "MattCorallo",
+        "name": "Matt Corallo",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/e47c2d/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 5,
+        "username": "ariard",
+        "name": "Antoine Riard",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 675,
+        "username": "7d5x9",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/7d5x9/{size}/1052_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 71,
+        "username": "sjors",
+        "name": "Sjors Provoost",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sjors/{size}/59_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 661,
+        "username": "Laz1m0v",
+        "name": "Laz1m0v",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/laz1m0v/{size}/1951_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

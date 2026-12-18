@@ -1,0 +1,51 @@
+{
+  "id": 464,
+  "title": "zkBitcoin: zero-knowledge proof apps on Bitcoin",
+  "fancy_title": "zkBitcoin: zero-knowledge proof apps on Bitcoin",
+  "slug": "zkbitcoin-zero-knowledge-proof-apps-on-bitcoin",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-01-23T02:42:25.889Z",
+  "last_posted_at": "2024-01-23T02:42:25.946Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 3,
+  "views": 890,
+  "participant_count": 1,
+  "word_count": 245,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/1X/5aaddedce26377a1c157230f348187d7ba4d8e8f.gif",
+  "user_id": 248,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 248,
+      "username": "mimoo",
+      "name": "David Wong",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/m/e95f7d/{size}.png"
+    },
+    "last_poster": {
+      "id": 248,
+      "username": "mimoo",
+      "name": "David Wong",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/m/e95f7d/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 248,
+        "username": "mimoo",
+        "name": "David Wong",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/e95f7d/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

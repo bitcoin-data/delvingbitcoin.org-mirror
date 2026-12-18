@@ -1,0 +1,74 @@
+{
+  "id": 2826,
+  "title": "Covenants.diy: a node editor for covenant scripts",
+  "fancy_title": "Covenants.diy: a node editor for covenant scripts",
+  "slug": "covenants-diy-a-node-editor-for-covenant-scripts",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    },
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 35,
+      "name": "covenants",
+      "slug": "covenants"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-08-23T15:37:08.649Z",
+  "last_posted_at": "2026-08-26T12:02:49.521Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 2,
+  "views": 273,
+  "participant_count": 2,
+  "word_count": 413,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1392,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1392,
+      "username": "askii21m",
+      "name": "askii",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/askii21m/{size}/2288_2.png"
+    },
+    "last_poster": {
+      "id": 1392,
+      "username": "askii21m",
+      "name": "askii",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/askii21m/{size}/2288_2.png"
+    },
+    "participants": [
+      {
+        "id": 1392,
+        "username": "askii21m",
+        "name": "askii",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/askii21m/{size}/2288_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 429,
+        "username": "nerd2ninja",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/nerd2ninja/{size}/556_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

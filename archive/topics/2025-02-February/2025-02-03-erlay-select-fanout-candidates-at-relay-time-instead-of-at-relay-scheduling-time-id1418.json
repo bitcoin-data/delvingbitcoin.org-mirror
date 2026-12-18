@@ -1,0 +1,67 @@
+{
+  "id": 1418,
+  "title": "Erlay: Select fanout candidates at relay time instead of at relay scheduling time",
+  "fancy_title": "Erlay: Select fanout candidates at relay time instead of at relay scheduling time",
+  "slug": "erlay-select-fanout-candidates-at-relay-time-instead-of-at-relay-scheduling-time",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 33,
+      "name": "p2p",
+      "slug": "p2p"
+    },
+    {
+      "id": 32,
+      "name": "erlay",
+      "slug": "erlay"
+    },
+    {
+      "id": 34,
+      "name": "simulation",
+      "slug": "simulation"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-02-03T15:57:59.823Z",
+  "last_posted_at": "2025-02-03T15:57:59.875Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 140,
+  "participant_count": 1,
+  "word_count": 1212,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 122,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 122,
+      "username": "sr-gi",
+      "name": "Sergi Delgado",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sr-gi/{size}/117_2.png"
+    },
+    "last_poster": {
+      "id": 122,
+      "username": "sr-gi",
+      "name": "Sergi Delgado",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sr-gi/{size}/117_2.png"
+    },
+    "participants": [
+      {
+        "id": 122,
+        "username": "sr-gi",
+        "name": "Sergi Delgado",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sr-gi/{size}/117_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

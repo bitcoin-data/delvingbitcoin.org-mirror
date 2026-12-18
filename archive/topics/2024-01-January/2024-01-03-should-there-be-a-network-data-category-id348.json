@@ -1,0 +1,79 @@
+{
+  "id": 348,
+  "title": "Should there be a \"Network Data\" category?",
+  "fancy_title": "Should there be a &ldquo;Network Data&rdquo; category?",
+  "slug": "should-there-be-a-network-data-category",
+  "category_id": 2,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-01-03T13:37:37.253Z",
+  "last_posted_at": "2024-06-13T15:45:32.730Z",
+  "posts_count": 7,
+  "reply_count": 1,
+  "like_count": 10,
+  "views": 844,
+  "participant_count": 5,
+  "word_count": 514,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 16,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 16,
+      "username": "0xB10C",
+      "name": "0xB10C",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png"
+    },
+    "last_poster": {
+      "id": 135,
+      "username": "ismaelsadeeq",
+      "name": "Abubakar Sadiq Ismail",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ismaelsadeeq/{size}/151_2.png"
+    },
+    "participants": [
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 16,
+        "username": "0xB10C",
+        "name": "0xB10C",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 103,
+        "username": "cdecker",
+        "name": "Christian Decker",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cdecker/{size}/99_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 135,
+        "username": "ismaelsadeeq",
+        "name": "Abubakar Sadiq Ismail",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ismaelsadeeq/{size}/151_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

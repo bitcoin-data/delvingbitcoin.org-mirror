@@ -1,0 +1,83 @@
+{
+  "id": 901,
+  "title": "Tr(): rawnode() and rawleaf() support",
+  "fancy_title": "Tr(): rawnode() and rawleaf() support",
+  "slug": "tr-rawnode-and-rawleaf-support",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 6,
+      "name": "miniscript",
+      "slug": "miniscript"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-05-22T15:25:38.238Z",
+  "last_posted_at": "2024-06-07T18:03:33.624Z",
+  "posts_count": 9,
+  "reply_count": 5,
+  "like_count": 24,
+  "views": 1005,
+  "participant_count": 4,
+  "word_count": 734,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 312,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 312,
+      "username": "Eunovo",
+      "name": "Oghenovo Usiwoma",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/eunovo/{size}/375_2.png"
+    },
+    "last_poster": {
+      "id": 312,
+      "username": "Eunovo",
+      "name": "Oghenovo Usiwoma",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/eunovo/{size}/375_2.png"
+    },
+    "participants": [
+      {
+        "id": 312,
+        "username": "Eunovo",
+        "name": "Oghenovo Usiwoma",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/eunovo/{size}/375_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 92,
+        "username": "josibake",
+        "name": "josie",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/josibake/{size}/83_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

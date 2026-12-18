@@ -1,0 +1,67 @@
+{
+  "id": 2952,
+  "title": "Cassis, a new simple scheme for generic multi-layer multi-hop HTLC routing",
+  "fancy_title": "Cassis, a new simple scheme for generic multi-layer multi-hop HTLC routing",
+  "slug": "cassis-a-new-simple-scheme-for-generic-multi-layer-multi-hop-htlc-routing",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 69,
+      "name": "payments",
+      "slug": "payments"
+    },
+    {
+      "id": 62,
+      "name": "htlc",
+      "slug": "htlc"
+    },
+    {
+      "id": 23,
+      "name": "routing",
+      "slug": "routing"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-10-08T18:09:24.118Z",
+  "last_posted_at": "2026-12-18T00:33:18.055Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 157,
+  "participant_count": 1,
+  "word_count": 805,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1462,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1462,
+      "username": "andunie",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/andunie/{size}/2414_2.png"
+    },
+    "last_poster": {
+      "id": 1462,
+      "username": "andunie",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/andunie/{size}/2414_2.png"
+    },
+    "participants": [
+      {
+        "id": 1462,
+        "username": "andunie",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/andunie/{size}/2414_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

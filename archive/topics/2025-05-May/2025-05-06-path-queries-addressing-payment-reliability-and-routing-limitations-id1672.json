@@ -1,0 +1,64 @@
+{
+  "id": 1672,
+  "title": "Path Queries: Addressing Payment Reliability and Routing limitations",
+  "fancy_title": "Path Queries: Addressing Payment Reliability and Routing limitations",
+  "slug": "path-queries-addressing-payment-reliability-and-routing-limitations",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-05-06T20:22:04.997Z",
+  "last_posted_at": "2026-07-15T18:40:08.152Z",
+  "posts_count": 6,
+  "reply_count": 1,
+  "like_count": 0,
+  "views": 470,
+  "participant_count": 2,
+  "word_count": 4019,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 558,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 558,
+      "username": "brh28",
+      "name": "Brh28",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/brh28/{size}/836_2.png"
+    },
+    "last_poster": {
+      "id": 558,
+      "username": "brh28",
+      "name": "Brh28",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/brh28/{size}/836_2.png"
+    },
+    "participants": [
+      {
+        "id": 558,
+        "username": "brh28",
+        "name": "Brh28",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/brh28/{size}/836_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 8,
+        "username": "renepickhardt",
+        "name": "Rene Pickhardt",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/renepickhardt/{size}/7_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": 1242,
+  "title": "SuperScalar: Laddered Timeout-Tree-Structured Decker-Wattenhofer Factories With Pseudo-Spilman Leaves",
+  "fancy_title": "SuperScalar: Laddered Timeout-Tree-Structured Decker-Wattenhofer Factories With Pseudo-Spilman Leaves",
+  "slug": "superscalar-laddered-timeout-tree-structured-decker-wattenhofer-factories-with-pseudo-spilman-leaves",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 27,
+      "name": "factory",
+      "slug": "factory"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-11-04T15:40:11.025Z",
+  "last_posted_at": "2026-07-13T09:44:33.018Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 2,
+  "views": 578,
+  "participant_count": 2,
+  "word_count": 19532,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 104,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 104,
+      "username": "ZmnSCPxj",
+      "name": "ZmnSCPxj jxPCSnmZ",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png"
+    },
+    "last_poster": {
+      "id": 1025,
+      "username": "8144225309",
+      "name": "Cubist_Roy",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/8144225309/{size}/1776_2.png"
+    },
+    "participants": [
+      {
+        "id": 104,
+        "username": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 1025,
+        "username": "8144225309",
+        "name": "Cubist_Roy",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/8144225309/{size}/1776_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": 1422,
+  "title": "Erlay: Define fanout rate based on the transaction reception method",
+  "fancy_title": "Erlay: Define fanout rate based on the transaction reception method",
+  "slug": "erlay-define-fanout-rate-based-on-the-transaction-reception-method",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 33,
+      "name": "p2p",
+      "slug": "p2p"
+    },
+    {
+      "id": 32,
+      "name": "erlay",
+      "slug": "erlay"
+    },
+    {
+      "id": 34,
+      "name": "simulation",
+      "slug": "simulation"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-02-05T20:48:13.788Z",
+  "last_posted_at": "2025-02-05T20:48:13.842Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 155,
+  "participant_count": 1,
+  "word_count": 1192,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/2X/9/91fb85224e4385a38cd842e101bd9ae462e6454a.png",
+  "user_id": 122,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 122,
+      "username": "sr-gi",
+      "name": "Sergi Delgado",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sr-gi/{size}/117_2.png"
+    },
+    "last_poster": {
+      "id": 122,
+      "username": "sr-gi",
+      "name": "Sergi Delgado",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sr-gi/{size}/117_2.png"
+    },
+    "participants": [
+      {
+        "id": 122,
+        "username": "sr-gi",
+        "name": "Sergi Delgado",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sr-gi/{size}/117_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

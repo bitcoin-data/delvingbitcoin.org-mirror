@@ -1,0 +1,57 @@
+{
+  "id": 2210,
+  "title": "Argo: a garbled-circuits scheme for 1000x more efficient off-chain computation",
+  "fancy_title": "Argo: a garbled-circuits scheme for 1000x more efficient off-chain computation",
+  "slug": "argo-a-garbled-circuits-scheme-for-1000x-more-efficient-off-chain-computation",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 49,
+      "name": "bitvm",
+      "slug": "bitvm"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-01-22T02:12:31.195Z",
+  "last_posted_at": "2026-01-22T02:12:31.262Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 6,
+  "views": 303,
+  "participant_count": 1,
+  "word_count": 111,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 131,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 131,
+      "username": "RobinLinus",
+      "name": "Robin Linus",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/robinlinus/{size}/130_2.png"
+    },
+    "last_poster": {
+      "id": 131,
+      "username": "RobinLinus",
+      "name": "Robin Linus",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/robinlinus/{size}/130_2.png"
+    },
+    "participants": [
+      {
+        "id": 131,
+        "username": "RobinLinus",
+        "name": "Robin Linus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/robinlinus/{size}/130_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

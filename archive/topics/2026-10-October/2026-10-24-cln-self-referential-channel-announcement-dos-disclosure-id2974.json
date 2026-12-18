@@ -1,0 +1,57 @@
+{
+  "id": 2974,
+  "title": "CLN: Self-Referential Channel Announcement DoS disclosure",
+  "fancy_title": "CLN: Self-Referential Channel Announcement DoS disclosure",
+  "slug": "cln-self-referential-channel-announcement-dos-disclosure",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-10-24T06:37:23.023Z",
+  "last_posted_at": "2026-10-24T06:37:23.104Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 2,
+  "views": 199,
+  "participant_count": 1,
+  "word_count": 1390,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1041,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1041,
+      "username": "NishantBansal2003",
+      "name": "Nishant Bansal",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/nishantbansal2003/{size}/1766_2.png"
+    },
+    "last_poster": {
+      "id": 1041,
+      "username": "NishantBansal2003",
+      "name": "Nishant Bansal",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/nishantbansal2003/{size}/1766_2.png"
+    },
+    "participants": [
+      {
+        "id": 1041,
+        "username": "NishantBansal2003",
+        "name": "Nishant Bansal",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/nishantbansal2003/{size}/1766_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

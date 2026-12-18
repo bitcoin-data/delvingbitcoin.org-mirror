@@ -1,0 +1,65 @@
+{
+  "id": 3583,
+  "title": "Deriving SHRINCS keys from a BIP39 seed phrase",
+  "fancy_title": "Deriving SHRINCS keys from a BIP39 seed phrase",
+  "slug": "deriving-shrincs-keys-from-a-bip39-seed-phrase",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-12T09:30:38.724Z",
+  "last_posted_at": "2026-12-16T20:12:38.950Z",
+  "posts_count": 4,
+  "reply_count": 1,
+  "like_count": 1,
+  "views": 263,
+  "participant_count": 3,
+  "word_count": 1040,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 2071,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2071,
+      "username": "21Fruits",
+      "name": "21 Fruits",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/21fruits/{size}/2958_2.png"
+    },
+    "last_poster": {
+      "id": 2114,
+      "username": "btcguardianshq",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/b/65b543/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 2155,
+        "username": "bruce-104",
+        "name": "Bruce",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bruce-104/{size}/3081_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 2071,
+        "username": "21Fruits",
+        "name": "21 Fruits",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/21fruits/{size}/2958_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 2114,
+        "username": "btcguardianshq",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/b/65b543/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

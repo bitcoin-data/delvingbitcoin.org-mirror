@@ -1,0 +1,58 @@
+{
+  "id": 116,
+  "title": "Wondering about the scope of the forum",
+  "fancy_title": "Wondering about the scope of the forum",
+  "slug": "wondering-about-the-scope-of-the-forum",
+  "category_id": 2,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2023-09-30T17:58:08.596Z",
+  "last_posted_at": "2023-10-02T07:21:24.554Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 2,
+  "views": 635,
+  "participant_count": 2,
+  "word_count": 265,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 36,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 36,
+      "username": "thunderbiscuit",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/thunderbiscuit/{size}/32_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "participants": [
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 36,
+        "username": "thunderbiscuit",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/thunderbiscuit/{size}/32_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

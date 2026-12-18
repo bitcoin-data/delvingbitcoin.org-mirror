@@ -1,0 +1,51 @@
+{
+  "id": 1197,
+  "title": "Anonymous discount coupons using chaumian ecash",
+  "fancy_title": "Anonymous discount coupons using chaumian ecash",
+  "slug": "anonymous-discount-coupons-using-chaumian-ecash",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-10-15T09:48:28.510Z",
+  "last_posted_at": "2024-10-29T09:35:21.971Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 2,
+  "views": 206,
+  "participant_count": 1,
+  "word_count": 862,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/1X/9cf1dcfcc22ff8dd6d80e1a043e6db563a9635b5.jpeg",
+  "user_id": 247,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 247,
+      "username": "1440000bytes",
+      "name": "/dev/fd0",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png"
+    },
+    "last_poster": {
+      "id": 247,
+      "username": "1440000bytes",
+      "name": "/dev/fd0",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png"
+    },
+    "participants": [
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

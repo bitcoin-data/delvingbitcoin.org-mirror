@@ -1,0 +1,58 @@
+{
+  "id": 1128,
+  "title": "Fork withholding attack",
+  "fancy_title": "Fork withholding attack",
+  "slug": "fork-withholding-attack",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-09-12T05:08:09.164Z",
+  "last_posted_at": "2024-09-13T14:58:08.469Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 234,
+  "participant_count": 2,
+  "word_count": 376,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 530,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 530,
+      "username": "Jassu7082",
+      "name": "Jaswanth",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jassu7082/{size}/809_2.png"
+    },
+    "last_poster": {
+      "id": 530,
+      "username": "Jassu7082",
+      "name": "Jaswanth",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jassu7082/{size}/809_2.png"
+    },
+    "participants": [
+      {
+        "id": 530,
+        "username": "Jassu7082",
+        "name": "Jaswanth",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jassu7082/{size}/809_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 406,
+        "username": "mcelrath",
+        "name": "Bob McElrath",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/mcelrath/{size}/521_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

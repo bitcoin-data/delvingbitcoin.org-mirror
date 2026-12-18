@@ -1,0 +1,90 @@
+{
+  "id": 2179,
+  "title": "Ark as a Channel Factory: Compressed Liquidity Management for Improved Payment Feasibility",
+  "fancy_title": "Ark as a Channel Factory: Compressed Liquidity Management for Improved Payment Feasibility",
+  "slug": "ark-as-a-channel-factory-compressed-liquidity-management-for-improved-payment-feasibility",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 37,
+      "name": "ark",
+      "slug": "ark"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-12-31T11:37:46.214Z",
+  "last_posted_at": "2026-01-06T14:16:50.579Z",
+  "posts_count": 8,
+  "reply_count": 3,
+  "like_count": 29,
+  "views": 1497,
+  "participant_count": 5,
+  "word_count": 3988,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 8,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 8,
+      "username": "renepickhardt",
+      "name": "Rene Pickhardt",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/renepickhardt/{size}/7_2.png"
+    },
+    "last_poster": {
+      "id": 31,
+      "username": "instagibbs",
+      "name": "Gregory Sanders",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png"
+    },
+    "participants": [
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 8,
+        "username": "renepickhardt",
+        "name": "Rene Pickhardt",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/renepickhardt/{size}/7_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 13,
+        "username": "vincenzopalazzo",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/vincenzopalazzo/{size}/11_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 170,
+        "username": "ErikDeSmedt",
+        "name": "Erik De Smedt",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/erikdesmedt/{size}/208_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1023,
+        "username": "jgmcalpine",
+        "name": "Jon",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jgmcalpine/{size}/1840_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": 1224,
+  "title": "Debuggable Lisp Scripts",
+  "fancy_title": "Debuggable Lisp Scripts",
+  "slug": "debuggable-lisp-scripts",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-10-29T12:14:36.948Z",
+  "last_posted_at": "2024-10-30T19:39:10.135Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 7,
+  "views": 456,
+  "participant_count": 2,
+  "word_count": 1411,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/1X/ebf6b559ead854dfc47b527056de10b284cac44e_2_1024x256.jpeg",
+  "user_id": 3,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "last_poster": {
+      "id": 331,
+      "username": "bramcohen",
+      "name": "Bram Cohen",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bramcohen/{size}/400_2.png"
+    },
+    "participants": [
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 331,
+        "username": "bramcohen",
+        "name": "Bram Cohen",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bramcohen/{size}/400_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

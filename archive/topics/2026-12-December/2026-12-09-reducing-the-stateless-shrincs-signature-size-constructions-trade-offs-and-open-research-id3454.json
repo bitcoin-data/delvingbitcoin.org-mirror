@@ -1,0 +1,83 @@
+{
+  "id": 3454,
+  "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+  "fancy_title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+  "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-09T18:28:04.747Z",
+  "last_posted_at": "2026-12-16T19:38:04.005Z",
+  "posts_count": 16,
+  "reply_count": 12,
+  "like_count": 5,
+  "views": 616,
+  "participant_count": 4,
+  "word_count": 5110,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 2026,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2026,
+      "username": "Faycal",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/f/e19adc/{size}.png"
+    },
+    "last_poster": {
+      "id": 2026,
+      "username": "Faycal",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/f/e19adc/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 2026,
+        "username": "Faycal",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/f/e19adc/{size}.png",
+        "post_count": 6
+      },
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 129,
+        "username": "conduition",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 1077,
+        "username": "MikKud",
+        "name": "Mikhail Kudinov",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/cab0a1/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

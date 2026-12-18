@@ -1,0 +1,51 @@
+{
+  "id": 96,
+  "title": "Serverless Payjoin Protocol Design",
+  "fancy_title": "Serverless Payjoin Protocol Design",
+  "slug": "serverless-payjoin-protocol-design",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2023-09-20T16:51:34.213Z",
+  "last_posted_at": "2024-04-01T19:12:07.778Z",
+  "posts_count": 4,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 1146,
+  "participant_count": 1,
+  "word_count": 1453,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 17,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 17,
+      "username": "bitgould",
+      "name": "Dan Gould",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bitgould/{size}/482_2.png"
+    },
+    "last_poster": {
+      "id": 17,
+      "username": "bitgould",
+      "name": "Dan Gould",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bitgould/{size}/482_2.png"
+    },
+    "participants": [
+      {
+        "id": 17,
+        "username": "bitgould",
+        "name": "Dan Gould",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bitgould/{size}/482_2.png",
+        "post_count": 4
+      }
+    ]
+  }
+}

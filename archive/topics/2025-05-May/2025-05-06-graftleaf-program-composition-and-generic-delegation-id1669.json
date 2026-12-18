@@ -1,0 +1,62 @@
+{
+  "id": 1669,
+  "title": "Graftleaf: Program Composition and Generic Delegation",
+  "fancy_title": "Graftleaf: Program Composition and Generic Delegation",
+  "slug": "graftleaf-program-composition-and-generic-delegation",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-05-06T15:04:57.079Z",
+  "last_posted_at": "2025-05-06T15:04:57.135Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 136,
+  "participant_count": 1,
+  "word_count": 1917,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 98,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 98,
+      "username": "josh",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/josh/{size}/95_2.png"
+    },
+    "last_poster": {
+      "id": 98,
+      "username": "josh",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/josh/{size}/95_2.png"
+    },
+    "participants": [
+      {
+        "id": 98,
+        "username": "josh",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/josh/{size}/95_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

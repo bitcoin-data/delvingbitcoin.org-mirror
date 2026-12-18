@@ -1,0 +1,57 @@
+{
+  "id": 2647,
+  "title": "Backwards compatibility ending for Tor versions <0.4.9 on Sept 1",
+  "fancy_title": "Backwards compatibility ending for Tor versions &lt;0.4.9 on Sept 1",
+  "slug": "backwards-compatibility-ending-for-tor-versions-0-4-9-on-sept-1",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 45,
+      "name": "privacy",
+      "slug": "privacy"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-06-24T14:37:26.346Z",
+  "last_posted_at": "2026-06-24T14:37:26.431Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 125,
+  "participant_count": 1,
+  "word_count": 46,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 612,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 612,
+      "username": "Kruw",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/kruw/{size}/915_2.png"
+    },
+    "last_poster": {
+      "id": 612,
+      "username": "Kruw",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/kruw/{size}/915_2.png"
+    },
+    "participants": [
+      {
+        "id": 612,
+        "username": "Kruw",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/kruw/{size}/915_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

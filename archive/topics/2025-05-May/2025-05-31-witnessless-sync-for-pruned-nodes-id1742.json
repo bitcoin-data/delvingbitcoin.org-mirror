@@ -1,0 +1,58 @@
+{
+  "id": 1742,
+  "title": "Witnessless Sync for Pruned Nodes",
+  "fancy_title": "Witnessless Sync for Pruned Nodes",
+  "slug": "witnessless-sync-for-pruned-nodes",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-05-31T15:58:09.749Z",
+  "last_posted_at": "2025-10-02T18:59:57.247Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 5,
+  "views": 608,
+  "participant_count": 2,
+  "word_count": 528,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 808,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 808,
+      "username": "JoseSK999",
+      "name": "Jose",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/josesk999/{size}/1336_2.png"
+    },
+    "last_poster": {
+      "id": 808,
+      "username": "JoseSK999",
+      "name": "Jose",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/josesk999/{size}/1336_2.png"
+    },
+    "participants": [
+      {
+        "id": 808,
+        "username": "JoseSK999",
+        "name": "Jose",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/josesk999/{size}/1336_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 699,
+        "username": "gmaxwell",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

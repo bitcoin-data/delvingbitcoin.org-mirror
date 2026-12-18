@@ -1,0 +1,58 @@
+{
+  "id": 1275,
+  "title": "Flexible Coin Earmarks",
+  "fancy_title": "Flexible Coin Earmarks",
+  "slug": "flexible-coin-earmarks",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-11-25T06:51:39.277Z",
+  "last_posted_at": "2025-07-08T07:45:31.570Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 6,
+  "views": 400,
+  "participant_count": 2,
+  "word_count": 2528,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 3,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "participants": [
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

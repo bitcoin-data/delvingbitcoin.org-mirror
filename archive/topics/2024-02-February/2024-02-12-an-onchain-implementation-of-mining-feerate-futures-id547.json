@@ -1,0 +1,79 @@
+{
+  "id": 547,
+  "title": "An Onchain Implementation Of Mining Feerate Futures",
+  "fancy_title": "An Onchain Implementation Of Mining Feerate Futures",
+  "slug": "an-onchain-implementation-of-mining-feerate-futures",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-02-12T11:15:33.673Z",
+  "last_posted_at": "2024-02-23T03:58:00.041Z",
+  "posts_count": 10,
+  "reply_count": 6,
+  "like_count": 6,
+  "views": 1654,
+  "participant_count": 5,
+  "word_count": 3842,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 104,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 104,
+      "username": "ZmnSCPxj",
+      "name": "ZmnSCPxj jxPCSnmZ",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "participants": [
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 104,
+        "username": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png",
+        "post_count": 3
+      },
+      {
+        "id": 6,
+        "username": "harding",
+        "name": "David A. Harding",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/harding/{size}/925_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 307,
+        "username": "quantobasta",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/q/ce73a5/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 214,
+  "title": "Off Chain DLC Ticketing Systems",
+  "fancy_title": "Off Chain DLC Ticketing Systems",
+  "slug": "off-chain-dlc-ticketing-systems",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2023-11-22T01:40:54.009Z",
+  "last_posted_at": "2023-11-23T20:31:51.703Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 2,
+  "views": 1022,
+  "participant_count": 2,
+  "word_count": 1498,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 129,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 129,
+      "username": "conduition",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png"
+    },
+    "last_poster": {
+      "id": 129,
+      "username": "conduition",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png"
+    },
+    "participants": [
+      {
+        "id": 129,
+        "username": "conduition",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 6,
+        "username": "harding",
+        "name": "David A. Harding",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/harding/{size}/925_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

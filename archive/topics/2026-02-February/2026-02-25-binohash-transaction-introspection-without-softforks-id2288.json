@@ -1,0 +1,71 @@
+{
+  "id": 2288,
+  "title": "Binohash: Transaction Introspection Without Softforks",
+  "fancy_title": "Binohash: Transaction Introspection Without Softforks",
+  "slug": "binohash-transaction-introspection-without-softforks",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 49,
+      "name": "bitvm",
+      "slug": "bitvm"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-02-25T16:55:26.761Z",
+  "last_posted_at": "2026-03-19T17:06:34.075Z",
+  "posts_count": 4,
+  "reply_count": 0,
+  "like_count": 3,
+  "views": 618,
+  "participant_count": 3,
+  "word_count": 312,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 131,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 131,
+      "username": "RobinLinus",
+      "name": "Robin Linus",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/robinlinus/{size}/130_2.png"
+    },
+    "last_poster": {
+      "id": 1078,
+      "username": "AaronZhang",
+      "name": "AaronZhang",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/aaronzhang/{size}/1823_2.png"
+    },
+    "participants": [
+      {
+        "id": 1078,
+        "username": "AaronZhang",
+        "name": "AaronZhang",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/aaronzhang/{size}/1823_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 131,
+        "username": "RobinLinus",
+        "name": "Robin Linus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/robinlinus/{size}/130_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 372,
+        "username": "garlonicon",
+        "name": "Garlo Nicon",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/278dde/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

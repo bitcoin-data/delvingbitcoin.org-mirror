@@ -1,0 +1,57 @@
+{
+  "id": 2467,
+  "title": "Post-Quantum Migrations via Commit-then-Reveal (ala BIP16) - An Alternative to Sunsetting",
+  "fancy_title": "Post-Quantum Migrations via Commit-then-Reveal (ala BIP16) - An Alternative to Sunsetting",
+  "slug": "post-quantum-migrations-via-commit-then-reveal-ala-bip16-an-alternative-to-sunsetting",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-04-29T20:27:59.490Z",
+  "last_posted_at": "2026-04-29T20:27:59.557Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 190,
+  "participant_count": 1,
+  "word_count": 706,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1203,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1203,
+      "username": "jsalser",
+      "name": "Jsalser",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jsalser/{size}/2041_2.png"
+    },
+    "last_poster": {
+      "id": 1203,
+      "username": "jsalser",
+      "name": "Jsalser",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jsalser/{size}/2041_2.png"
+    },
+    "participants": [
+      {
+        "id": 1203,
+        "username": "jsalser",
+        "name": "Jsalser",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jsalser/{size}/2041_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

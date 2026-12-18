@@ -1,0 +1,67 @@
+{
+  "id": 3261,
+  "title": "Post-quantum succession for outputs that cannot migrate: heirs, delegates and the BIP-361 cutoff",
+  "fancy_title": "Post-quantum succession for outputs that cannot migrate: heirs, delegates and the BIP-361 cutoff",
+  "slug": "post-quantum-succession-for-outputs-that-cannot-migrate-heirs-delegates-and-the-bip-361-cutoff",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 35,
+      "name": "covenants",
+      "slug": "covenants"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-06T10:38:33.596Z",
+  "last_posted_at": "2026-12-08T13:30:02.642Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 260,
+  "participant_count": 1,
+  "word_count": 1905,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1880,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1880,
+      "username": "hellostranger",
+      "name": "Louise Bishop, Stranger",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/h/a4c791/{size}.png"
+    },
+    "last_poster": {
+      "id": 1880,
+      "username": "hellostranger",
+      "name": "Louise Bishop, Stranger",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/h/a4c791/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 1880,
+        "username": "hellostranger",
+        "name": "Louise Bishop, Stranger",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/h/a4c791/{size}.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

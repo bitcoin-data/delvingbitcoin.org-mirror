@@ -1,0 +1,79 @@
+{
+  "id": 224,
+  "title": "Can block validation benefit from CUDA?",
+  "fancy_title": "Can block validation benefit from CUDA?",
+  "slug": "can-block-validation-benefit-from-cuda",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2023-11-28T03:17:39.174Z",
+  "last_posted_at": "2024-04-15T13:12:07.902Z",
+  "posts_count": 6,
+  "reply_count": 4,
+  "like_count": 7,
+  "views": 1063,
+  "participant_count": 5,
+  "word_count": 839,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 132,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 132,
+      "username": "ss01x",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/s/59ef9b/{size}.png"
+    },
+    "last_poster": {
+      "id": 340,
+      "username": "real-or-random",
+      "name": "Tim Ruffing",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/real-or-random/{size}/413_2.png"
+    },
+    "participants": [
+      {
+        "id": 340,
+        "username": "real-or-random",
+        "name": "Tim Ruffing",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/real-or-random/{size}/413_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 104,
+        "username": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 132,
+        "username": "ss01x",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/s/59ef9b/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 227,
+        "username": "vostrnad",
+        "name": "Vojt\u011bch Strnad",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/vostrnad/{size}/422_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 238,
+        "username": "CubicEarth",
+        "name": "Corey Haddad",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cubicearth/{size}/278_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

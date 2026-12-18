@@ -1,0 +1,72 @@
+{
+  "id": 3495,
+  "title": "A two phases approach to the potential cryptography upgrade",
+  "fancy_title": "A two phases approach to the potential cryptography upgrade",
+  "slug": "a-two-phases-approach-to-the-potential-cryptography-upgrade",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-10T17:11:44.457Z",
+  "last_posted_at": "2026-12-11T16:59:52.733Z",
+  "posts_count": 11,
+  "reply_count": 6,
+  "like_count": 11,
+  "views": 610,
+  "participant_count": 4,
+  "word_count": 2488,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 834,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 834,
+      "username": "pyth",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/p/e99b99/{size}.png"
+    },
+    "last_poster": {
+      "id": 834,
+      "username": "pyth",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/p/e99b99/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 834,
+        "username": "pyth",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/p/e99b99/{size}.png",
+        "post_count": 4
+      },
+      {
+        "id": 1153,
+        "username": "shinobi",
+        "name": "Shinobi",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/shinobi/{size}/1994_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 375,
+        "username": "Sosthene",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/s/ed655f/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 754,
+        "username": "kloaec",
+        "name": "Kevin Loaec",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/kloaec/{size}/1191_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

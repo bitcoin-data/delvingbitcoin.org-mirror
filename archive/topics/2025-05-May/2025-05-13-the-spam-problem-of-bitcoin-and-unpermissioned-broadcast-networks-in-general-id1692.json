@@ -1,0 +1,72 @@
+{
+  "id": 1692,
+  "title": "The Spam problem of Bitcoin and Unpermissioned Broadcast Networks in general",
+  "fancy_title": "The Spam problem of Bitcoin and Unpermissioned Broadcast Networks in general",
+  "slug": "the-spam-problem-of-bitcoin-and-unpermissioned-broadcast-networks-in-general",
+  "category_id": 6,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-05-13T13:24:31.582Z",
+  "last_posted_at": "2025-10-20T12:05:53.399Z",
+  "posts_count": 7,
+  "reply_count": 3,
+  "like_count": 7,
+  "views": 654,
+  "participant_count": 4,
+  "word_count": 1808,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 48,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 48,
+      "username": "moonsettler",
+      "name": "moonsettler",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+    },
+    "last_poster": {
+      "id": 48,
+      "username": "moonsettler",
+      "name": "moonsettler",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+    },
+    "participants": [
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 372,
+        "username": "garlonicon",
+        "name": "Garlo Nicon",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/278dde/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 699,
+        "username": "gmaxwell",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 955,
+        "username": "jal",
+        "name": null,
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jal/{size}/1609_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

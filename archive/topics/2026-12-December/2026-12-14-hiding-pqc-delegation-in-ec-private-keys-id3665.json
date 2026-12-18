@@ -1,0 +1,51 @@
+{
+  "id": 3665,
+  "title": "Hiding PQC delegation in EC private keys",
+  "fancy_title": "Hiding PQC delegation in EC private keys",
+  "slug": "hiding-pqc-delegation-in-ec-private-keys",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-14T12:31:17.118Z",
+  "last_posted_at": "2026-12-14T12:31:17.174Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 3,
+  "views": 95,
+  "participant_count": 1,
+  "word_count": 133,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 48,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 48,
+      "username": "moonsettler",
+      "name": "moonsettler",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+    },
+    "last_poster": {
+      "id": 48,
+      "username": "moonsettler",
+      "name": "moonsettler",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+    },
+    "participants": [
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

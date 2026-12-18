@@ -1,0 +1,65 @@
+{
+  "id": 2371,
+  "title": "New Utreexo releases",
+  "fancy_title": "New Utreexo releases",
+  "slug": "new-utreexo-releases",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-04-03T15:13:20.098Z",
+  "last_posted_at": "2026-04-06T16:09:37.133Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 17,
+  "views": 404,
+  "participant_count": 3,
+  "word_count": 874,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 414,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 414,
+      "username": "adiabat",
+      "name": "Tadge Dryja",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/adiabat/{size}/532_2.png"
+    },
+    "last_poster": {
+      "id": 74,
+      "username": "Davidson",
+      "name": "Davidson",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/d/9d8465/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 74,
+        "username": "Davidson",
+        "name": "Davidson",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/d/9d8465/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 414,
+        "username": "adiabat",
+        "name": "Tadge Dryja",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adiabat/{size}/532_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 661,
+        "username": "Laz1m0v",
+        "name": "Laz1m0v",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/laz1m0v/{size}/1951_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

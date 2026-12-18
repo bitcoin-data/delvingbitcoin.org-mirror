@@ -1,0 +1,57 @@
+{
+  "id": 3771,
+  "title": "Cryptographic review request: ark0-rescue, VOLE-in-the-head seed-preimage proofs on the Ark-0 signet",
+  "fancy_title": "Cryptographic review request: ark0-rescue, VOLE-in-the-head seed-preimage proofs on the Ark-0 signet",
+  "slug": "cryptographic-review-request-ark0-rescue-vole-in-the-head-seed-preimage-proofs-on-the-ark-0-signet",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-17T11:11:42.399Z",
+  "last_posted_at": "2026-12-17T11:11:42.476Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 57,
+  "participant_count": 1,
+  "word_count": 1132,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1406,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1406,
+      "username": "duncan0k",
+      "name": "Duncan0k",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/d/a587f6/{size}.png"
+    },
+    "last_poster": {
+      "id": 1406,
+      "username": "duncan0k",
+      "name": "Duncan0k",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/d/a587f6/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 1406,
+        "username": "duncan0k",
+        "name": "Duncan0k",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/d/a587f6/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

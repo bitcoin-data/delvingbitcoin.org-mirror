@@ -1,0 +1,51 @@
+{
+  "id": 988,
+  "title": "OP_CAT Use Cases series 2: Merkle Trees",
+  "fancy_title": "OP_CAT Use Cases series 2: Merkle Trees",
+  "slug": "op-cat-use-cases-series-2-merkle-trees",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-06-25T13:31:43.575Z",
+  "last_posted_at": "2024-06-25T13:31:43.619Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 3,
+  "views": 869,
+  "participant_count": 1,
+  "word_count": 667,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/1X/031cd42f15d5197efc9ae588acec532884296c69.jpeg",
+  "user_id": 477,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 477,
+      "username": "sCrypt-ts",
+      "name": "sCrypt",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/scrypt-ts/{size}/746_2.png"
+    },
+    "last_poster": {
+      "id": 477,
+      "username": "sCrypt-ts",
+      "name": "sCrypt",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/scrypt-ts/{size}/746_2.png"
+    },
+    "participants": [
+      {
+        "id": 477,
+        "username": "sCrypt-ts",
+        "name": "sCrypt",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/scrypt-ts/{size}/746_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

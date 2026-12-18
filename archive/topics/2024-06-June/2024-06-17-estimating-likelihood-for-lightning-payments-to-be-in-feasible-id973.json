@@ -1,0 +1,83 @@
+{
+  "id": 973,
+  "title": "Estimating Likelihood for Lightning Payments to be (in)feasible",
+  "fancy_title": "Estimating Likelihood for Lightning Payments to be (in)feasible",
+  "slug": "estimating-likelihood-for-lightning-payments-to-be-in-feasible",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 23,
+      "name": "routing",
+      "slug": "routing"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-06-17T18:21:35.297Z",
+  "last_posted_at": "2024-09-26T18:02:48.441Z",
+  "posts_count": 7,
+  "reply_count": 3,
+  "like_count": 6,
+  "views": 1308,
+  "participant_count": 4,
+  "word_count": 3483,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/1X/3a563a1dc3fadb0c448f921c20d62bef8c0b5d09.png",
+  "user_id": 8,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 8,
+      "username": "renepickhardt",
+      "name": "Rene Pickhardt",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/renepickhardt/{size}/7_2.png"
+    },
+    "last_poster": {
+      "id": 395,
+      "username": "xedivad",
+      "name": "Davide Patti",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/xedivad/{size}/822_2.png"
+    },
+    "participants": [
+      {
+        "id": 8,
+        "username": "renepickhardt",
+        "name": "Rene Pickhardt",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/renepickhardt/{size}/7_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 479,
+        "username": "stefanwouldgo",
+        "name": "Stefanwouldgo",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/stefanwouldgo/{size}/664_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 6,
+        "username": "harding",
+        "name": "David A. Harding",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/harding/{size}/925_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 395,
+        "username": "xedivad",
+        "name": "Davide Patti",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/xedivad/{size}/822_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

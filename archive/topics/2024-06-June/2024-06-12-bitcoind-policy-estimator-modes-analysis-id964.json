@@ -1,0 +1,57 @@
+{
+  "id": 964,
+  "title": "Bitcoind Policy Estimator modes Analysis",
+  "fancy_title": "Bitcoind Policy Estimator modes Analysis",
+  "slug": "bitcoind-policy-estimator-modes-analysis",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 24,
+      "name": "fee-estimation",
+      "slug": "fee-estimation"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-06-12T15:06:55.116Z",
+  "last_posted_at": "2024-06-12T15:06:55.156Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 2,
+  "views": 539,
+  "participant_count": 1,
+  "word_count": 741,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/1X/6a010fbfc0150b861d4665ee6124e86e9f53ee0c_2_1024x620.png",
+  "user_id": 135,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 135,
+      "username": "ismaelsadeeq",
+      "name": "Abubakar Sadiq Ismail",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ismaelsadeeq/{size}/151_2.png"
+    },
+    "last_poster": {
+      "id": 135,
+      "username": "ismaelsadeeq",
+      "name": "Abubakar Sadiq Ismail",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ismaelsadeeq/{size}/151_2.png"
+    },
+    "participants": [
+      {
+        "id": 135,
+        "username": "ismaelsadeeq",
+        "name": "Abubakar Sadiq Ismail",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ismaelsadeeq/{size}/151_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

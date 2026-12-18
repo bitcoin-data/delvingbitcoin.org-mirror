@@ -1,0 +1,97 @@
+{
+  "id": 472,
+  "title": "Sibling Eviction for v3 transactions",
+  "fancy_title": "Sibling Eviction for v3 transactions",
+  "slug": "sibling-eviction-for-v3-transactions",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 11,
+      "name": "mempool",
+      "slug": "mempool"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-01-24T14:28:56.387Z",
+  "last_posted_at": "2024-02-26T02:25:21.002Z",
+  "posts_count": 10,
+  "reply_count": 5,
+  "like_count": 6,
+  "views": 1396,
+  "participant_count": 6,
+  "word_count": 1717,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 7,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 7,
+      "username": "glozow",
+      "name": "Gloria Zhao",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/glozow/{size}/261_2.png"
+    },
+    "last_poster": {
+      "id": 5,
+      "username": "ariard",
+      "name": "Antoine Riard",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 47,
+        "username": "morehouse",
+        "name": "Matt Morehouse",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/df705f/{size}.png",
+        "post_count": 3
+      },
+      {
+        "id": 7,
+        "username": "glozow",
+        "name": "Gloria Zhao",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/glozow/{size}/261_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 5,
+        "username": "ariard",
+        "name": "Antoine Riard",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 101,
+        "username": "t-bast",
+        "name": "Bastien Teinturier",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/t-bast/{size}/98_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

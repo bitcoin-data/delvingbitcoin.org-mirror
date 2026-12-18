@@ -1,0 +1,65 @@
+{
+  "id": 1303,
+  "title": "op_CAT vs op_CTV vs XMR",
+  "fancy_title": "op_CAT vs op_CTV vs XMR",
+  "slug": "op-cat-vs-op-ctv-vs-xmr",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-12-03T10:46:19.440Z",
+  "last_posted_at": "2024-12-30T11:56:20.299Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 0,
+  "views": 339,
+  "participant_count": 3,
+  "word_count": 547,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 603,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 603,
+      "username": "securitybrahh",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/securitybrahh/{size}/2015_2.png"
+    },
+    "last_poster": {
+      "id": 48,
+      "username": "moonsettler",
+      "name": "moonsettler",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+    },
+    "participants": [
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 515,
+        "username": "HubertusVIE",
+        "name": "HubertusVIE",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/hubertusvie/{size}/770_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 603,
+        "username": "securitybrahh",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/securitybrahh/{size}/2015_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

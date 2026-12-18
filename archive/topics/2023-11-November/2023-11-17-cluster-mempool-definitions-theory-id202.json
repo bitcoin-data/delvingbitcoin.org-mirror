@@ -1,0 +1,85 @@
+{
+  "id": 202,
+  "title": "Cluster mempool definitions & theory",
+  "fancy_title": "Cluster mempool definitions &amp; theory",
+  "slug": "cluster-mempool-definitions-theory",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 15,
+      "name": "wg-cluster-mempool",
+      "slug": "wg-cluster-mempool"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2023-11-17T02:40:41.042Z",
+  "last_posted_at": "2025-04-23T14:19:56.589Z",
+  "posts_count": 21,
+  "reply_count": 13,
+  "like_count": 26,
+  "views": 3663,
+  "participant_count": 5,
+  "word_count": 9596,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/1X/b79f64bc357702b659cbc32e652091b19d42e874_2_1024x766.png",
+  "user_id": 96,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 96,
+      "username": "sipa",
+      "name": "Pieter Wuille",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png"
+    },
+    "last_poster": {
+      "id": 96,
+      "username": "sipa",
+      "name": "Pieter Wuille",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png"
+    },
+    "participants": [
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 13
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 253,
+        "username": "Crypt-iQ",
+        "name": "Eugene",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/crypt-iq/{size}/306_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 58,
+        "username": "murch",
+        "name": "Murch",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/murch/{size}/139_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

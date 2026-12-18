@@ -1,0 +1,58 @@
+{
+  "id": 3113,
+  "title": "Checking transaction inclusion against an untrusted explorer API: how much proof of work is enough?",
+  "fancy_title": "Checking transaction inclusion against an untrusted explorer API: how much proof of work is enough?",
+  "slug": "checking-transaction-inclusion-against-an-untrusted-explorer-api-how-much-proof-of-work-is-enough",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-11-24T02:04:40.713Z",
+  "last_posted_at": "2026-12-06T03:45:39.557Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 3,
+  "views": 147,
+  "participant_count": 2,
+  "word_count": 738,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/a/af4d5a004eb2ae1ca2958af317657008fcd195fb_2_1024x512.png",
+  "user_id": 1722,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1722,
+      "username": "devdavidejesus",
+      "name": "Davi de Jesus ",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/devdavidejesus/{size}/2643_2.png"
+    },
+    "last_poster": {
+      "id": 1722,
+      "username": "devdavidejesus",
+      "name": "Davi de Jesus ",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/devdavidejesus/{size}/2643_2.png"
+    },
+    "participants": [
+      {
+        "id": 1722,
+        "username": "devdavidejesus",
+        "name": "Davi de Jesus ",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/devdavidejesus/{size}/2643_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1782,
+        "username": "liamjackson",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/l/eb9ed0/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 3758,
+  "title": "BIP Q-Day discussion draft: Can Bitcoin\u2019s block history serve as a second factor?",
+  "fancy_title": "BIP Q-Day discussion draft: Can Bitcoin\u2019s block history serve as a second factor?",
+  "slug": "bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-16T20:18:24.559Z",
+  "last_posted_at": "2026-12-16T20:18:24.629Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 80,
+  "participant_count": 1,
+  "word_count": 433,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 2197,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2197,
+      "username": "Q-Day",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/q/9e8a1a/{size}.png"
+    },
+    "last_poster": {
+      "id": 2197,
+      "username": "Q-Day",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/q/9e8a1a/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 2197,
+        "username": "Q-Day",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/q/9e8a1a/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

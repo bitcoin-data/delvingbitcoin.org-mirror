@@ -1,0 +1,71 @@
+{
+  "id": 2768,
+  "title": "Towards New Self-Custody Best Practices",
+  "fancy_title": "Towards New Self-Custody Best Practices",
+  "slug": "towards-new-self-custody-best-practices",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-08-04T20:16:51.049Z",
+  "last_posted_at": "2026-08-18T07:46:31.677Z",
+  "posts_count": 6,
+  "reply_count": 3,
+  "like_count": 2,
+  "views": 420,
+  "participant_count": 3,
+  "word_count": 1666,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1365,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1365,
+      "username": "seed-cat",
+      "name": "Seed Cat",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/seed-cat/{size}/2260_2.png"
+    },
+    "last_poster": {
+      "id": 1377,
+      "username": "Anzus_GemWallet",
+      "name": "Anzus",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png"
+    },
+    "participants": [
+      {
+        "id": 1365,
+        "username": "seed-cat",
+        "name": "Seed Cat",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/seed-cat/{size}/2260_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 1377,
+        "username": "Anzus_GemWallet",
+        "name": "Anzus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1001,
+        "username": "optout",
+        "name": "Opt Out",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/optout/{size}/1693_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

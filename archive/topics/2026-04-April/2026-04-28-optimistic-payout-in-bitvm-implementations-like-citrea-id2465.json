@@ -1,0 +1,64 @@
+{
+  "id": 2465,
+  "title": "Optimistic payout in BitVM implementations like Citrea?",
+  "fancy_title": "Optimistic payout in BitVM implementations like Citrea?",
+  "slug": "optimistic-payout-in-bitvm-implementations-like-citrea",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 49,
+      "name": "bitvm",
+      "slug": "bitvm"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-04-28T18:22:12.587Z",
+  "last_posted_at": "2026-04-30T11:18:33.329Z",
+  "posts_count": 5,
+  "reply_count": 2,
+  "like_count": 0,
+  "views": 280,
+  "participant_count": 2,
+  "word_count": 2539,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 343,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 343,
+      "username": "AdamISZ",
+      "name": "Adam Gibson",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png"
+    },
+    "last_poster": {
+      "id": 343,
+      "username": "AdamISZ",
+      "name": "Adam Gibson",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png"
+    },
+    "participants": [
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 714,
+        "username": "ekrembal",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/e/a698b9/{size}.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

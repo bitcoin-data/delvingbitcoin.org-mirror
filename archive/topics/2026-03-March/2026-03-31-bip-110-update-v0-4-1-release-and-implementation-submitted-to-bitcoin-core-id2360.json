@@ -1,0 +1,79 @@
+{
+  "id": 2360,
+  "title": "BIP-110 update: v0.4.1 release and implementation submitted to Bitcoin Core",
+  "fancy_title": "BIP-110 update: v0.4.1 release and implementation submitted to Bitcoin Core",
+  "slug": "bip-110-update-v0-4-1-release-and-implementation-submitted-to-bitcoin-core",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-03-31T23:24:03.831Z",
+  "last_posted_at": "2026-06-01T19:10:22.998Z",
+  "posts_count": 14,
+  "reply_count": 10,
+  "like_count": 9,
+  "views": 1238,
+  "participant_count": 5,
+  "word_count": 6933,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1145,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1145,
+      "username": "dathonohm",
+      "name": "Dathon Ohm",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/d/f05b48/{size}.png"
+    },
+    "last_poster": {
+      "id": 180,
+      "username": "GregTonoski",
+      "name": "Greg Tonoski",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/gregtonoski/{size}/224_2.png"
+    },
+    "participants": [
+      {
+        "id": 1145,
+        "username": "dathonohm",
+        "name": "Dathon Ohm",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/d/f05b48/{size}.png",
+        "post_count": 7
+      },
+      {
+        "id": 5,
+        "username": "ariard",
+        "name": "Antoine Riard",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 888,
+        "username": "ArmchairCryptologist",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/8e8cbc/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 1082,
+        "username": "neonrooks",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/n/9de0a6/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 180,
+        "username": "GregTonoski",
+        "name": "Greg Tonoski",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/gregtonoski/{size}/224_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

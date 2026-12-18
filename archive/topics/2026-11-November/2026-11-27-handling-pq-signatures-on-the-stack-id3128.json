@@ -1,0 +1,118 @@
+{
+  "id": 3128,
+  "title": "Handling PQ signatures on the stack",
+  "fancy_title": "Handling PQ signatures on the stack",
+  "slug": "handling-pq-signatures-on-the-stack",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-11-27T00:01:03.152Z",
+  "last_posted_at": "2026-12-11T19:07:16.632Z",
+  "posts_count": 21,
+  "reply_count": 8,
+  "like_count": 14,
+  "views": 1617,
+  "participant_count": 9,
+  "word_count": 4465,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 129,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 129,
+      "username": "conduition",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png"
+    },
+    "last_poster": {
+      "id": 48,
+      "username": "moonsettler",
+      "name": "moonsettler",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+    },
+    "participants": [
+      {
+        "id": 129,
+        "username": "conduition",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 135,
+        "username": "ismaelsadeeq",
+        "name": "Abubakar Sadiq Ismail",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ismaelsadeeq/{size}/151_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 143,
+        "username": "roasbeef",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 267,
+        "username": "EthanHeilman",
+        "name": "Ethan Heilman",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ethanheilman/{size}/328_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 962,
+        "username": "Julian",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/j/74df32/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

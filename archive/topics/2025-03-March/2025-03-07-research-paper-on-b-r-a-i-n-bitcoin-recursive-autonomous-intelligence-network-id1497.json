@@ -1,0 +1,62 @@
+{
+  "id": 1497,
+  "title": "Research Paper on B.R.A.I.N.: Bitcoin Recursive Autonomous Intelligence Network",
+  "fancy_title": "Research Paper on B.R.A.I.N.: Bitcoin Recursive Autonomous Intelligence Network",
+  "slug": "research-paper-on-b-r-a-i-n-bitcoin-recursive-autonomous-intelligence-network",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-03-07T00:31:01.283Z",
+  "last_posted_at": "2025-03-07T00:31:01.340Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 3,
+  "views": 324,
+  "participant_count": 1,
+  "word_count": 276,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 661,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 661,
+      "username": "Laz1m0v",
+      "name": "Laz1m0v",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/laz1m0v/{size}/1951_2.png"
+    },
+    "last_poster": {
+      "id": 661,
+      "username": "Laz1m0v",
+      "name": "Laz1m0v",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/laz1m0v/{size}/1951_2.png"
+    },
+    "participants": [
+      {
+        "id": 661,
+        "username": "Laz1m0v",
+        "name": "Laz1m0v",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/laz1m0v/{size}/1951_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

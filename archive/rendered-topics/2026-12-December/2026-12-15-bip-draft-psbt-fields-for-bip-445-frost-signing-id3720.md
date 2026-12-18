@@ -1,0 +1,16 @@
+# [BIP Draft] PSBT fields for BIP 445 FROST signing
+
+jeanpablojp | 2026-12-15 19:18:27 UTC | #1
+
+BIP 445 (FROST signing) has nothing on PSBTs, so I wrote a draft BIP with the fields for it: [bip-frost-psbt.mediawiki](https://github.com/jeanpablojp/bips/blob/11a3e024a56ee2caa7b8e903c3a77a3e78dbbe46/bip-frost-psbt.mediawiki). It's also on the [mailing list](https://groups.google.com/g/bitcoindev/c/oNNtHhP3X58).
+
+It adds a field for the signers the updater selects, and follows BIP 373 for the public nonce and the partial signature. Those two are keyed by the key after the tweaks, as [Bitcoin Core](https://github.com/bitcoin/bitcoin/blob/65800c81b1aa85d1e5f4b0a9d515891d38cc1d15/src/script/sign.cpp#L357), [Ledger](https://github.com/LedgerHQ/app-bitcoin-new/blob/4a81b95bf4b21294173283eef705487824e5821d/doc/musig.md) and [Coldcard](https://github.com/Coldcard/firmware/blob/825ab7d7837f6466012b37155d99b0009a9d9033/shared/psbt.py#L2776-L2783) key the MuSig2 ones. A regtest Bitcoin Core node accepts the transactions the reference implementation signs.
+
+@jarolrod, would these fields work for RoundTable's FROST sessions? I saw standard PSBT fields among its [open questions](https://delvingbitcoin.org/t/roundtable-a-protocol-for-multisig-coordination-over-public-nostr-relays/3451).
+
+@salvatoshi @LLFourn, would the signer's rules fit a hardware signer like yours?
+
+Feedback welcome.
+
+-------------------------
+

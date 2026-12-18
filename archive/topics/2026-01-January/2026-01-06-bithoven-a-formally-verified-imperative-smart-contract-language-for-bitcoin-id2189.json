@@ -1,0 +1,93 @@
+{
+  "id": 2189,
+  "title": "Bithoven: A Formally Verified, Imperative Smart Contract Language for Bitcoin",
+  "fancy_title": "Bithoven: A Formally Verified, Imperative Smart Contract Language for Bitcoin",
+  "slug": "bithoven-a-formally-verified-imperative-smart-contract-language-for-bitcoin",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 6,
+      "name": "miniscript",
+      "slug": "miniscript"
+    },
+    {
+      "id": 2,
+      "name": "lang:rust",
+      "slug": "lang-rust"
+    },
+    {
+      "id": 66,
+      "name": "developer-tools",
+      "slug": "developer-tools"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-01-06T18:23:50.572Z",
+  "last_posted_at": "2026-02-13T01:58:05.212Z",
+  "posts_count": 9,
+  "reply_count": 6,
+  "like_count": 13,
+  "views": 600,
+  "participant_count": 4,
+  "word_count": 1236,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1024,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1024,
+      "username": "ChrisCho-H",
+      "name": "Chris Hyunhum Cho",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/chrischo-h/{size}/1744_2.png"
+    },
+    "last_poster": {
+      "id": 1024,
+      "username": "ChrisCho-H",
+      "name": "Chris Hyunhum Cho",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/chrischo-h/{size}/1744_2.png"
+    },
+    "participants": [
+      {
+        "id": 1024,
+        "username": "ChrisCho-H",
+        "name": "Chris Hyunhum Cho",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/chrischo-h/{size}/1744_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 694,
+        "username": "ftw2100",
+        "name": "F__T__W",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ftw2100/{size}/1083_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 549,
+        "username": "GaloisField2718",
+        "name": "Galois Field",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/galoisfield2718/{size}/824_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 758,
+        "username": "Nuh",
+        "name": "Nuh",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/nuh/{size}/1201_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": 160,
+  "title": "Segwit Ephemeral Anchors",
+  "fancy_title": "Segwit Ephemeral Anchors",
+  "slug": "segwit-ephemeral-anchors",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2023-11-02T17:14:32.810Z",
+  "last_posted_at": "2024-07-15T20:00:00.816Z",
+  "posts_count": 13,
+  "reply_count": 5,
+  "like_count": 16,
+  "views": 1994,
+  "participant_count": 4,
+  "word_count": 1028,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 31,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 31,
+      "username": "instagibbs",
+      "name": "Gregory Sanders",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png"
+    },
+    "last_poster": {
+      "id": 31,
+      "username": "instagibbs",
+      "name": "Gregory Sanders",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png"
+    },
+    "participants": [
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 7
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 76,
+        "username": "stevenroose",
+        "name": "Steven Roose",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/stevenroose/{size}/1087_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 71,
+        "username": "sjors",
+        "name": "Sjors Provoost",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sjors/{size}/59_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

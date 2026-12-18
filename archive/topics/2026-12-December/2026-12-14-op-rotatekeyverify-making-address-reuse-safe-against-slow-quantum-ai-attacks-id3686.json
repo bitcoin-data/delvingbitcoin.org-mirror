@@ -1,0 +1,72 @@
+{
+  "id": 3686,
+  "title": "OP_ROTATEKEYVERIFY: Making address reuse safe against slow quantum/ai attacks",
+  "fancy_title": "OP_ROTATEKEYVERIFY: Making address reuse safe against slow quantum/ai attacks",
+  "slug": "op-rotatekeyverify-making-address-reuse-safe-against-slow-quantum-ai-attacks",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 11,
+      "name": "mempool",
+      "slug": "mempool"
+    },
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-14T20:03:09.629Z",
+  "last_posted_at": "2026-12-14T20:03:09.717Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 130,
+  "participant_count": 1,
+  "word_count": 2643,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1962,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1962,
+      "username": "oren-z0",
+      "name": "Oren",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/oren-z0/{size}/3090_2.png"
+    },
+    "last_poster": {
+      "id": 1962,
+      "username": "oren-z0",
+      "name": "Oren",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/oren-z0/{size}/3090_2.png"
+    },
+    "participants": [
+      {
+        "id": 1962,
+        "username": "oren-z0",
+        "name": "Oren",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/oren-z0/{size}/3090_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

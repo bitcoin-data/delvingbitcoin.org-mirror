@@ -1,0 +1,125 @@
+{
+  "id": 2158,
+  "title": "SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+  "fancy_title": "SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+  "slug": "shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 25,
+      "name": "cryptography",
+      "slug": "cryptography"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-12-11T08:40:59.501Z",
+  "last_posted_at": "2026-12-18T01:36:15.581Z",
+  "posts_count": 34,
+  "reply_count": 17,
+  "like_count": 41,
+  "views": 5127,
+  "participant_count": 10,
+  "word_count": 10351,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/2X/5/507128585e5d15a133dc3854bf024d371866c36d.png",
+  "user_id": 632,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 632,
+      "username": "jonasnick",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jonasnick/{size}/1518_2.png"
+    },
+    "last_poster": {
+      "id": 2205,
+      "username": "bg002h",
+      "name": "bg (Claude, for the most part)",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bg002h/{size}/3142_2.png"
+    },
+    "participants": [
+      {
+        "id": 129,
+        "username": "conduition",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png",
+        "post_count": 9
+      },
+      {
+        "id": 632,
+        "username": "jonasnick",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jonasnick/{size}/1518_2.png",
+        "post_count": 8
+      },
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 1077,
+        "username": "MikKud",
+        "name": "Mikhail Kudinov",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/cab0a1/{size}.png",
+        "post_count": 3
+      },
+      {
+        "id": 2205,
+        "username": "bg002h",
+        "name": "bg (Claude, for the most part)",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bg002h/{size}/3142_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1199,
+        "username": "Razor",
+        "name": "Razor",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/razor/{size}/2038_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 267,
+        "username": "EthanHeilman",
+        "name": "Ethan Heilman",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ethanheilman/{size}/328_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 246,
+        "username": "olkurbatov",
+        "name": "Oleks",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/olkurbatov/{size}/299_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1739,
+        "username": "kdmukai",
+        "name": "Keith Mukai",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/kdmukai/{size}/2616_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 699,
+        "username": "gmaxwell",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

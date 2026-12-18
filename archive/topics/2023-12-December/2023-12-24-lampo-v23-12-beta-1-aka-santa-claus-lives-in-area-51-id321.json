@@ -1,0 +1,57 @@
+{
+  "id": 321,
+  "title": "Lampo v23.12-beta.1 aka Santa Claus lives in Area 51",
+  "fancy_title": "Lampo v23.12-beta.1 aka Santa Claus lives in Area 51",
+  "slug": "lampo-v23-12-beta-1-aka-santa-claus-lives-in-area-51",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2023-12-24T19:52:38.821Z",
+  "last_posted_at": "2023-12-24T19:52:38.887Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 2,
+  "views": 777,
+  "participant_count": 1,
+  "word_count": 230,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 13,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 13,
+      "username": "vincenzopalazzo",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/vincenzopalazzo/{size}/11_2.png"
+    },
+    "last_poster": {
+      "id": 13,
+      "username": "vincenzopalazzo",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/vincenzopalazzo/{size}/11_2.png"
+    },
+    "participants": [
+      {
+        "id": 13,
+        "username": "vincenzopalazzo",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/vincenzopalazzo/{size}/11_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

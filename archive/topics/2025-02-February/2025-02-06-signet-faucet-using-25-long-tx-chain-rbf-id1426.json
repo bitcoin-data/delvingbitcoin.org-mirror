@@ -1,0 +1,57 @@
+{
+  "id": 1426,
+  "title": "Signet faucet using 25-long-tx-chain & RBF",
+  "fancy_title": "Signet faucet using 25-long-tx-chain &amp; RBF",
+  "slug": "signet-faucet-using-25-long-tx-chain-rbf",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 22,
+      "name": "signet",
+      "slug": "signet"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-02-06T16:08:22.236Z",
+  "last_posted_at": "2026-03-31T16:01:30.714Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 1852,
+  "participant_count": 1,
+  "word_count": 668,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 659,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 659,
+      "username": "jsarenik",
+      "name": "J\u00e1n S\u00e1ren\u00edk",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jsarenik/{size}/1021_2.png"
+    },
+    "last_poster": {
+      "id": 659,
+      "username": "jsarenik",
+      "name": "J\u00e1n S\u00e1ren\u00edk",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jsarenik/{size}/1021_2.png"
+    },
+    "participants": [
+      {
+        "id": 659,
+        "username": "jsarenik",
+        "name": "J\u00e1n S\u00e1ren\u00edk",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jsarenik/{size}/1021_2.png",
+        "post_count": 3
+      }
+    ]
+  }
+}

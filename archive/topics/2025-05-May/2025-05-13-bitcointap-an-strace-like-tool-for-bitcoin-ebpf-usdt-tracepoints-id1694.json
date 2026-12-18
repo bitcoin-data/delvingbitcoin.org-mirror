@@ -1,0 +1,64 @@
+{
+  "id": 1694,
+  "title": "Bitcointap: an strace-like tool for bitcoin ebpf USDT tracepoints",
+  "fancy_title": "Bitcointap: an strace-like tool for bitcoin ebpf USDT tracepoints",
+  "slug": "bitcointap-an-strace-like-tool-for-bitcoin-ebpf-usdt-tracepoints",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 44,
+      "name": "tracing",
+      "slug": "tracing"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-05-13T17:38:47.587Z",
+  "last_posted_at": "2025-05-15T20:23:27.303Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 7,
+  "views": 373,
+  "participant_count": 2,
+  "word_count": 291,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/e/e2f37fecab0065c51b2f0a2de851e3cc3e73a5d4_2_1024x512.png",
+  "user_id": 112,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 112,
+      "username": "jb55",
+      "name": "William Casarin",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jb55/{size}/104_2.png"
+    },
+    "last_poster": {
+      "id": 112,
+      "username": "jb55",
+      "name": "William Casarin",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jb55/{size}/104_2.png"
+    },
+    "participants": [
+      {
+        "id": 112,
+        "username": "jb55",
+        "name": "William Casarin",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jb55/{size}/104_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 61,
+        "username": "willcl-ark",
+        "name": "will",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/willcl-ark/{size}/165_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

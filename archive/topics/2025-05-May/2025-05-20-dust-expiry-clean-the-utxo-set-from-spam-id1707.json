@@ -1,0 +1,146 @@
+{
+  "id": 1707,
+  "title": "Dust Expiry: Clean the UTXO set from spam",
+  "fancy_title": "Dust Expiry: Clean the UTXO set from spam",
+  "slug": "dust-expiry-clean-the-utxo-set-from-spam",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-05-20T01:12:51.300Z",
+  "last_posted_at": "2025-12-15T18:09:40.282Z",
+  "posts_count": 37,
+  "reply_count": 29,
+  "like_count": 46,
+  "views": 2551,
+  "participant_count": 13,
+  "word_count": 7450,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/6/66215372c93d54924c1f9d2de9e8af562d0e5c63_2_1024x897.png",
+  "user_id": 131,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 131,
+      "username": "RobinLinus",
+      "name": "Robin Linus",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/robinlinus/{size}/130_2.png"
+    },
+    "last_poster": {
+      "id": 1006,
+      "username": "Claire",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/claire/{size}/1706_2.png"
+    },
+    "participants": [
+      {
+        "id": 699,
+        "username": "gmaxwell",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+        "post_count": 10
+      },
+      {
+        "id": 131,
+        "username": "RobinLinus",
+        "name": "Robin Linus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/robinlinus/{size}/130_2.png",
+        "post_count": 9
+      },
+      {
+        "id": 372,
+        "username": "garlonicon",
+        "name": "Garlo Nicon",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/278dde/{size}.png",
+        "post_count": 3
+      },
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 1006,
+        "username": "Claire",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/claire/{size}/1706_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 796,
+        "username": "anons191",
+        "name": "Anons191",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/anons191/{size}/1324_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1008,
+        "username": "simul",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/simul/{size}/1704_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 71,
+        "username": "sjors",
+        "name": "Sjors Provoost",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sjors/{size}/59_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 203,
+        "username": "orangesurf",
+        "name": "orangesurf",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/orangesurf/{size}/247_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 782,
+        "username": "aurelian_btc",
+        "name": null,
+        "avatar_template": "/user_avatar/delvingbitcoin.org/aurelian_btc/{size}/1326_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

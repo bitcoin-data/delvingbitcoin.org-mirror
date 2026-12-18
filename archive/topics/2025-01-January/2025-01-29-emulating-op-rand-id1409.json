@@ -1,0 +1,92 @@
+{
+  "id": 1409,
+  "title": "Emulating OP_RAND",
+  "fancy_title": "Emulating OP_RAND",
+  "slug": "emulating-op-rand",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 25,
+      "name": "cryptography",
+      "slug": "cryptography"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-01-29T11:17:08.694Z",
+  "last_posted_at": "2026-07-03T17:59:00.827Z",
+  "posts_count": 14,
+  "reply_count": 10,
+  "like_count": 14,
+  "views": 1119,
+  "participant_count": 6,
+  "word_count": 5687,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/e/ea9d150a03031d37d52f617f4841e13c4cfcba31_2_1024x668.png",
+  "user_id": 246,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 246,
+      "username": "olkurbatov",
+      "name": "Oleks",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/olkurbatov/{size}/299_2.png"
+    },
+    "last_poster": {
+      "id": 343,
+      "username": "AdamISZ",
+      "name": "Adam Gibson",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png"
+    },
+    "participants": [
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 246,
+        "username": "olkurbatov",
+        "name": "Oleks",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/olkurbatov/{size}/299_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 6,
+        "username": "harding",
+        "name": "David A. Harding",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/harding/{size}/925_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 131,
+        "username": "RobinLinus",
+        "name": "Robin Linus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/robinlinus/{size}/130_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1213,
+        "username": "pGerhart",
+        "name": "Paul Gerhart",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/pgerhart/{size}/2051_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

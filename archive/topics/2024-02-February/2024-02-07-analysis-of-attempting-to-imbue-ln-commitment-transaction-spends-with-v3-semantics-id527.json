@@ -1,0 +1,65 @@
+{
+  "id": 527,
+  "title": "Analysis of attempting to imbue LN commitment transaction spends with v3 semantics",
+  "fancy_title": "Analysis of attempting to imbue LN commitment transaction spends with v3 semantics",
+  "slug": "analysis-of-attempting-to-imbue-ln-commitment-transaction-spends-with-v3-semantics",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-02-07T15:43:36.689Z",
+  "last_posted_at": "2024-02-08T13:52:19.238Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 10,
+  "views": 1002,
+  "participant_count": 3,
+  "word_count": 999,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/1X/40edc037c2a7097e5d3a41fdb70da2aa21326f51.png",
+  "user_id": 95,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 95,
+      "username": "sdaftuar",
+      "name": "Suhas Daftuar",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/s/0ea827/{size}.png"
+    },
+    "last_poster": {
+      "id": 31,
+      "username": "instagibbs",
+      "name": "Gregory Sanders",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png"
+    },
+    "participants": [
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 95,
+        "username": "sdaftuar",
+        "name": "Suhas Daftuar",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/s/0ea827/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 101,
+        "username": "t-bast",
+        "name": "Bastien Teinturier",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/t-bast/{size}/98_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

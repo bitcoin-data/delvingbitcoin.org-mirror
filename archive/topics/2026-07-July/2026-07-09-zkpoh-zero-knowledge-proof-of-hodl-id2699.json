@@ -1,0 +1,83 @@
+{
+  "id": 2699,
+  "title": "zkPoH: Zero-Knowledge Proof-of-Hodl",
+  "fancy_title": "zkPoH: Zero-Knowledge Proof-of-Hodl",
+  "slug": "zkpoh-zero-knowledge-proof-of-hodl",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 25,
+      "name": "cryptography",
+      "slug": "cryptography"
+    },
+    {
+      "id": 31,
+      "name": "zkp",
+      "slug": "zkp"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-07-09T14:11:40.810Z",
+  "last_posted_at": "2026-07-16T11:36:48.737Z",
+  "posts_count": 7,
+  "reply_count": 3,
+  "like_count": 6,
+  "views": 381,
+  "participant_count": 4,
+  "word_count": 1609,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 717,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 717,
+      "username": "fabohax",
+      "name": "40230",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/fabohax/{size}/2200_2.png"
+    },
+    "last_poster": {
+      "id": 343,
+      "username": "AdamISZ",
+      "name": "Adam Gibson",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png"
+    },
+    "participants": [
+      {
+        "id": 717,
+        "username": "fabohax",
+        "name": "40230",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/fabohax/{size}/2200_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 58,
+        "username": "murch",
+        "name": "Murch",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/murch/{size}/139_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1331,
+        "username": "treeforest",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/t/b487fb/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

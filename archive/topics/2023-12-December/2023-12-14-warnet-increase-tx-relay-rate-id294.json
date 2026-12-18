@@ -1,0 +1,65 @@
+{
+  "id": 294,
+  "title": "Warnet + Increase Tx Relay Rate",
+  "fancy_title": "Warnet + Increase Tx Relay Rate",
+  "slug": "warnet-increase-tx-relay-rate",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2023-12-14T21:14:15.860Z",
+  "last_posted_at": "2024-01-31T12:43:52.567Z",
+  "posts_count": 12,
+  "reply_count": 7,
+  "like_count": 10,
+  "views": 1343,
+  "participant_count": 3,
+  "word_count": 2664,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 4,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 4,
+      "username": "amiti",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/a/e5b9ba/{size}.png"
+    },
+    "last_poster": {
+      "id": 134,
+      "username": "m3dwards",
+      "name": "Max Edwards",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/m3dwards/{size}/148_2.png"
+    },
+    "participants": [
+      {
+        "id": 134,
+        "username": "m3dwards",
+        "name": "Max Edwards",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/m3dwards/{size}/148_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 4,
+        "username": "amiti",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/e5b9ba/{size}.png",
+        "post_count": 4
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": 3493,
+  "title": "Shorter combined secp256k1+p-521 signatures",
+  "fancy_title": "Shorter combined secp256k1+p-521 signatures",
+  "slug": "shorter-combined-secp256k1-p-521-signatures",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-10T16:52:05.785Z",
+  "last_posted_at": "2026-12-12T14:51:06.167Z",
+  "posts_count": 10,
+  "reply_count": 3,
+  "like_count": 8,
+  "views": 569,
+  "participant_count": 6,
+  "word_count": 3290,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 414,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 414,
+      "username": "adiabat",
+      "name": "Tadge Dryja",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/adiabat/{size}/532_2.png"
+    },
+    "last_poster": {
+      "id": 1918,
+      "username": "maaku",
+      "name": "maaku",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/maaku/{size}/3022_2.png"
+    },
+    "participants": [
+      {
+        "id": 414,
+        "username": "adiabat",
+        "name": "Tadge Dryja",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adiabat/{size}/532_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 699,
+        "username": "gmaxwell",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1918,
+        "username": "maaku",
+        "name": "maaku",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/maaku/{size}/3022_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 2101,
+        "username": "dghelm",
+        "name": "Daniel Helm",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/dghelm/{size}/3002_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

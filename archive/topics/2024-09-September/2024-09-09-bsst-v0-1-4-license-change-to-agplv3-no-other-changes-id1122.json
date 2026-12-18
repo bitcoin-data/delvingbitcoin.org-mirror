@@ -1,0 +1,51 @@
+{
+  "id": 1122,
+  "title": "BSST v0.1.4: license change to AGPLv3 (no other changes)",
+  "fancy_title": "BSST v0.1.4: license change to AGPLv3 (no other changes)",
+  "slug": "bsst-v0-1-4-license-change-to-agplv3-no-other-changes",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-09-09T10:54:41.041Z",
+  "last_posted_at": "2024-09-09T10:54:41.079Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 2,
+  "views": 86,
+  "participant_count": 1,
+  "word_count": 59,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 85,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 85,
+      "username": "dgpv",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/dgpv/{size}/75_2.png"
+    },
+    "last_poster": {
+      "id": 85,
+      "username": "dgpv",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/dgpv/{size}/75_2.png"
+    },
+    "participants": [
+      {
+        "id": 85,
+        "username": "dgpv",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/dgpv/{size}/75_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

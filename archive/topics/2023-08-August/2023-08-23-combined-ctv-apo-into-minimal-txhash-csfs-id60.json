@@ -1,0 +1,72 @@
+{
+  "id": 60,
+  "title": "Combined CTV/APO into minimal TXHASH+CSFS",
+  "fancy_title": "Combined CTV/APO into minimal TXHASH+CSFS",
+  "slug": "combined-ctv-apo-into-minimal-txhash-csfs",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2023-08-23T17:50:13.693Z",
+  "last_posted_at": "2025-01-26T13:47:56.094Z",
+  "posts_count": 9,
+  "reply_count": 3,
+  "like_count": 1,
+  "views": 2095,
+  "participant_count": 4,
+  "word_count": 2609,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 30,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 30,
+      "username": "reardencode",
+      "name": "Brandon Black",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/reardencode/{size}/27_2.png"
+    },
+    "last_poster": {
+      "id": 48,
+      "username": "moonsettler",
+      "name": "moonsettler",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+    },
+    "participants": [
+      {
+        "id": 30,
+        "username": "reardencode",
+        "name": "Brandon Black",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/reardencode/{size}/27_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 9,
+        "username": "jamesob",
+        "name": "James O'Beirne",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jamesob/{size}/271_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

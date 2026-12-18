@@ -1,0 +1,58 @@
+{
+  "id": 313,
+  "title": "Verification of RISC-V execution using OP_CCV",
+  "fancy_title": "Verification of RISC-V execution using OP_CCV",
+  "slug": "verification-of-risc-v-execution-using-op-ccv",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2023-12-21T13:57:50.869Z",
+  "last_posted_at": "2025-05-19T16:41:49.747Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 10,
+  "views": 947,
+  "participant_count": 2,
+  "word_count": 314,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 163,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 163,
+      "username": "halseth",
+      "name": "Johan T. Halseth",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/halseth/{size}/198_2.png"
+    },
+    "last_poster": {
+      "id": 163,
+      "username": "halseth",
+      "name": "Johan T. Halseth",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/halseth/{size}/198_2.png"
+    },
+    "participants": [
+      {
+        "id": 163,
+        "username": "halseth",
+        "name": "Johan T. Halseth",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/halseth/{size}/198_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 71,
+        "username": "sjors",
+        "name": "Sjors Provoost",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sjors/{size}/59_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

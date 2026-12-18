@@ -1,0 +1,84 @@
+{
+  "id": 2141,
+  "title": "Building a vault using blinded co-signers",
+  "fancy_title": "Building a vault using blinded co-signers",
+  "slug": "building-a-vault-using-blinded-co-signers",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    },
+    {
+      "id": 7,
+      "name": "musig2",
+      "slug": "musig2"
+    },
+    {
+      "id": 31,
+      "name": "zkp",
+      "slug": "zkp"
+    },
+    {
+      "id": 64,
+      "name": "vault",
+      "slug": "vault"
+    },
+    {
+      "id": 63,
+      "name": "blind-signatures",
+      "slug": "blind-signatures"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-12-03T12:33:16.769Z",
+  "last_posted_at": "2025-12-10T14:15:51.084Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 7,
+  "views": 461,
+  "participant_count": 2,
+  "word_count": 939,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 163,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 163,
+      "username": "halseth",
+      "name": "Johan T. Halseth",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/halseth/{size}/198_2.png"
+    },
+    "last_poster": {
+      "id": 163,
+      "username": "halseth",
+      "name": "Johan T. Halseth",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/halseth/{size}/198_2.png"
+    },
+    "participants": [
+      {
+        "id": 163,
+        "username": "halseth",
+        "name": "Johan T. Halseth",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/halseth/{size}/198_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 758,
+        "username": "Nuh",
+        "name": "Nuh",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/nuh/{size}/1201_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

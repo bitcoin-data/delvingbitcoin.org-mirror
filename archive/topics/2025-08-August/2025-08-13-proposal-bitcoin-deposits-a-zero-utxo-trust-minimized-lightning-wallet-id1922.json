@@ -1,0 +1,57 @@
+{
+  "id": 1922,
+  "title": "[Proposal] Bitcoin Deposits: A Zero UTXO Trust-Minimized Lightning Wallet",
+  "fancy_title": "[Proposal] Bitcoin Deposits: A Zero UTXO Trust-Minimized Lightning Wallet",
+  "slug": "proposal-bitcoin-deposits-a-zero-utxo-trust-minimized-lightning-wallet",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-08-13T18:31:52.290Z",
+  "last_posted_at": "2025-08-13T18:31:52.382Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 3,
+  "views": 538,
+  "participant_count": 1,
+  "word_count": 2002,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/c/c24b23286df56323a892434807b82dfe9130c65b_2_1024x512.png",
+  "user_id": 849,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 849,
+      "username": "ynniv",
+      "name": "Vinny Fiano",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ynniv/{size}/1394_2.png"
+    },
+    "last_poster": {
+      "id": 849,
+      "username": "ynniv",
+      "name": "Vinny Fiano",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ynniv/{size}/1394_2.png"
+    },
+    "participants": [
+      {
+        "id": 849,
+        "username": "ynniv",
+        "name": "Vinny Fiano",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ynniv/{size}/1394_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": 242,
+  "title": "Can we get a Lightning Protocol Design Category/WG?",
+  "fancy_title": "Can we get a Lightning Protocol Design Category/WG?",
+  "slug": "can-we-get-a-lightning-protocol-design-category-wg",
+  "category_id": 2,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2023-12-04T20:15:00.129Z",
+  "last_posted_at": "2023-12-05T02:47:31.968Z",
+  "posts_count": 8,
+  "reply_count": 4,
+  "like_count": 4,
+  "views": 965,
+  "participant_count": 3,
+  "word_count": 533,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 138,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 138,
+      "username": "ProofOfKeags",
+      "name": "ProofOfKeags",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/proofofkeags/{size}/2035_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "participants": [
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 138,
+        "username": "ProofOfKeags",
+        "name": "ProofOfKeags",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/proofofkeags/{size}/2035_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 143,
+        "username": "roasbeef",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": 2790,
+  "title": "Reducing Bitcoin Full Node Storage Without Consensus Changes",
+  "fancy_title": "Reducing Bitcoin Full Node Storage Without Consensus Changes",
+  "slug": "reducing-bitcoin-full-node-storage-without-consensus-changes",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-08-09T18:34:23.801Z",
+  "last_posted_at": "2026-12-03T14:34:38.383Z",
+  "posts_count": 12,
+  "reply_count": 3,
+  "like_count": 3,
+  "views": 678,
+  "participant_count": 8,
+  "word_count": 2688,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/d/df98c8e8349a53ebcee0cf8ab5357ac7ac4a363e_2_1024x512.png",
+  "user_id": 1354,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1354,
+      "username": "BrokenMachine",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/b/5fc32e/{size}.png"
+    },
+    "last_poster": {
+      "id": 1785,
+      "username": "benjaminevans",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/b/e0b2c6/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 1354,
+        "username": "BrokenMachine",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/b/5fc32e/{size}.png",
+        "post_count": 5
+      },
+      {
+        "id": 72,
+        "username": "bruno",
+        "name": "Bruno Garcia",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bruno/{size}/60_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 438,
+        "username": "andrewtoth",
+        "name": "Andrew Toth",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/andrewtoth/{size}/576_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 717,
+        "username": "fabohax",
+        "name": "40230",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/fabohax/{size}/2200_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1468,
+        "username": "bkeroack",
+        "name": "epoch",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bkeroack/{size}/2418_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1505,
+        "username": "guyefubi",
+        "name": null,
+        "avatar_template": "/user_avatar/delvingbitcoin.org/guyefubi/{size}/2455_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 30,
+        "username": "reardencode",
+        "name": "Brandon Black",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/reardencode/{size}/27_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1785,
+        "username": "benjaminevans",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/b/e0b2c6/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

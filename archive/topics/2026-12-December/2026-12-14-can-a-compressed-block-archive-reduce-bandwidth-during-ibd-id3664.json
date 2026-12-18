@@ -1,0 +1,62 @@
+{
+  "id": 3664,
+  "title": "Can a compressed block archive reduce bandwidth during IBD?",
+  "fancy_title": "Can a compressed block archive reduce bandwidth during IBD?",
+  "slug": "can-a-compressed-block-archive-reduce-bandwidth-during-ibd",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    },
+    {
+      "id": 33,
+      "name": "p2p",
+      "slug": "p2p"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-14T12:25:47.384Z",
+  "last_posted_at": "2026-12-14T12:25:47.470Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 38,
+  "participant_count": 1,
+  "word_count": 308,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 2155,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2155,
+      "username": "bruce-104",
+      "name": "Bruce",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bruce-104/{size}/3081_2.png"
+    },
+    "last_poster": {
+      "id": 2155,
+      "username": "bruce-104",
+      "name": "Bruce",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bruce-104/{size}/3081_2.png"
+    },
+    "participants": [
+      {
+        "id": 2155,
+        "username": "bruce-104",
+        "name": "Bruce",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bruce-104/{size}/3081_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": 2622,
+  "title": "State of the transaction privacy work in Bitcoin",
+  "fancy_title": "State of the transaction privacy work in Bitcoin",
+  "slug": "state-of-the-transaction-privacy-work-in-bitcoin",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 45,
+      "name": "privacy",
+      "slug": "privacy"
+    },
+    {
+      "id": 46,
+      "name": "coinjoin",
+      "slug": "coinjoin"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-06-18T21:27:51.267Z",
+  "last_posted_at": "2026-07-11T20:56:01.360Z",
+  "posts_count": 29,
+  "reply_count": 18,
+  "like_count": 8,
+  "views": 1203,
+  "participant_count": 7,
+  "word_count": 5100,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1208,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1208,
+      "username": "nkaretnikov",
+      "name": "Nikita Karetnikov",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/n/ecd19e/{size}.png"
+    },
+    "last_poster": {
+      "id": 1208,
+      "username": "nkaretnikov",
+      "name": "Nikita Karetnikov",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/n/ecd19e/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 612,
+        "username": "Kruw",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/kruw/{size}/915_2.png",
+        "post_count": 10
+      },
+      {
+        "id": 1208,
+        "username": "nkaretnikov",
+        "name": "Nikita Karetnikov",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/n/ecd19e/{size}.png",
+        "post_count": 7
+      },
+      {
+        "id": 981,
+        "username": "craigraw",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/craigraw/{size}/1660_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 289,
+        "username": "light",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/light/{size}/350_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 205,
+        "username": "fjahr",
+        "name": "Fabian",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/f/ea5d25/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 898,
+        "username": "cmp_ancp",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/c/b3f665/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

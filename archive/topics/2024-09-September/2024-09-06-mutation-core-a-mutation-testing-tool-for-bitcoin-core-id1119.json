@@ -1,0 +1,64 @@
+{
+  "id": 1119,
+  "title": "Mutation-core: A mutation testing tool for Bitcoin Core",
+  "fancy_title": "Mutation-core: A mutation testing tool for Bitcoin Core",
+  "slug": "mutation-core-a-mutation-testing-tool-for-bitcoin-core",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-09-06T19:43:09.207Z",
+  "last_posted_at": "2024-09-12T19:06:30.136Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 10,
+  "views": 317,
+  "participant_count": 2,
+  "word_count": 388,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 72,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 72,
+      "username": "bruno",
+      "name": "Bruno Garcia",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bruno/{size}/60_2.png"
+    },
+    "last_poster": {
+      "id": 72,
+      "username": "bruno",
+      "name": "Bruno Garcia",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bruno/{size}/60_2.png"
+    },
+    "participants": [
+      {
+        "id": 72,
+        "username": "bruno",
+        "name": "Bruno Garcia",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bruno/{size}/60_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 16,
+        "username": "0xB10C",
+        "name": "0xB10C",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

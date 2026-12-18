@@ -1,0 +1,90 @@
+{
+  "id": 1766,
+  "title": "CTV vault output descriptor",
+  "fancy_title": "CTV vault output descriptor",
+  "slug": "ctv-vault-output-descriptor",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 42,
+      "name": "descriptors",
+      "slug": "descriptors"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-06-10T11:46:54.551Z",
+  "last_posted_at": "2025-06-20T01:47:24.097Z",
+  "posts_count": 9,
+  "reply_count": 2,
+  "like_count": 7,
+  "views": 637,
+  "participant_count": 5,
+  "word_count": 2407,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/9/9066ba3c0b0bd15d3dcf1cf268455ef910e754b8_2_1024x512.png",
+  "user_id": 71,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 71,
+      "username": "sjors",
+      "name": "Sjors Provoost",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sjors/{size}/59_2.png"
+    },
+    "last_poster": {
+      "id": 14,
+      "username": "sanket1729",
+      "name": "Sanket Kanjalkar",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sanket1729/{size}/13_2.png"
+    },
+    "participants": [
+      {
+        "id": 71,
+        "username": "sjors",
+        "name": "Sjors Provoost",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sjors/{size}/59_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 14,
+        "username": "sanket1729",
+        "name": "Sanket Kanjalkar",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sanket1729/{size}/13_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 2153,
+  "title": "BIP The Cat - Draft discussion",
+  "fancy_title": "BIP The Cat - Draft discussion",
+  "slug": "bip-the-cat-draft-discussion",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-12-09T19:57:50.575Z",
+  "last_posted_at": "2025-12-15T18:22:37.768Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 2,
+  "views": 574,
+  "participant_count": 2,
+  "word_count": 1770,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1006,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1006,
+      "username": "Claire",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/claire/{size}/1706_2.png"
+    },
+    "last_poster": {
+      "id": 1006,
+      "username": "Claire",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/claire/{size}/1706_2.png"
+    },
+    "participants": [
+      {
+        "id": 1006,
+        "username": "Claire",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/claire/{size}/1706_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1007,
+        "username": "billymcbip",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/billymcbip/{size}/1696_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

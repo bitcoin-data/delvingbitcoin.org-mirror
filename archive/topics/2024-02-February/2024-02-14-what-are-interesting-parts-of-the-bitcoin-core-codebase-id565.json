@@ -1,0 +1,86 @@
+{
+  "id": 565,
+  "title": "What are interesting parts of the Bitcoin Core codebase?",
+  "fancy_title": "What are interesting parts of the Bitcoin Core codebase?",
+  "slug": "what-are-interesting-parts-of-the-bitcoin-core-codebase",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-02-14T02:36:28.590Z",
+  "last_posted_at": "2024-03-01T14:48:24.414Z",
+  "posts_count": 9,
+  "reply_count": 2,
+  "like_count": 2,
+  "views": 1031,
+  "participant_count": 6,
+  "word_count": 512,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 294,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 294,
+      "username": "rodarmor",
+      "name": "Casey Rodarmor",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/rodarmor/{size}/355_2.png"
+    },
+    "last_poster": {
+      "id": 72,
+      "username": "bruno",
+      "name": "Bruno Garcia",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bruno/{size}/60_2.png"
+    },
+    "participants": [
+      {
+        "id": 130,
+        "username": "recent798",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/r/ecd19e/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 294,
+        "username": "rodarmor",
+        "name": "Casey Rodarmor",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/rodarmor/{size}/355_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 14,
+        "username": "sanket1729",
+        "name": "Sanket Kanjalkar",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sanket1729/{size}/13_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 72,
+        "username": "bruno",
+        "name": "Bruno Garcia",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bruno/{size}/60_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 112,
+        "username": "jb55",
+        "name": "William Casarin",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jb55/{size}/104_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

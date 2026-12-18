@@ -1,0 +1,62 @@
+{
+  "id": 1773,
+  "title": "Garbled circuits and BitVM3",
+  "fancy_title": "Garbled circuits and BitVM3",
+  "slug": "garbled-circuits-and-bitvm3",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 49,
+      "name": "bitvm",
+      "slug": "bitvm"
+    },
+    {
+      "id": 50,
+      "name": "bridges",
+      "slug": "bridges"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-06-15T14:04:55.279Z",
+  "last_posted_at": "2025-06-15T14:04:55.324Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 4,
+  "views": 474,
+  "participant_count": 1,
+  "word_count": 116,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 131,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 131,
+      "username": "RobinLinus",
+      "name": "Robin Linus",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/robinlinus/{size}/130_2.png"
+    },
+    "last_poster": {
+      "id": 131,
+      "username": "RobinLinus",
+      "name": "Robin Linus",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/robinlinus/{size}/130_2.png"
+    },
+    "participants": [
+      {
+        "id": 131,
+        "username": "RobinLinus",
+        "name": "Robin Linus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/robinlinus/{size}/130_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

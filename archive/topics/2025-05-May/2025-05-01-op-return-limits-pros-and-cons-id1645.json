@@ -1,0 +1,62 @@
+{
+  "id": 1645,
+  "title": "OP_RETURN limits: Pros and Cons",
+  "fancy_title": "OP_RETURN limits: Pros and Cons",
+  "slug": "op-return-limits-pros-and-cons",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    },
+    {
+      "id": 11,
+      "name": "mempool",
+      "slug": "mempool"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-05-01T09:21:48.664Z",
+  "last_posted_at": "2025-05-19T12:35:12.049Z",
+  "posts_count": 6,
+  "reply_count": 0,
+  "like_count": 4,
+  "views": 574,
+  "participant_count": 1,
+  "word_count": 380,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/c/c9985b1b5d516601c56c8c9ec54b66d01368ebb7_2_1024x534.jpeg",
+  "user_id": 247,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 247,
+      "username": "1440000bytes",
+      "name": "/dev/fd0",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png"
+    },
+    "last_poster": {
+      "id": 247,
+      "username": "1440000bytes",
+      "name": "/dev/fd0",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png"
+    },
+    "participants": [
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 6
+      }
+    ]
+  }
+}

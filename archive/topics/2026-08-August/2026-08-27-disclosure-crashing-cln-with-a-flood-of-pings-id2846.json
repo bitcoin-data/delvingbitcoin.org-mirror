@@ -1,0 +1,62 @@
+{
+  "id": 2846,
+  "title": "Disclosure: Crashing CLN with a flood of pings",
+  "fancy_title": "Disclosure: Crashing CLN with a flood of pings",
+  "slug": "disclosure-crashing-cln-with-a-flood-of-pings",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-08-27T19:02:56.228Z",
+  "last_posted_at": "2026-08-27T19:02:56.389Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 8,
+  "views": 256,
+  "participant_count": 1,
+  "word_count": 1422,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 868,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 868,
+      "username": "erickcestari",
+      "name": "erickcestari",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/erickcestari/{size}/2007_2.png"
+    },
+    "last_poster": {
+      "id": 868,
+      "username": "erickcestari",
+      "name": "erickcestari",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/erickcestari/{size}/2007_2.png"
+    },
+    "participants": [
+      {
+        "id": 868,
+        "username": "erickcestari",
+        "name": "erickcestari",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/erickcestari/{size}/2007_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

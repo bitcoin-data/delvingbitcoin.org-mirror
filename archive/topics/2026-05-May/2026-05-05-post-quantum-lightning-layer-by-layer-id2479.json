@@ -1,0 +1,57 @@
+{
+  "id": 2479,
+  "title": "Post Quantum Lightning: Layer by Layer",
+  "fancy_title": "Post Quantum Lightning: Layer by Layer",
+  "slug": "post-quantum-lightning-layer-by-layer",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-05-05T04:36:48.270Z",
+  "last_posted_at": "2026-05-05T04:36:48.472Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 9,
+  "views": 856,
+  "participant_count": 1,
+  "word_count": 5199,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 143,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 143,
+      "username": "roasbeef",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png"
+    },
+    "last_poster": {
+      "id": 143,
+      "username": "roasbeef",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png"
+    },
+    "participants": [
+      {
+        "id": 143,
+        "username": "roasbeef",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

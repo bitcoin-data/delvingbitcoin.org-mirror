@@ -1,0 +1,67 @@
+{
+  "id": 2659,
+  "title": "Is CSFS+CAT already a general covenant primitive? Three on-chain demonstrations, and an observation for discussion",
+  "fancy_title": "Is CSFS+CAT already a general covenant primitive? Three on-chain demonstrations, and an observation for discussion",
+  "slug": "is-csfs-cat-already-a-general-covenant-primitive-three-on-chain-demonstrations-and-an-observation-for-discussion",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 35,
+      "name": "covenants",
+      "slug": "covenants"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-06-26T23:32:55.632Z",
+  "last_posted_at": "2026-06-26T23:32:55.737Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 124,
+  "participant_count": 1,
+  "word_count": 554,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1078,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1078,
+      "username": "AaronZhang",
+      "name": "AaronZhang",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/aaronzhang/{size}/1823_2.png"
+    },
+    "last_poster": {
+      "id": 1078,
+      "username": "AaronZhang",
+      "name": "AaronZhang",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/aaronzhang/{size}/1823_2.png"
+    },
+    "participants": [
+      {
+        "id": 1078,
+        "username": "AaronZhang",
+        "name": "AaronZhang",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/aaronzhang/{size}/1823_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

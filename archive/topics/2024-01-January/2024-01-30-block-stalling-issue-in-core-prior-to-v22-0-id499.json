@@ -1,0 +1,64 @@
+{
+  "id": 499,
+  "title": "Block-stalling issue in Core prior to v22.0",
+  "fancy_title": "Block-stalling issue in Core prior to v22.0",
+  "slug": "block-stalling-issue-in-core-prior-to-v22-0",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-01-30T16:51:22.781Z",
+  "last_posted_at": "2024-01-31T15:01:19.484Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 8,
+  "views": 1577,
+  "participant_count": 2,
+  "word_count": 985,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 253,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 253,
+      "username": "Crypt-iQ",
+      "name": "Eugene",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/crypt-iq/{size}/306_2.png"
+    },
+    "last_poster": {
+      "id": 253,
+      "username": "Crypt-iQ",
+      "name": "Eugene",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/crypt-iq/{size}/306_2.png"
+    },
+    "participants": [
+      {
+        "id": 253,
+        "username": "Crypt-iQ",
+        "name": "Eugene",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/crypt-iq/{size}/306_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

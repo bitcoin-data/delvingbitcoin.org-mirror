@@ -1,0 +1,76 @@
+{
+  "id": 2236,
+  "title": "Bitcoin Inqusition 29.2",
+  "fancy_title": "Bitcoin Inqusition 29.2",
+  "slug": "bitcoin-inqusition-29-2",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    },
+    {
+      "id": 20,
+      "name": "inquisition",
+      "slug": "inquisition"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-02-07T12:21:40.783Z",
+  "last_posted_at": "2026-04-24T17:52:41.297Z",
+  "posts_count": 8,
+  "reply_count": 5,
+  "like_count": 10,
+  "views": 729,
+  "participant_count": 3,
+  "word_count": 1361,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/a/a305812c713eeb1ecef11b0ab06faf80c515ba2b_2_1024x512.png",
+  "user_id": 3,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "last_poster": {
+      "id": 1078,
+      "username": "AaronZhang",
+      "name": "AaronZhang",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/aaronzhang/{size}/1823_2.png"
+    },
+    "participants": [
+      {
+        "id": 1078,
+        "username": "AaronZhang",
+        "name": "AaronZhang",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/aaronzhang/{size}/1823_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

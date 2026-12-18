@@ -1,0 +1,58 @@
+{
+  "id": 1195,
+  "title": "Bitcoin PIPEs: Covenants on Bitcoin Without Soft Fork",
+  "fancy_title": "Bitcoin PIPEs: Covenants on Bitcoin Without Soft Fork",
+  "slug": "bitcoin-pipes-covenants-on-bitcoin-without-soft-fork",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-10-14T20:27:07.483Z",
+  "last_posted_at": "2024-10-22T13:52:11.352Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 8,
+  "views": 1028,
+  "participant_count": 2,
+  "word_count": 1530,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 556,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 556,
+      "username": "MishaKomarov",
+      "name": "Misha Komarov",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/m/e95f7d/{size}.png"
+    },
+    "last_poster": {
+      "id": 549,
+      "username": "GaloisField2718",
+      "name": "Galois Field",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/galoisfield2718/{size}/824_2.png"
+    },
+    "participants": [
+      {
+        "id": 549,
+        "username": "GaloisField2718",
+        "name": "Galois Field",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/galoisfield2718/{size}/824_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 556,
+        "username": "MishaKomarov",
+        "name": "Misha Komarov",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/e95f7d/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

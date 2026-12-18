@@ -1,0 +1,64 @@
+{
+  "id": 2620,
+  "title": "Defining 0x50 0x00 as unstructured taproot annex data",
+  "fancy_title": "Defining 0x50 0x00 as unstructured taproot annex data",
+  "slug": "defining-0x50-0x00-as-unstructured-taproot-annex-data",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-06-16T23:48:44.621Z",
+  "last_posted_at": "2026-06-17T20:55:54.619Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 217,
+  "participant_count": 2,
+  "word_count": 1213,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1151,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1151,
+      "username": "0300dbdd1b",
+      "name": "LesLie",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/0300dbdd1b/{size}/748_2.png"
+    },
+    "last_poster": {
+      "id": 5,
+      "username": "ariard",
+      "name": "Antoine Riard",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 5,
+        "username": "ariard",
+        "name": "Antoine Riard",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1151,
+        "username": "0300dbdd1b",
+        "name": "LesLie",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0300dbdd1b/{size}/748_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

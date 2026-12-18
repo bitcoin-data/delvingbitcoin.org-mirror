@@ -1,0 +1,71 @@
+{
+  "id": 1524,
+  "title": "Fee-Based Spam Prevention For Lightning",
+  "fancy_title": "Fee-Based Spam Prevention For Lightning",
+  "slug": "fee-based-spam-prevention-for-lightning",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-03-14T23:53:46.776Z",
+  "last_posted_at": "2025-08-01T15:50:43.391Z",
+  "posts_count": 19,
+  "reply_count": 16,
+  "like_count": 1,
+  "views": 1165,
+  "participant_count": 3,
+  "word_count": 13607,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 279,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 279,
+      "username": "JohnLaw",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/j/58956e/{size}.png"
+    },
+    "last_poster": {
+      "id": 310,
+      "username": "ClaraShk",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/clarashk/{size}/370_2.png"
+    },
+    "participants": [
+      {
+        "id": 279,
+        "username": "JohnLaw",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/j/58956e/{size}.png",
+        "post_count": 11
+      },
+      {
+        "id": 310,
+        "username": "ClaraShk",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/clarashk/{size}/370_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 6,
+        "username": "harding",
+        "name": "David A. Harding",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/harding/{size}/925_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

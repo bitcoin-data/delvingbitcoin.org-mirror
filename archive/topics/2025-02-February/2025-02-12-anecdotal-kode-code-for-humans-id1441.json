@@ -1,0 +1,51 @@
+{
+  "id": 1441,
+  "title": "Anecdotal kode (code) for humans",
+  "fancy_title": "Anecdotal kode (code) for humans",
+  "slug": "anecdotal-kode-code-for-humans",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-02-12T11:25:41.237Z",
+  "last_posted_at": "2025-05-12T06:53:40.987Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 193,
+  "participant_count": 1,
+  "word_count": 529,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 659,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 659,
+      "username": "jsarenik",
+      "name": "J\u00e1n S\u00e1ren\u00edk",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jsarenik/{size}/1021_2.png"
+    },
+    "last_poster": {
+      "id": 659,
+      "username": "jsarenik",
+      "name": "J\u00e1n S\u00e1ren\u00edk",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jsarenik/{size}/1021_2.png"
+    },
+    "participants": [
+      {
+        "id": 659,
+        "username": "jsarenik",
+        "name": "J\u00e1n S\u00e1ren\u00edk",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jsarenik/{size}/1021_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

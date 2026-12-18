@@ -1,0 +1,58 @@
+{
+  "id": 2922,
+  "title": "Where should wallets explain the differences between on-chain Bitcoin and Lightning?",
+  "fancy_title": "Where should wallets explain the differences between on-chain Bitcoin and Lightning?",
+  "slug": "where-should-wallets-explain-the-differences-between-on-chain-bitcoin-and-lightning",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-09-30T02:48:06.476Z",
+  "last_posted_at": "2026-10-27T02:11:14.311Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 0,
+  "views": 139,
+  "participant_count": 2,
+  "word_count": 416,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1377,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1377,
+      "username": "Anzus_GemWallet",
+      "name": "Anzus",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png"
+    },
+    "last_poster": {
+      "id": 1377,
+      "username": "Anzus_GemWallet",
+      "name": "Anzus",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png"
+    },
+    "participants": [
+      {
+        "id": 1377,
+        "username": "Anzus_GemWallet",
+        "name": "Anzus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1524,
+        "username": "lusabeko",
+        "name": null,
+        "avatar_template": "/user_avatar/delvingbitcoin.org/lusabeko/{size}/2473_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

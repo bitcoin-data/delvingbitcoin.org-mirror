@@ -1,0 +1,71 @@
+{
+  "id": 251,
+  "title": "Quick peer gossip catchup protocol",
+  "fancy_title": "Quick peer gossip catchup protocol",
+  "slug": "quick-peer-gossip-catchup-protocol",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2023-12-05T03:22:20.948Z",
+  "last_posted_at": "2023-12-06T20:01:08.859Z",
+  "posts_count": 5,
+  "reply_count": 3,
+  "like_count": 6,
+  "views": 844,
+  "participant_count": 3,
+  "word_count": 949,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 137,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 137,
+      "username": "rustyrussell",
+      "name": "Rusty Russell",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/rustyrussell/{size}/154_2.png"
+    },
+    "last_poster": {
+      "id": 137,
+      "username": "rustyrussell",
+      "name": "Rusty Russell",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/rustyrussell/{size}/154_2.png"
+    },
+    "participants": [
+      {
+        "id": 137,
+        "username": "rustyrussell",
+        "name": "Rusty Russell",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/rustyrussell/{size}/154_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 50,
+        "username": "MattCorallo",
+        "name": "Matt Corallo",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/e47c2d/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 103,
+        "username": "cdecker",
+        "name": "Christian Decker",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cdecker/{size}/99_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

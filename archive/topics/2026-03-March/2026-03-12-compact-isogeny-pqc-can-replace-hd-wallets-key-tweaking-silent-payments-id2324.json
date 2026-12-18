@@ -1,0 +1,58 @@
+{
+  "id": 2324,
+  "title": "Compact Isogeny PQC can replace HD wallets, key-tweaking, silent payments",
+  "fancy_title": "Compact Isogeny PQC can replace HD wallets, key-tweaking, silent payments",
+  "slug": "compact-isogeny-pqc-can-replace-hd-wallets-key-tweaking-silent-payments",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-03-12T18:27:28.460Z",
+  "last_posted_at": "2026-06-09T20:50:44.870Z",
+  "posts_count": 7,
+  "reply_count": 3,
+  "like_count": 11,
+  "views": 816,
+  "participant_count": 2,
+  "word_count": 4236,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/2X/6/6e743d8491e454b961e5538d3fd1d1d893e3e765.svg",
+  "user_id": 129,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 129,
+      "username": "conduition",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png"
+    },
+    "last_poster": {
+      "id": 129,
+      "username": "conduition",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png"
+    },
+    "participants": [
+      {
+        "id": 129,
+        "username": "conduition",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

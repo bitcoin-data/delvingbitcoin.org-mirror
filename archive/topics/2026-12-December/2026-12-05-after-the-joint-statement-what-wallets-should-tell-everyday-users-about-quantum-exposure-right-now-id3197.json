@@ -1,0 +1,86 @@
+{
+  "id": 3197,
+  "title": "After the joint statement: what wallets should tell everyday users about quantum exposure right now",
+  "fancy_title": "After the joint statement: what wallets should tell everyday users about quantum exposure right now",
+  "slug": "after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-05T01:42:08.383Z",
+  "last_posted_at": "2026-12-17T03:24:30.257Z",
+  "posts_count": 11,
+  "reply_count": 5,
+  "like_count": 6,
+  "views": 753,
+  "participant_count": 6,
+  "word_count": 2170,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1377,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1377,
+      "username": "Anzus_GemWallet",
+      "name": "Anzus",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png"
+    },
+    "last_poster": {
+      "id": 1377,
+      "username": "Anzus_GemWallet",
+      "name": "Anzus",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png"
+    },
+    "participants": [
+      {
+        "id": 1377,
+        "username": "Anzus_GemWallet",
+        "name": "Anzus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 1880,
+        "username": "hellostranger",
+        "name": "Louise Bishop, Stranger",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/h/a4c791/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 129,
+        "username": "conduition",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1532,
+        "username": "LearnBitcoin.com",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/learnbitcoin.com/{size}/2480_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1782,
+        "username": "liamjackson",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/l/eb9ed0/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1824,
+        "username": "shridlock",
+        "name": "Shridlock",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/shridlock/{size}/2718_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

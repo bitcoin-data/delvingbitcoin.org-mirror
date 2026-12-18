@@ -1,0 +1,102 @@
+{
+  "id": 359,
+  "title": "LN-Symmetry Project Recap",
+  "fancy_title": "LN-Symmetry Project Recap",
+  "slug": "ln-symmetry-project-recap",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 11,
+      "name": "mempool",
+      "slug": "mempool"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-01-05T17:13:05.909Z",
+  "last_posted_at": "2026-04-21T16:20:04.990Z",
+  "posts_count": 18,
+  "reply_count": 8,
+  "like_count": 47,
+  "views": 4557,
+  "participant_count": 6,
+  "word_count": 4216,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 31,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 31,
+      "username": "instagibbs",
+      "name": "Gregory Sanders",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png"
+    },
+    "last_poster": {
+      "id": 1078,
+      "username": "AaronZhang",
+      "name": "AaronZhang",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/aaronzhang/{size}/1823_2.png"
+    },
+    "participants": [
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 7
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 137,
+        "username": "rustyrussell",
+        "name": "Rusty Russell",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/rustyrussell/{size}/154_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 140,
+        "username": "cguida",
+        "name": "Chris Guida",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/c/87869e/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 138,
+        "username": "ProofOfKeags",
+        "name": "ProofOfKeags",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/proofofkeags/{size}/2035_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1078,
+        "username": "AaronZhang",
+        "name": "AaronZhang",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/aaronzhang/{size}/1823_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

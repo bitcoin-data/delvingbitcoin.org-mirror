@@ -1,0 +1,72 @@
+{
+  "id": 87,
+  "title": "Public archive for Delving Bitcoin",
+  "fancy_title": "Public archive for Delving Bitcoin",
+  "slug": "public-archive-for-delving-bitcoin",
+  "category_id": 2,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2023-09-05T17:42:56.124Z",
+  "last_posted_at": "2026-06-23T14:04:08.006Z",
+  "posts_count": 10,
+  "reply_count": 5,
+  "like_count": 7,
+  "views": 1346,
+  "participant_count": 4,
+  "word_count": 1179,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 9,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 9,
+      "username": "jamesob",
+      "name": "James O'Beirne",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jamesob/{size}/271_2.png"
+    },
+    "last_poster": {
+      "id": 16,
+      "username": "0xB10C",
+      "name": "0xB10C",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png"
+    },
+    "participants": [
+      {
+        "id": 16,
+        "username": "0xB10C",
+        "name": "0xB10C",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 9,
+        "username": "jamesob",
+        "name": "James O'Beirne",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jamesob/{size}/271_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 62,
+        "username": "midnight",
+        "name": "midnight",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/77aa72/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": 3146,
+  "title": "Stratum Local: A Binary Local Mining Protocol for Home Miners and LANs",
+  "fancy_title": "Stratum Local: A Binary Local Mining Protocol for Home Miners and LANs",
+  "slug": "stratum-local-a-binary-local-mining-protocol-for-home-miners-and-lans",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    },
+    {
+      "id": 29,
+      "name": "mining",
+      "slug": "mining"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-01T15:29:16.673Z",
+  "last_posted_at": "2026-12-03T00:44:07.343Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 1,
+  "views": 267,
+  "participant_count": 2,
+  "word_count": 1652,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1440,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1440,
+      "username": "mutatrum",
+      "name": "user1",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/mutatrum/{size}/2392_2.png"
+    },
+    "last_poster": {
+      "id": 1440,
+      "username": "mutatrum",
+      "name": "user1",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/mutatrum/{size}/2392_2.png"
+    },
+    "participants": [
+      {
+        "id": 1440,
+        "username": "mutatrum",
+        "name": "user1",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/mutatrum/{size}/2392_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1776,
+        "username": "nicholaslewis",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/n/e47c2d/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

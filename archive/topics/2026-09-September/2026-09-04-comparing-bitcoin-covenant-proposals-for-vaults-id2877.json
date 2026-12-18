@@ -1,0 +1,88 @@
+{
+  "id": 2877,
+  "title": "Comparing Bitcoin Covenant Proposals for Vaults",
+  "fancy_title": "Comparing Bitcoin Covenant Proposals for Vaults",
+  "slug": "comparing-bitcoin-covenant-proposals-for-vaults",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 35,
+      "name": "covenants",
+      "slug": "covenants"
+    },
+    {
+      "id": 64,
+      "name": "vault",
+      "slug": "vault"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-09-04T18:21:56.038Z",
+  "last_posted_at": "2026-09-26T04:16:23.780Z",
+  "posts_count": 4,
+  "reply_count": 0,
+  "like_count": 7,
+  "views": 383,
+  "participant_count": 4,
+  "word_count": 536,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1415,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1415,
+      "username": "lillianwang",
+      "name": "Lillian",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/l/c57346/{size}.png"
+    },
+    "last_poster": {
+      "id": 1392,
+      "username": "askii21m",
+      "name": "askii",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/askii21m/{size}/2288_2.png"
+    },
+    "participants": [
+      {
+        "id": 1377,
+        "username": "Anzus_GemWallet",
+        "name": "Anzus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1392,
+        "username": "askii21m",
+        "name": "askii",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/askii21m/{size}/2288_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1415,
+        "username": "lillianwang",
+        "name": "Lillian",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/l/c57346/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1427,
+        "username": "PraneethG",
+        "name": "Praneeth G",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/praneethg/{size}/2374_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

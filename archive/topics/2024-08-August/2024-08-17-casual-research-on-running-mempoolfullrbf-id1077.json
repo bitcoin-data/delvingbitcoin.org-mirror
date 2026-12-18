@@ -1,0 +1,71 @@
+{
+  "id": 1077,
+  "title": "Casual research on running `mempoolfullrbf`",
+  "fancy_title": "Casual research on running `mempoolfullrbf`",
+  "slug": "casual-research-on-running-mempoolfullrbf",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 11,
+      "name": "mempool",
+      "slug": "mempool"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-08-17T19:29:00.124Z",
+  "last_posted_at": "2024-08-31T13:28:00.752Z",
+  "posts_count": 7,
+  "reply_count": 2,
+  "like_count": 3,
+  "views": 377,
+  "participant_count": 3,
+  "word_count": 583,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/1X/b1f95b0e64d56f3a63eb04df3031a81c23a03815_2_1024x591.png",
+  "user_id": 512,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 512,
+      "username": "valuedmammal",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/v/c6cbf5/{size}.png"
+    },
+    "last_poster": {
+      "id": 512,
+      "username": "valuedmammal",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/v/c6cbf5/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 512,
+        "username": "valuedmammal",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/v/c6cbf5/{size}.png",
+        "post_count": 5
+      },
+      {
+        "id": 16,
+        "username": "0xB10C",
+        "name": "0xB10C",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 58,
+        "username": "murch",
+        "name": "Murch",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/murch/{size}/139_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

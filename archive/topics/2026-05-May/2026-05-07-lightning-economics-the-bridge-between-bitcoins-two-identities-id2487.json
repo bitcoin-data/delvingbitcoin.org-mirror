@@ -1,0 +1,57 @@
+{
+  "id": 2487,
+  "title": "LIGHTNING ECONOMICS - The Bridge Between Bitcoin's Two Identities",
+  "fancy_title": "LIGHTNING ECONOMICS - The Bridge Between Bitcoin&rsquo;s Two Identities",
+  "slug": "lightning-economics-the-bridge-between-bitcoins-two-identities",
+  "category_id": 6,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-05-07T19:49:18.393Z",
+  "last_posted_at": "2026-05-07T19:49:18.452Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 232,
+  "participant_count": 1,
+  "word_count": 249,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1214,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1214,
+      "username": "freecritter",
+      "name": "Chris Ritter",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/freecritter/{size}/2052_2.png"
+    },
+    "last_poster": {
+      "id": 1214,
+      "username": "freecritter",
+      "name": "Chris Ritter",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/freecritter/{size}/2052_2.png"
+    },
+    "participants": [
+      {
+        "id": 1214,
+        "username": "freecritter",
+        "name": "Chris Ritter",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/freecritter/{size}/2052_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

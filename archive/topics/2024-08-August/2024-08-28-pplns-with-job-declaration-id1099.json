@@ -1,0 +1,79 @@
+{
+  "id": 1099,
+  "title": "PPLNS with job declaration",
+  "fancy_title": "PPLNS with job declaration",
+  "slug": "pplns-with-job-declaration",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-08-28T14:16:11.000Z",
+  "last_posted_at": "2025-01-09T11:16:34.306Z",
+  "posts_count": 55,
+  "reply_count": 34,
+  "like_count": 21,
+  "views": 1608,
+  "participant_count": 5,
+  "word_count": 4389,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 262,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 262,
+      "username": "Fi3",
+      "name": "Fi3",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/fi3/{size}/316_2.png"
+    },
+    "last_poster": {
+      "id": 262,
+      "username": "Fi3",
+      "name": "Fi3",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/fi3/{size}/316_2.png"
+    },
+    "participants": [
+      {
+        "id": 262,
+        "username": "Fi3",
+        "name": "Fi3",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/fi3/{size}/316_2.png",
+        "post_count": 25
+      },
+      {
+        "id": 526,
+        "username": "marathon-gary",
+        "name": "average_gary",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/marathon-gary/{size}/796_2.png",
+        "post_count": 12
+      },
+      {
+        "id": 249,
+        "username": "plebhash",
+        "name": "plebhash",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/plebhash/{size}/302_2.png",
+        "post_count": 8
+      },
+      {
+        "id": 71,
+        "username": "sjors",
+        "name": "Sjors Provoost",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sjors/{size}/59_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 527,
+        "username": "lorbax",
+        "name": "lorban",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/lorbax/{size}/797_2.png",
+        "post_count": 5
+      }
+    ]
+  }
+}

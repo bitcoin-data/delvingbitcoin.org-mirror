@@ -1,0 +1,57 @@
+{
+  "id": 1248,
+  "title": "Research Paper on LN Payment Censorship",
+  "fancy_title": "Research Paper on LN Payment Censorship",
+  "slug": "research-paper-on-ln-payment-censorship",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-11-05T11:57:11.660Z",
+  "last_posted_at": "2024-11-05T11:57:11.703Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 4,
+  "views": 370,
+  "participant_count": 1,
+  "word_count": 779,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 584,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 584,
+      "username": "cndolo",
+      "name": "Charmaine N",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/cndolo/{size}/865_2.png"
+    },
+    "last_poster": {
+      "id": 584,
+      "username": "cndolo",
+      "name": "Charmaine N",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/cndolo/{size}/865_2.png"
+    },
+    "participants": [
+      {
+        "id": 584,
+        "username": "cndolo",
+        "name": "Charmaine N",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cndolo/{size}/865_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

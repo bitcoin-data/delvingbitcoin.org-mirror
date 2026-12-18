@@ -1,0 +1,74 @@
+{
+  "id": 2280,
+  "title": "Introducing UltrafastSecp256k1: A Multi-Architecture Exploration of Secp256k1 Optimizations",
+  "fancy_title": "Introducing UltrafastSecp256k1: A Multi-Architecture Exploration of Secp256k1 Optimizations",
+  "slug": "introducing-ultrafastsecp256k1-a-multi-architecture-exploration-of-secp256k1-optimizations",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    },
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-02-22T11:57:49.715Z",
+  "last_posted_at": "2026-03-23T13:09:07.205Z",
+  "posts_count": 11,
+  "reply_count": 4,
+  "like_count": 15,
+  "views": 852,
+  "participant_count": 2,
+  "word_count": 1406,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1103,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1103,
+      "username": "shrec",
+      "name": "vano",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/shrec/{size}/1856_2.png"
+    },
+    "last_poster": {
+      "id": 1103,
+      "username": "shrec",
+      "name": "vano",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/shrec/{size}/1856_2.png"
+    },
+    "participants": [
+      {
+        "id": 1103,
+        "username": "shrec",
+        "name": "vano",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/shrec/{size}/1856_2.png",
+        "post_count": 10
+      },
+      {
+        "id": 340,
+        "username": "real-or-random",
+        "name": "Tim Ruffing",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/real-or-random/{size}/413_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

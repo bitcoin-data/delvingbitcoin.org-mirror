@@ -1,0 +1,79 @@
+{
+  "id": 1886,
+  "title": "Changing the minimum relay feerate",
+  "fancy_title": "Changing the minimum relay feerate",
+  "slug": "changing-the-minimum-relay-feerate",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-07-31T19:55:33.509Z",
+  "last_posted_at": "2025-08-14T20:56:46.526Z",
+  "posts_count": 13,
+  "reply_count": 9,
+  "like_count": 12,
+  "views": 1631,
+  "participant_count": 5,
+  "word_count": 3267,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 7,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 7,
+      "username": "glozow",
+      "name": "Gloria Zhao",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/glozow/{size}/261_2.png"
+    },
+    "last_poster": {
+      "id": 247,
+      "username": "1440000bytes",
+      "name": "/dev/fd0",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png"
+    },
+    "participants": [
+      {
+        "id": 7,
+        "username": "glozow",
+        "name": "Gloria Zhao",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/glozow/{size}/261_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 372,
+        "username": "garlonicon",
+        "name": "Garlo Nicon",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/278dde/{size}.png",
+        "post_count": 3
+      },
+      {
+        "id": 315,
+        "username": "davidgumberg",
+        "name": "David Gumberg",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/davidgumberg/{size}/378_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 881,
+        "username": "Sceptic",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/s/5fc32e/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

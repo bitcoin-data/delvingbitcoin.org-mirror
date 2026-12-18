@@ -1,0 +1,125 @@
+{
+  "id": 304,
+  "title": "Unspendable keys in descriptors",
+  "fancy_title": "Unspendable keys in descriptors",
+  "slug": "unspendable-keys-in-descriptors",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 6,
+      "name": "miniscript",
+      "slug": "miniscript"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2023-12-19T12:46:39.223Z",
+  "last_posted_at": "2026-11-18T06:06:12.894Z",
+  "posts_count": 33,
+  "reply_count": 18,
+  "like_count": 23,
+  "views": 3644,
+  "participant_count": 10,
+  "word_count": 4344,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 81,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 81,
+      "username": "salvatoshi",
+      "name": "salvatoshi",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/salvatoshi/{size}/72_2.png"
+    },
+    "last_poster": {
+      "id": 1070,
+      "username": "bitryonix",
+      "name": "bitryonix",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bitryonix/{size}/1813_2.png"
+    },
+    "participants": [
+      {
+        "id": 81,
+        "username": "salvatoshi",
+        "name": "salvatoshi",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/salvatoshi/{size}/72_2.png",
+        "post_count": 8
+      },
+      {
+        "id": 438,
+        "username": "andrewtoth",
+        "name": "Andrew Toth",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/andrewtoth/{size}/576_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 92,
+        "username": "josibake",
+        "name": "josie",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/josibake/{size}/83_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 1070,
+        "username": "bitryonix",
+        "name": "bitryonix",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bitryonix/{size}/1813_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 182,
+        "username": "wydengyre",
+        "name": "Matt Leon",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/wydengyre/{size}/226_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 552,
+        "username": "andrewkozlik",
+        "name": "Andrew Kozlik",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/andrewkozlik/{size}/828_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 646,
+        "username": "jaonoctus",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jaonoctus/{size}/985_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 171,
+        "username": "RandyMcMillan",
+        "name": "@RandyMcMillan",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/randymcmillan/{size}/1516_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

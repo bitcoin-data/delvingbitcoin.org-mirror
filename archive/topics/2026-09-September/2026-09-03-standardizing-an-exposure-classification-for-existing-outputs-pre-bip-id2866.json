@@ -1,0 +1,79 @@
+{
+  "id": 2866,
+  "title": "Standardizing an exposure classification for existing outputs (pre-BIP)",
+  "fancy_title": "Standardizing an exposure classification for existing outputs (pre-BIP)",
+  "slug": "standardizing-an-exposure-classification-for-existing-outputs-pre-bip",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-09-03T16:05:23.191Z",
+  "last_posted_at": "2026-12-14T18:46:15.477Z",
+  "posts_count": 16,
+  "reply_count": 8,
+  "like_count": 2,
+  "views": 675,
+  "participant_count": 5,
+  "word_count": 2377,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/4/4f6281427de25cd29ee161d1ca1f3c81c27d5f95_2_1024x512.png",
+  "user_id": 1406,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1406,
+      "username": "duncan0k",
+      "name": "Duncan0k",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/d/a587f6/{size}.png"
+    },
+    "last_poster": {
+      "id": 333,
+      "username": "edil.medeiros",
+      "name": "Edil Medeiros",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/edil.medeiros/{size}/403_2.png"
+    },
+    "participants": [
+      {
+        "id": 1406,
+        "username": "duncan0k",
+        "name": "Duncan0k",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/d/a587f6/{size}.png",
+        "post_count": 9
+      },
+      {
+        "id": 1377,
+        "username": "Anzus_GemWallet",
+        "name": "Anzus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 58,
+        "username": "murch",
+        "name": "Murch",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/murch/{size}/139_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 333,
+        "username": "edil.medeiros",
+        "name": "Edil Medeiros",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/edil.medeiros/{size}/403_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 2157,
+        "username": "mounirrquiba",
+        "name": "Mounir R'Quiba",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/mounirrquiba/{size}/3083_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

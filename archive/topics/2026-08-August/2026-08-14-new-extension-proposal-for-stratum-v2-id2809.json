@@ -1,0 +1,62 @@
+{
+  "id": 2809,
+  "title": "New Extension Proposal for Stratum V2",
+  "fancy_title": "New Extension Proposal for Stratum V2",
+  "slug": "new-extension-proposal-for-stratum-v2",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 29,
+      "name": "mining",
+      "slug": "mining"
+    },
+    {
+      "id": 12,
+      "name": "stratum-v2",
+      "slug": "stratum-v2"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-08-14T20:09:52.815Z",
+  "last_posted_at": "2026-08-14T20:09:52.921Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 111,
+  "participant_count": 1,
+  "word_count": 244,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/c/ca89c4b51ffc08709dc3df2a122b6498fddf962e_2_1024x512.png",
+  "user_id": 1381,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1381,
+      "username": "radikalreems",
+      "name": "user1",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/r/e9a140/{size}.png"
+    },
+    "last_poster": {
+      "id": 1381,
+      "username": "radikalreems",
+      "name": "user1",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/r/e9a140/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 1381,
+        "username": "radikalreems",
+        "name": "user1",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/r/e9a140/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

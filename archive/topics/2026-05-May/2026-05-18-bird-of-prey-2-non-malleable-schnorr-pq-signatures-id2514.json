@@ -1,0 +1,78 @@
+{
+  "id": 2514,
+  "title": "Bird of Prey 2: non-malleable Schnorr + PQ signatures",
+  "fancy_title": "Bird of Prey 2: non-malleable Schnorr + PQ signatures",
+  "slug": "bird-of-prey-2-non-malleable-schnorr-pq-signatures",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-05-18T21:07:27.733Z",
+  "last_posted_at": "2026-07-05T22:53:13.154Z",
+  "posts_count": 10,
+  "reply_count": 5,
+  "like_count": 10,
+  "views": 795,
+  "participant_count": 4,
+  "word_count": 2796,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 96,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 96,
+      "username": "sipa",
+      "name": "Pieter Wuille",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png"
+    },
+    "last_poster": {
+      "id": 1225,
+      "username": "geobees",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/geobees/{size}/2113_2.png"
+    },
+    "participants": [
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 129,
+        "username": "conduition",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1225,
+        "username": "geobees",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/geobees/{size}/2113_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

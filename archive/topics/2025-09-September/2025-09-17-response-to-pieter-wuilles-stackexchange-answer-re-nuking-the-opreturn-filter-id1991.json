@@ -1,0 +1,128 @@
+{
+  "id": 1991,
+  "title": "Response to Pieter Wuille's StackExchange Answer Re: Nuking the Opreturn Filter",
+  "fancy_title": "Response to Pieter Wuille&rsquo;s StackExchange Answer Re: Nuking the Opreturn Filter",
+  "slug": "response-to-pieter-wuilles-stackexchange-answer-re-nuking-the-opreturn-filter",
+  "category_id": 5,
+  "tags": [
+    {
+      "id": 59,
+      "name": "filters",
+      "slug": "filters"
+    },
+    {
+      "id": 58,
+      "name": "culture",
+      "slug": "culture"
+    },
+    {
+      "id": 57,
+      "name": "spam",
+      "slug": "spam"
+    },
+    {
+      "id": 56,
+      "name": "opreturn",
+      "slug": "opreturn"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-09-17T16:07:00.332Z",
+  "last_posted_at": "2025-12-15T12:53:07.152Z",
+  "posts_count": 17,
+  "reply_count": 9,
+  "like_count": 40,
+  "views": 3040,
+  "participant_count": 9,
+  "word_count": 21258,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 140,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 140,
+      "username": "cguida",
+      "name": "Chris Guida",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/c/87869e/{size}.png"
+    },
+    "last_poster": {
+      "id": 1009,
+      "username": "coinjoinkillua",
+      "name": "Killua",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/coinjoinkillua/{size}/1708_2.png"
+    },
+    "participants": [
+      {
+        "id": 140,
+        "username": "cguida",
+        "name": "Chris Guida",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/c/87869e/{size}.png",
+        "post_count": 5
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 918,
+        "username": "mechanic",
+        "name": "Mechanic",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/9e8a1a/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 955,
+        "username": "jal",
+        "name": null,
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jal/{size}/1609_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1009,
+        "username": "coinjoinkillua",
+        "name": "Killua",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/coinjoinkillua/{size}/1708_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 135,
+        "username": "ismaelsadeeq",
+        "name": "Abubakar Sadiq Ismail",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ismaelsadeeq/{size}/151_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 171,
+        "username": "RandyMcMillan",
+        "name": "@RandyMcMillan",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/randymcmillan/{size}/1516_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

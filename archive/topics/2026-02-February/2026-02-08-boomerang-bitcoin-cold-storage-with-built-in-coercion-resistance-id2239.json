@@ -1,0 +1,64 @@
+{
+  "id": 2239,
+  "title": "Boomerang: Bitcoin Cold Storage with Built-In Coercion Resistance",
+  "fancy_title": "Boomerang: Bitcoin Cold Storage with Built-In Coercion Resistance",
+  "slug": "boomerang-bitcoin-cold-storage-with-built-in-coercion-resistance",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-02-08T22:27:40.202Z",
+  "last_posted_at": "2026-08-19T14:57:34.578Z",
+  "posts_count": 5,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 397,
+  "participant_count": 2,
+  "word_count": 1717,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1070,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1070,
+      "username": "bitryonix",
+      "name": "bitryonix",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bitryonix/{size}/1813_2.png"
+    },
+    "last_poster": {
+      "id": 1070,
+      "username": "bitryonix",
+      "name": "bitryonix",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bitryonix/{size}/1813_2.png"
+    },
+    "participants": [
+      {
+        "id": 1070,
+        "username": "bitryonix",
+        "name": "bitryonix",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bitryonix/{size}/1813_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 1377,
+        "username": "Anzus_GemWallet",
+        "name": "Anzus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

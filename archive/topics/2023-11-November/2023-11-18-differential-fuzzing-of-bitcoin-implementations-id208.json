@@ -1,0 +1,74 @@
+{
+  "id": 208,
+  "title": "Differential Fuzzing of Bitcoin implementations",
+  "fancy_title": "Differential Fuzzing of Bitcoin implementations",
+  "slug": "differential-fuzzing-of-bitcoin-implementations",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 6,
+      "name": "miniscript",
+      "slug": "miniscript"
+    },
+    {
+      "id": 5,
+      "name": "fuzz",
+      "slug": "fuzz"
+    },
+    {
+      "id": 2,
+      "name": "lang:rust",
+      "slug": "lang-rust"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2023-11-18T15:06:59.343Z",
+  "last_posted_at": "2024-06-18T12:37:11.465Z",
+  "posts_count": 7,
+  "reply_count": 2,
+  "like_count": 17,
+  "views": 1338,
+  "participant_count": 2,
+  "word_count": 340,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 72,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 72,
+      "username": "bruno",
+      "name": "Bruno Garcia",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bruno/{size}/60_2.png"
+    },
+    "last_poster": {
+      "id": 72,
+      "username": "bruno",
+      "name": "Bruno Garcia",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bruno/{size}/60_2.png"
+    },
+    "participants": [
+      {
+        "id": 72,
+        "username": "bruno",
+        "name": "Bruno Garcia",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bruno/{size}/60_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

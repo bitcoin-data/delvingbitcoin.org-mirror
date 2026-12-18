@@ -1,0 +1,107 @@
+{
+  "id": 512,
+  "title": "Taxonomy of Transaction Fees in Smart Contracts",
+  "fancy_title": "Taxonomy of Transaction Fees in Smart Contracts",
+  "slug": "taxonomy-of-transaction-fees-in-smart-contracts",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-02-01T16:50:52.546Z",
+  "last_posted_at": "2025-11-18T20:50:25.577Z",
+  "posts_count": 18,
+  "reply_count": 13,
+  "like_count": 12,
+  "views": 1480,
+  "participant_count": 9,
+  "word_count": 3499,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 31,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 31,
+      "username": "instagibbs",
+      "name": "Gregory Sanders",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png"
+    },
+    "last_poster": {
+      "id": 125,
+      "username": "VzxPLnHqr",
+      "name": "VzxPLnHqr",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/vzxplnhqr/{size}/121_2.png"
+    },
+    "participants": [
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 125,
+        "username": "VzxPLnHqr",
+        "name": "VzxPLnHqr",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/vzxplnhqr/{size}/121_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 9,
+        "username": "jamesob",
+        "name": "James O'Beirne",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jamesob/{size}/271_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 7,
+        "username": "glozow",
+        "name": "Gloria Zhao",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/glozow/{size}/261_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 137,
+        "username": "rustyrussell",
+        "name": "Rusty Russell",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/rustyrussell/{size}/154_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 260,
+        "username": "oohrah",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/o/a87d85/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

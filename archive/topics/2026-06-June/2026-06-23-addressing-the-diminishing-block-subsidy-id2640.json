@@ -1,0 +1,149 @@
+{
+  "id": 2640,
+  "title": "Addressing the Diminishing Block Subsidy",
+  "fancy_title": "Addressing the Diminishing Block Subsidy",
+  "slug": "addressing-the-diminishing-block-subsidy",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-06-23T15:16:23.638Z",
+  "last_posted_at": "2026-09-14T06:13:03.016Z",
+  "posts_count": 30,
+  "reply_count": 19,
+  "like_count": 19,
+  "views": 1187,
+  "participant_count": 15,
+  "word_count": 7764,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 985,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 985,
+      "username": "show1225",
+      "name": "Sho",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/s/a183cd/{size}.png"
+    },
+    "last_poster": {
+      "id": 104,
+      "username": "ZmnSCPxj",
+      "name": "ZmnSCPxj jxPCSnmZ",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 985,
+        "username": "show1225",
+        "name": "Sho",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/s/a183cd/{size}.png",
+        "post_count": 11
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 821,
+        "username": "micah541",
+        "name": "Micah541",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/micah541/{size}/1362_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 898,
+        "username": "cmp_ancp",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/c/b3f665/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 1308,
+        "username": "Choirzooh",
+        "name": "Choirzooh",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/c/7feea3/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 888,
+        "username": "ArmchairCryptologist",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/8e8cbc/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1331,
+        "username": "treeforest",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/t/b487fb/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 104,
+        "username": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1114,
+        "username": "statoshi",
+        "name": "Jameson Lopp",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/statoshi/{size}/1889_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1293,
+        "username": "xodn348",
+        "name": "Junhyuk Lee",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/xodn348/{size}/2153_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1297,
+        "username": "MrHash",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/mrhash/{size}/2158_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 238,
+        "username": "CubicEarth",
+        "name": "Corey Haddad",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cubicearth/{size}/278_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 699,
+        "username": "gmaxwell",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1349,
+        "username": "fightfear",
+        "name": "Mark",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/fightfear/{size}/2238_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

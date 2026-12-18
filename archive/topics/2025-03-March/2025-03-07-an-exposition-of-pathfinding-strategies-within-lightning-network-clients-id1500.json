@@ -1,0 +1,57 @@
+{
+  "id": 1500,
+  "title": "An Exposition of Pathfinding Strategies Within Lightning Network Clients",
+  "fancy_title": "An Exposition of Pathfinding Strategies Within Lightning Network Clients",
+  "slug": "an-exposition-of-pathfinding-strategies-within-lightning-network-clients",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-03-07T21:33:51.121Z",
+  "last_posted_at": "2025-03-07T21:33:51.174Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 9,
+  "views": 468,
+  "participant_count": 1,
+  "word_count": 1910,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/2X/e/e5e0dd33ac3696cfc29bc37399b3c09e46d710ab.png",
+  "user_id": 680,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 680,
+      "username": "sindurasaraswathi",
+      "name": "Sindura Saraswathi",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sindurasaraswathi/{size}/1058_2.png"
+    },
+    "last_poster": {
+      "id": 680,
+      "username": "sindurasaraswathi",
+      "name": "Sindura Saraswathi",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sindurasaraswathi/{size}/1058_2.png"
+    },
+    "participants": [
+      {
+        "id": 680,
+        "username": "sindurasaraswathi",
+        "name": "Sindura Saraswathi",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sindurasaraswathi/{size}/1058_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

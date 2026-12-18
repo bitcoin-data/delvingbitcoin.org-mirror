@@ -1,0 +1,57 @@
+{
+  "id": 385,
+  "title": "DoS disclosure: Channel open race in CLN",
+  "fancy_title": "DoS disclosure: Channel open race in CLN",
+  "slug": "dos-disclosure-channel-open-race-in-cln",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-01-08T19:01:42.447Z",
+  "last_posted_at": "2024-01-08T19:01:42.512Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 4,
+  "views": 864,
+  "participant_count": 1,
+  "word_count": 209,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 47,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 47,
+      "username": "morehouse",
+      "name": "Matt Morehouse",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/m/df705f/{size}.png"
+    },
+    "last_poster": {
+      "id": 47,
+      "username": "morehouse",
+      "name": "Matt Morehouse",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/m/df705f/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 47,
+        "username": "morehouse",
+        "name": "Matt Morehouse",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/df705f/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

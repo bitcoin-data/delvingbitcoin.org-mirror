@@ -1,0 +1,64 @@
+{
+  "id": 1716,
+  "title": "vExtraTxnForCompact Considered Useful",
+  "fancy_title": "vExtraTxnForCompact Considered Useful",
+  "slug": "vextratxnforcompact-considered-useful",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-05-21T22:21:46.330Z",
+  "last_posted_at": "2025-05-22T02:49:43.279Z",
+  "posts_count": 6,
+  "reply_count": 4,
+  "like_count": 3,
+  "views": 360,
+  "participant_count": 2,
+  "word_count": 1676,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 798,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 798,
+      "username": "szarka",
+      "name": "szarka",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/s/34f0e0/{size}.png"
+    },
+    "last_poster": {
+      "id": 699,
+      "username": "gmaxwell",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 699,
+        "username": "gmaxwell",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+        "post_count": 3
+      },
+      {
+        "id": 798,
+        "username": "szarka",
+        "name": "szarka",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/s/34f0e0/{size}.png",
+        "post_count": 3
+      }
+    ]
+  }
+}

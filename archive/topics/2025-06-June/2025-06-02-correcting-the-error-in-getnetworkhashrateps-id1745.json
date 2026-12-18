@@ -1,0 +1,58 @@
+{
+  "id": 1745,
+  "title": "Correcting the error in getnetworkhashrateps",
+  "fancy_title": "Correcting the error in getnetworkhashrateps",
+  "slug": "correcting-the-error-in-getnetworkhashrateps",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-06-02T10:19:06.292Z",
+  "last_posted_at": "2025-08-15T11:24:31.467Z",
+  "posts_count": 30,
+  "reply_count": 20,
+  "like_count": 2,
+  "views": 879,
+  "participant_count": 2,
+  "word_count": 6375,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 502,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 502,
+      "username": "zawy",
+      "name": "Zawy",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/zawy/{size}/750_2.png"
+    },
+    "last_poster": {
+      "id": 502,
+      "username": "zawy",
+      "name": "Zawy",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/zawy/{size}/750_2.png"
+    },
+    "participants": [
+      {
+        "id": 502,
+        "username": "zawy",
+        "name": "Zawy",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/zawy/{size}/750_2.png",
+        "post_count": 20
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 10
+      }
+    ]
+  }
+}

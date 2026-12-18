@@ -1,0 +1,69 @@
+{
+  "id": 3574,
+  "title": "The Squeezing Effect of Post-Quantum Signatures on Bitcoin Block Capacity",
+  "fancy_title": "The Squeezing Effect of Post-Quantum Signatures on Bitcoin Block Capacity",
+  "slug": "the-squeezing-effect-of-post-quantum-signatures-on-bitcoin-block-capacity",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-12T03:35:30.358Z",
+  "last_posted_at": "2026-12-12T10:27:18.327Z",
+  "posts_count": 6,
+  "reply_count": 4,
+  "like_count": 2,
+  "views": 228,
+  "participant_count": 2,
+  "word_count": 793,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/2X/4/4aac49fe890aea679b31540332dab2ac597bba30.svg",
+  "user_id": 2105,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2105,
+      "username": "ohyijia",
+      "name": "Jackie",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ohyijia/{size}/3009_2.png"
+    },
+    "last_poster": {
+      "id": 2105,
+      "username": "ohyijia",
+      "name": "Jackie",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ohyijia/{size}/3009_2.png"
+    },
+    "participants": [
+      {
+        "id": 2105,
+        "username": "ohyijia",
+        "name": "Jackie",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ohyijia/{size}/3009_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 699,
+        "username": "gmaxwell",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

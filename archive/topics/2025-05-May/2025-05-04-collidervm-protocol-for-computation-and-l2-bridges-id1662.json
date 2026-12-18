@@ -1,0 +1,51 @@
+{
+  "id": 1662,
+  "title": "ColliderVM protocol for computation and L2 bridges",
+  "fancy_title": "ColliderVM protocol for computation and L2 bridges",
+  "slug": "collidervm-protocol-for-computation-and-l2-bridges",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-05-04T12:08:34.445Z",
+  "last_posted_at": "2025-05-04T12:08:34.491Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 198,
+  "participant_count": 1,
+  "word_count": 1605,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 517,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 517,
+      "username": "victorkstarkware",
+      "name": "Victor Kolobov",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/victorkstarkware/{size}/772_2.png"
+    },
+    "last_poster": {
+      "id": 517,
+      "username": "victorkstarkware",
+      "name": "Victor Kolobov",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/victorkstarkware/{size}/772_2.png"
+    },
+    "participants": [
+      {
+        "id": 517,
+        "username": "victorkstarkware",
+        "name": "Victor Kolobov",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/victorkstarkware/{size}/772_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

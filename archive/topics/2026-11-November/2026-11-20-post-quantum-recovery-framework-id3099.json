@@ -1,0 +1,85 @@
+{
+  "id": 3099,
+  "title": "Post Quantum Recovery Framework",
+  "fancy_title": "Post Quantum Recovery Framework",
+  "slug": "post-quantum-recovery-framework",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-11-20T19:08:37.922Z",
+  "last_posted_at": "2026-12-17T11:01:11.121Z",
+  "posts_count": 5,
+  "reply_count": 3,
+  "like_count": 2,
+  "views": 1301,
+  "participant_count": 5,
+  "word_count": 3251,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 414,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 414,
+      "username": "adiabat",
+      "name": "Tadge Dryja",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/adiabat/{size}/532_2.png"
+    },
+    "last_poster": {
+      "id": 1889,
+      "username": "jonathanbulkeley",
+      "name": "Jonathan Bulkeley",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jonathanbulkeley/{size}/3078_2.png"
+    },
+    "participants": [
+      {
+        "id": 414,
+        "username": "adiabat",
+        "name": "Tadge Dryja",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adiabat/{size}/532_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1406,
+        "username": "duncan0k",
+        "name": "Duncan0k",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/d/a587f6/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1819,
+        "username": "Vincent",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/v/e9bcb4/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1889,
+        "username": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jonathanbulkeley/{size}/3078_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 2207,
+        "username": "nout",
+        "name": "Nout",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/nout/{size}/3146_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": 1602,
+  "title": "Evolving the Ark protocol using CTV and CSFS",
+  "fancy_title": "Evolving the Ark protocol using CTV and CSFS",
+  "slug": "evolving-the-ark-protocol-using-ctv-and-csfs",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 35,
+      "name": "covenants",
+      "slug": "covenants"
+    },
+    {
+      "id": 37,
+      "name": "ark",
+      "slug": "ark"
+    },
+    {
+      "id": 41,
+      "name": "layer-two",
+      "slug": "layer-two"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-04-15T11:49:38.174Z",
+  "last_posted_at": "2025-09-16T14:44:44.073Z",
+  "posts_count": 7,
+  "reply_count": 1,
+  "like_count": 22,
+  "views": 1705,
+  "participant_count": 5,
+  "word_count": 4132,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 76,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 76,
+      "username": "stevenroose",
+      "name": "Steven Roose",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/stevenroose/{size}/1087_2.png"
+    },
+    "last_poster": {
+      "id": 31,
+      "username": "instagibbs",
+      "name": "Gregory Sanders",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png"
+    },
+    "participants": [
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 76,
+        "username": "stevenroose",
+        "name": "Steven Roose",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/stevenroose/{size}/1087_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 143,
+        "username": "roasbeef",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 149,
+        "username": "neha",
+        "name": "Neha",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/neha/{size}/169_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 603,
+        "username": "securitybrahh",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/securitybrahh/{size}/2015_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

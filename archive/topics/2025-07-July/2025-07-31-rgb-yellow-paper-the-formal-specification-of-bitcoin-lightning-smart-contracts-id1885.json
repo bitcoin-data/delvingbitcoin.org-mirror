@@ -1,0 +1,67 @@
+{
+  "id": 1885,
+  "title": "RGB yellow paper: the formal specification of Bitcoin & Lightning smart contracts",
+  "fancy_title": "RGB yellow paper: the formal specification of Bitcoin &amp; Lightning smart contracts",
+  "slug": "rgb-yellow-paper-the-formal-specification-of-bitcoin-lightning-smart-contracts",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 51,
+      "name": "rgb",
+      "slug": "rgb"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-07-31T04:35:24.532Z",
+  "last_posted_at": "2025-07-31T04:35:24.578Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 296,
+  "participant_count": 1,
+  "word_count": 37,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 482,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 482,
+      "username": "dr-orlovsky",
+      "name": "Dr. Maxim Orlovsky",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/dr-orlovsky/{size}/677_2.png"
+    },
+    "last_poster": {
+      "id": 482,
+      "username": "dr-orlovsky",
+      "name": "Dr. Maxim Orlovsky",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/dr-orlovsky/{size}/677_2.png"
+    },
+    "participants": [
+      {
+        "id": 482,
+        "username": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/dr-orlovsky/{size}/677_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

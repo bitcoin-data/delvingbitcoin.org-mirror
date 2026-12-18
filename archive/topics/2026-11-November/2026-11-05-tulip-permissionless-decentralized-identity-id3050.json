@@ -1,0 +1,57 @@
+{
+  "id": 3050,
+  "title": "TULIP: Permissionless Decentralized Identity",
+  "fancy_title": "TULIP: Permissionless Decentralized Identity",
+  "slug": "tulip-permissionless-decentralized-identity",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-11-05T15:55:58.097Z",
+  "last_posted_at": "2026-11-05T15:55:58.172Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 2,
+  "views": 226,
+  "participant_count": 1,
+  "word_count": 625,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/7/782626b19227b18915dbe79b0569580cdb0e0710_2_1024x260.jpeg",
+  "user_id": 783,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 783,
+      "username": "tidwell",
+      "name": "Tidwell",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/t/ec9cab/{size}.png"
+    },
+    "last_poster": {
+      "id": 783,
+      "username": "tidwell",
+      "name": "Tidwell",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/t/ec9cab/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 783,
+        "username": "tidwell",
+        "name": "Tidwell",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/t/ec9cab/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

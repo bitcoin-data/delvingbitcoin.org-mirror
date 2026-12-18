@@ -1,0 +1,71 @@
+{
+  "id": 2111,
+  "title": "Thoughts on a network policy for quantum-vulnerable UTXOs (long-exposure quantum attacks)",
+  "fancy_title": "Thoughts on a network policy for quantum-vulnerable UTXOs (long-exposure quantum attacks)",
+  "slug": "thoughts-on-a-network-policy-for-quantum-vulnerable-utxos-long-exposure-quantum-attacks",
+  "category_id": 5,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-11-17T16:18:04.774Z",
+  "last_posted_at": "2026-10-30T08:24:28.661Z",
+  "posts_count": 4,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 452,
+  "participant_count": 3,
+  "word_count": 1412,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 985,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 985,
+      "username": "show1225",
+      "name": "Sho",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/s/a183cd/{size}.png"
+    },
+    "last_poster": {
+      "id": 985,
+      "username": "show1225",
+      "name": "Sho",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/s/a183cd/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 985,
+        "username": "show1225",
+        "name": "Sho",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/s/a183cd/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 891,
+        "username": "MartinS84",
+        "name": "Martin",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/c2a13f/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1054,
+        "username": "laissez-faire",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/laissez-faire/{size}/1791_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

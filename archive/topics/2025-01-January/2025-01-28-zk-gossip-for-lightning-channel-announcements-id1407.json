@@ -1,0 +1,102 @@
+{
+  "id": 1407,
+  "title": "ZK-gossip for lightning channel announcements",
+  "fancy_title": "ZK-gossip for lightning channel announcements",
+  "slug": "zk-gossip-for-lightning-channel-announcements",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 31,
+      "name": "zkp",
+      "slug": "zkp"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-01-28T13:04:49.890Z",
+  "last_posted_at": "2025-02-25T07:58:20.234Z",
+  "posts_count": 30,
+  "reply_count": 23,
+  "like_count": 5,
+  "views": 1536,
+  "participant_count": 6,
+  "word_count": 7604,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 163,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 163,
+      "username": "halseth",
+      "name": "Johan T. Halseth",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/halseth/{size}/198_2.png"
+    },
+    "last_poster": {
+      "id": 163,
+      "username": "halseth",
+      "name": "Johan T. Halseth",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/halseth/{size}/198_2.png"
+    },
+    "participants": [
+      {
+        "id": 163,
+        "username": "halseth",
+        "name": "Johan T. Halseth",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/halseth/{size}/198_2.png",
+        "post_count": 16
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 7
+      },
+      {
+        "id": 50,
+        "username": "MattCorallo",
+        "name": "Matt Corallo",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/e47c2d/{size}.png",
+        "post_count": 3
+      },
+      {
+        "id": 74,
+        "username": "Davidson",
+        "name": "Davidson",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/d/9d8465/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 14,
+        "username": "sanket1729",
+        "name": "Sanket Kanjalkar",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sanket1729/{size}/13_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 143,
+        "username": "roasbeef",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": 2698,
+  "title": "Fee Selection for CTV-Based Mining Pool Fanouts",
+  "fancy_title": "Fee Selection for CTV-Based Mining Pool Fanouts",
+  "slug": "fee-selection-for-ctv-based-mining-pool-fanouts",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 29,
+      "name": "mining",
+      "slug": "mining"
+    },
+    {
+      "id": 38,
+      "name": "ctv",
+      "slug": "ctv"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-07-08T18:35:58.011Z",
+  "last_posted_at": "2026-07-09T20:35:16.820Z",
+  "posts_count": 6,
+  "reply_count": 3,
+  "like_count": 7,
+  "views": 189,
+  "participant_count": 2,
+  "word_count": 1906,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1327,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1327,
+      "username": "djh58",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/d/7feea3/{size}.png"
+    },
+    "last_poster": {
+      "id": 503,
+      "username": "vnprc",
+      "name": "Evan",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/vnprc/{size}/983_2.png"
+    },
+    "participants": [
+      {
+        "id": 503,
+        "username": "vnprc",
+        "name": "Evan",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/vnprc/{size}/983_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 1327,
+        "username": "djh58",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/d/7feea3/{size}.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

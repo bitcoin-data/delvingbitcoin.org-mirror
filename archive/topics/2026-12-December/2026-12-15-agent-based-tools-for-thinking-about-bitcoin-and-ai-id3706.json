@@ -1,0 +1,58 @@
+{
+  "id": 3706,
+  "title": "Agent-based tools for thinking about Bitcoin and AI",
+  "fancy_title": "Agent-based tools for thinking about Bitcoin and AI",
+  "slug": "agent-based-tools-for-thinking-about-bitcoin-and-ai",
+  "category_id": 6,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-15T11:04:59.061Z",
+  "last_posted_at": "2026-12-16T12:51:16.683Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 95,
+  "participant_count": 2,
+  "word_count": 1121,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1904,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1904,
+      "username": "bgb4",
+      "name": null,
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bgb4/{size}/2744_2.png"
+    },
+    "last_poster": {
+      "id": 1904,
+      "username": "bgb4",
+      "name": null,
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bgb4/{size}/2744_2.png"
+    },
+    "participants": [
+      {
+        "id": 1904,
+        "username": "bgb4",
+        "name": null,
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bgb4/{size}/2744_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1959,
+        "username": "cykros",
+        "name": "Cykros",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cykros/{size}/3045_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": 2822,
+  "title": "Seedroller and keyderiver: cli tools to generate BIP39 seed words and derive BIP380 keys",
+  "fancy_title": "Seedroller and keyderiver: cli tools to generate BIP39 seed words and derive BIP380 keys",
+  "slug": "seedroller-and-keyderiver-cli-tools-to-generate-bip39-seed-words-and-derive-bip380-keys",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    },
+    {
+      "id": 2,
+      "name": "lang:rust",
+      "slug": "lang-rust"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-08-22T05:13:29.884Z",
+  "last_posted_at": "2026-08-24T14:39:27.035Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 153,
+  "participant_count": 2,
+  "word_count": 269,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1049,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1049,
+      "username": "bubb1es",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bubb1es/{size}/1785_2.png"
+    },
+    "last_poster": {
+      "id": 1049,
+      "username": "bubb1es",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bubb1es/{size}/1785_2.png"
+    },
+    "participants": [
+      {
+        "id": 1049,
+        "username": "bubb1es",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bubb1es/{size}/1785_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1377,
+        "username": "Anzus_GemWallet",
+        "name": "Anzus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

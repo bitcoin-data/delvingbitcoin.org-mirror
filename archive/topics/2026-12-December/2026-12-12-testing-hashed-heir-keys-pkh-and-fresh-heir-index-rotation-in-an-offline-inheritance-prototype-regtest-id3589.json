@@ -1,0 +1,62 @@
+{
+  "id": 3589,
+  "title": "Testing hashed heir keys (pkh()) and fresh heir-index rotation in an offline inheritance prototype (regtest)",
+  "fancy_title": "Testing hashed heir keys (pkh()) and fresh heir-index rotation in an offline inheritance prototype (regtest)",
+  "slug": "testing-hashed-heir-keys-pkh-and-fresh-heir-index-rotation-in-an-offline-inheritance-prototype-regtest",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 6,
+      "name": "miniscript",
+      "slug": "miniscript"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-12T13:10:31.583Z",
+  "last_posted_at": "2026-12-12T13:10:31.666Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 44,
+  "participant_count": 1,
+  "word_count": 245,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 2114,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2114,
+      "username": "btcguardianshq",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/b/65b543/{size}.png"
+    },
+    "last_poster": {
+      "id": 2114,
+      "username": "btcguardianshq",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/b/65b543/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 2114,
+        "username": "btcguardianshq",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/b/65b543/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

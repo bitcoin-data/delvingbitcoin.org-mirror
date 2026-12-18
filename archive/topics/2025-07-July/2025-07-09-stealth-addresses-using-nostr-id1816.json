@@ -1,0 +1,85 @@
+{
+  "id": 1816,
+  "title": "Stealth addresses using nostr",
+  "fancy_title": "Stealth addresses using nostr",
+  "slug": "stealth-addresses-using-nostr",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 45,
+      "name": "privacy",
+      "slug": "privacy"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-07-09T16:54:40.770Z",
+  "last_posted_at": "2026-04-16T07:15:07.741Z",
+  "posts_count": 17,
+  "reply_count": 10,
+  "like_count": 8,
+  "views": 1204,
+  "participant_count": 5,
+  "word_count": 3615,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/3/32e17af5f8557aa90e0abca8852661d231a6d98f_2_1024x386.png",
+  "user_id": 247,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 247,
+      "username": "1440000bytes",
+      "name": "/dev/fd0",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png"
+    },
+    "last_poster": {
+      "id": 603,
+      "username": "securitybrahh",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/securitybrahh/{size}/2015_2.png"
+    },
+    "participants": [
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 7
+      },
+      {
+        "id": 435,
+        "username": "setavenger",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/setavenger/{size}/573_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 603,
+        "username": "securitybrahh",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/securitybrahh/{size}/2015_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 888,
+        "username": "ArmchairCryptologist",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/8e8cbc/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

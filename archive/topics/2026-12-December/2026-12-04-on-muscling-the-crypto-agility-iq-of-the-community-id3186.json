@@ -1,0 +1,72 @@
+{
+  "id": 3186,
+  "title": "On muscling the crypto-agility IQ of the community",
+  "fancy_title": "On muscling the crypto-agility IQ of the community",
+  "slug": "on-muscling-the-crypto-agility-iq-of-the-community",
+  "category_id": 5,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-04T15:56:28.215Z",
+  "last_posted_at": "2026-12-09T00:26:01.405Z",
+  "posts_count": 7,
+  "reply_count": 2,
+  "like_count": 1,
+  "views": 422,
+  "participant_count": 4,
+  "word_count": 3497,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 5,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 5,
+      "username": "ariard",
+      "name": "Antoine Riard",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png"
+    },
+    "last_poster": {
+      "id": 5,
+      "username": "ariard",
+      "name": "Antoine Riard",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 5,
+        "username": "ariard",
+        "name": "Antoine Riard",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png",
+        "post_count": 3
+      },
+      {
+        "id": 1819,
+        "username": "Vincent",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/v/e9bcb4/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 1782,
+        "username": "liamjackson",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/l/eb9ed0/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1906,
+        "username": "gducharme",
+        "name": "Geoffrey Ducharme",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/gducharme/{size}/2745_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

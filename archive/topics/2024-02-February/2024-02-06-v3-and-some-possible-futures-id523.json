@@ -1,0 +1,65 @@
+{
+  "id": 523,
+  "title": "V3 and some possible futures",
+  "fancy_title": "V3 and some possible futures",
+  "slug": "v3-and-some-possible-futures",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-02-06T18:11:07.570Z",
+  "last_posted_at": "2024-07-29T11:05:44.177Z",
+  "posts_count": 6,
+  "reply_count": 2,
+  "like_count": 3,
+  "views": 1507,
+  "participant_count": 3,
+  "word_count": 2096,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 31,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 31,
+      "username": "instagibbs",
+      "name": "Gregory Sanders",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png"
+    },
+    "last_poster": {
+      "id": 31,
+      "username": "instagibbs",
+      "name": "Gregory Sanders",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png"
+    },
+    "participants": [
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 6,
+        "username": "harding",
+        "name": "David A. Harding",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/harding/{size}/925_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 7,
+        "username": "glozow",
+        "name": "Gloria Zhao",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/glozow/{size}/261_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

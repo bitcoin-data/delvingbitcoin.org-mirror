@@ -1,0 +1,116 @@
+{
+  "id": 2603,
+  "title": "Public key recovery for EC leaves in P2MR (BIP-360)",
+  "fancy_title": "Public key recovery for EC leaves in P2MR (BIP-360)",
+  "slug": "public-key-recovery-for-ec-leaves-in-p2mr-bip-360",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 25,
+      "name": "cryptography",
+      "slug": "cryptography"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-06-06T21:55:49.598Z",
+  "last_posted_at": "2026-11-04T08:50:01.764Z",
+  "posts_count": 36,
+  "reply_count": 26,
+  "like_count": 15,
+  "views": 1509,
+  "participant_count": 8,
+  "word_count": 10177,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1244,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1244,
+      "username": "starius",
+      "name": "Boris Nagaev",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/starius/{size}/2104_2.png"
+    },
+    "last_poster": {
+      "id": 1244,
+      "username": "starius",
+      "name": "Boris Nagaev",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/starius/{size}/2104_2.png"
+    },
+    "participants": [
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 12
+      },
+      {
+        "id": 129,
+        "username": "conduition",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png",
+        "post_count": 9
+      },
+      {
+        "id": 1244,
+        "username": "starius",
+        "name": "Boris Nagaev",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/starius/{size}/2104_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 65,
+        "username": "cryptoquick",
+        "name": "Hunter Beast",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cryptoquick/{size}/977_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 888,
+        "username": "ArmchairCryptologist",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/8e8cbc/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 2,
+        "username": "RubenSomsen",
+        "name": "Ruben Somsen",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/rubensomsen/{size}/188_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

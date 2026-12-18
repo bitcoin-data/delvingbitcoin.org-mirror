@@ -1,0 +1,62 @@
+{
+  "id": 2209,
+  "title": "Programming Lightning: An Introduction to Payment Channels",
+  "fancy_title": "Programming Lightning: An Introduction to Payment Channels",
+  "slug": "programming-lightning-an-introduction-to-payment-channels",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-01-21T20:43:25.788Z",
+  "last_posted_at": "2026-01-21T20:43:25.884Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 8,
+  "views": 290,
+  "participant_count": 1,
+  "word_count": 354,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1042,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1042,
+      "username": "beige-coffee",
+      "name": "Austin",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/beige-coffee/{size}/1770_2.png"
+    },
+    "last_poster": {
+      "id": 1042,
+      "username": "beige-coffee",
+      "name": "Austin",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/beige-coffee/{size}/1770_2.png"
+    },
+    "participants": [
+      {
+        "id": 1042,
+        "username": "beige-coffee",
+        "name": "Austin",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/beige-coffee/{size}/1770_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

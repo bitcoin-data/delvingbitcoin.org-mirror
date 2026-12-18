@@ -1,0 +1,71 @@
+{
+  "id": 1430,
+  "title": "MultisigBackup.com: Backup and recover a k-of-n descriptor using only n seeds",
+  "fancy_title": "MultisigBackup.com: Backup and recover a k-of-n descriptor using only n seeds",
+  "slug": "multisigbackup-com-backup-and-recover-a-k-of-n-descriptor-using-only-n-seeds",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-02-06T19:56:35.881Z",
+  "last_posted_at": "2025-02-10T15:44:09.857Z",
+  "posts_count": 5,
+  "reply_count": 4,
+  "like_count": 6,
+  "views": 763,
+  "participant_count": 3,
+  "word_count": 1606,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 98,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 98,
+      "username": "josh",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/josh/{size}/95_2.png"
+    },
+    "last_poster": {
+      "id": 98,
+      "username": "josh",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/josh/{size}/95_2.png"
+    },
+    "participants": [
+      {
+        "id": 98,
+        "username": "josh",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/josh/{size}/95_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 659,
+        "username": "jsarenik",
+        "name": "J\u00e1n S\u00e1ren\u00edk",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jsarenik/{size}/1021_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

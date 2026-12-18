@@ -1,0 +1,79 @@
+{
+  "id": 1760,
+  "title": "JIT fees with TXHASH: comparing options for sponsorring and stacking",
+  "fancy_title": "JIT fees with TXHASH: comparing options for sponsorring and stacking",
+  "slug": "jit-fees-with-txhash-comparing-options-for-sponsorring-and-stacking",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 11,
+      "name": "mempool",
+      "slug": "mempool"
+    },
+    {
+      "id": 35,
+      "name": "covenants",
+      "slug": "covenants"
+    },
+    {
+      "id": 47,
+      "name": "txhash",
+      "slug": "txhash"
+    },
+    {
+      "id": 48,
+      "name": "fee-sponsors",
+      "slug": "fee-sponsors"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-06-09T10:22:17.348Z",
+  "last_posted_at": "2026-02-25T16:14:01.884Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 2,
+  "views": 454,
+  "participant_count": 2,
+  "word_count": 3278,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 76,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 76,
+      "username": "stevenroose",
+      "name": "Steven Roose",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/stevenroose/{size}/1087_2.png"
+    },
+    "last_poster": {
+      "id": 76,
+      "username": "stevenroose",
+      "name": "Steven Roose",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/stevenroose/{size}/1087_2.png"
+    },
+    "participants": [
+      {
+        "id": 76,
+        "username": "stevenroose",
+        "name": "Steven Roose",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/stevenroose/{size}/1087_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 276,
+        "username": "ademan",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ademan/{size}/337_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

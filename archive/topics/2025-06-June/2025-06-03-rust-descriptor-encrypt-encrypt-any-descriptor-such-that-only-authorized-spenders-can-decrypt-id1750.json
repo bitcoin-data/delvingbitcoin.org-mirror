@@ -1,0 +1,81 @@
+{
+  "id": 1750,
+  "title": "[Rust] descriptor-encrypt: Encrypt any descriptor such that only authorized spenders can decrypt",
+  "fancy_title": "[Rust] descriptor-encrypt: Encrypt any descriptor such that only authorized spenders can decrypt",
+  "slug": "rust-descriptor-encrypt-encrypt-any-descriptor-such-that-only-authorized-spenders-can-decrypt",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    },
+    {
+      "id": 42,
+      "name": "descriptors",
+      "slug": "descriptors"
+    },
+    {
+      "id": 43,
+      "name": "backup",
+      "slug": "backup"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-06-03T22:56:58.791Z",
+  "last_posted_at": "2026-03-26T08:14:30.138Z",
+  "posts_count": 5,
+  "reply_count": 2,
+  "like_count": 6,
+  "views": 525,
+  "participant_count": 3,
+  "word_count": 1589,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/5/526fc7e7aafef1c20ebea8510ce9808769661bd5_2_1024x756.jpeg",
+  "user_id": 98,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 98,
+      "username": "josh",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/josh/{size}/95_2.png"
+    },
+    "last_poster": {
+      "id": 1125,
+      "username": "mr21free",
+      "name": "Miro",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/mr21free/{size}/1917_2.png"
+    },
+    "participants": [
+      {
+        "id": 98,
+        "username": "josh",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/josh/{size}/95_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1125,
+        "username": "mr21free",
+        "name": "Miro",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/mr21free/{size}/1917_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 232,
+        "username": "alex",
+        "name": "Alex Lewin",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/alex/{size}/274_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

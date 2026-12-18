@@ -1,0 +1,76 @@
+{
+  "id": 2139,
+  "title": "Optimistic mining tip (slow block propagation)",
+  "fancy_title": "Optimistic mining tip (slow block propagation)",
+  "slug": "optimistic-mining-tip-slow-block-propagation",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    },
+    {
+      "id": 29,
+      "name": "mining",
+      "slug": "mining"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-12-03T10:41:11.160Z",
+  "last_posted_at": "2025-12-05T15:10:52.986Z",
+  "posts_count": 7,
+  "reply_count": 4,
+  "like_count": 4,
+  "views": 310,
+  "participant_count": 3,
+  "word_count": 1773,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1001,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1001,
+      "username": "optout",
+      "name": "Opt Out",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/optout/{size}/1693_2.png"
+    },
+    "last_poster": {
+      "id": 12,
+      "username": "AntoineP",
+      "name": "Antoine Poinsot",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png"
+    },
+    "participants": [
+      {
+        "id": 1001,
+        "username": "optout",
+        "name": "Opt Out",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/optout/{size}/1693_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 406,
+        "username": "mcelrath",
+        "name": "Bob McElrath",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/mcelrath/{size}/521_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1167,
+  "title": "Expanding on BOLT12",
+  "fancy_title": "Expanding on BOLT12",
+  "slug": "expanding-on-bolt12",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-09-29T04:13:00.244Z",
+  "last_posted_at": "2024-11-12T00:21:51.252Z",
+  "posts_count": 5,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 376,
+  "participant_count": 2,
+  "word_count": 1064,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 532,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 532,
+      "username": "andyschroder",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/a/c57346/{size}.png"
+    },
+    "last_poster": {
+      "id": 532,
+      "username": "andyschroder",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/a/c57346/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 532,
+        "username": "andyschroder",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/c57346/{size}.png",
+        "post_count": 4
+      },
+      {
+        "id": 439,
+        "username": "accumulator",
+        "name": "accumulator",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/ed8c4c/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

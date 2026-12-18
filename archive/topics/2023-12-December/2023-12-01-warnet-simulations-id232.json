@@ -1,0 +1,51 @@
+{
+  "id": 232,
+  "title": "Warnet simulations",
+  "fancy_title": "Warnet simulations",
+  "slug": "warnet-simulations",
+  "category_id": 10,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2023-12-01T16:46:53.625Z",
+  "last_posted_at": "2023-12-01T16:46:53.686Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 9,
+  "views": 895,
+  "participant_count": 1,
+  "word_count": 328,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/1X/dea94dfbfa35a5c610297b99734c7f3bbbf3b439_2_1024x454.jpeg",
+  "user_id": 120,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 120,
+      "username": "pinheadmz",
+      "name": "Matthew Zipkin",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/pinheadmz/{size}/115_2.png"
+    },
+    "last_poster": {
+      "id": 120,
+      "username": "pinheadmz",
+      "name": "Matthew Zipkin",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/pinheadmz/{size}/115_2.png"
+    },
+    "participants": [
+      {
+        "id": 120,
+        "username": "pinheadmz",
+        "name": "Matthew Zipkin",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/pinheadmz/{size}/115_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

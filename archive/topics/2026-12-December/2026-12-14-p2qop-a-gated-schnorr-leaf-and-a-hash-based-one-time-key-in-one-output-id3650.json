@@ -1,0 +1,69 @@
+{
+  "id": 3650,
+  "title": "P2QOP: a gated Schnorr leaf and a hash-based one-time key in one output",
+  "fancy_title": "P2QOP: a gated Schnorr leaf and a hash-based one-time key in one output",
+  "slug": "p2qop-a-gated-schnorr-leaf-and-a-hash-based-one-time-key-in-one-output",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-14T04:28:52.844Z",
+  "last_posted_at": "2026-12-14T12:23:11.664Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 1,
+  "views": 147,
+  "participant_count": 2,
+  "word_count": 1999,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 2087,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2087,
+      "username": "Connoravila1",
+      "name": "Connor Avila",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/connoravila1/{size}/2975_2.png"
+    },
+    "last_poster": {
+      "id": 2087,
+      "username": "Connoravila1",
+      "name": "Connor Avila",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/connoravila1/{size}/2975_2.png"
+    },
+    "participants": [
+      {
+        "id": 2087,
+        "username": "Connoravila1",
+        "name": "Connor Avila",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/connoravila1/{size}/2975_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1199,
+        "username": "Razor",
+        "name": "Razor",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/razor/{size}/2038_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

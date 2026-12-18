@@ -1,0 +1,58 @@
+{
+  "id": 2214,
+  "title": "Bitcoin as Digital Latin: Asymptotic Ossification and the End of Semantic Drift",
+  "fancy_title": "Bitcoin as Digital Latin: Asymptotic Ossification and the End of Semantic Drift",
+  "slug": "bitcoin-as-digital-latin-asymptotic-ossification-and-the-end-of-semantic-drift",
+  "category_id": 5,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-01-25T05:18:20.373Z",
+  "last_posted_at": "2026-02-03T11:18:24.366Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 308,
+  "participant_count": 2,
+  "word_count": 1208,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1050,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1050,
+      "username": "brandenwithane",
+      "name": "Branden with an E",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/brandenwithane/{size}/1783_2.png"
+    },
+    "last_poster": {
+      "id": 104,
+      "username": "ZmnSCPxj",
+      "name": "ZmnSCPxj jxPCSnmZ",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 104,
+        "username": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/z/ee7513/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1050,
+        "username": "brandenwithane",
+        "name": "Branden with an E",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/brandenwithane/{size}/1783_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

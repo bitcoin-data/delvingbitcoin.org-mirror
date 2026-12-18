@@ -1,0 +1,85 @@
+{
+  "id": 1786,
+  "title": "Fingerprinting nodes via addr requests",
+  "fancy_title": "Fingerprinting nodes via addr requests",
+  "slug": "fingerprinting-nodes-via-addr-requests",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-06-23T13:13:58.670Z",
+  "last_posted_at": "2025-08-01T10:41:24.862Z",
+  "posts_count": 12,
+  "reply_count": 6,
+  "like_count": 30,
+  "views": 1334,
+  "participant_count": 5,
+  "word_count": 3913,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 186,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 186,
+      "username": "danielabrozzoni",
+      "name": "Daniela",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/danielabrozzoni/{size}/1300_2.png"
+    },
+    "last_poster": {
+      "id": 186,
+      "username": "danielabrozzoni",
+      "name": "Daniela",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/danielabrozzoni/{size}/1300_2.png"
+    },
+    "participants": [
+      {
+        "id": 156,
+        "username": "naiyoma",
+        "name": "Naiyoma",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/naiyoma/{size}/1285_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 186,
+        "username": "danielabrozzoni",
+        "name": "Daniela",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/danielabrozzoni/{size}/1300_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 16,
+        "username": "0xB10C",
+        "name": "0xB10C",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 253,
+        "username": "Crypt-iQ",
+        "name": "Eugene",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/crypt-iq/{size}/306_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 121,
+        "username": "mzumsande",
+        "name": "mzumsande",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/mzumsande/{size}/145_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

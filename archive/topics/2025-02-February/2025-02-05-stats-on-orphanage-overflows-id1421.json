@@ -1,0 +1,64 @@
+{
+  "id": 1421,
+  "title": "Stats on orphanage overflows",
+  "fancy_title": "Stats on orphanage overflows",
+  "slug": "stats-on-orphanage-overflows",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-02-05T14:48:07.389Z",
+  "last_posted_at": "2025-02-18T20:36:11.463Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 3,
+  "views": 307,
+  "participant_count": 2,
+  "word_count": 393,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/e/e97745900f14eb11bd67dce615cd14e67c7c215f_2_233x1024.jpeg",
+  "user_id": 16,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 16,
+      "username": "0xB10C",
+      "name": "0xB10C",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png"
+    },
+    "last_poster": {
+      "id": 7,
+      "username": "glozow",
+      "name": "Gloria Zhao",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/glozow/{size}/261_2.png"
+    },
+    "participants": [
+      {
+        "id": 16,
+        "username": "0xB10C",
+        "name": "0xB10C",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 7,
+        "username": "glozow",
+        "name": "Gloria Zhao",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/glozow/{size}/261_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

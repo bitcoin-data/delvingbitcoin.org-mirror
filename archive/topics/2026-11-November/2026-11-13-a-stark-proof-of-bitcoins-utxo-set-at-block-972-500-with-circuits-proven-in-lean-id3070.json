@@ -1,0 +1,65 @@
+{
+  "id": 3070,
+  "title": "A STARK proof of Bitcoin's UTXO set at block 972,500, with circuits proven in Lean",
+  "fancy_title": "A STARK proof of Bitcoin&rsquo;s UTXO set at block 972,500, with circuits proven in Lean",
+  "slug": "a-stark-proof-of-bitcoins-utxo-set-at-block-972-500-with-circuits-proven-in-lean",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-11-13T10:06:23.001Z",
+  "last_posted_at": "2026-11-24T04:19:47.547Z",
+  "posts_count": 7,
+  "reply_count": 2,
+  "like_count": 8,
+  "views": 463,
+  "participant_count": 3,
+  "word_count": 3489,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1634,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1634,
+      "username": "l-henri",
+      "name": "Henri",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/l-henri/{size}/2547_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "participants": [
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 1634,
+        "username": "l-henri",
+        "name": "Henri",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/l-henri/{size}/2547_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

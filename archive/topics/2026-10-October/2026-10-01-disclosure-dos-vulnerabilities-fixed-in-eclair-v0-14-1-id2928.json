@@ -1,0 +1,71 @@
+{
+  "id": 2928,
+  "title": "Disclosure: DoS vulnerabilities fixed in Eclair v0.14.1",
+  "fancy_title": "Disclosure: DoS vulnerabilities fixed in Eclair v0.14.1",
+  "slug": "disclosure-dos-vulnerabilities-fixed-in-eclair-v0-14-1",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-10-01T18:50:37.411Z",
+  "last_posted_at": "2026-10-06T13:08:36.329Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 7,
+  "views": 238,
+  "participant_count": 3,
+  "word_count": 563,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 868,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 868,
+      "username": "erickcestari",
+      "name": "erickcestari",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/erickcestari/{size}/2007_2.png"
+    },
+    "last_poster": {
+      "id": 47,
+      "username": "morehouse",
+      "name": "Matt Morehouse",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/m/df705f/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 47,
+        "username": "morehouse",
+        "name": "Matt Morehouse",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/df705f/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 868,
+        "username": "erickcestari",
+        "name": "erickcestari",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/erickcestari/{size}/2007_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1377,
+        "username": "Anzus_GemWallet",
+        "name": "Anzus",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/anzus_gemwallet/{size}/2271_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

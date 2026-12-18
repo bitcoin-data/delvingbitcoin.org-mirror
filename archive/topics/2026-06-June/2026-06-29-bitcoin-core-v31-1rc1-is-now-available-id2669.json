@@ -1,0 +1,69 @@
+{
+  "id": 2669,
+  "title": "Bitcoin Core v31.1rc1 is now available",
+  "fancy_title": "Bitcoin Core v31.1rc1 is now available",
+  "slug": "bitcoin-core-v31-1rc1-is-now-available",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    },
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-06-29T14:17:36.041Z",
+  "last_posted_at": "2026-07-02T19:30:34.273Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 4,
+  "views": 195,
+  "participant_count": 2,
+  "word_count": 165,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 188,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 188,
+      "username": "fanquake",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/f/ad7895/{size}.png"
+    },
+    "last_poster": {
+      "id": 1306,
+      "username": "mercie-ux",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/mercie-ux/{size}/2168_2.png"
+    },
+    "participants": [
+      {
+        "id": 188,
+        "username": "fanquake",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/f/ad7895/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1306,
+        "username": "mercie-ux",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/mercie-ux/{size}/2168_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": 2525,
+  "title": "New Post Quantum Bitcoin Proposal using WInternitz + Lamport auth chains",
+  "fancy_title": "New Post Quantum Bitcoin Proposal using WInternitz + Lamport auth chains",
+  "slug": "new-post-quantum-bitcoin-proposal-using-winternitz-lamport-auth-chains",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-05-22T01:04:56.679Z",
+  "last_posted_at": "2026-05-24T06:01:36.590Z",
+  "posts_count": 7,
+  "reply_count": 3,
+  "like_count": 1,
+  "views": 380,
+  "participant_count": 2,
+  "word_count": 2247,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1233,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1233,
+      "username": "opus-lux",
+      "name": "opus lux",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/opus-lux/{size}/2071_2.png"
+    },
+    "last_poster": {
+      "id": 1233,
+      "username": "opus-lux",
+      "name": "opus lux",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/opus-lux/{size}/2071_2.png"
+    },
+    "participants": [
+      {
+        "id": 1233,
+        "username": "opus-lux",
+        "name": "opus lux",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/opus-lux/{size}/2071_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 58,
+        "username": "murch",
+        "name": "Murch",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/murch/{size}/139_2.png",
+        "post_count": 3
+      }
+    ]
+  }
+}

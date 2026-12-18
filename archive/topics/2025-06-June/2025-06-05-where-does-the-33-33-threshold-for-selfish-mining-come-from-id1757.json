@@ -1,0 +1,72 @@
+{
+  "id": 1757,
+  "title": "Where does the 33.33% threshold for selfish mining come from?",
+  "fancy_title": "Where does the 33.33% threshold for selfish mining come from?",
+  "slug": "where-does-the-33-33-threshold-for-selfish-mining-come-from",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-06-05T20:26:39.316Z",
+  "last_posted_at": "2025-10-01T11:30:53.876Z",
+  "posts_count": 12,
+  "reply_count": 7,
+  "like_count": 13,
+  "views": 7299,
+  "participant_count": 4,
+  "word_count": 5829,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/0/0d385b1a1711edd82f56c293ac12378e24ffd46c_2_1024x512.png",
+  "user_id": 12,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 12,
+      "username": "AntoineP",
+      "name": "Antoine Poinsot",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "participants": [
+      {
+        "id": 502,
+        "username": "zawy",
+        "name": "Zawy",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/zawy/{size}/750_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

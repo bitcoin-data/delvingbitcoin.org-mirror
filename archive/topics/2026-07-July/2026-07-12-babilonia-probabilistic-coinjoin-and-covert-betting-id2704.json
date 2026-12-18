@@ -1,0 +1,74 @@
+{
+  "id": 2704,
+  "title": "Babilonia - probabilistic coinjoin and covert betting",
+  "fancy_title": "Babilonia - probabilistic coinjoin and covert betting",
+  "slug": "babilonia-probabilistic-coinjoin-and-covert-betting",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 8,
+      "name": "taproot",
+      "slug": "taproot"
+    },
+    {
+      "id": 31,
+      "name": "zkp",
+      "slug": "zkp"
+    },
+    {
+      "id": 46,
+      "name": "coinjoin",
+      "slug": "coinjoin"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-07-12T19:07:36.223Z",
+  "last_posted_at": "2026-09-05T12:13:42.581Z",
+  "posts_count": 7,
+  "reply_count": 4,
+  "like_count": 4,
+  "views": 613,
+  "participant_count": 2,
+  "word_count": 3494,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/1X/0978637aeb68411d200cf39a6b7667fc1123a8c9_2_1024x512.jpeg",
+  "user_id": 343,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 343,
+      "username": "AdamISZ",
+      "name": "Adam Gibson",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png"
+    },
+    "last_poster": {
+      "id": 343,
+      "username": "AdamISZ",
+      "name": "Adam Gibson",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png"
+    },
+    "participants": [
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 246,
+        "username": "olkurbatov",
+        "name": "Oleks",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/olkurbatov/{size}/299_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

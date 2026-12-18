@@ -1,0 +1,58 @@
+{
+  "id": 3101,
+  "title": "Open Question on a hypothetical minor \"slow-sliding MTP\" attack introduced by BIP 54",
+  "fancy_title": "Open Question on a hypothetical minor &ldquo;slow-sliding MTP&rdquo; attack introduced by BIP 54",
+  "slug": "open-question-on-a-hypothetical-minor-slow-sliding-mtp-attack-introduced-by-bip-54",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-11-21T04:01:18.352Z",
+  "last_posted_at": "2026-11-22T15:40:20.806Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 2,
+  "views": 123,
+  "participant_count": 2,
+  "word_count": 1070,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 5,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 5,
+      "username": "ariard",
+      "name": "Antoine Riard",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png"
+    },
+    "last_poster": {
+      "id": 1532,
+      "username": "LearnBitcoin.com",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/learnbitcoin.com/{size}/2480_2.png"
+    },
+    "participants": [
+      {
+        "id": 5,
+        "username": "ariard",
+        "name": "Antoine Riard",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/c67d28/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1532,
+        "username": "LearnBitcoin.com",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/learnbitcoin.com/{size}/2480_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 2451,
+  "title": "[Proposal] Public Fraud Proofs for Just-in-Time Channels",
+  "fancy_title": "[Proposal] Public Fraud Proofs for Just-in-Time Channels",
+  "slug": "proposal-public-fraud-proofs-for-just-in-time-channels",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-04-24T13:02:32.217Z",
+  "last_posted_at": "2026-04-27T12:58:31.766Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 3,
+  "views": 559,
+  "participant_count": 2,
+  "word_count": 289,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 425,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 425,
+      "username": "ThomasV",
+      "name": "ThomasV",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/thomasv/{size}/2032_2.png"
+    },
+    "last_poster": {
+      "id": 425,
+      "username": "ThomasV",
+      "name": "ThomasV",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/thomasv/{size}/2032_2.png"
+    },
+    "participants": [
+      {
+        "id": 425,
+        "username": "ThomasV",
+        "name": "ThomasV",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/thomasv/{size}/2032_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 145,
+        "username": "tnull",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/tnull/{size}/449_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

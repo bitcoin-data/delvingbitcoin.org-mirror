@@ -1,0 +1,65 @@
+{
+  "id": 245,
+  "title": "Mailing list mode",
+  "fancy_title": "Mailing list mode",
+  "slug": "mailing-list-mode",
+  "category_id": 2,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2023-12-04T20:45:52.318Z",
+  "last_posted_at": "2024-01-30T15:39:51.498Z",
+  "posts_count": 6,
+  "reply_count": 1,
+  "like_count": 0,
+  "views": 790,
+  "participant_count": 3,
+  "word_count": 312,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 3,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "last_poster": {
+      "id": 140,
+      "username": "cguida",
+      "name": "Chris Guida",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/c/87869e/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 140,
+        "username": "cguida",
+        "name": "Chris Guida",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/c/87869e/{size}.png",
+        "post_count": 3
+      },
+      {
+        "id": 143,
+        "username": "roasbeef",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

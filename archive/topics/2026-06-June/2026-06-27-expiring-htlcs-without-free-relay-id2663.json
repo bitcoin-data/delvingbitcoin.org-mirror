@@ -1,0 +1,81 @@
+{
+  "id": 2663,
+  "title": "Expiring HTLCs without free relay",
+  "fancy_title": "Expiring HTLCs without free relay",
+  "slug": "expiring-htlcs-without-free-relay",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 70,
+      "name": "expiry",
+      "slug": "expiry"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-06-27T22:27:43.297Z",
+  "last_posted_at": "2026-08-11T18:11:25.589Z",
+  "posts_count": 6,
+  "reply_count": 3,
+  "like_count": 4,
+  "views": 426,
+  "participant_count": 3,
+  "word_count": 2063,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 98,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 98,
+      "username": "josh",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/josh/{size}/95_2.png"
+    },
+    "last_poster": {
+      "id": 98,
+      "username": "josh",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/josh/{size}/95_2.png"
+    },
+    "participants": [
+      {
+        "id": 98,
+        "username": "josh",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/josh/{size}/95_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 56,
+        "username": "Ajian",
+        "name": "Ajian",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajian/{size}/44_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

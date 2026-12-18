@@ -1,0 +1,72 @@
+{
+  "id": 3654,
+  "title": "Subject: Question About the Technical Direction of Bitcoin\u2019s Post-Quantum Upgrade",
+  "fancy_title": "Subject: Question About the Technical Direction of Bitcoin\u2019s Post-Quantum Upgrade",
+  "slug": "subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-14T05:40:28.871Z",
+  "last_posted_at": "2026-12-16T20:16:07.815Z",
+  "posts_count": 6,
+  "reply_count": 3,
+  "like_count": 5,
+  "views": 276,
+  "participant_count": 4,
+  "word_count": 605,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 2121,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2121,
+      "username": "mrkkk1999",
+      "name": "Mrkkk1999",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/mrkkk1999/{size}/3040_2.png"
+    },
+    "last_poster": {
+      "id": 2078,
+      "username": "Citrullin",
+      "name": "Philipp Blum",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/citrullin/{size}/2963_2.png"
+    },
+    "participants": [
+      {
+        "id": 2078,
+        "username": "Citrullin",
+        "name": "Philipp Blum",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/citrullin/{size}/2963_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 2121,
+        "username": "mrkkk1999",
+        "name": "Mrkkk1999",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/mrkkk1999/{size}/3040_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1959,
+        "username": "cykros",
+        "name": "Cykros",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cykros/{size}/3045_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

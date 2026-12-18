@@ -1,0 +1,62 @@
+{
+  "id": 1400,
+  "title": "Disclosure: LDK Invalid Claims Liquidity Griefing",
+  "fancy_title": "Disclosure: LDK Invalid Claims Liquidity Griefing",
+  "slug": "disclosure-ldk-invalid-claims-liquidity-griefing",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-01-23T16:07:46.742Z",
+  "last_posted_at": "2025-01-23T16:07:46.832Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 12,
+  "views": 281,
+  "participant_count": 1,
+  "word_count": 2372,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 47,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 47,
+      "username": "morehouse",
+      "name": "Matt Morehouse",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/m/df705f/{size}.png"
+    },
+    "last_poster": {
+      "id": 47,
+      "username": "morehouse",
+      "name": "Matt Morehouse",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/m/df705f/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 47,
+        "username": "morehouse",
+        "name": "Matt Morehouse",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/df705f/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

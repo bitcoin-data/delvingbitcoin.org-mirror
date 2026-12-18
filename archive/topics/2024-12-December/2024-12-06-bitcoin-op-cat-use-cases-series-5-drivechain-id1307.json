@@ -1,0 +1,65 @@
+{
+  "id": 1307,
+  "title": "Bitcoin OP_CAT Use Cases Series #5: Drivechain",
+  "fancy_title": "Bitcoin OP_CAT Use Cases Series #5: Drivechain",
+  "slug": "bitcoin-op-cat-use-cases-series-5-drivechain",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-12-06T08:04:01.510Z",
+  "last_posted_at": "2025-06-07T21:46:35.717Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 2,
+  "views": 367,
+  "participant_count": 3,
+  "word_count": 1405,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/1X/f6ba01f1612cfdc2166d2b1b5a611a27be73c51e.jpeg",
+  "user_id": 477,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 477,
+      "username": "sCrypt-ts",
+      "name": "sCrypt",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/scrypt-ts/{size}/746_2.png"
+    },
+    "last_poster": {
+      "id": 289,
+      "username": "light",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/light/{size}/350_2.png"
+    },
+    "participants": [
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 289,
+        "username": "light",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/light/{size}/350_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 477,
+        "username": "sCrypt-ts",
+        "name": "sCrypt",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/scrypt-ts/{size}/746_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": 2735,
+  "title": "RFC: Block-Range Filters (a.k.a. Hierarchical filters)",
+  "fancy_title": "RFC: Block-Range Filters (a.k.a. Hierarchical filters)",
+  "slug": "rfc-block-range-filters-a-k-a-hierarchical-filters",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 59,
+      "name": "filters",
+      "slug": "filters"
+    },
+    {
+      "id": 73,
+      "name": "bip158",
+      "slug": "bip158"
+    },
+    {
+      "id": 72,
+      "name": "compact-block-filter",
+      "slug": "compact-block-filter"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-07-22T09:07:54.981Z",
+  "last_posted_at": "2026-07-22T16:01:11.951Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 3,
+  "views": 287,
+  "participant_count": 2,
+  "word_count": 1934,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1001,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1001,
+      "username": "optout",
+      "name": "Opt Out",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/optout/{size}/1693_2.png"
+    },
+    "last_poster": {
+      "id": 189,
+      "username": "nothingmuch",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/nothingmuch/{size}/232_2.png"
+    },
+    "participants": [
+      {
+        "id": 189,
+        "username": "nothingmuch",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/nothingmuch/{size}/232_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1001,
+        "username": "optout",
+        "name": "Opt Out",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/optout/{size}/1693_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 196,
+  "title": "CPU usage of peers",
+  "fancy_title": "CPU usage of peers",
+  "slug": "cpu-usage-of-peers",
+  "category_id": 10,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2023-11-16T04:12:28.810Z",
+  "last_posted_at": "2024-01-05T10:43:47.963Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 7,
+  "views": 1560,
+  "participant_count": 3,
+  "word_count": 1605,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 4,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 4,
+      "username": "amiti",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/a/e5b9ba/{size}.png"
+    },
+    "last_poster": {
+      "id": 72,
+      "username": "bruno",
+      "name": "Bruno Garcia",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bruno/{size}/60_2.png"
+    },
+    "participants": [
+      {
+        "id": 4,
+        "username": "amiti",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/e5b9ba/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 16,
+        "username": "0xB10C",
+        "name": "0xB10C",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 72,
+        "username": "bruno",
+        "name": "Bruno Garcia",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bruno/{size}/60_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": 937,
+  "title": "Proof-of-work based signet faucet",
+  "fancy_title": "Proof-of-work based signet faucet",
+  "slug": "proof-of-work-based-signet-faucet",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 20,
+      "name": "inquisition",
+      "slug": "inquisition"
+    },
+    {
+      "id": 22,
+      "name": "signet",
+      "slug": "signet"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2024-06-03T08:51:12.128Z",
+  "last_posted_at": "2026-10-27T02:10:19.029Z",
+  "posts_count": 12,
+  "reply_count": 7,
+  "like_count": 20,
+  "views": 3458,
+  "participant_count": 5,
+  "word_count": 2647,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 3,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "participants": [
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 372,
+        "username": "garlonicon",
+        "name": "Garlo Nicon",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/278dde/{size}.png",
+        "post_count": 3
+      },
+      {
+        "id": 16,
+        "username": "0xB10C",
+        "name": "0xB10C",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 467,
+        "username": "levantah",
+        "name": "Ahmed Levand",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/levantah/{size}/609_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1508,
+        "username": "nofetiko",
+        "name": null,
+        "avatar_template": "/user_avatar/delvingbitcoin.org/nofetiko/{size}/2458_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

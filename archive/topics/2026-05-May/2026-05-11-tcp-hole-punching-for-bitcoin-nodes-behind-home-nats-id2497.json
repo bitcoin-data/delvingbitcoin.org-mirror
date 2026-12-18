@@ -1,0 +1,142 @@
+{
+  "id": 2497,
+  "title": "TCP hole punching for Bitcoin nodes behind home NATs?",
+  "fancy_title": "TCP hole punching for Bitcoin nodes behind home NATs?",
+  "slug": "tcp-hole-punching-for-bitcoin-nodes-behind-home-nats",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-05-11T07:55:30.232Z",
+  "last_posted_at": "2026-11-03T03:56:51.018Z",
+  "posts_count": 35,
+  "reply_count": 15,
+  "like_count": 55,
+  "views": 2083,
+  "participant_count": 14,
+  "word_count": 10160,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/2X/b/b4954029184d1f2034eda0b82bac416a8ebbbcc4.png",
+  "user_id": 16,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 16,
+      "username": "0xB10C",
+      "name": "0xB10C",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "ajtowns",
+      "name": "Anthony Towns",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+    },
+    "participants": [
+      {
+        "id": 16,
+        "username": "0xB10C",
+        "name": "0xB10C",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png",
+        "post_count": 13
+      },
+      {
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
+        "post_count": 7
+      },
+      {
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 61,
+        "username": "willcl-ark",
+        "name": "will",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/willcl-ark/{size}/165_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 315,
+        "username": "davidgumberg",
+        "name": "David Gumberg",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/davidgumberg/{size}/378_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 539,
+        "username": "hodlinator",
+        "name": "Hodlinator",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/hodlinator/{size}/905_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 686,
+        "username": "janb84",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/janb84/{size}/1063_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 894,
+        "username": "cedarctic",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/c/3d9bf3/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 982,
+        "username": "jonhbit",
+        "name": "Jonathan Harvey-Buschel",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jonhbit/{size}/1661_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1221,
+        "username": "dongcarl",
+        "name": "Carl Dong",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/d/e47774/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1223,
+        "username": "b_5",
+        "name": "Brendan",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/b_5/{size}/2060_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 134,
+        "username": "m3dwards",
+        "name": "Max Edwards",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/m3dwards/{size}/148_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 164,
+        "username": "dunxen",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/dunxen/{size}/1254_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 253,
+        "username": "Crypt-iQ",
+        "name": "Eugene",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/crypt-iq/{size}/306_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": 2550,
+  "title": "A Bitcoin-native LLM: dataset, architecture and open questions",
+  "fancy_title": "A Bitcoin-native LLM: dataset, architecture and open questions",
+  "slug": "a-bitcoin-native-llm-dataset-architecture-and-open-questions",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-06-02T14:10:31.436Z",
+  "last_posted_at": "2026-07-22T20:51:19.587Z",
+  "posts_count": 22,
+  "reply_count": 7,
+  "like_count": 16,
+  "views": 979,
+  "participant_count": 10,
+  "word_count": 5167,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1127,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1127,
+      "username": "Tsua00021",
+      "name": "Thomas Suau",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/tsua00021/{size}/1919_2.png"
+    },
+    "last_poster": {
+      "id": 1348,
+      "username": "brenorb",
+      "name": "Breno",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/brenorb/{size}/2233_2.png"
+    },
+    "participants": [
+      {
+        "id": 1127,
+        "username": "Tsua00021",
+        "name": "Thomas Suau",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/tsua00021/{size}/1919_2.png",
+        "post_count": 9
+      },
+      {
+        "id": 1348,
+        "username": "brenorb",
+        "name": "Breno",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/brenorb/{size}/2233_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 580,
+        "username": "l0rinc",
+        "name": "l0rinc",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/l0rinc/{size}/859_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1297,
+        "username": "MrHash",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/mrhash/{size}/2158_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 16,
+        "username": "0xB10C",
+        "name": "0xB10C",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0xb10c/{size}/15_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 315,
+        "username": "davidgumberg",
+        "name": "David Gumberg",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/davidgumberg/{size}/378_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1141,
+        "username": "sudocarlos",
+        "name": "sudocarlos",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sudocarlos/{size}/1938_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1291,
+        "username": "mattius459",
+        "name": "Mattius459",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/mattius459/{size}/2135_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 900,
+        "username": "alexwaltz",
+        "name": "Alex Waltz",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/f0a364/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

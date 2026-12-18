@@ -1,0 +1,107 @@
+{
+  "id": 870,
+  "title": "Ecash TIDES using Cashu and Stratum v2",
+  "fancy_title": "Ecash TIDES using Cashu and Stratum v2",
+  "slug": "ecash-tides-using-cashu-and-stratum-v2",
+  "category_id": 8,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-05-15T16:53:09.543Z",
+  "last_posted_at": "2025-01-08T19:26:22.934Z",
+  "posts_count": 35,
+  "reply_count": 25,
+  "like_count": 17,
+  "views": 5812,
+  "participant_count": 9,
+  "word_count": 7924,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 29,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 29,
+      "username": "EthnTuttle",
+      "name": "Ethan Tuttle",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/ethntuttle/{size}/26_2.png"
+    },
+    "last_poster": {
+      "id": 526,
+      "username": "marathon-gary",
+      "name": "average_gary",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/marathon-gary/{size}/796_2.png"
+    },
+    "participants": [
+      {
+        "id": 29,
+        "username": "EthnTuttle",
+        "name": "Ethan Tuttle",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ethntuttle/{size}/26_2.png",
+        "post_count": 11
+      },
+      {
+        "id": 432,
+        "username": "davidcaseria",
+        "name": "David Caseria",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/davidcaseria/{size}/565_2.png",
+        "post_count": 7
+      },
+      {
+        "id": 50,
+        "username": "MattCorallo",
+        "name": "Matt Corallo",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/e47c2d/{size}.png",
+        "post_count": 4
+      },
+      {
+        "id": 93,
+        "username": "calle",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/calle/{size}/84_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 247,
+        "username": "1440000bytes",
+        "name": "/dev/fd0",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/1440000bytes/{size}/301_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 526,
+        "username": "marathon-gary",
+        "name": "average_gary",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/marathon-gary/{size}/796_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 406,
+        "username": "mcelrath",
+        "name": "Bob McElrath",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/mcelrath/{size}/521_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 503,
+        "username": "vnprc",
+        "name": "Evan",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/vnprc/{size}/983_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 249,
+        "username": "plebhash",
+        "name": "plebhash",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/plebhash/{size}/302_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

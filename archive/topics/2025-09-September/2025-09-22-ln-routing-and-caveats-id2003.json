@@ -1,0 +1,71 @@
+{
+  "id": 2003,
+  "title": "LN routing and caveats",
+  "fancy_title": "LN routing and caveats",
+  "slug": "ln-routing-and-caveats",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2025-09-22T06:30:52.283Z",
+  "last_posted_at": "2025-10-15T16:15:08.401Z",
+  "posts_count": 5,
+  "reply_count": 3,
+  "like_count": 2,
+  "views": 315,
+  "participant_count": 3,
+  "word_count": 2337,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 923,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 923,
+      "username": "aqua",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/a/b9bd4f/{size}.png"
+    },
+    "last_poster": {
+      "id": 372,
+      "username": "garlonicon",
+      "name": "Garlo Nicon",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/g/278dde/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 372,
+        "username": "garlonicon",
+        "name": "Garlo Nicon",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/g/278dde/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 923,
+        "username": "aqua",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/b9bd4f/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 343,
+        "username": "AdamISZ",
+        "name": "Adam Gibson",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adamisz/{size}/418_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

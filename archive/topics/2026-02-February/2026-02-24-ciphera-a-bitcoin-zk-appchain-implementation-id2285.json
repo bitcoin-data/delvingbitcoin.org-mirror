@@ -1,0 +1,51 @@
+{
+  "id": 2285,
+  "title": "Ciphera - a Bitcoin ZK Appchain Implementation",
+  "fancy_title": "Ciphera - a Bitcoin ZK Appchain Implementation",
+  "slug": "ciphera-a-bitcoin-zk-appchain-implementation",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-02-24T14:54:52.482Z",
+  "last_posted_at": "2026-02-24T14:54:52.568Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 233,
+  "participant_count": 1,
+  "word_count": 2699,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 710,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 710,
+      "username": "evd0kim",
+      "name": "Ilya Evdokimov",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png"
+    },
+    "last_poster": {
+      "id": 710,
+      "username": "evd0kim",
+      "name": "Ilya Evdokimov",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png"
+    },
+    "participants": [
+      {
+        "id": 710,
+        "username": "evd0kim",
+        "name": "Ilya Evdokimov",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/evd0kim/{size}/1111_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": 933,
+  "title": "Proposed risk framework for Bitcoin L2s and Sidechains",
+  "fancy_title": "Proposed risk framework for Bitcoin L2s and Sidechains",
+  "slug": "proposed-risk-framework-for-bitcoin-l2s-and-sidechains",
+  "category_id": 5,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2024-06-01T09:13:04.435Z",
+  "last_posted_at": "2024-06-07T17:35:52.654Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 4,
+  "views": 723,
+  "participant_count": 2,
+  "word_count": 1497,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 454,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 454,
+      "username": "janusz",
+      "name": "janusz",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/j/76d3ee/{size}.png"
+    },
+    "last_poster": {
+      "id": 463,
+      "username": "optimalbrew",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/o/7cd45c/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 454,
+        "username": "janusz",
+        "name": "janusz",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/j/76d3ee/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 463,
+        "username": "optimalbrew",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/o/7cd45c/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

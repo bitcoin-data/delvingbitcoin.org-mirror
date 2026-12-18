@@ -1,0 +1,62 @@
+{
+  "id": 2462,
+  "title": "Simple off-chain future soft fork aware testing framework in go",
+  "fancy_title": "Simple off-chain future soft fork aware testing framework in go",
+  "slug": "simple-off-chain-future-soft-fork-aware-testing-framework-in-go",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 55,
+      "name": "offchain",
+      "slug": "offchain"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-04-27T14:37:46.691Z",
+  "last_posted_at": "2026-04-27T14:37:46.758Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 121,
+  "participant_count": 1,
+  "word_count": 311,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1032,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1032,
+      "username": "never",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/never/{size}/1749_2.png"
+    },
+    "last_poster": {
+      "id": 1032,
+      "username": "never",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/never/{size}/1749_2.png"
+    },
+    "participants": [
+      {
+        "id": 1032,
+        "username": "never",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/never/{size}/1749_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

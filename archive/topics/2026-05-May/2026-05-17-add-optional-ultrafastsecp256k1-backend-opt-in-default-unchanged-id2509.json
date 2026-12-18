@@ -1,0 +1,57 @@
+{
+  "id": 2509,
+  "title": "Add optional UltrafastSecp256k1 backend (opt-in, default unchanged)",
+  "fancy_title": "Add optional UltrafastSecp256k1 backend (opt-in, default unchanged)",
+  "slug": "add-optional-ultrafastsecp256k1-backend-opt-in-default-unchanged",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-05-17T00:38:22.355Z",
+  "last_posted_at": "2026-05-17T22:03:05.221Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 210,
+  "participant_count": 1,
+  "word_count": 1293,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1103,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1103,
+      "username": "shrec",
+      "name": "vano",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/shrec/{size}/1856_2.png"
+    },
+    "last_poster": {
+      "id": 1103,
+      "username": "shrec",
+      "name": "vano",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/shrec/{size}/1856_2.png"
+    },
+    "participants": [
+      {
+        "id": 1103,
+        "username": "shrec",
+        "name": "vano",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/shrec/{size}/1856_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}
