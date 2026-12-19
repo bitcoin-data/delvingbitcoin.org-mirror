@@ -134,3 +134,17 @@ The tool does not yet archive images contained in posts, but I plan to extend it
 
 -------------------------
 
+0xB10C | 2026-12-18 22:46:06 UTC | #13
+
+There's now also a GitHub hosted archive and mirror now:
+
+https://bitcoin-data.github.io/delvingbitcoin.org-mirror/
+
+It uses the https://github.com/0xb10c/discourse-mirror-template which should allow anyone to easily create a backup and mirror (for delving and other discourse sites).
+
+Note that the original tool has a bug and can't fetch https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/ due to it growing too big. I have a fix in https://github.com/0xB10C/discourse-archive/pull/10.
+
+This also means https://github.com/jamesob/delving-bitcoin-archive stopped updating four days ago, but might be re-fetching the same page in a loop (causing a lot of bandwidth usage on delving).
+
+-------------------------
+

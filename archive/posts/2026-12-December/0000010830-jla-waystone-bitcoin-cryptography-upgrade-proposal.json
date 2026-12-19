@@ -7,15 +7,15 @@
   "cooked": "<p>I fully support Waystone as proposed.</p>\n<p>IMO, it\u2019s time to put the debate over a standalone secp256k1 spend path to rest. I understand the appeal of preserving that optionality, but the secp256k1 + P-521 hybrid already provides <strong>additive</strong> security over what we have today.</p>\n<p>At this point, I think our collective efforts would be much better spent moving forward with implementation and ensuring the new code is as thoroughly reviewed and tested as possible.</p>",
   "post_number": 29,
   "post_type": 1,
-  "posts_count": 57,
+  "posts_count": 101,
   "updated_at": "2026-12-18T05:34:15.065Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 2,
-  "reads": 91,
-  "readers_count": 90,
-  "score": 103.2,
+  "reads": 128,
+  "readers_count": 127,
+  "score": 140.6,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 5
+      "count": 7
     }
   ],
   "moderator": false,
@@ -63,21 +63,21 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 4
+      "count": 5
     },
     {
       "id": "-1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     },
     {
       "id": "heart",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 6,
+  "reaction_users_count": 9,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

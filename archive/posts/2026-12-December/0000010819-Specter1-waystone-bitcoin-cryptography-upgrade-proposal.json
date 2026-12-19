@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"moonsettler\" data-post=\"21\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/moonsettler/48/38_2.png\" class=\"avatar\"> moonsettler:</div>\n<blockquote>\n<p>It is true, that with reusing addresses, secp256k1 only leaves would be equally vulnerable to older hashed address types. A behavior that is clearly not encouraged, and to the risks of which users can easily be made aware of if they are not already.</p>\n</blockquote>\n</aside>\n<p>I think most of the arguments for and against standalone secp256k1 have already been made at this point.</p>\n<p>My concern is that we could end up debating this indefinitely. The authors have already made several compromises over the past ten days, and I worry that continuing to revisit every design choice could eventually undermine the agreement the authors themselves have managed to reach.</p>\n<p>Given the circumstances, I think it\u2019s important that we keep moving forward. That means being willing to make concessions on both sides and accepting that none of us is likely to get 100% of what we want.</p>",
   "post_number": 22,
   "post_type": 1,
-  "posts_count": 57,
+  "posts_count": 101,
   "updated_at": "2026-12-18T02:38:16.998Z",
   "reply_count": 1,
   "reply_to_post_number": 21,
   "quote_count": 1,
   "incoming_link_count": 2,
-  "reads": 105,
-  "readers_count": 104,
-  "score": 81.0,
+  "reads": 136,
+  "readers_count": 135,
+  "score": 102.2,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 3
+      "count": 4
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 3
+      "count": 4
     },
     {
       "id": "-1",
@@ -72,7 +72,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 4,
+  "reaction_users_count": 5,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

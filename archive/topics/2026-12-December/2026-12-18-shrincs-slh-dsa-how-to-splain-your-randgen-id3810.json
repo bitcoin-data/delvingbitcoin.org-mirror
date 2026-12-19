@@ -1,0 +1,58 @@
+{
+  "id": 3810,
+  "title": "SHRINCS/SLH-DSA: How to 'Splain your RandGen",
+  "fancy_title": "SHRINCS/SLH-DSA: How to &lsquo;Splain your RandGen",
+  "slug": "shrincs-slh-dsa-how-to-splain-your-randgen",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-18T20:40:17.360Z",
+  "last_posted_at": "2026-12-18T22:25:57.162Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 0,
+  "views": 114,
+  "participant_count": 2,
+  "word_count": 2216,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 224,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 224,
+      "username": "JeremyRubin",
+      "name": "Jeremy Rubin",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png"
+    },
+    "last_poster": {
+      "id": 224,
+      "username": "JeremyRubin",
+      "name": "Jeremy Rubin",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png"
+    },
+    "participants": [
+      {
+        "id": 224,
+        "username": "JeremyRubin",
+        "name": "Jeremy Rubin",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 129,
+        "username": "conduition",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/conduition/{size}/384_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

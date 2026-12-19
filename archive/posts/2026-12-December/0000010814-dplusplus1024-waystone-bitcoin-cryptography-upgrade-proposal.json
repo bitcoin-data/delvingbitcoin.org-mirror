@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"CatotheElder\" data-post=\"9\" data-topic=\"3789\" data-full=\"true\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/c/cc9497/48.png\" class=\"avatar\"> CatotheElder:</div>\n<blockquote>\n<p>A step in the right direction, but still a way to go:</p>\n<ol>\n<li>\n<p>Contrary to what is stated in the post, recent AI analysis has not cleared P-521 from having likely embedded defects and back doors. There is no good explanation for why curve candidates were skipped during its generation process, and the choice of parameters is suspect. <strong>This is not a safe curve to bet Bitcoin\u2019s future on</strong>. Satoshi avoided NSA curves for good reason, this curve already existed when Satoshi created Bitcoin.</p>\n</li>\n<li>\n<p><strong>Therefore we need to have a stand-alone secp256k1 option for users who find the urgency of this fork unwarranted based on available information</strong> (which does not prove that secp256k1 is even remotely close to being broken and if anything means that the overall panic may be from AI finding the NSA backdoors in other curves, not Bitcoin). If we imagine a plausible scenario where P-521 had a backdoor, and SHRINCs, (a new and unproven scheme), was later found to have flaws or unintended consequences, we would have created a nightmare scenario for Bitcoin where it\u2019s very survival would be in jeopardy. There is no good enough reason to minimize the only battle tested ECC that has endured 17 years with a $1 trillion+ bounty - having intellectual humility would counsel us to keep it.</p>\n</li>\n<li>\n<p>There is an apparent conflict in the post: In one section is states that \u201cVariants of (1), (2), and (3) above with a secp256k1 BIP-0340 2) public key and signature added to obtain additive security with what exists today.\u201d However, in a later section it seems to contradict itself when you say \u201cAs we intend not to offer secp 256k1 signatures in this output type, a Taproot construction is not feasible.\u201d So are secp256k1 signatures included to combine with others or not? Is there still the intent to deprecate them later?</p>\n</li>\n</ol>\n</blockquote>\n</aside>\n<p>30 years of scrutiny have revealed no way to \u201cbackdoor\u201d a (prime-order) elliptic curve. You cannot prove a negative. And no valid curves were \u201cskipped\u201d from the recently revealed timestamp seed in the creation of P-521. K curves, on the other hand, DO have a known EXTRA geometric symmetry that P curves do not (which enables the GLV endomorphism). So technically, K curves are \u201cweaker\u201d than P curves. That\u2019s why the NSA didn\u2019t use them for classified secrets and instead opted for their own R curves.</p>\n<p>Regardless, none of this matters, given that the security update is additive anyway.</p>\n<p>INFINITE THANKS TO THE AUTHORS!! <strong>ACK!</strong> LFG! <img src=\"https://delvingbitcoin.org/images/emoji/twitter/rocket.png?v=16\" title=\":rocket:\" class=\"emoji\" alt=\":rocket:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>",
   "post_number": 17,
   "post_type": 1,
-  "posts_count": 57,
+  "posts_count": 101,
   "updated_at": "2026-12-18T02:04:23.927Z",
-  "reply_count": 1,
+  "reply_count": 2,
   "reply_to_post_number": 9,
   "quote_count": 1,
-  "incoming_link_count": 1,
-  "reads": 120,
-  "readers_count": 119,
-  "score": 109.0,
+  "incoming_link_count": 2,
+  "reads": 158,
+  "readers_count": 157,
+  "score": 156.6,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 5
+      "count": 7
     }
   ],
   "moderator": false,
@@ -63,11 +63,16 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 5
+      "count": 7
+    },
+    {
+      "id": "-1",
+      "type": "emoji",
+      "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 5,
+  "reaction_users_count": 8,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

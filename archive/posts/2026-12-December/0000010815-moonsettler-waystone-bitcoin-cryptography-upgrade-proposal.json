@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"friendsofbitcoin\" data-post=\"14\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/friendsofbitcoin/48/3170_2.png\" class=\"avatar\"> friendsofbitcoin:</div>\n<blockquote>\n<p>Those who prefer slightly smaller vB txs can keep using older address</p>\n</blockquote>\n</aside>\n<p>This often repeated and faulty argument completely misses the point about spend time optionality.</p>",
   "post_number": 18,
   "post_type": 1,
-  "posts_count": 57,
+  "posts_count": 101,
   "updated_at": "2026-12-18T02:05:27.246Z",
   "reply_count": 1,
   "reply_to_post_number": 14,
   "quote_count": 1,
-  "incoming_link_count": 4,
-  "reads": 115,
-  "readers_count": 114,
-  "score": 63.0,
+  "incoming_link_count": 5,
+  "reads": 149,
+  "readers_count": 148,
+  "score": 89.8,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -63,11 +63,16 @@
     {
       "id": "+1",
       "type": "emoji",
+      "count": 2
+    },
+    {
+      "id": "-1",
+      "type": "emoji",
       "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

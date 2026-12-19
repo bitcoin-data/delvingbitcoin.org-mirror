@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"Specter1\" data-post=\"22\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/specter1/48/3098_2.png\" class=\"avatar\"> Specter1:</div>\n<blockquote>\n<p>My concern is that we could end up debating this indefinitely.</p>\n</blockquote>\n</aside>\n<p>The points I made are somewhat orthogonal to the question of secp256k1 only leaves, it directly addressed a specific argument that is very often repeated and plain wrong: that people who want to use secp256k1 only, should just use legacy address types! It\u2019s an obvious non-solution.</p>\n<p>The design of this proposal also rules out any statements along the line that \u201coh z addresses are quantum proof!\u201d being generally true. Which I don\u2019t mind, just want to point it out.</p>",
   "post_number": 24,
   "post_type": 1,
-  "posts_count": 57,
+  "posts_count": 101,
   "updated_at": "2026-12-18T02:52:25.654Z",
   "reply_count": 0,
   "reply_to_post_number": 22,
   "quote_count": 1,
   "incoming_link_count": 4,
-  "reads": 101,
-  "readers_count": 100,
-  "score": 85.2,
+  "reads": 136,
+  "readers_count": 135,
+  "score": 107.2,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 3
+      "count": 4
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 3
+      "count": 4
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 3,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -1505,3 +1505,21 @@ Ultimately, I believe the long-term security of the system as a whole should tak
 
 -------------------------
 
+AdamISZ | 2026-12-18 18:28:41 UTC | #108
+
+[quote="Specter1, post:107, topic:3485"]
+But given the potential systemic consequences of continued reliance on secp256k1, I think that’s a reasonable premium to pay.
+[/quote]
+
+Is it still reasonable if it reduces the uptake of the new output type by a huge amount? You say, well the new output type doesn't give the security we want, but I say, it categorically does give *exactly* the security you want, for people who want to use it the way you think is better, and it gives *a decent amount* of the security you want, for people who want to use it the way I'm suggesting.
+
+On the details, you may be right that it isn't a huge difference in vbytes (in fact it might even be better than you say, as per Dryja's suggestion of using an AND condition over the sigma protocols, may be somewhat less raw bytes than that ... but sure let's not overcomplicate). I'm not sure that it really changes the principle; a negative fee disincentive against choosing something with *some* quantum safety is already bad, and on:
+
+[quote="Specter1, post:107, topic:3485"]
+I understand that your example assumes good public key hygiene. But as we’ve already discussed, and as [Faycal’s numbers](https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637) illustrate, public key hygiene across the ecosystem is already pretty poor. And that’s without accounting for xpubs shared with third parties. I think it’s far too risky to design around the assumption that this will significantly improve with a new output type.
+[/quote]
+
+This is my real point; you can't design protocols to have no footguns from stronger security to weaker security at all, unless you remove any flexibility at all. Because sometimes people choose the weaker security option, for 'reasons', whether you judge them good or bad. See my custom script argument above, which I think is actually stronger than this "fee sensitive user" argument, that this line of reasoning is not ... reasonable.
+
+-------------------------
+

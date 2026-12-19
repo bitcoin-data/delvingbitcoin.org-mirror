@@ -7,15 +7,15 @@
   "cooked": "<p>I appreciate the very serious and persistent efforts of those behind this proposal.</p>\n<p>I want to just repeat my own preference: I want the ability to combine secp256k1 with a hash-based signature algorithm (say SHRINCS) under a merkle root.</p>\n<p>That doesn\u2019t mean I don\u2019t want <em>this</em> proposal.</p>\n<p>If the two are not compatible (and I can see the arguments, even if I don\u2019t fully agree), then: porque no los dos?</p>\n<p>Why can\u2019t we have both new output types? That\u2019s the thing I think a lot of opponents are missing: this output type\u2019s existence should not (well, <em>cannot</em>) rule out another output type. I would prefer, warts and all, that a secp256k1 leaf was included here, but I honestly think having 2 output types is better. By adding more options, there is less contention between people who have slightly different security models.</p>\n<p>The \u2018buffet\u2019 approach might not feel very smart in some ways, but it\u2019s much, much more justified in an environment of brutally low amounts of information, which is exactly where we are. \u201cAttacks\u201d coming to light which use vastly more information processing than brute force, and while I personally think it unlikely that the number of bits of work in those attacks falls anywhere close to practical, others might disagree.</p>",
   "post_number": 35,
   "post_type": 1,
-  "posts_count": 57,
+  "posts_count": 101,
   "updated_at": "2026-12-18T10:09:58.997Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 0,
-  "reads": 73,
-  "readers_count": 72,
-  "score": 44.6,
+  "incoming_link_count": 1,
+  "reads": 115,
+  "readers_count": 114,
+  "score": 103.0,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 5
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 5
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 5,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

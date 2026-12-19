@@ -375,9 +375,9 @@ So honestly, I think this proposal is already a good compromise and ACK.
 
 -------------------------
 
-deuteragenie | 2026-12-18 08:21:16 UTC | #31
+deuteragenie | 2026-12-18 17:04:13 UTC | #31
 
-Thank you Peter and the team for listening and taking into account the concerns expressed on the previous proposal.
+Thank you Pieter and the team for listening and taking into account the concerns expressed on the previous proposal.
 
 I fully support the revised proposal.  Let's go !
 
@@ -733,6 +733,737 @@ We’re also assuming that whoever discovers a practical attack will be kind eno
 One could argue that the same reasoning could be applied to anything, including SHA-256. But we don’t have two AI labs reporting cryptographic weaknesses, followed by some of the world’s largest technology and security companies simultaneously accelerating a transition away from SHA-256.
 
 We do, however, have precisely that kind of response around 256-bit elliptic curves, with companies like [Google](https://bugzilla.mozilla.org/show_bug.cgi?id=2104141#c1), [Amazon](https://bugzilla.mozilla.org/show_bug.cgi?id=2104139#c1) and [Mozilla](https://blog.mozilla.org/en/mozilla/post-quantum-transition/) moving towards P-384.
+
+-------------------------
+
+gmaxwell | 2026-12-18 16:29:03 UTC | #59
+
+[quote="optout, post:56, topic:3789"]
+If a user is worried about a secp256k1 Q day, he **should not** leave a **secp256k1-only** option open (decided at address creation-time).
+
+If a user is not worried about a secp256k1 Q day, he can continue to use “legacy” segwit/taproot addresses.
+
+For an existing output, the user can choose which spend path to use, but cannot choose which spend paths are open. It’s possible to choose not to use a spend path, but it’s not possible to “close” an existing spend path. So I don’t see the value of a secp256k1-only option within P2MR, unless I misunderstand some part of the picture.
+
+[/quote]
+
+I'm struggling to understand why some can't seem to understand how this position is mistaken.
+
+For the umpteenth time:  If the vulnerable leaf (and the xpub to generate it) is not yet disclosed to a potential attacker, that path is not yet 'open'. The user can just move funds using a secure path.  They may have some race right as the attack is discovered as a result, but that may be an economically rational risk considering vs fee considerations for frequently used and lower value coins. Using an old output type doesn't help because it doesn't have an option of a secure move alternative.  Supporters of this proposal must inherently understand it, because the proposal adopts 521r which is helpful under the same sorts of conditions.
+
+Unrevealed scripts cannot just be "guessed" -- not without off network private information such as an xpub. Which is again, why having 521r in this proposal does not moot having something stronger.
+
+It is also not the case that someone (foolishly IMO) unconcerned about the security of k1 should be equally happy just using prior address types: major parties have been \*quite\* explicit about their desire to increase the value of their coins by creating forks which reduce the supply of coins by disabling the coins of anyone less proactive in upgrading.  Someone with no concern about k1's security should still very much want to be able to recapture the market value of their own coins lost to those forks by being able to sell on them which requires having a spending path they wouldn't disable.
+
+So the loss of functional isn't an irrelevancy, it's a real loss.
+
+-------------------------
+
+moonsettler | 2026-12-18 16:26:08 UTC | #60
+
+[quote="Specter1, post:58, topic:3789"]
+I’ve made this point before, but I don’t think Bitcoin can afford to wait for more information.
+[/quote]
+
+That is orthogonal to the question? The question was "What constitutes as evidence?". You don't have to convince me about the importance of timely migration. I have been advocating for this work to begin for years. We are already too late in terms of market impact.
+
+-------------------------
+
+optout | 2026-12-18 16:41:18 UTC | #61
+
+[quote="gmaxwell, post:59, topic:3789"]
+For the umpteenth time: If the vulnerable leaf (and the xpub to generate it) is not yet disclosed to a potential attacker, that path is not yet ‘open’
+[/quote]
+
+Thanks for spelling this out, point taken!
+
+So, if a user has an output with a secp256k1-only spend path and also other "fallback" spend path(s), and keeps the public key of this output secret (as well as its XPub), then he can use the secp256k1 path normally for as long as secp256k1 is considered safe. When this is no longer the case, he can use a fallback path, without worrying about the funds being stolen through the compromised secp256k1 path, or while in the mempool.
+
+-------------------------
+
+Jonny1000 | 2026-12-18 16:43:45 UTC | #62
+
+[quote="gmaxwell, post:59, topic:3789"]
+major parties have been \*quite\* explicit about their desire to increase the value of their coins by creating forks which reduce the supply of coins by disabling the coins of anyone less proactive in upgrading. Someone with no concern about k1’s security should still very much want to be able to recapture the market value of their own coins lost to those forks by being able to sell on them which requires having a spending path they wouldn’t disable.
+
+[/quote]
+
+The "major parties" who want to freeze coins and then potentially have a chainsplit, could want to freeze a K1 path in P2MR also.
+
+-------------------------
+
+gmaxwell | 2026-12-18 16:55:05 UTC | #63
+
+[quote="Jonny1000, post:62, topic:3789"]
+The “major parties” who want to freeze coins and then potentially have a chainsplit, could want to freeze a K1 path in P2MR also.
+
+[/quote]
+
+Absolutely, -- the whole concept is to use the reality (or pretext...) of a cryptosystem weaking to justify it.  But that's why everyone should want a z address: so they can have a branch that the freezers can't make an excuse to freeze. Even if they never plan to use that branch on Bitcoin they could use it on the freezyfork. (and, of course, use it on Bitcoin if it turned out their assumptions were wrong)
+
+[quote="optout, post:61, topic:3789"]
+then he can use the secp256k1 path normally for as long as secp256k1 is considered safe
+
+[/quote]
+
+Right, and 'safe' is also a time varying function of the market value of the coins. If the best-believed attack is an L\_(1/2,2) attack requiring 2^85 operations per key non-amortizable and has a energy floor of $8 million dollars, then a $100 output probably has nothing to fear from it-- but it could have a lot to fear from tx fees in a world where higher value outputs and more conservative users are using larger signatures..  But attacks improve and market prices change, so what might have seemed secure before may not be so great at the spend time.  This is why having optionality for more security is good.
+
+-------------------------
+
+Jonny1000 | 2026-12-18 16:54:19 UTC | #64
+
+Ah ok got it. You have a z address, with say a SHRINKS leaf and a secp256k1 leaf and then you are safe from any freeze.
+
+So someone who is:
+
+1. Not at all worried about a break in the k1 curve
+2. Worried about a potential freeze or chainspit related to the banning of k1 spends
+
+Would probably want the option of a K1 only leaf in P2MR
+
+-------------------------
+
+Specter1 | 2026-12-18 16:56:06 UTC | #65
+
+[quote="gmaxwell, post:59, topic:3789"]
+If the vulnerable leaf (and the xpub to generate it) is not yet disclosed to a potential attacker, that path is not yet ‘open’.
+
+[/quote]
+
+I understand that, and I agree that excluding standalone secp256k1 represents a genuine loss of functionality. Although I would expect experienced users who wish to continue using secp256k1 to be capable of managing that risk on existing output types, including potentially submitting transactions directly to miners to avoid public mempool exposure should the need arise.
+
+I recognise that this isn’t equivalent to having a SHRINCS fallback. My concern is more about how this plays out at scale.
+
+I have little doubt that most people participating in this discussion are perfectly capable of maintaining good public key hygiene. What I’m less convinced of is how representative we are of the wider Bitcoin ecosystem.
+
+Looking at [Faycal’s numbers](https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637?utm_source=chatgpt.com), 5.29 million BTC were exposed through reuse alone, and 86.9% of that value was received **after** the corresponding key or script was already public. And that’s without accounting for xpubs shared with third parties.
+
+I don’t see why we should expect this behaviour to change significantly with a new output type.
+
+> That may be an economically rational risk considering vs fee considerations for frequently used and lower value coins.
+
+But how does an ordinary user realistically assess that risk? What constitutes a low-value UTXO today might look very different in a few years, depending on both the price of bitcoin and how quickly the cost of an attack falls. We don’t even know what that cost might be today. Any threshold we consider acceptable now would be largely arbitrary and subject to change over time.
+
+We also shouldn’t assume that every potential attacker would be motivated by financial gain.
+
+I think much of the disagreement comes down to how much weight we give to individual versus systemic risk. Something can be perfectly rational for an experienced Bitcoin user and still become a risk to everyone when adopted at scale.
+
+Personally, I’m uncomfortable with the protocol offering an option to the general public whose safety in the event of a cryptographic break depends so heavily on users understanding the subtleties of public key exposure.
+
+I’m also concerned about how this plays out over time. If a few years go by without anything happening, people may gradually regain confidence in secp256k1, accumulate more funds under that assumption and become less cautious about reusing addresses or sharing their xpubs. By the time something actually happens, we could find ourselves facing much of the same problem we’re trying to solve today.
+
+-------------------------
+
+sipa | 2026-12-18 17:10:27 UTC | #66
+
+[quote="Specter1, post:65, topic:3789"]
+I think much of the disagreement comes down to how much weight we give to individual versus systemic risk. Something can be perfectly rational for an experienced Bitcoin user and still become a risk to everyone when adopted at scale.
+[/quote]
+
+I think this is indeed the most fundamental point of contention here.
+
+My concern, and the goal of this proposal as far as I am concerned, is preventing an erosion of the confidence in Bitcoin's security as a whole.
+
+It is not about any individual user's coins. Of course the protocol should offer usable options for them to secure their coins, but it cannot prevent anyone from doing wholly inadvisable things (ranging from leaking their private key, or using an OP_TRUE script).
+
+It is instead about not incentivizing the adoption *at scale* of things that over time may leave many users' coins exposed. My specific threat model is a situation in which a new-cryptography output gets activated, and a large portion of users and coins move to it, but in practice keep using standalone secp256k1 paths, even though they may have others. This will protect the few users who practice good key hygiene, but the majority will keep reusing addresses and whatnot. If a sudden catastrophic secp256k1 break happens, it will undermine confidence in Bitcoin as a whole, and the entire difficult migration we undertook will be for naught.
+
+Bitcoin's defining value proposition is ability to rely on its guarantees. That takes many forms, and long-term confidence in the cryptography used to protect people's coins is one of them. A migration to a new output type where many keep using standalone secp256k1 does not address this.
+
+-------------------------
+
+gmaxwell | 2026-12-18 17:24:53 UTC | #67
+
+[quote="Jonny1000, post:64, topic:3789"]
+1. Not at all worried about a break in the k1 curve
+
+[/quote]
+
+Yes. Or they are worried about it, but also expect it to be uneconomical to apply to their own output any time soon--- e.g. worried that it might be broken such that with tremendous cost per key a private key could be recovered. Not worried that out of nowhere a speak and spell could crack it.  And they're using a wallet such as bitcoin core or electrum that doesn't send xpubs to third parties.  They don't need to be foolish or reckless to continue to want the option of a spend time choice to use k1, just economically self-interested.
+
+[quote="Specter1, post:65, topic:3789"]
+Although I would expect experienced users who wish to continue using secp256k1 to be capable of managing that risk on existing output types
+
+[/quote]
+
+How exactly do you expect them to manage the risk that large financial firms create a well funded fork that just excludes their coins outright under the pretext that they're insufficiently secure in a self-interested move to profit from the event?
+
+[quote="Specter1, post:65, topic:3789"]
+and 86.9% of that value was received **after** the corresponding key or script was already public
+
+[/quote]
+
+and look at how much that number has dropped recently-- reality is the vast majority of coins there were from exchanges themselves which were intentionally doing so and have begun cutting it out.  But in any case this is a great argument that it shouldn't be a typical behavior, not that it shouldn't be possible.  If we continue you argument against possibility, then it's an argument against having any support at all for anything but the strongest possible scheme.
+
+What is the value of shrincs if you're going to assume security is limited by the weakest cryptosystem \*possible\* under the address type even when users may not choose to use it at all?
+
+[quote="Specter1, post:65, topic:3789"]
+I don’t see why we should expect this behaviour to change significantly with a new output type.
+
+[/quote]
+
+Bitcoin's security fundamentally depends on economics, as that's the only thing that prevents reorgs and all manner of other attacks. It's an additional risk to depend on economics-- sure, but not one that any bitcoin user can reject or disregard.
+
+
+This is also connected to some of the comparisons with outside of bitcoin deployments don't make a lot of sense-- most of the PQ push has been key exchange, because privacy is vulnerable to store and decrypt attacks. Bitcoin's primary usecase is \*authentication\* and until this latest attack almost nothing was being done about PQ auth in industry, at it's treated as 'you can deploy it when it's needed'.  Optionality in a branch would be bitcoin's analog of 'deploy it when needed'.
+
+To be clear I'm not arguing any wallet should be making k1 only branches for ordinary general use cases. It's a special considerations for use cases where the fee concerns dominate, including things like payment channels or petty cash. As far as helping users making good choices-- that's what wallet software is for, not the single protocol we're all forced to share.
+
+[quote="Specter1, post:65, topic:3789"]
+What constitutes a low-value UTXO today might look very different in a few years,
+
+[/quote]
+
+Which was a point I explicitly made: We don't know the coin value at spend time until spend time, the fee conditions, or the presumed security of any scheme-- which is why spend time is a pretty useful time to decide on the cryptosystem.
+
+-------------------------
+
+edil.medeiros | 2026-12-18 17:18:00 UTC | #68
+
+[quote="gmaxwell, post:59, topic:3789"]
+It is also not the case that someone (foolishly IMO) unconcerned about the security of k1 should be equally happy just using prior address types: major parties have been \*quite\* explicit about their desire to increase the value of their coins by creating forks which reduce the supply of coins by disabling the coins of anyone less proactive in upgrading. Someone with no concern about k1’s security should still very much want to be able to recapture the market value of their own coins lost to those forks by being able to sell on them which requires having a spending path they wouldn’t disable.
+
+[/quote]
+
+I see, that's a viewpoint I hadn't considered, that people would want to protect from future political decisions about consensus change.
+
+Still trying to understand the trade-offs. If I keep coins on legacy outputs, I would expect any serious proposal to disable them to give active users time to move. Not out of benevolence, but because a contentious soft fork takes time to cook and deploy. Of course, it's hard to predict how much slack one would actually have to move, especially if everyone tries to migrate simultaneously.
+
+Having standalone 256k1 in P2MR is indeed a way to hedge against that risk without having to adopt new cryptographic assumptions today.
+
+But couldn't that also strengthen the case for disabling legacy outputs in the future? If the new output type is successful and widely adopted, proponents of such a fork could argue that everyone had plenty of time to move, even without changing cryptography.
+
+More generally, I'm not sure there's any way to protect against future consensus changes through the design of an output type. A fork can always introduce new restrictions, including disabling standalone 256k1 in P2MR. The protection against such changes seems to be the social and economic difficulty of coordinating them, for good or for bad.
+
+Of course, that doesn't mean we can't protect against particular scenarios, as you're suggesting. But I'm struggling to see how much weight we should give to those hypothetical future political decisions when designing the consensus rules today. They seem even harder to predict than the cryptographic threats we're trying to address, to know adding security margin against 256k1 degradation, which uncertainty is more about when than if that will happen.
+
+-------------------------
+
+gmaxwell | 2026-12-18 17:36:11 UTC | #69
+
+[quote="edil.medeiros, post:68, topic:3789"]
+More generally, I’m not sure there’s any way to protect against future consensus changes through the design of an output type. A fork can always introduce new restrictions, including disabling standalone 256k1 in P2MR.
+
+[/quote]
+
+I must have been unclear as Johnny seems to have had the same misread.  I'm not suggesting that people want to use k1 in Z addresses because they think it will keep their k1 from being disabled in a tokenomics freezer fork.  It would assuredly be disabled there.  But they want to use a Z address so they're able to have a shrincs spend path that wouldn't credibly be disabled there.
+I fully agree that you can't protect against people creating forks-- anyone can create one at any time for any reason, it's an inherent and desirable property of the system although it's sometimes annoying and creates costs (just like any other freedom!).   But people can act to maximize their ability to spend their coins in forks that they can reasonably anticipate others creating.  At times in the past that meant sticking on legacy outputs (as there was a fad in creating segwitless forks), today that means having a PQ 'safe' spending path.
+
+I'd counter that leaving out functionality here is exactly the kind of designing against future hypothetical that you're cautioning against.  Being flexible and letting god^wthe market sort it out is the alternative.
+
+-------------------------
+
+josh | 2026-12-18 17:38:55 UTC | #70
+
+[Public key recovery](https://delvingbitcoin.org/t/public-key-recovery-for-ec-leaves-in-p2mr-bip-360/2603) for secp521r1-only spends is an interesting idea that could meaningfully reduce transaction weight for many users (through a special leaf type that eliminates the explicit 66-byte public key).
+
+I assume this was considered, but could you elaborate on why this wasn't included in the proposal? Was there an intentional attempt to preserve batch verification?
+
+-------------------------
+
+Specter1 | 2026-12-18 17:43:20 UTC | #71
+
+[quote="gmaxwell, post:67, topic:3789"]
+To be clear I’m not arguing any wallet should be making k1 only branches for ordinary general use cases. It’s a special considerations for use cases where the fee concerns dominate, including things like payment channels or petty cash. As far as helping users making good choices-- that’s what wallet software is for, not the single protocol we’re all forced to share.
+
+[/quote]
+
+I completely agree that standalone secp256k1 shouldn’t be the default for ordinary wallets. Where I think we disagree is on how confident we can be that it won’t become exactly that.
+
+If I could be reasonably confident that standalone secp256k1 would remain an advanced option, tucked away in wallet settings and requiring users to explicitly opt in, I wouldn’t be opposed to it at all.
+
+By including standalone secp256k1 in P2MR, aren’t we implicitly telling both wallet developers and users that we consider it secure enough to deploy? Do we realistically expect every Bitcoin user to understand what a public key is, how it can be exposed and what precautions they need to take to keep it private?
+
+Given the additional complexity of supporting SHRINCS and the lower fees associated with secp256k1, as you pointed out yourself, what incentive would a wallet have to avoid simply making secp256k1 the default, even for ordinary users?
+
+And why should we assume that wallet developers are necessarily better placed to make that decision? They have different incentives, different opinions on the risks involved, and in many cases commercial interests. Some may simply choose the cheapest and easiest implementation the protocol allows.
+
+My concern is that by leaving this entirely up to wallet developers, we’re relying on them to exercise the very restraint we’re unwilling to exercise at the protocol level.
+
+> What is the value of shrincs if you’re going to assume security is limited by the weakest cryptosystem \*possible\* *nder the address type even when users may not choose to use it at all?*
+
+I’m not arguing that Bitcoin should only support the strongest possible cryptographic scheme. I’m arguing that there’s a difference between offering several schemes with different security margins and continuing to incentivise reliance on the very scheme that prompted this migration in the first place.
+
+> and look at how much that number has dropped recently-- reality is the vast majority of coins there were from exchanges themselves which were intentionally doing so and have begun cutting it out. But in any case this is a great argument that it shouldn’t be a typical behavior, not that it shouldn’t be possible. If we continue you argument against possibility, then it’s an argument against having any support at all for anything but the strongest possible scheme.
+
+Yes, and I think the fact that this has happened so recently is worth considering. People tend to take extra precautions when they perceive an immediate threat. The question is whether that behaviour persists once the sense of urgency fades.
+
+It’s a bit like narrowly avoiding a car accident. You’re probably going to be particularly careful for the rest of that journey, but how much will it affect the way you drive six months later?
+
+If several years go by without a practical attack materialising, I wouldn’t be surprised to see confidence in secp256k1 gradually return and some of those same bad habits creep back in.
+
+-------------------------
+
+gmaxwell | 2026-12-18 17:53:09 UTC | #72
+
+I have no insight from the proposal authors, but recovery based signatures are the subject of a (potentially invalid) formerly-certicom patent which is being actively litigated against a number of Bitcoin companies due to its use in signmessage.
+
+This is an example of the potential peril of patent non-disclosure in these discussions that I raised previously on delving.
+
+But you are right that a {h(p),e,s} signature would be 130 bytes compared to 198 bytes for {P,R,s}.
+
+At least if its defined to use 256-bit e someone would potentially have the option of creating a compressed storage/wire format that used the {h(p),e,S} after the patent issues were resolved, at least if some care is taken in how the hashes of the pubkey is setup.
+
+-------------------------
+
+AdamISZ | 2026-12-18 18:38:58 UTC | #73
+
+[quote="oryhp, post:49, topic:3789"]
+In short, if the goal is to create an output where coins have >k1 security, then offering k1 doesn’t make much sense. And if the goal is to offer ≥k1 security, then it *might* make sense. So are we targeting >k1 or ≥k1? I think that’s where most of the disagreement comes from.
+[/quote]
+
+If a secp256k1 leaf is added, both your Group 1 and Group 2 can be satisfied. Group 1 can simply never use the secp256k1 leaf. The argument is not about how to satisfy those two groups; the arguments (from the proposers) center around preventing *other* people (here, Group 2) from doing what *they* (the proposers) see as dangerous. That's why there's even any arguing going on here.
+
+-------------------------
+
+AdamISZ | 2026-12-18 19:00:39 UTC | #74
+
+This isn't a good reason to ACK it, imo. A person wanting secp256k1 only pays substantially more in space/fees, here; while it is also an argument *against* the idea that "if bc1z is hybrid-only we don't have the danger that people will use secp256k1 only". So it's more like 2 different reasons to prefer a variant with a secp256k1 only leaf.
+
+-------------------------
+
+neha | 2026-12-18 19:42:04 UTC | #75
+
+[quote="edil.medeiros, post:25, topic:3789"]
+If you consider 256k1 fine, just keep using Taproot (or Segwit if you’re concerned with exposing public keys). If you want a SHRINCS fallback while continuing to spend with 256k1 alone, I understand the convenience, but that fallback doesn’t protect your coins against an attacker who can satisfy the 256k1 leaf.
+
+[/quote]
+
+But these are *exactly* the reasons why people want the opportunity to have a bare secp256k1 leaf.
+
+1. They want to use tapscript (which they can't in other output types), and they do not want a bare secp256k1 public key on chain (which P2TR requires)
+2. They would like the option to include a SHRINCS or P-251 leaf that they can decide to use (or not) at spend time, evaluating the risk
+3. They intend to keep the secp256k1 public key private, and if they don't, they understand the risk they are taking.
+
+I am not saying I agree with this positioning, but I don't think it's wise to dismiss it. It's real and there are hard tradeoffs here.
+
+-------------------------
+
+neha | 2026-12-18 19:18:57 UTC | #76
+
+This is not entirely true. While it gives you the same *security* as a bare secp256k1 key, you still have to pay the on-chain fee costs of providing the (well-known) P-521 signature.
+
+-------------------------
+
+edil.medeiros | 2026-12-18 19:22:51 UTC | #77
+
+[quote="gmaxwell, post:69, topic:3789"]
+But they want to use a Z address so they’re able to have a shrincs spend path that wouldn’t credibly be disabled there.
+
+[/quote]
+
+Oh, I see.
+
+One can still argue that they can still achieve it by using an insecure private key in a P-521 + 256k1 hybrid. I concede that it has additional costs, but we can't say it's technically more convoluted than some second layer designs (e.g. covenant-less Ark) that have to work around considerable consensus limitations.
+
+Of course, there's an important difference: those constraints were already in place, while here we're designing a change that could accommodate bare 256k1 more conveniently. But I wonder why the concern with systemic risks over individual convenience, which has been an important restraining factor in covenant discussions, wouldn't apply here too.
+
+My concern is that wallets may adopt P2MR while continuing to rely exclusively on 256k1, so we end up with a lot of coins supposedly migrated to stronger cryptography that aren't really protected against a break of 256k1.
+
+As I argued in https://delvingbitcoin.org/t/the-need-for-an-expectation-of-ecc-disabling-in-new-output-types/3485/99 , I think there's some fundamental dilemma at play: exclusivity and control of coins. We need both for Bitcoin to function as property, which in turn is essential for its monetary properties. Your point helps protect the latter: users can keep using the cryptography they trust including for an adversarial scenario where a future fork will disable ECC spending altogether. That's a legitimate use case I hadn't considered.
+
+But the scenario driving the current consensus change is one in which 256k1 may no longer be trustworthy enough to guarantee exclusive control over coins (which seems more plausible to me). If an attacker can break 256k1 and the public key is known, the SHRINCS fallback doesn't protect the coin; i.e. the system gets more fragile on the aspect of exclusive control of coins in general. We're still relying on public-key secrecy, which is shaky ground to build upon. By adding the bare 256k1 we lose the ability to reason about the security margins of the system as a whole to have to reason about individual coins, an impossible task since we don't know the scripts in advance.
+
+I don't know which effect would dominate, and I think that's the actual trade-off we should be discussing, how we design for two (apparently) conflicting goals. I guess my disagreement is about the role of consensus design. I think the new output type should establish a reasonable baseline to ensure we all feel we own our coins, even if people can deliberately work around it.
+
+I can probably live with leaving the market find some good (if not optimal) operating point from incomplete local information, that's what they do best. I just think we are moving from a known regime that worked so far for us (to know, have an understandable security margin as a whole and leave individual constructions manage individual risk and innovation) to a world in which we are also delegating the security margin decision to the individuals in the market. That's a whole new (and scary) world.
+
+[quote="neha, post:75, topic:3789"]
+I am not saying I agree with this positioning, but I don’t think it’s wise to dismiss it. It’s real and there are hard tradeoffs here.
+
+[/quote]
+
+Not trying to dismiss anyone for the sake of proving them wrong, but to challenge and find the flaws in my own reasoning in the opening, which @gmaxwell helped me see a legit justification that was not clear to me. Sorry if I sounded like that.
+
+-------------------------
+
+neha | 2026-12-18 19:33:36 UTC | #78
+
+[quote="Specter1, post:65, topic:3789"]
+I don’t see why we should expect this behaviour to change significantly with a new output type.
+
+[/quote]
+
+Because the fundamental security of this new output type *depends* on you not engaging in this behavior, which wasn't true before (you couldn't lose money by revealing your public key in the wrong circumstances).
+
+I'm not saying it will be easy to make people understand that (or if it's even possible at scale) but there is definitely a reason why we should expect the behavior to change!
+
+-------------------------
+
+neha | 2026-12-18 19:42:40 UTC | #79
+
+[quote="edil.medeiros, post:77, topic:3789"]
+Not trying to dismiss anyone for the sake of proving them wrong, but to challenge and find the flaws in my own reasoning in the opening, which @gmaxwell helped me see a legit justification that was not clear to me. Sorry if I sounded like that.
+
+[/quote]
+
+Fair! I shouldn't have attributed that intention to you, and edited my post to remove it. Thanks for pointing that out.
+
+-------------------------
+
+oren-z0 | 2026-12-18 19:54:21 UTC | #80
+
+[quote="sipa, post:66, topic:3789"]
+It is instead about not incentivizing the adoption *at scale* of things that over time may leave many users’ coins exposed.
+
+[/quote]
+
+For many people, Waystone is also a proposal that incentivizes users to switch to a novel implementation of secp521r1, potentially playing into the hands of a FUD-driven social attack (given that there is still no conclusive evidence of a vulnerability in secp256k1). Personally, I plan to move my coins to a `(secp256k1 + secp521r1) || SHRINCS` wallet, knowing that a `secp521r1 || SHRINCS` wallet would be \~33% cheaper to spend from via the EC branch.
+
+Even if, like me, you're reluctant to place your trust entirely in a single elliptic curve, you might still find it unnecessarily restrictive to disallow secp256k1-only signers in a multisig setup, where one or more signers already use secp521r1.
+
+I'd like to propose two possible compromises between Waystone and HashCover:
+
+# **a. Mandatory secp521r1 + secp256k1**
+
+Both secp521r1-only, secp256k1-only will be disallowed for now (and either both secp521r1+SHRINCS, secp256k1+SHRINCS will be allowed or not). This would be the simplest solution to implement without giving either curve a cost advantage. Once more information becomes available about the latest AI findings and whether or not they apply to all 256-bit elliptic curves, we could revisit more cost-effective alternatives. Those who are worried that the other EC might reveal some information that they want to keep private, are welcome to use a fixed guessable private key for that other signature (e.g. "4").
+
+# **b. Padded secp256k1**
+
+Under P2MR, require secp256k1 public keys and signatures to be zero-padded to match the sizes of their secp521r1 counterparts.
+
+This would likewise eliminate any cost advantage for either curve and prevent irresponsible wallet manufacturers from marketing a secp256k1-only wallet as the "cheaper" P2MR-compatible option.
+
+Although I personally wouldn't use this approach in a singlesig wallet, I think it could be useful for more cost-effective multisig setups.
+
+-------------------------
+
+oryhp | 2026-12-18 20:24:23 UTC | #81
+
+[quote="AdamISZ, post:73, topic:3789"]
+If a secp256k1 leaf is added, both your Group 1 and Group 2 can be satisfied. Group 1 can simply never use the secp256k1 leaf.
+
+[/quote]
+
+Apologies, I should have been clearer. In terms of actions a user can make, >k1 is a subset of ≥k1, so we can indeed satisfy both groups. However, in terms of outputs (properties), it doesn't necessarily preserve them. For instance, the `outputs should have security strictly above k1 (>k1)` property gets broken.
+
+[quote="AdamISZ, post:73, topic:3789"]
+the arguments (from the proposers) center around preventing *other* people (here, Group 2) from doing what *they* (the proposers) see as dangerous.
+
+[/quote]
+
+I think that's a part of it, but my view is slightly different. To simplify, I've thought of Bitcoin as:
+
+order = secured by physics (PoW)
+
+
+state transitions = secured by (unbreakable) math, assuming no crqc
+
+The order of blocks is probabilistic (by design) so one could easily imagine attacks on it. The signatures securing state transitions, though, was the safest thing in the entire system for me, precisely because it's security rests on math alone. Transitions are secure at all points in time. For days I've seen numerous discussions how users can decide if their outputs are worth stealing. In my mind, the idea of users calculating if their outputs are economically safe switches security from math-only to math\*economics. I'm also uneasy about potentially spreading the use of one-way functions (k1) for which we are getting some (untrusted, but persistent and from different sources) signals that they may soon become two-way functions. I understand wanting to protect non-technical users from shooting themselves in the foot, but I'd also want to maximize, within reason, the chance that the system relies on sound one-way functions. We can't guarantee that, and not getting any information about what the hell the attacks even are only makes it harder for everyone. But an upgrade to a bigger curve seems reasonable to me (not a cryptographer! :slight_smile:) and it's likely that a bigger curve will give us a stronger and longer lasting function against classical attacks. In short, I don't think of it as just about saving the users, I also want the system to use strong functions to protect the coins and not using solo k1 leaves means more people rely on a stronger function which I think may be a good thing. That said, I also understand the "give us all the legos to play with and leave us alone in the playground" point of view which is a bit less constrained.
+
+-------------------------
+
+Danblitz | 2026-12-18 20:41:48 UTC | #82
+
+With quantum any extra qbit matters since they don't scale linear, as per Satoshi, I don't know, he could have choose it because it was smaller.
+
+-------------------------
+
+ckuemmerle | 2026-12-18 20:45:07 UTC | #83
+
+I appreciate the clarification regarding systemic risk. I agree that the relevant question extends beyond the security of any individual user's coins.
+
+However, I think there is an important counterfactual to consider when assessing the systemic implications of allowing standalone secp256k1 spending paths.
+
+Excluding standalone secp256k1 from P2MR does not imply that the corresponding users will migrate to secp521r1 or SHRINCS. Some fraction may simply remain on existing output types, including P2TR, where their public keys remain exposed and no alternative cryptographic spending path is available.
+
+As @joostjager pointed out in [#37](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/37), maximizing adoption of outputs with a SHRINCS exit might be a worthwhile objective in itself.
+
+I would like to quantify one aspect of the incentives involved.
+
+### Transaction costs and throughput
+
+Consider two P2MR constructions, using braces to denote Merkle branches:
+
+* **A:** `{secp256k1, {secp521r1, SHRINCS}}`
+* **B:** `{secp521r1, SHRINCS}`
+
+Construction A provides access to all three cryptographic schemes, with secp256k1 at depth one. Construction B is supported by Waystone as proposed.
+
+Suppose we spend through the secp256k1 leaf in A and the secp521r1 leaf in B, in an otherwise identical singlesig transaction with one P2MR input and two P2MR outputs.
+
+Using the proposed signature and public key sizes, a one-byte scheme prefix and an implicit default sighash, I obtain the following estimates.
+
+|  | Construction A | Construction B |
+|----|----|----|
+| Public key | 32 B | 66 B |
+| Signature | 64 B | 131 B |
+| Leaf script | 35 B | 69 B |
+| Control block | 33 B | 33 B |
+| Raw transaction size | 275 B | 376 B |
+| Transaction weight | 686 WU | 787 WU |
+| Virtual transaction size | 172 vB | 197 vB |
+| Fee at 4 sat/vB | 688 sat | 788 sat |
+
+For comparison, an equivalent P2TR key-path transaction consumes 154 vB. Construction A would therefore reduce the additional cost of migrating from Taproot from 43 vB to 18 vB per transaction.
+
+As a thought experiment, suppose blocks consisted exclusively of these transactions. Under the existing 4 MWU block weight limit, allowing approximately 1,000 WU for block overhead, we would obtain:
+
+|  | Construction A | Construction B |
+|----|----|----|
+| Transactions per block | 5,829 | 5,081 |
+| Transactions per second | 9.72 | 8.47 |
+| Serialized block size | 1.60 MB | 1.91 MB |
+| Annual blockchain growth | 84.3 GB | 100.4 GB |
+
+Construction A would thus accommodate approximately **14.7% more transactions per block**, while also reducing storage and bandwidth requirements for this transaction profile.
+
+The empirical analysis of 4,997 blocks by @LearnBitcoin.com, referenced in [#48](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/48) and detailed in the [Hashcover thread](https://delvingbitcoin.org/t/hashcover-safeguard-ecc-break-with-mimimal-change/3559/43), suggests that the difference in required block weight could be even more pronounced for existing transaction patterns.
+
+I think these differences are significant, particularly given the considerable effort the Bitcoin community has historically invested in improving transaction efficiency.
+
+### Spend-time optionality
+
+I largely share the arguments made by @gmaxwell and others regarding spend-time optionality.
+
+For applications where public keys can reasonably be kept confidential until spending, the relevant cryptographic timescale is the time required to compromise a particular, previously undisclosed public key relative to the transaction confirmation window.
+
+As long as there is no credible evidence that such short-exposure attacks are practically feasible, I see little justification for requiring users in this situation to burden themselves and the network with the additional cost of publishing a secp521r1 public key and signature with every ordinary spend.
+
+Construction A would allow these users to prepare for a deterioration of either secp256k1 or ECC more generally, while retaining the ability to make their cryptographic choice based on the information available at spending time.
+
+I appreciate that public-key confidentiality cannot be assumed universally and that a practical breakthrough may precede any publicly available evidence of it. These are legitimate reasons for wallets to adopt more conservative defaults.
+
+One additional consideration is that public-key exposure and address reuse are themselves endogenous to the security incentives provided by the protocol.
+
+Much of today's wallet infrastructure was developed under the assumption that sharing public keys or xpubs with third parties primarily entails a privacy trade-off. If such disclosures acquire more direct financial security implications, I would expect both users and wallet developers to respond accordingly.
+
+This could have positive externalities for Bitcoin beyond the immediate cryptographic considerations, including stronger incentives to operate independently validating nodes, adopt privacy-preserving wallet synchronization protocols, and reduce reliance on centralized wallet infrastructure.
+
+While I certainly would not assume that these behavioral changes will occur universally, I am equally reluctant to extrapolate current public-key exposure practices into an environment in which the economic incentives for maintaining public-key confidentiality are substantially different.
+
+### Fungibility and adoption
+
+There is also a broader monetary consideration on which I have a somewhat different perspective.
+
+> Specifically, it means that any address starting with “bc1z” will mean “safe against a weakened secp256k1”.
+
+I wonder to what extent the observability of migration to stronger cryptographic assumptions should be a design objective in itself.
+
+Even under Waystone as proposed, observing a `bc1z` address provides rather limited information about the actual security of the corresponding UTXO. For instance, nothing prevents a user from including an `OP_TRUE` leaf in the script tree, relying on compromised key generation, or introducing unintended dependencies between cryptographic keys.
+
+Excluding standalone secp256k1 eliminates a specific class of cryptographic dependencies that might otherwise be widely adopted. However, I think the systemic implications of this restriction depend critically on how it affects adoption behavior.
+
+In particular, I see two competing effects.
+
+* **Allowing standalone secp256k1** may encourage some users who would otherwise have adopted P-521 or SHRINCS to retain a spending path that depends on the security of secp256k1.
+* **Excluding standalone secp256k1** may encourage some users who would otherwise have adopted P2MR with a hidden secp256k1 public key and a precommitted SHRINCS spending path to remain on existing output types, including P2TR, where the secp256k1 output key is necessarily exposed.
+
+The latter group seems particularly relevant to me. These users could obtain meaningful additional protection against a deterioration of secp256k1 without having to change their ordinary signing behavior or incur the full transaction cost associated with P-521.
+
+Ultimately, I would be interested in maximizing the fraction of Bitcoin's supply that remains securely spendable by its legitimate owners in the event of a serious cryptographic breakthrough. It is unclear to me that maximizing the fraction of UTXOs whose address format signals independence from standalone secp256k1 verification necessarily achieves that objective.
+
+-------------------------
+
+sjors | 2026-12-18 21:05:26 UTC | #84
+
+Today we're unsure if k1 is safe. We might therefore deploy this soft-fork in a rush. Nobody should be spending from k1-only leaves while this uncertainty is looming.
+
+But what if it's later revealed that it was a complete nothing-burger? Or that practical attacks are not expected for many years. Then suddenly k1 is fine to use *at spend time*, at least for a while. If that option is then not available, people will migrate back to taproot, until the next surprise announcement is made.
+
+Being able to enjoy the good things before the bad thing happens, was the original motivation behind trip-wire. That's still a useful design-goal (with serious safety trade-offs).
+
+[quote="gmaxwell, post:59, topic:3789"]
+If the vulnerable leaf (and the xpub to generate it) is not yet disclosed to a potential attacker, that path is not yet ‘open’. The user can just move funds using a secure path. They may have some race right as the attack is discovered as a result, but that may be an economically rational risk considering vs fee considerations for frequently used and lower value coins.
+[/quote]
+
+I think we need to move in the direction of treating EC public keys like private keys. This is a big conceptual shift, and not everyone is ready for that.
+
+For those who aren't ready, the recommendation should be: "use a single *k1 + p521* leaf". This should be a matter of pulling in a libsecp256k1 equivalent, tweak the address derivation code a bit, and make two signatures. A few years later that recommendation could change to: "just use p521".
+
+(I expect SHRINCS to remain a specialty-wallet thing until q-day is perceived to be closer)
+
+We can't prevent wallet implementers from ignoring this recommendation:
+
+[quote="reardencode, post:12, topic:3789"]
+As I posted on X in response to this proposal, my secret key for P521 when used in a hybrid with secp256k1 is 3.
+[/quote]
+
+But I don't think they'll even do this. More likely they'll stick to P2PKH and P2WPKH addresses and market those as "quantum-secure". Until they can't get away with that anymore. Then they'll offer a private mempool service to migrate to p521.
+
+In a world where we allow k1-only leafs, they could do the same. But at least then it's a lighter lift to cajole them into switching to k1 + p521. In any case, I'm very skeptical about nudging this at the protocol level.
+
+-------------------------
+
+oren-z0 | 2026-12-18 21:21:02 UTC | #85
+
+[quote="sjors, post:84, topic:3789"]
+Today we’re unsure if k1 is safe. We might therefore deploy this soft-fork in a rush. Nobody should be spending from k1-only leaves while this uncertainty is looming.
+
+[/quote]
+
+The same argument could be made about secp521r1 - a novel implementation of a curve with politically controversial origins.
+
+In terms of fees, the current Waystone proposal creates too strong an incentive to choose a secp521r1-only wallet over a secp521r1+secp256k1 wallet.
+
+A reasonable compromise would be either to require both secp521r1 and secp256k1 for every non-SHRINCS spend or, for those willing to take the risk, to allow a cheaper single-curve signature without giving either curve a fee advantage.
+
+Please see [my earlier proposals](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/80).
+
+-------------------------
+
+Specter1 | 2026-12-18 21:42:47 UTC | #86
+
+The Waystone team has already made significant concessions since the initial proposal, first by including secp256k1 in hybrids and then by dropping Tripwire.
+
+Yet it seems that each concession is quickly taken for granted, and the discussion immediately moves on to the next one. At some point, we risk drifting too far from the original purpose of the proposal.
+
+Reaching rough consensus requires a willingness to compromise on all sides. Every concession made to accommodate one side risks alienating the other. As Matt pointed out, perhaps the best compromise is one where everyone is equally unhappy.
+
+Allowing standalone secp256k1 could also cost Waystone the support of people who favour it precisely because it guarantees a move away from relying solely on secp256k1.
+
+I think the discussion has largely become a philosophical one at this point. One view is that the risks individuals choose to take with their own coins concern them alone. That also raises the question of how well those risks are actually understood by ordinary users, many of whom simply trust the protocol when buying Bitcoin.
+
+The other view is that a risk considered acceptable at an individual level can become a systemic risk when taken by millions of users particularly when the option in question is likely to be attractive to both wallet developers and users given its familiarity, ease of implementation and lower fees.
+
+I think the team should carefully consider every objection while remaining firm on the core design goals of the proposal. The uncertainty surrounding secp256k1 is precisely what gives this migration its current urgency.
+
+Personally, I think the best compromise would be to leave standalone secp256k1 out of Waystone for now. Those who still want to use it could keep the bulk of their funds secured by SHRINCS while continuing to use existing address types for smaller amounts and everyday transactions.
+
+If a year from now no practical attack has emerged and further research gives us good reason to regain confidence in secp256k1, why not revisit its inclusion in P2MR then?
+
+But if we allow it today and find out a year from now that our concerns were justified, it may already be too late to reverse course.
+
+We should be careful not to compromise Bitcoin’s long-term security in an attempt to accommodate everyone in the short term.
+
+-------------------------
+
+oren-z0 | 2026-12-18 21:45:51 UTC | #87
+
+The inclusion of a standalone secp521r1 option, as a cheaper alternative to secp521r1+secp256k1, also seems to many as too novel and uncertain. It should be postponed until OpenAI and Anthropic, which AFAIK haven't argued anything specific about secp256k1, will reveal more information. If it's a nothingburger, we can open the secp256k1-only option and the secp521r1-only option at the same time.
+
+-------------------------
+
+sipa | 2026-12-18 22:15:28 UTC | #88
+
+[quote="josh, post:70, topic:3789"]
+I assume this was considered, but could you elaborate on why this wasn’t included in the proposal? Was there an intentional attempt to preserve batch verification?
+[/quote]
+
+We've considered alternatives that are more compact. Public key recovery is one, but using the (e,s) Schnorr form is simpler, slightly faster, almost the same size, and avoids the issues @gmaxwell mentions:
+* **As proposed**: pubkey is $P$, signature is $(R,s)$. Verification is $sG \stackrel{?}{=} R+eP$ with $e=H(R,P,m)$. Pubkey and signature together are 66+131=197 bytes.
+* **(e,s) form**: pubkey is $P$, signature is $(e,s)$. Verification is $e \stackrel{?}{=}H(R,P,m)$ where $R=sG-eP$. Pubkey and signature together are 66+98=164 bytes.
+* **Pubkey recovery**: pubkey(hash) is $h$, signature is $(R,s)$. Verification is $h \stackrel{?}{=}H(P)$ with $P = e^{-1} (R-sG)$ and $e=H(R,h,m)$. Pubkey(hash) and signature together are 32+131=163 bytes.
+
+Lowercase variables $(e, s, h, m)$ are 32-byte scalars, while uppercase variables $(R, P)$ are curve points (which can be encoded in 66 bytes).
+
+The reason for picking neither of the shorter forms is that the primary concern is about verification time. Neither is compatible with batch validation (which could cut down that verification cost), while simultaneously also increasing per-byte costs (by being smaller). All while the impact on transaction weight is at most ~10% for single-signature inputs (due to witness discount) and up to 20% in the extreme.
+
+-------------------------
+
+gmaxwell | 2026-12-18 22:41:24 UTC | #89
+
+derp, --blonde moment left me thinking that a H(P),e,s signature was possible.  Is the trick to avoid the inverse to get R' out of projective coordinates available in 521r?
+
+-------------------------
+
+gmaxwell | 2026-12-18 22:48:13 UTC | #90
+
+[quote="oren-z0, post:85, topic:3789"]
+In terms of fees, the current Waystone proposal creates too strong an incentive to choose a secp521r1-only wallet over a secp521r1+secp256k1 wallet.
+
+[/quote]
+
+Meh. When you work out the math it's a fairly minor boost on top of the other data in a transaction esp since it's all witness. And in the (likely!) case that k1 is eventually rendered much less secure by further advances having to include it would just be a waste of capacity.  K1 only helps you against conjectural 521r weaknesses if k1 is more secure than those weaknesses.
+
+I think your comment indirectly speaks to the peril of people trying to impose their idea of "secure" on others-- for you that means \*requiring\* k1, for others it means not allowing k1 by itself.  It shouldn't be the network's business-- that's the job for public advocacy.
+
+-------------------------
+
+darioAnongba | 2026-12-18 22:51:39 UTC | #91
+
+[quote="gmaxwell, post:90, topic:3789"]
+I think your comment indirectly speaks to the peril of people trying to impose their idea of “secure” on others-- for you that means \*requiring\* k1, for others it means not allowing k1 by itself. It shouldn’t be the network’s business-- that’s the job for public advocacy.
+
+[/quote]
+
+What would we do without you? Thank you again for participating in this and making sense. Agree 100%
+
+-------------------------
+
+diogenes | 2026-12-19 00:25:38 UTC | #92
+
+(post deleted by author)
+
+-------------------------
+
+shafemtol | 2026-12-18 23:26:50 UTC | #93
+
+Even the curve already exists!
+
+-------------------------
+
+sipa | 2026-12-18 23:59:12 UTC | #94
+
+[quote="gmaxwell, post:89, topic:3789"]
+Is the trick to avoid the inverse to get R’ out of projective coordinates available in 521r?
+[/quote]
+
+In theory, yes, but that only helps if only the R.x coordinate is compared (as in ECDSA). In BIP-340, and the successor we're considering here, the R.y coordinate is constrained too (which is necessary for batch verifiability). With that, it is more efficient to bite the bullet and convert the recomputed R ($sG+eP$)'s Jacobian coordinates to affine ones (it's not too bad; the modular inverse is ~1.75 µs here for 521 bit).
+
+-------------------------
+
+dplusplus1024 | 2026-12-19 02:21:53 UTC | #95
+
+But it really doesn't have to change. We can make decisions now to prevent that from being the case. I vote to keep pubkeys public!
+
+-------------------------
+
+suhailsaqan | 2026-12-19 09:04:19 UTC | #96
+
+Regarding signature serialization, does the 131-byte P-521 signature refer to the signature itself excluding the sighash byte? Since Waystone references BIP342 but uses the public key prefix approach from CHECKSIGMUX, I wasnt sure whether the usual BIP-342 behavior applies (131 bytes by default, 132 with an explicit sighash), or whether a sighash byte is always required as in CHECKSIGMUX. This is important for hybrid signatures
+
+-------------------------
+
+Nuh | 2026-12-19 08:08:53 UTC | #97
+
+[quote="sorpaas, post:30, topic:3789"]
+For those who still want a standalone secp256k1, you can already do that under this Waystone proposal:
+[/quote]
+
+Then what is the point of paternalism? We are already in this mess because someone decided that the users don't deserve script tree without a key path spend ... can we stop talking about soft forks that are more restrictive than necessary?
+
+-------------------------
+
+suhailsaqan | 2026-12-19 09:02:07 UTC | #98
+
+[quote="dplusplus1024, post:17, topic:3789"]
+And no valid curves were “skipped” from the recently revealed timestamp seed in the creation of P-521.
+
+[/quote]
+
+I might be missing something, but anthropics writeup doesnt even explain how the P-521 base point G was actually chosen. It gets into the seed generation but doesnt talk about that part. Is there another source that covers it? And wheres the P-521 analysis thats shows that no valid candidates were skipped? I couldn't find either in the report
+
+-------------------------
+
+conicalflask | 2026-12-19 08:56:16 UTC | #99
+
+I would prefer a proposal which allowed secp256k1-only spend paths. If you really didn't want people to end up using it unknowingly, one could define required defaults in the BIP, so that any wallet implementing a secp256k1-only spend path by default is not compliant, and can be derided as such (I would require a SHRINCs (hybrid) path by *convention*, not consensus, too).
+
+I'm unconvinced by arguments about being able to use the address format as an on-chain heuristic. With the option of secp256k1-only spend paths, on-chain public key exposure of such paths is detectable. While off-chain exposure via message signing or xpubs is possible, **we should be strongly advocating against doing either**, regardless, for myriad reasons. Advisory BIPs and more hostility to ecosystem actors encouraging bad practices are well warranted at this point.
+
+There are a few scenarios, like multi-party multisig and silent payments, where long-term public key exposure may be necessary, but these are already beyond relevance to the 'clueless user' argument.
+
+All that said, I'm not against this proposal, but if accepted, it should not be used as an argument against an alternative, more permissive format with sufficient demand. I appreciate the flexibility thus far, though.
+
+-------------------------
+
+hodlinator | 2026-12-19 09:22:26 UTC | #100
+
+As we cannot fully prevent people sending to us via an old address we've already spent from, including a k1-only path seems less preferable to me. I'd rather have revealed the pubkeys for a k1+521 combo when someone *sends to me* using an old address.
+
+A counterpoint could be that for larger amounts one should probably always ask the receiver for a fresh address (liveness requirement) or use silent payments if available.
+
+-------------------------
+
+
+conicalflask | 2026-12-19 09:35:59 UTC | #101
+
+If somebody sends to an address you've already spent from, you can move the coins to an address you haven't spent from. If there's a real, ongoing attack, and the coins are stolen before arriving in a safe address, the sender has lost their money, not you.
+
+Bitcoin addresses are single use. If I send to an address you gave me in the past for a different send, I have *no way* of knowing that you still have the keys (and are the only person in possession of the keys) to spend from that address.
+
+I also have no way of knowing either in the former case, mind, but if you give me an address, and I send to it, the responsibility is on you. If I send to an address I *think* you have sole control over, the responsibility is on me.
 
 -------------------------
 

@@ -907,3 +907,16 @@ So I think it’s too soon to deploy HashCover on its own. We’re still missing
 
 -------------------------
 
+gmaxwell | 2026-12-18 16:42:34 UTC | #52
+
+[quote="Phlebas, post:51, topic:3559"]
+we’ll have time to review and hopefully deploy a more efficient post quantum scheme
+
+[/quote]
+
+This isn't a conjectural point either, shrincs itself embeds both an inefficient (but very easy to safely use) stateless hash based scheme as well as a fairly efficient stateful hash based scheme which is extremely unsafe to use without more or less not-yet-existing state management hardware security modules. (Stateful shrinks *requires* you to keep a use counter and if you sign twice without incrementing or replaying a old counter because you loaded a backup it becomes trivial to forge signatures -- like R reuse for ECC.)
+
+It's possible that there will be future PQ schemes which are more efficient or are as efficient as stateful shrincs without the liability... but even if nothing new is invented the ecosystem will still need a few years to flesh out and harden solutions for using the smaller stateful shrincs signatures.
+
+-------------------------
+

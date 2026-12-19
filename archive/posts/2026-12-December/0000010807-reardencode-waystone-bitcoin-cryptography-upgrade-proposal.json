@@ -7,15 +7,15 @@
   "cooked": "<p>This is a <em>dramatic</em> improvement, thank you all for your continued work on improving bitcoin.</p>\n<p>As I posted on X in response to this proposal, my secret key for P521 when used in a hybrid with secp256k1 is 3.</p>\n<p>Now can we drop the silliness with mandatory key hybrids and just have 3 key types (secp256k1 x-only, P521 xy, SHRINCS) and make everyone\u2019s lives easier when reasoning about the proposal and possible wallet configurations?</p>\n<p>plzkthx.</p>",
   "post_number": 12,
   "post_type": 1,
-  "posts_count": 57,
+  "posts_count": 101,
   "updated_at": "2026-12-18T00:33:10.148Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 178,
-  "reads": 125,
-  "readers_count": 124,
-  "score": 1050.0,
+  "incoming_link_count": 195,
+  "reads": 159,
+  "readers_count": 158,
+  "score": 1221.8,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 9
+      "count": 14
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 8
+      "count": 12
     },
     {
       "id": "-1",
@@ -74,10 +74,15 @@
       "id": "heart",
       "type": "emoji",
       "count": 1
+    },
+    {
+      "id": "laughing",
+      "type": "emoji",
+      "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 11,
+  "reaction_users_count": 16,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -7,15 +7,15 @@
   "cooked": "<p>I think we all appreciate you guys taking feedback re: the tripwire.</p>\n<p>The main problem you\u2019re going to hear people voicing to you about this is the one that I have and that is no option for a standalone 256k signature.</p>\n<p>All of the feedback you heard from people bemoaning the lack of a 256k branch were not bemoaning the lack of the ability to optionally add a 256k sig on top of a mandatory sig from one of the non-256k branch, what we wanted was to have the option for business-as-normal transactions with 256k sigs for as long as all\u2019s still well, with the peace of mind security from the other branches in case of SHTF.</p>\n<p>It\u2019s annoyingly close to perfect.</p>\n<p>Thanks for your tireless and (mostly) thankless work.</p>",
   "post_number": 6,
   "post_type": 1,
-  "posts_count": 57,
+  "posts_count": 101,
   "updated_at": "2026-12-17T23:14:53.677Z",
   "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 3,
-  "reads": 143,
-  "readers_count": 142,
-  "score": 78.6,
+  "reads": 173,
+  "readers_count": 172,
+  "score": 99.6,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

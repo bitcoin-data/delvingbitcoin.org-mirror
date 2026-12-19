@@ -1,0 +1,58 @@
+{
+  "id": 3808,
+  "title": "SHRINCS SF+SL Key Review",
+  "fancy_title": "SHRINCS SF+SL Key Review",
+  "slug": "shrincs-sf-sl-key-review",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-18T19:14:50.706Z",
+  "last_posted_at": "2026-12-18T19:46:41.760Z",
+  "posts_count": 5,
+  "reply_count": 2,
+  "like_count": 2,
+  "views": 143,
+  "participant_count": 2,
+  "word_count": 8977,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/a/a08b141562e93b00d0ced16de60d53ad99ab4547_2_1024x796.png",
+  "user_id": 224,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 224,
+      "username": "JeremyRubin",
+      "name": "Jeremy Rubin",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png"
+    },
+    "last_poster": {
+      "id": 48,
+      "username": "moonsettler",
+      "name": "moonsettler",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+    },
+    "participants": [
+      {
+        "id": 224,
+        "username": "JeremyRubin",
+        "name": "Jeremy Rubin",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

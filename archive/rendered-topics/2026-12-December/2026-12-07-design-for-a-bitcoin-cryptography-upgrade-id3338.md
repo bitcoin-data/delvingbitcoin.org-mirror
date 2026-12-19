@@ -1,8 +1,8 @@
 # Design for a Bitcoin cryptography upgrade
 
-AntoineP | 2026-12-18 13:51:53 UTC | #1
+AntoineP | 2026-12-18 17:45:03 UTC | #1
 
-**EDIT**: we updated our proposal based on the feedback we received in this thread, and in many other places. See [this post](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-update-proposal/3762).
+**EDIT**: we updated our proposal based on the feedback we received in this thread, and in many other places. See [this post](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789).
 
 ---
 

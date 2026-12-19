@@ -1587,3 +1587,14 @@ Obviously that was bad, but this is also bad. There has to be some sensible pace
 
 -------------------------
 
+Danblitz | 2026-12-18 20:33:09 UTC | #84
+
+[quote="moonsettler, post:83, topic:3588"]
+Obviously that was bad, but this is also bad.
+
+[/quote]
+
+Is bad in highsight, at that time many like you were probably running their mouth, bitcoin is so vulnerable to loud minority effects, all those that complained about the tripwire are just a tiny minority but loud as hell. You are one of the naysayers, that just don't feel important unless he complains about something. Now you want standalone secp256k1 on arguments not even you can properly explain and doesn't make any sense, but hey naysayers be naysayers.
+
+-------------------------
+

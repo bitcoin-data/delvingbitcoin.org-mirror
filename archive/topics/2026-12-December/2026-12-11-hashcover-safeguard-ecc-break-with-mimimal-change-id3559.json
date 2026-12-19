@@ -7,13 +7,13 @@
   "tags": [],
   "tags_descriptions": {},
   "created_at": "2026-12-11T19:57:25.198Z",
-  "last_posted_at": "2026-12-17T09:04:33.898Z",
-  "posts_count": 50,
-  "reply_count": 35,
-  "like_count": 122,
-  "views": 2881,
+  "last_posted_at": "2026-12-18T16:41:49.478Z",
+  "posts_count": 51,
+  "reply_count": 36,
+  "like_count": 125,
+  "views": 3036,
   "participant_count": 23,
-  "word_count": 11789,
+  "word_count": 11951,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -33,10 +33,10 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/jamesob/{size}/271_2.png"
     },
     "last_poster": {
-      "id": 1842,
-      "username": "Phlebas",
-      "name": null,
-      "avatar_template": "/letter_avatar_proxy/v4/letter/p/5fc32e/{size}.png"
+      "id": 699,
+      "username": "gmaxwell",
+      "name": "",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png"
     },
     "participants": [
       {
@@ -51,7 +51,7 @@
         "username": "gmaxwell",
         "name": "",
         "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
-        "post_count": 6
+        "post_count": 7
       },
       {
         "id": 30,

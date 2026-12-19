@@ -7,15 +7,15 @@
   "cooked": "<p>Users being able to decide which algo (or combinations of) they sign with at the time they spend their UTXO, not when they create it is extremely important given how we have no idea what will break and when (if ever).</p>\n<p>Suggesting that they remain in legacy outputs known to be vulnerable undermines the goals of this proposal even more, besides being a non-solution.</p>\n<p>It is true, that with reusing addresses, secp256k1 only leaves would be equally vulnerable to older hashed address types. A behavior that is clearly not encouraged, and to the risks of which users can easily be made aware of if they are not already.</p>",
   "post_number": 21,
   "post_type": 1,
-  "posts_count": 57,
+  "posts_count": 101,
   "updated_at": "2026-12-18T02:29:59.044Z",
   "reply_count": 3,
   "reply_to_post_number": 20,
   "quote_count": 0,
-  "incoming_link_count": 1,
-  "reads": 107,
-  "readers_count": 106,
-  "score": 56.4,
+  "incoming_link_count": 2,
+  "reads": 138,
+  "readers_count": 137,
+  "score": 82.6,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -69,11 +69,16 @@
     {
       "id": "+1",
       "type": "emoji",
+      "count": 2
+    },
+    {
+      "id": "-1",
+      "type": "emoji",
       "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

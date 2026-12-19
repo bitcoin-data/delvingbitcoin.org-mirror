@@ -7,15 +7,15 @@
   "cooked": "<p>Really glad to see the mandatory tripwire and forced SHRINCS backup branch dropped. Pushing opt-in disabling to separate future work takes the biggest blocker off the table. I\u2019m also fine with including P-521 Schnorr here (and skipping ECDSA completely).</p>\n<p>That said, I still don\u2019t agree with banning standalone secp256k1. It feels like a softer version of the exact same steering that made tripwire so contentious.</p>\n<p>We shouldn\u2019t be designing consensus rules just to make on-chain observation cleaner or so `bc1z` can act as a signal. Letting wallet devs use standalone secp256k1 in P2MR gives them pubkey-hiding and a hidden SHRINCS fallback immediately, while P-521 is already sitting in consensus ready to migrate into if k1 ever weakens. Banning it just keeps those coins sitting on Taproot with exposed pubkeys for longer.</p>\n<p>If wallets want to default to P-521 or hybrids and warn users against standalone secp256k1, they should. That\u2019s wallet policy, not consensus. Please stop trying to enforce it at consensus.</p>\n<p>On the explicit hybrids, I get the non-malleability point for having SHRINCS sign over p521, even if 6 multiplexed key types feels like a lot compared to simpler primitives (like Hashcover simply putting the opcodes in the bag). No way to make this simpler?</p>\n<p>If Waystone allows standalone k1, it looks like Waystone and Hashcover basically merge into one proposal. So for me: cACK on dropping tripwire and adding P-521 (especially Schnorr, thanks <a class=\"mention\" href=\"/u/roasbeef\">@roasbeef</a>), NACK on banning standalone k1.</p>",
   "post_number": 8,
   "post_type": 1,
-  "posts_count": 57,
+  "posts_count": 101,
   "updated_at": "2026-12-17T23:54:52.892Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 72,
-  "reads": 131,
-  "readers_count": 130,
-  "score": 446.2,
+  "incoming_link_count": 134,
+  "reads": 162,
+  "readers_count": 161,
+  "score": 777.4,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 4
+      "count": 5
     }
   ],
   "moderator": false,
@@ -63,16 +63,16 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 4
+      "count": 5
     },
     {
       "id": "-1",
       "type": "emoji",
-      "count": 3
+      "count": 4
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 7,
+  "reaction_users_count": 9,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

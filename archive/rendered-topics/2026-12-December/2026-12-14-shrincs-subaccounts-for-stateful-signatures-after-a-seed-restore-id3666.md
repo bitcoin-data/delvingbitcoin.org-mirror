@@ -402,3 +402,17 @@ I think it's a reasonable requirement, and would also allow to create the same m
 
 -------------------------
 
+bruce-104 | 2026-12-18 17:47:34 UTC | #24
+
+I tried the spent-outpoint idea on regtest, using mock scripts to isolate discovery from signing. With no `OP_RETURN`, the wallet found the same two unspent outputs as a full scan by fetching 4 of the 10 blocks in the test window. The key was updating the scripts it looked for as it found each new subaccount. Scanning only for the original scripts missed both outputs.
+
+When I withheld a block the filter matched, the scan reported the restore as incomplete.
+
+So the marker may not be necessary for discovery, but the wallet still needs access to the matching historical blocks. This doesn’t answer which device should resume stateful signing.
+
+Thanks,
+
+Bruce
+
+-------------------------
+

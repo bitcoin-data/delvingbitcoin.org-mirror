@@ -7,15 +7,15 @@
   "cooked": "<p>I think not introducing a mechanism for deprecating cryptographic algorithms is a mistake in the long term, but one we can probably live with.</p>\n<p>That\u2019s not to say we should burn coins on legacy outputs, we must not. I doubt we\u2019ll ever have consensus to disable 256k1 on existing outputs, although the market may eventually stop accepting those coins as legitimate payments. Without cryptographic deprecation, we\u2019re adding more open doors over time, never closing old ones. P-521 is buying us time, not fixing things for good. Yet, I understand the urgency and think dropping Tripwire is a reasonable compromise to move the proposal forward.</p>\n<p>What I still don\u2019t get is the insistence on standalone secp256k1 in the new output type.</p>\n<p>If you consider 256k1 fine, just keep using Taproot (or Segwit if you\u2019re concerned with exposing public keys). If you want a SHRINCS fallback while continuing to spend with 256k1 alone, I understand the convenience, but that fallback doesn\u2019t protect your coins against an attacker who can satisfy the 256k1 leaf.</p>\n<p>Of course, people have different perceptions of 256k1\u2019s remaining security margin, and no one knows how much time we have. But you don\u2019t have to migrate at the same time as everyone else! Just move your coins when <em>your own perception</em> of the risk justifies it. I think people are confusing the goal of improving Bitcoin\u2019s underlying cryptographic assumption at the consensus layer with introducing a more convenient output type.</p>\n<p>This is a fix, not an upgrade.</p>\n<p>I think concerns about P-521 and SHRINCS are sufficiently mitigated by the hybrids for as long as 256k1 holds. And I don\u2019t buy the argument about deliberately choosing a weak P-521 key to obtain 256k1-only behavior. We can already do silly things with our coins; that\u2019s no reason to make an insecure construction an explicitly supported option.</p>\n<p>I\u2019d rather see more discussion about what wallet developers actually need to support this migration. We\u2019re introducing new key derivation, signing and recovery requirements, particularly with SHRINCS, and there\u2019s plenty of work to do beyond the consensus design.</p>",
   "post_number": 25,
   "post_type": 1,
-  "posts_count": 57,
+  "posts_count": 101,
   "updated_at": "2026-12-18T03:28:41.121Z",
-  "reply_count": 1,
+  "reply_count": 2,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 1,
-  "reads": 102,
-  "readers_count": 101,
-  "score": 150.2,
+  "incoming_link_count": 2,
+  "reads": 138,
+  "readers_count": 137,
+  "score": 197.6,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 8
+      "count": 10
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 8
+      "count": 10
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 8,
+  "reaction_users_count": 10,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

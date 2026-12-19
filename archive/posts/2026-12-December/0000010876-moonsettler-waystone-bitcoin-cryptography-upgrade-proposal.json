@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"jla\" data-post=\"53\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/j/6de8d8/48.png\" class=\"avatar\"> jla:</div>\n<blockquote>\n<p>I wonder what really counts as evidence at this point.</p>\n</blockquote>\n</aside>\n<p>Something we can verify and impacts practical security assumptions. I am not aware of any coming out so far.</p>\n<aside class=\"quote no-group\" data-username=\"friendsofbitcoin\" data-post=\"54\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/friendsofbitcoin/48/3170_2.png\" class=\"avatar\"> friendsofbitcoin:</div>\n<blockquote>\n<p>There is plenty of evidence secp256k1 might be degraded as well.</p>\n</blockquote>\n</aside>\n<p>Nothing new that I\u2019m aware of.</p>\n<aside class=\"quote no-group\" data-username=\"friendsofbitcoin\" data-post=\"54\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/friendsofbitcoin/48/3170_2.png\" class=\"avatar\"> friendsofbitcoin:</div>\n<blockquote>\n<p>The best evidence IMHO is watching what other companies, banks and governments are doing rather than saying.</p>\n</blockquote>\n</aside>\n<p>I would say, that is only a good argument against continue to sit on our hands. However, Bitcoin has very specific resource constraints and other peculiarities that do not allow for blindly following web standards.</p>",
   "post_number": 57,
   "post_type": 1,
-  "posts_count": 57,
+  "posts_count": 101,
   "updated_at": "2026-12-18T16:05:15.139Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": 53,
   "quote_count": 2,
   "incoming_link_count": 3,
-  "reads": 7,
-  "readers_count": 6,
-  "score": 16.4,
+  "reads": 85,
+  "readers_count": 84,
+  "score": 51.8,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"jla, post:53, topic:3789\"]\nI wonder what really counts as evidence at this point.\n[/quote]\n\nSomething we can verify and impacts practical security assumptions. I am not aware of any coming out so far.\n\n[quote=\"friendsofbitcoin, post:54, topic:3789\"]\nThere is plenty of evidence secp256k1 might be degraded as well.\n[/quote]\n\nNothing new that I'm aware of.\n\n[quote=\"friendsofbitcoin, post:54, topic:3789\"]\nThe best evidence IMHO is watching what other companies, banks and governments are doing rather than saying.\n[/quote]\n\nI would say, that is only a good argument against continue to sit on our hands. However, Bitcoin has very specific resource constraints and other peculiarities that do not allow for blindly following web standards.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,20 @@
   "excerpt": "Something we can verify and impacts practical security assumptions. I am not aware of any coming out so far. \n\nNothing new that I\u2019m aware of. \n\nI would say, that is only a good argument against continue to sit on our hands. However, Bitcoin has very specific resource constraints and other peculiari&hellip;",
   "truncated": true,
   "post_url": "/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/57",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    },
+    {
+      "id": "-1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

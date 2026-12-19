@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"AdamISZ\" data-post=\"106\" data-topic=\"3485\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/adamisz/48/418_2.png\" class=\"avatar\"> AdamISZ:</div>\n<blockquote>\n<p>Poor person feels the <em>need</em> to use bitcoin regularly - perhaps in a despotic country. Suppose bitcoin transaction fees stay elevated long term. They can\u2019t afford $50 tx fees for what they\u2019re doing, but they are worried that the money they have is at risk from an attack if on day X it\u2019s no longer safe to spend with ECC 256 bit keys.</p>\n</blockquote>\n</aside>\n<p>I think the question of where to draw the line goes both ways.</p>\n<p>We\u2019ve long considered 128 bits of classical security a reasonable target. Suppose tomorrow we find out that secp256k1 only provides 85 bits of effective security. Would we consider that acceptable simply because attacking most individual UTXOs would still be economically unviable? What about 70 bits? 60?</p>\n<p>Taking your example a little further, should someone holding $5 worth of bitcoin be given the option of using a signature scheme offering only 50 bits of security, assuming the cost of attacking their particular UTXO exceeds its value?</p>\n<p>At some point, we have to decide what level of cryptographic security we consider acceptable for Bitcoin as a whole, independently of how much any particular user holds. Especially given that an output created today could remain unspent for decades, while the cost of attacking it may continue to fall.</p>\n<p>I also think it\u2019s worth putting the fee difference into perspective. While a P-521 signature is roughly twice the size of a secp256k1 signature, that doesn\u2019t mean the transaction itself costs twice as much.</p>\n<p>Based on the current Waystone proposal, we\u2019re looking at an additional 67 bytes for the signature (131 vs 64) and 34 bytes for the public key (66 vs 32). That\u2019s an additional 101 WU, or 25.25 vB per input.</p>\n<p>For a simple transaction with one input, two P2MR outputs and a SHRINCS fallback, I get approximately 197 vB vs 172 vB, an increase of roughly 15%. Correct me if I\u2019m wrong.</p>\n<p>I understand that even that difference can matter to some users, particularly those with limited financial resources. But given the potential systemic consequences of continued reliance on secp256k1, I think that\u2019s a reasonable premium to pay.</p>\n<p>I understand that your example assumes good public key hygiene. But as we\u2019ve already discussed, and as <a href=\"https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637\">Faycal\u2019s numbers</a> illustrate, public key hygiene across the ecosystem is already pretty poor. And that\u2019s without accounting for xpubs shared with third parties. I think it\u2019s far too risky to design around the assumption that this will significantly improve with a new output type.</p>\n<p>Ultimately, I believe the long-term security of the system as a whole should take priority over those fee savings.</p>",
   "post_number": 107,
   "post_type": 1,
-  "posts_count": 103,
+  "posts_count": 104,
   "updated_at": "2026-12-18T15:31:41.423Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": 106,
   "quote_count": 1,
   "incoming_link_count": 0,
-  "reads": 13,
-  "readers_count": 12,
-  "score": 2.6,
+  "reads": 35,
+  "readers_count": 34,
+  "score": 26.8,
   "yours": false,
   "topic_id": 3485,
   "topic_slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"AdamISZ, post:106, topic:3485\"]\nPoor person feels the *need* to use bitcoin regularly - perhaps in a despotic country. Suppose bitcoin transaction fees stay elevated long term. They can\u2019t afford $50 tx fees for what they\u2019re doing, but they are worried that the money they have is at risk from an attack if on day X it\u2019s no longer safe to spend with ECC 256 bit keys.\n\n[/quote]\n\nI think the question of where to draw the line goes both ways.\n\nWe\u2019ve long considered 128 bits of classical security a reasonable target. Suppose tomorrow we find out that secp256k1 only provides 85 bits of effective security. Would we consider that acceptable simply because attacking most individual UTXOs would still be economically unviable? What about 70 bits? 60?\n\nTaking your example a little further, should someone holding $5 worth of bitcoin be given the option of using a signature scheme offering only 50 bits of security, assuming the cost of attacking their particular UTXO exceeds its value?\n\nAt some point, we have to decide what level of cryptographic security we consider acceptable for Bitcoin as a whole, independently of how much any particular user holds. Especially given that an output created today could remain unspent for decades, while the cost of attacking it may continue to fall.\n\nI also think it\u2019s worth putting the fee difference into perspective. While a P-521 signature is roughly twice the size of a secp256k1 signature, that doesn\u2019t mean the transaction itself costs twice as much.\n\nBased on the current Waystone proposal, we\u2019re looking at an additional 67 bytes for the signature (131 vs 64) and 34 bytes for the public key (66 vs 32). That\u2019s an additional 101 WU, or 25.25 vB per input.\n\nFor a simple transaction with one input, two P2MR outputs and a SHRINCS fallback, I get approximately 197 vB vs 172 vB, an increase of roughly 15%. Correct me if I\u2019m wrong.\n\nI understand that even that difference can matter to some users, particularly those with limited financial resources. But given the potential systemic consequences of continued reliance on secp256k1, I think that\u2019s a reasonable premium to pay.\n\nI understand that your example assumes good public key hygiene. But as we\u2019ve already discussed, and as [Faycal\u2019s numbers](https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637) illustrate, public key hygiene across the ecosystem is already pretty poor. And that\u2019s without accounting for xpubs shared with third parties. I think it\u2019s far too risky to design around the assumption that this will significantly improve with a new output type.\n\nUltimately, I believe the long-term security of the system as a whole should take priority over those fee savings.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "I think the question of where to draw the line goes both ways. \nWe\u2019ve long considered 128 bits of classical security a reasonable target. Suppose tomorrow we find out that secp256k1 only provides 85 bits of effective security. Would we consider that acceptable simply because attacking most individu&hellip;",
   "truncated": true,
   "post_url": "/t/the-need-for-an-expectation-of-ecc-disabling-in-new-output-types/3485/107",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

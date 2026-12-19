@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"edil.medeiros\" data-post=\"25\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/edil.medeiros/48/403_2.png\" class=\"avatar\"> edil.medeiros:</div>\n<blockquote>\n<p>that fallback doesn\u2019t protect your coins against an attacker who can satisfy the 256k1 leaf</p>\n</blockquote>\n</aside>\n<p>Agreed, but if the secp256k1 public key is kept secret, a k1-only leaf alongside a SHRINCS leaf provides protection at rest against a full ECC break, while allowing a safe exit without revealing the ECC key. Legacy outputs don\u2019t offer that combination.</p>\n<p>Keeping public keys secret requires higher security standards than are typical today, but the same precaution is relevant for P-521-only leaves.</p>\n<aside class=\"quote no-group\" data-username=\"edil.medeiros\" data-post=\"25\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/edil.medeiros/48/403_2.png\" class=\"avatar\"> edil.medeiros:</div>\n<blockquote>\n<p>But you don\u2019t have to migrate at the same time as everyone else! Just move your coins when <em>your own perception</em> of the risk justifies it.</p>\n</blockquote>\n</aside>\n<p>The decision of when to migrate isn\u2019t purely an individual risk assessment, though. Mass theft, emergency migrations and the potential need for a contentious recovery soft fork could affect even those who migrated early.</p>\n<p>That\u2019s why maximizing adoption of outputs with a SHRINCS exit seems like a worthwhile objective in itself, even among users who aren\u2019t yet convinced they need stronger ECC.</p>",
   "post_number": 37,
   "post_type": 1,
-  "posts_count": 57,
+  "posts_count": 101,
   "updated_at": "2026-12-18T10:53:28.684Z",
   "reply_count": 0,
   "reply_to_post_number": 25,
   "quote_count": 1,
-  "incoming_link_count": 1,
-  "reads": 64,
-  "readers_count": 63,
-  "score": 47.8,
+  "incoming_link_count": 2,
+  "reads": 108,
+  "readers_count": 107,
+  "score": 76.4,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

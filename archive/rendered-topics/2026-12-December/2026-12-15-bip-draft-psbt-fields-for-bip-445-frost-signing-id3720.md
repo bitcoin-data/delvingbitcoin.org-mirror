@@ -14,3 +14,15 @@ Feedback welcome.
 
 -------------------------
 
+bruce-104 | 2026-12-18 17:45:14 UTC | #2
+
+I’d add one PSBTv2 handoff vector based on Session 10. The ordinary Taproot input in the existing fixture is already signed, so I made a before-and-after pair where that signature is added while FROST signing is still in progress. The FROST input map stayed byte-for-byte identical, and the transaction-modifiable field stayed absent.
+
+Happy to share the vector and code if useful.
+
+Thanks,
+
+Bruce
+
+-------------------------
+
