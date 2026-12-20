@@ -7,13 +7,13 @@
   "tags": [],
   "tags_descriptions": {},
   "created_at": "2026-12-18T19:14:50.706Z",
-  "last_posted_at": "2026-12-18T19:46:41.760Z",
-  "posts_count": 5,
+  "last_posted_at": "2026-12-20T07:13:07.789Z",
+  "posts_count": 6,
   "reply_count": 2,
   "like_count": 2,
-  "views": 143,
-  "participant_count": 2,
-  "word_count": 8977,
+  "views": 212,
+  "participant_count": 3,
+  "word_count": 9138,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -33,10 +33,10 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png"
     },
     "last_poster": {
-      "id": 48,
-      "username": "moonsettler",
-      "name": "moonsettler",
-      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+      "id": 14,
+      "username": "sanket1729",
+      "name": "Sanket Kanjalkar",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sanket1729/{size}/13_2.png"
     },
     "participants": [
       {
@@ -52,6 +52,13 @@
         "name": "moonsettler",
         "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
         "post_count": 2
+      },
+      {
+        "id": 14,
+        "username": "sanket1729",
+        "name": "Sanket Kanjalkar",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sanket1729/{size}/13_2.png",
+        "post_count": 1
       }
     ]
   }

@@ -7,15 +7,15 @@
   "cooked": "<p>I already wrote a fair amount on this, linked below. In short, it <strong>is</strong> desirable to keep your public key a secret, because it offers defense in depth, and recovery options from catastrophic asymmetric cryptography breakage (of the quantum or classical varieties). It\u2019s <strong>entirely</strong> possible to keep your public keys secret, including never touching an internet connected computer, for scenarios which don\u2019t require collaborative signing with third parties, particularly with p2mr. Bitcoin\u2019s usage of asymmetric schemes is not like other usages.</p>\n<p>Scenarios which genuinely require long-term exposure of public keys are almost all a tradeoff between cost of transacting, and maximal security. Sig agg offers some potential relief. The real \u2018problem\u2019 area WRT public key exposure is layers, but Lightning is already a significant (and worthwhile) security tradeoff.</p>\n<p>As an additional point: xpubs are private information already, despite people treating them as if they aren\u2019t, because 1: they leak all forward secrecy and 2: an xpub + a non-hardened descendant priv of that xpub compromises the whole branch (up to the last hardened derivation).</p>\n<p>There\u2019s actually minimal utility in being able to derive more keys from an xpub; every derivation path standard has everything hardened up to the not-change/change derivation path point, so you have to go back to private key material to derive other accounts, purposes, etc regardless. At the point at which you export your xpub, you could just as easily derive and export a bunch of addresses.</p>\n<p>The problem of public key exposure is largely an ecosystem problem. Wallets not protecting/warning users against this, having bad support for JABOA watch-only wallets (even <em>Electrum</em> defaults to quietly reusing addresses for change in such a setup, and I\u2019m not aware of a single wallet which allows you to import a list of addresses for receiving, and a list of addresses for change), exchanges actively encouraging address reuse (and engaging in it themselves), and an active push to deny the benefits of keeping public keys private to justify the architecture of TR.</p>\n<p>As for signing messages for ownership proof, I could sign a message for any of my addresses, and hand it over to you. If my signing that message offers you material benefit, you might be willing to pay me to do so. For exchanges which use signing as evidence that money isn\u2019t being transmitted (Relai and PB at least used to do this), the person I\u2019m transmitting money to can just as easily sign that message as I can. A signed message <strong>does not</strong> prove ownership. A signed <em>transaction</em> authorizes transfer. Very different things.</p>\n<aside class=\"quote quote-modified\" data-post=\"33\" data-topic=\"3588\">\n  <div class=\"title\">\n    <div class=\"quote-controls\"></div>\n    <img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/c/2bfe46/48.png\" class=\"avatar\">\n    <div class=\"quote-title__text-content\">\n      <a href=\"https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/33\">Why Bitcoin needs to move off secp256k1 quickly</a> <a class=\"badge-category__wrapper \" href=\"/c/protocol-design/7\"><span data-category-id=\"7\" style=\"--category-badge-color: #0088CC; --category-badge-text-color: #FFFFFF;\" data-drop-close=\"true\" class=\"badge-category --style-square \"><span class=\"badge-category__name\">Protocol Design</span></span></a>\n    </div>\n  </div>\n  <blockquote>\n    This statement is extremely deceptive. Hashing does, in fact, offer strong protection. It requires that any attack be executable between broadcast and confirmation. That some people choose to forego that protection does not mean the protection does not exist. That an attack could be so bad that this protection wouldn\u2019t save you does not mean the protection does not exist. \nAddress reuse is bad practice, and has always been bad practice. \nGiving an xpub to a third party is bad practice, and has \u2026\n  </blockquote>\n</aside>\n\n<aside class=\"quote quote-modified\" data-post=\"51\" data-topic=\"3588\">\n  <div class=\"title\">\n    <div class=\"quote-controls\"></div>\n    <img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/c/2bfe46/48.png\" class=\"avatar\">\n    <div class=\"quote-title__text-content\">\n      <a href=\"https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/51\">Why Bitcoin needs to move off secp256k1 quickly</a> <a class=\"badge-category__wrapper \" href=\"/c/protocol-design/7\"><span data-category-id=\"7\" style=\"--category-badge-color: #0088CC; --category-badge-text-color: #FFFFFF;\" data-drop-close=\"true\" class=\"badge-category --style-square \"><span class=\"badge-category__name\">Protocol Design</span></span></a>\n    </div>\n  </div>\n  <blockquote>\n    To be clear, first: I absolutely support the introduction of new signature types to for the purposes of hardening Bitcoin. I am skeptical of the urgency at this moment, but introducing something like SHRINCs optionality as a backup alongside p2mr seems reasonably uncontroversial to me. It should be obvious why I would like to see p2mr sooner rather than later. \nMy issue is that people have misrepresented by omission the value of hash-based addresses for years, and continue to do so. It doesn\u2019t s\u2026\n  </blockquote>\n</aside>\n",
   "post_number": 6,
   "post_type": 1,
-  "posts_count": 7,
+  "posts_count": 17,
   "updated_at": "2026-12-19T07:20:24.690Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 9,
-  "readers_count": 8,
-  "score": 6.8,
+  "reads": 46,
+  "readers_count": 45,
+  "score": 29.2,
   "yours": false,
   "topic_id": 3802,
   "topic_slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "I already wrote a fair amount on this, linked below. In short, it **is** desirable to keep your public key a secret, because it offers defense in depth, and recovery options from catastrophic asymmetric cryptography breakage (of the quantum or classical varieties). It's **entirely** possible to keep your public keys secret, including never touching an internet connected computer, for scenarios which don't require collaborative signing with third parties, particularly with p2mr. Bitcoin's usage of asymmetric schemes is not like other usages.\n\nScenarios which genuinely require long-term exposure of public keys are almost all a tradeoff between cost of transacting, and maximal security. Sig agg offers some potential relief. The real 'problem' area WRT public key exposure is layers, but Lightning is already a significant (and worthwhile) security tradeoff.\n\nAs an additional point: xpubs are private information already, despite people treating them as if they aren't, because 1: they leak all forward secrecy and 2: an xpub + a non-hardened descendant priv of that xpub compromises the whole branch (up to the last hardened derivation).\n\nThere's actually minimal utility in being able to derive more keys from an xpub; every derivation path standard has everything hardened up to the not-change/change derivation path point, so you have to go back to private key material to derive other accounts, purposes, etc regardless. At the point at which you export your xpub, you could just as easily derive and export a bunch of addresses.\n\nThe problem of public key exposure is largely an ecosystem problem. Wallets not protecting/warning users against this, having bad support for JABOA watch-only wallets (even *Electrum* defaults to quietly reusing addresses for change in such a setup, and I'm not aware of a single wallet which allows you to import a list of addresses for receiving, and a list of addresses for change), exchanges actively encouraging address reuse (and engaging in it themselves), and an active push to deny the benefits of keeping public keys private to justify the architecture of TR.\n\nAs for signing messages for ownership proof, I could sign a message for any of my addresses, and hand it over to you. If my signing that message offers you material benefit, you might be willing to pay me to do so. For exchanges which use signing as evidence that money isn't being transmitted (Relai and PB at least used to do this), the person I'm transmitting money to can just as easily sign that message as I can. A signed message **does not** prove ownership. A signed *transaction* authorizes transfer. Very different things.\n\nhttps://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/33\n\nhttps://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/51",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "I already wrote a fair amount on this, linked below. In short, it is desirable to keep your public key a secret, because it offers defense in depth, and recovery options from catastrophic asymmetric cryptography breakage (of the quantum or classical varieties). It\u2019s entirely possible to keep your pu&hellip;",
   "truncated": true,
   "post_url": "/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802/6",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

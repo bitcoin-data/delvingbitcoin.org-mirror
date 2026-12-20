@@ -11,7 +11,7 @@
   "posts_count": 104,
   "reply_count": 78,
   "like_count": 242,
-  "views": 3194,
+  "views": 3276,
   "participant_count": 34,
   "word_count": 22621,
   "archetype": "regular",
@@ -145,17 +145,17 @@
         "post_count": 2
       },
       {
-        "id": 48,
-        "username": "moonsettler",
-        "name": "moonsettler",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
-        "post_count": 2
-      },
-      {
         "id": 12,
         "username": "AntoineP",
         "name": "Antoine Poinsot",
         "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
         "post_count": 2
       },
       {

@@ -7,15 +7,15 @@
   "cooked": "<p>But it really doesn\u2019t have to change. We can make decisions now to prevent that from being the case. I vote to keep pubkeys public!</p>",
   "post_number": 95,
   "post_type": 1,
-  "posts_count": 101,
+  "posts_count": 114,
   "updated_at": "2026-12-19T02:21:53.718Z",
   "reply_count": 0,
   "reply_to_post_number": 78,
   "quote_count": 0,
-  "incoming_link_count": 2,
-  "reads": 38,
-  "readers_count": 37,
-  "score": 32.4,
+  "incoming_link_count": 3,
+  "reads": 80,
+  "readers_count": 79,
+  "score": 61.0,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -69,11 +69,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

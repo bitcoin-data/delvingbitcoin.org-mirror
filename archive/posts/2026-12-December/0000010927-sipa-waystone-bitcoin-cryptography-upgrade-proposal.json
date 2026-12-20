@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"josh\" data-post=\"70\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/josh/48/95_2.png\" class=\"avatar\"> josh:</div>\n<blockquote>\n<p>I assume this was considered, but could you elaborate on why this wasn\u2019t included in the proposal? Was there an intentional attempt to preserve batch verification?</p>\n</blockquote>\n</aside>\n<p>We\u2019ve considered alternatives that are more compact. Public key recovery is one, but using the (e,s) Schnorr form is simpler, slightly faster, almost the same size, and avoids the issues <a class=\"mention\" href=\"/u/gmaxwell\">@gmaxwell</a> mentions:</p>\n<ul>\n<li><strong>As proposed</strong>: pubkey is <span class=\"math\">P</span>, signature is <span class=\"math\">(R,s)</span>. Verification is <span class=\"math\">sG \\stackrel{?}{=} R+eP</span> with <span class=\"math\">e=H(R,P,m)</span>. Pubkey and signature together are 66+131=197 bytes.</li>\n<li><strong>(e,s) form</strong>: pubkey is <span class=\"math\">P</span>, signature is <span class=\"math\">(e,s)</span>. Verification is <span class=\"math\">e \\stackrel{?}{=}H(R,P,m)</span> where <span class=\"math\">R=sG-eP</span>. Pubkey and signature together are 66+98=164 bytes.</li>\n<li><strong>Pubkey recovery</strong>: pubkey(hash) is <span class=\"math\">h</span>, signature is <span class=\"math\">(R,s)</span>. Verification is <span class=\"math\">h \\stackrel{?}{=}H(P)</span> with <span class=\"math\">P = e^{-1} (R-sG)</span> and <span class=\"math\">e=H(R,h,m)</span>. Pubkey(hash) and signature together are 32+131=163 bytes.</li>\n</ul>\n<p>Lowercase variables <span class=\"math\">(e, s, h, m)</span> are 32-byte scalars, while uppercase variables <span class=\"math\">(R, P)</span> are curve points (which can be encoded in 66 bytes).</p>\n<p>The reason for picking neither of the shorter forms is that the primary concern is about verification time. Neither is compatible with batch validation (which could cut down that verification cost), while simultaneously also increasing per-byte costs (by being smaller). All while the impact on transaction weight is at most ~10% for single-signature inputs (due to witness discount) and up to 20% in the extreme.</p>",
   "post_number": 88,
   "post_type": 1,
-  "posts_count": 101,
+  "posts_count": 114,
   "updated_at": "2026-12-18T22:15:28.691Z",
   "reply_count": 1,
   "reply_to_post_number": 70,
   "quote_count": 1,
-  "incoming_link_count": 3,
-  "reads": 61,
-  "readers_count": 60,
-  "score": 62.2,
+  "incoming_link_count": 6,
+  "reads": 88,
+  "readers_count": 87,
+  "score": 97.6,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

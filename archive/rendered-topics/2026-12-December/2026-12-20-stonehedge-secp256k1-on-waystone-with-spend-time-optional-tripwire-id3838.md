@@ -1,0 +1,134 @@
+# Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire
+
+shafemtol | 2026-12-20 02:35:18 UTC | #1
+
+Here is a quick draft of a proposal that I would like to post for comments and discussion.
+
+--- 
+
+The current [Waystone proposal](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789) omits standalone `secp256k1` option, as part of its goal is to migrate away from `secp256k1`.
+
+Some people have expressed a wish to be able to keep using standalone `secp256k1` as long as there is no proof of a practical attack on it, while maintaining the ability to use a more secure alternative such as SHRINCS or P-521 at the time of spending, should `secp256k1` later turn out to be insecure.
+
+While a demonstrated practical attack of `secp256k1` warrants protective measures on exposed keys and an eventual migration away from `secp256k1` altogether, some users may still want the option to use `secp256k1`, e.g. if their coins are of low enough value that a larger signature would be prohibitively expensive and they deem the attack too expensive to steal such small coins.
+
+This proposal adds standalone `secp256k1` as a key type to Waystone, protected by a tripwire mechanism that prevents accidental or malicious use of the old key after triggering, while at the same time maintaining the option to use a hidden `secp256k1` "tripwire override" key to spend the funds even after the tripwire has triggered.
+
+## Specification
+
+A new key type is defined with `secp256k1` public key $K_0$. The signature consists of either:
+1. a regular `secp256k1` signature by $K_0$, or
+2. an inner tripwire override key $K_1$ revealing the relation $K_0 = K_1 + G \cdot \text{SHA256}(K_1)$, followed by a signature by $K_1$.
+
+Variant 1 is only valid before the associated tripwire has triggered. Variant 2 is always valid by the consensus rules, but nonstandard until _after_ the tripwire has triggered.
+
+The tripwire is triggered by any transaction carrying an `OP_RETURN` with the following data in a particular structure:
+- A preimage $P$
+- A tweak $t$
+- A hashed message $m$
+- A `secp256k1` Schnorr signature that signs $m$ with key $K_\text{NUMS} = \texttt{lift\_x}(\text{SHA256}(P)) + G \cdot t$
+
+As in the original Tripwire proposal, the trigger does not affect transactions within the same block, only those in every subsequent block.
+
+## Possible improvements
+
+The inner key $K_1$ could itself hide another key and so on, which could be used for multiple tripwire/override levels, for example to differentiate between long-range and short-range attacks.
+
+The outer key $K_0$ could be made implicit in the script, with the signing key always part of the signature itself and the leaf hash implicitly committing to $K_0$. This would make tripwire override spends as small as pre-tripwire spends.
+
+## Rationale
+
+### Won't this let users keep depending on potentially insecure curve that we should be moving away from?
+
+With the tripwire, it's a strict improvement in security from P2PKH and P2TR outputs. By offering P-521 and SHRINCS as optional additional leaves, it also lets `secp256k1` users incrementally move towards more secure schemes.
+
+### How can we ensure that users will also use a more secure leaf as a fallback?
+
+We can't, but that is not a big issue:
+- Those who want P-521 or SHRICS will of course add that in a separate leaf.
+- Those who want to move from P2TR to a hash-protected key get that protection and tripwire as a bonus.
+- Those who just want a tripwire, or just want a "bc1z" address because they heard that's the more secure option, get what they want and reduce the problem of what we have to do with all the exposed keys on chain.
+- Those who don't want P-521, SHRINCS or a tripwire at all will stay on P2PKH/P2TR anyway.
+
+The need for a "mandatory" PQC leaf in the original Waystone proposal was tied to the mandatory tripwire, which is now optional.
+
+### Why one signature variant that's only valid before and one that's only valid after a trigger?
+
+Before a trigger, the post-trigger variant is nonstandard so that a user cannot unwittingly use this and then miss the warning if the tripwire later triggers. It's still valid by the consensus rules, so that e.g. wallet designers can more easily test their scripts.
+
+After a trigger, this protects previously exposed keys from attackers as they would now need the inner key that's protected by a hash. Users also can't unknowingly do an insecure `secp256k1` spend thinking `secp256k1` is still safe, they will be able to make an informed choice about whether to use a more secure leaf or to keep using `secp256k1` for now.
+
+### Why trigger from a separate proof and not automatically from a transaction with an exposed NUMS key? Why the additional tweak value?
+
+This provides for more ways to prove an attack.
+
+For example, Taproot outputs can have their key-path spends disabled by having the internal key derive from a NUMS point. This makes the corresponding private key unknown to anyone who cannot break the security of the curve. The exposed public key is the internal key plus a tweak, so even if the internal key is a known NUMS point, an attacker cannot distinguish it from any other point on the curve. An attacker going after Taproot outputs therefore risks performing a key-path spend on an output with a supposedly unspendable key path. The spend itself cannot automatically trigger the tripwire, as the victim would have to provide the tweak value in order to prove that the public key was actually a NUMS point.
+
+### Why allow any SHA-256 hash as a NUMS? Why not other values that are not SHA-256 hashes?
+
+There are some additional cryptographic assumptions implied when basing the NUMS on an arbitrary hash output. I do not think those assumptions are an issue for the purpose of this tripwire mechanism.
+
+If an entity intends to prove a break without putting P2TR unspendable-key-path coins at risk by attacking a known NUMS, they can use an arbitrary NUMS that they know nobody else has used.
+
+I'm open to suggestions if there are well-known non-SHA-256 NUMS values in use.
+
+### Why put the proof in an `OP_RETURN` and not in e.g. the coinbase transaction?
+
+This makes it easier for any victim to provide their proof to the network.
+
+### There's a chance the tripwire won't trigger before a massive attack has already started!
+
+With enough evidence of an attack, the tripwire could also be manually activated by a soft fork. Such manual activation will be less contentious than if the tripwire meant a mandatory deactivation of standalone `secp256k1` spends. Informed users without exposed keys can protect themselves before the tripwire activation by simply not using a `secp256k1`-only leaf when spending.
+
+### Why the name "Stonehedge"?
+
+The proposal lets users stay on `secp256k1` while giving multiple ways to hedge against a break on the curve, as well as hedging against the tripwire disabling the curve at an inconvenient time. It's also a play on Waystone, of course, and Stonehenge, being an old artifact that still remains, a little like `secp256k1`.
+
+-------------------------
+
+moonsettler | 2026-12-20 03:58:43 UTC | #2
+
+You could even hide a PQ delegation (like a SHRINCS pubkey) in the tweak as well. The problem with it is the reliance on the *tripwire* itself.
+
+To invert this reliance you could do some variant of
+
+```text
+
+                      [root]
+                     /      \
+[seckp256k1 + hash lock]  [secp256k1 + SHRINCS]
+```
+where the preimage of the hash lock acts as a "fuse". This could be built into SHRINCS too, or implemented in script or with leaves. Preimage of the hash lock could be held by a hww and be specific to the EC key (hardened parallel derivation).
+
+-------------------------
+
+shafemtol | 2026-12-20 04:09:57 UTC | #3
+
+[quote="moonsettler, post:2, topic:3838"]
+You could even hide a PQ delegation (like a SHRINCS pubkey) in the tweak as well.
+[/quote]
+Yes, although it would require more data in the witness whether you'd want to use the PQ delegation or the override key (since the override key must not be revealed if you want PQ). At that point I think it's cleaner sticking to the already existing P2MR tree for alternative key types.
+
+-------------------------
+
+moonsettler | 2026-12-20 04:22:03 UTC | #4
+
+[quote="shafemtol, post:3, topic:3838"]
+At that point I think it’s cleaner sticking to the already existing P2MR tree for alternative key types.
+[/quote]
+
+I would argue that if someone can trigger such a tripwire, then you probably don't want to use EC only anyhow (not for significant amounts). But ofc, that should be an individual choice. I'm personally more worried about secp256k1 breaking without the tripwire being triggered.
+
+Also one more thing? In your scenario K<sub>1</sub> would be derived from the xpub and the read-only wallet knows how to open the commitment?
+
+-------------------------
+
+shafemtol | 2026-12-20 04:26:22 UTC | #5
+
+[quote="moonsettler, post:4, topic:3838"]
+In your scenario K<sub>1</sub> would be derived from the xpub and the read-only wallet knows how to open the commitment?
+[/quote]
+Yes, if you were to use the current xpub system to derive addresses. For SHRINCS you would need something different anyway, in that case something similar could be used here that maybe only shows the leaf hash at most.
+
+-------------------------
+

@@ -149,3 +149,20 @@ Yes, a break in Bitcoin's own cryptography is different from individual users be
 
 -------------------------
 
+jonathanbulkeley | 2026-12-20 07:09:23 UTC | #12
+
+[quote="Danblitz, post:8, topic:3615"]
+I’m ok with coins going to miners, but not hackers, out of ethical grounds, it seems quite unfair to me, btc as an idea was against corporations and governments, nsa, and now they get to exploit it.
+
+[/quote]
+
+An update on ES8. One objection keeps coming up, here and in the freeze discussions. Without a freeze, a thief keeps whatever he takes. ES8 gives priority to owners with evidence, but until now an escrow that nobody challenged settled in full to whoever created it.
+
+Listening to feedback, I've added an open design question that addresses this. After the trigger, meaning a demonstrated break, a claimant without pre-trigger evidence receives only a share of the coin at settlement. The share starts low and rises over a set period, and the rest is burned. Owners with evidence anchored before the trigger are unaffected. A thief racing an owner or other thieves has to claim early and keeps little, and early attacks stop paying for all but very large keys. It doesn't stop a lone, patient attacker from eventually taking a coin nobody else claims, but it makes him wait years for it.
+
+This builds on earlier ideas, including Nadav Ivgi's fixed split, Hourglass's rate limits and PWLR. The differences are that the share depends on time, the remainder is burned rather than paid to miners, and evidence exempts the owner. The details, including how the grading closes a wait-and-settle bypass, are in the note: https://github.com/jonathanbulkeley/pq-settlement/blob/a5025b892548f5687d5f25eb23b33c306dbb7fbf/docs/TIME_GRADED_SHARE.md
+
+The question I'd most like input on is the length of the ramp. A short one spares owners who have to move fast after a break; a long one keeps a patient attacker waiting longer. Where would you set it, and why?
+
+-------------------------
+

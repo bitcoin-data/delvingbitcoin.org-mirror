@@ -28,3 +28,11 @@ Discussion draft: https://github.com/QDAI-bip/BTC-Quantum-and-AI-Attacks
 
 -------------------------
 
+Faycal | 2026-12-20 00:55:15 UTC | #2
+
+Your draft covers a new opt-in output. For coins that already exist, some of that research is in [What survives an elliptic-curve break?](https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637), with a holder taxonomy, a 1,000-owner simulation and an exposure census at block 978,959.
+
+On the construction itself, Fawkescoin (Bonneau and Miller, 2014) may be a useful comparison: it also commits to a hash secret and a payment in the chain and reveals the secret later.
+
+-------------------------
+

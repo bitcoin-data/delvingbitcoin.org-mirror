@@ -7,15 +7,15 @@
   "cooked": "<p>Today we\u2019re unsure if k1 is safe. We might therefore deploy this soft-fork in a rush. Nobody should be spending from k1-only leaves while this uncertainty is looming.</p>\n<p>But what if it\u2019s later revealed that it was a complete nothing-burger? Or that practical attacks are not expected for many years. Then suddenly k1 is fine to use <em>at spend time</em>, at least for a while. If that option is then not available, people will migrate back to taproot, until the next surprise announcement is made.</p>\n<p>Being able to enjoy the good things before the bad thing happens, was the original motivation behind trip-wire. That\u2019s still a useful design-goal (with serious safety trade-offs).</p>\n<aside class=\"quote no-group\" data-username=\"gmaxwell\" data-post=\"59\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/g/fbc32d/48.png\" class=\"avatar\"> gmaxwell:</div>\n<blockquote>\n<p>If the vulnerable leaf (and the xpub to generate it) is not yet disclosed to a potential attacker, that path is not yet \u2018open\u2019. The user can just move funds using a secure path. They may have some race right as the attack is discovered as a result, but that may be an economically rational risk considering vs fee considerations for frequently used and lower value coins.</p>\n</blockquote>\n</aside>\n<p>I think we need to move in the direction of treating EC public keys like private keys. This is a big conceptual shift, and not everyone is ready for that.</p>\n<p>For those who aren\u2019t ready, the recommendation should be: \u201cuse a single <em>k1 + p521</em> leaf\u201d. This should be a matter of pulling in a libsecp256k1 equivalent, tweak the address derivation code a bit, and make two signatures. A few years later that recommendation could change to: \u201cjust use p521\u201d.</p>\n<p>(I expect SHRINCS to remain a specialty-wallet thing until q-day is perceived to be closer)</p>\n<p>We can\u2019t prevent wallet implementers from ignoring this recommendation:</p>\n<aside class=\"quote no-group\" data-username=\"reardencode\" data-post=\"12\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/reardencode/48/27_2.png\" class=\"avatar\"> reardencode:</div>\n<blockquote>\n<p>As I posted on X in response to this proposal, my secret key for P521 when used in a hybrid with secp256k1 is 3.</p>\n</blockquote>\n</aside>\n<p>But I don\u2019t think they\u2019ll even do this. More likely they\u2019ll stick to P2PKH and P2WPKH addresses and market those as \u201cquantum-secure\u201d. Until they can\u2019t get away with that anymore. Then they\u2019ll offer a private mempool service to migrate to p521.</p>\n<p>In a world where we allow k1-only leafs, they could do the same. But at least then it\u2019s a lighter lift to cajole them into switching to k1 + p521. In any case, I\u2019m very skeptical about nudging this at the protocol level.</p>",
   "post_number": 84,
   "post_type": 1,
-  "posts_count": 101,
+  "posts_count": 114,
   "updated_at": "2026-12-18T21:05:26.839Z",
-  "reply_count": 1,
+  "reply_count": 2,
   "reply_to_post_number": 59,
   "quote_count": 2,
-  "incoming_link_count": 1,
-  "reads": 66,
-  "readers_count": 65,
-  "score": 83.2,
+  "incoming_link_count": 2,
+  "reads": 91,
+  "readers_count": 90,
+  "score": 113.2,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 4
+      "count": 5
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 4
+      "count": 5
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 4,
+  "reaction_users_count": 5,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

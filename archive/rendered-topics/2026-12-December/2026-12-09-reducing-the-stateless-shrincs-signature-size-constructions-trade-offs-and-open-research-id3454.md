@@ -334,3 +334,29 @@ At any rate, I am looking to organize a formal effort around this, with an acade
 
 -------------------------
 
+Faycal | 2026-12-19 12:45:00 UTC | #17
+
+As promised, here is the directory: [the note on second differences](https://github.com/FF-GardenFn/shrincs-plus-research/tree/main/proposal/shared-certificate/second-difference), and around it [a first attempt at one accounting for the few-time term](https://github.com/FF-GardenFn/shrincs-plus-research/tree/main/proposal/coverage-accounting): the property a proof would use when the signer or the scheme selects, the weights a routing policy contributes, and the coverage curves of FORS, PORS+FP, BPORS+FP, guarded sharing and the hash-chain variant, each priced under the same change of routing. The results page lists every statement with its status, and the program page lists what is not yet established. One command reruns every number.
+
+@MikKud, let me know what you think when you have the time.
+
+@conduition, have a look as well when you get a moment.
+
+(I know you all love standalone repos. I love monorepos. ¯\\\_(ツ)\_/¯)
+
+-------------------------
+
+moonsettler | 2026-12-19 17:56:43 UTC | #18
+
+[quote="conduition, post:14, topic:3454"]
+There has been plenty of time for people to pick it apart and give feedback, suggest changes, etc
+[/quote]
+
+I think you also know that time was different from this time. Almost nobody had a serious motivation to dig into a research project that looked like a far far away thing that might go through a long evolution still.
+
+And that all changed in a couple of days. And suddenly there is no time to provide feedback, because the spec is suddenly finalized and fast-tracked.
+
+People ofc can still provide [feedback](https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808/5), but I think we both know it will be ignored and SHRINCS will just go on like a juggernaut due to a misguided sense of urgency.
+
+-------------------------
+

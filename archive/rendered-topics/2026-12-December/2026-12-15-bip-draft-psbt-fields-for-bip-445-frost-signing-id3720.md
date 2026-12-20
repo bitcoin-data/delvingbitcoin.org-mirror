@@ -26,3 +26,16 @@ Bruce
 
 -------------------------
 
+bruce-104 | 2026-12-19 18:07:15 UTC | #3
+
+Quick follow-up, Jean. I tried the same Session 10 handoff with libwally 1.6.1. Both combine orders preserved the pending FROST input byte-for-byte, and the only addition was the existing Taproot signature on the other input.
+
+One detail worth making explicit in the vector: `TX_MODIFIABLE` stayed absent in the native PSBTv2 handoff, but libwally added `03` when converting from v0 to v2. I’d keep conversion out of the handoff test so it checks one thing at a time.
+
+Happy to share the replay and code if useful.
+
+Thanks,
+Bruce
+
+-------------------------
+

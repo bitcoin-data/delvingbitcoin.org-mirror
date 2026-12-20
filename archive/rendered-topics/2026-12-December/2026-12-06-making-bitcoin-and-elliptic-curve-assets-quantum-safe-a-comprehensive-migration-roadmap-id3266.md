@@ -26,3 +26,14 @@ I have published a comprehensive research paper examining how Bitcoin and other 
 
 -------------------------
 
+jonathanbulkeley | 2026-12-19 11:53:26 UTC | #2
+
+[quote="DeepakGhengat, post:1, topic:3266"]
+I have published a comprehensive research paper examining how Bitcoin and other elliptic-curve digital assets can be made quantum-safe. The paper is motivated by the NSA advisory PP-26-4956 (December 2, 2026) and the subsequent market crash, as well as the nine Bitcoin developers’ joint statement on post-quantum signature prioritization (December 3, 2026).
+
+[/quote]
+
+Thanks for pulling this together, the threat model and scoring are very useful. You asked for input, so here you go. One policy that might be worth adding to the legacy axis is settlement without a freeze, where legacy spends after a trigger are delayed and can be challenged with evidence made before the break, rather than disabled. It scores differently from both "none" and "sunset with rescue", because no coin becomes unspendable but a thief's spend is no longer final on sight. A draft along these lines is here, in case it's useful for the comparison: https://github.com/jonathanbulkeley/pq-settlement
+
+-------------------------
+

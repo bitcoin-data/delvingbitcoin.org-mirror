@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"oren-z0\" data-post=\"85\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/oren-z0/48/3090_2.png\" class=\"avatar\"> oren-z0:</div>\n<blockquote>\n<p>In terms of fees, the current Waystone proposal creates too strong an incentive to choose a secp521r1-only wallet over a secp521r1+secp256k1 wallet.</p>\n</blockquote>\n</aside>\n<p>Meh. When you work out the math it\u2019s a fairly minor boost on top of the other data in a transaction esp since it\u2019s all witness. And in the (likely!) case that k1 is eventually rendered much less secure by further advances having to include it would just be a waste of capacity.  K1 only helps you against conjectural 521r weaknesses if k1 is more secure than those weaknesses.</p>\n<p>I think your comment indirectly speaks to the peril of people trying to impose their idea of \u201csecure\u201d on others-- for you that means *requiring* k1, for others it means not allowing k1 by itself.  It shouldn\u2019t be the network\u2019s business-- that\u2019s the job for public advocacy.</p>",
   "post_number": 90,
   "post_type": 1,
-  "posts_count": 101,
+  "posts_count": 114,
   "updated_at": "2026-12-18T22:48:13.894Z",
   "reply_count": 1,
   "reply_to_post_number": 85,
   "quote_count": 1,
-  "incoming_link_count": 2,
-  "reads": 58,
-  "readers_count": 57,
-  "score": 41.6,
+  "incoming_link_count": 3,
+  "reads": 85,
+  "readers_count": 84,
+  "score": 67.0,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

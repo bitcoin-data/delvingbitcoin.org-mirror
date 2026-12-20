@@ -331,12 +331,6 @@ this doesn’t require being part of the same proposal and can be discussed sepa
 
 -------------------------
 
-panicfarm | 2026-12-18 10:24:14 UTC | #27
-
-(post deleted by author)
-
--------------------------
-
 cora | 2026-12-18 05:23:55 UTC | #28
 
 I greatly welcome the updates, and fully support and endorse the proposal without any reservations.
@@ -458,12 +452,6 @@ That's why maximizing adoption of outputs with a SHRINCS exit seems like a worth
 
 -------------------------
 
-Specter1 | 2026-12-18 11:24:55 UTC | #38
-
-(post deleted by author)
-
--------------------------
-
 FutureofMoney | 2026-12-18 11:38:48 UTC | #39
 
 Compared to the many of you commenting on here, I'm an absolute cryptographic novice and greatly appreciate the work of those involved. I do however care deeply about Bitcoin and what it represents and see it as strongly important for the future of the world.
@@ -471,12 +459,6 @@ Compared to the many of you commenting on here, I'm an absolute cryptographic no
 What I think is very important to voice though (although I fit into this category myself), is I am seeing many extremely new profiles on here (created in the last 4 weeks) pushing strongly for changes as presented to be pushed through as they are and commenting against (including downvoting) many who are voicing what I consider on the balance to be valid questions and concerns with proposed updates, including commenting against those wanting retention of greater secp256k1 -linked functionality. Some of the comments read strongly like AI posts too, being upvoted almost solely by other brand new accounts. To me that is concerning and I think those who have provably been involved here for a lot longer than those of us newer commentors would do well to consider this.
 
 On the balance of risks, my view (as someone less technical than most on here, but with a lot of reason to care) is that the quality of any changes and proposals matters an exponential amount more than the speed of them. If we have major governmental entities not bringing forward shifts off of secp256r1 infrastructure before 2030-2035, then despite what Google/Cloudflare and other entities are hinting at/proclaiming, then I'm personally highly skeptical of the exact urgency of these proposals. As someone well versed in financial markets the coinciding of this with a broader tech/AI sell off and pressure is not to be ignored.
-
--------------------------
-
-mzumsande | 2026-12-18 11:47:45 UTC | #40
-
-(post deleted by author)
 
 -------------------------
 
@@ -1381,12 +1363,6 @@ What would we do without you? Thank you again for participating in this and maki
 
 -------------------------
 
-diogenes | 2026-12-19 00:25:38 UTC | #92
-
-(post deleted by author)
-
--------------------------
-
 shafemtol | 2026-12-18 23:26:50 UTC | #93
 
 Even the curve already exists!
@@ -1456,14 +1432,208 @@ A counterpoint could be that for larger amounts one should probably always ask t
 
 -------------------------
 
-
-conicalflask | 2026-12-19 09:35:59 UTC | #101
+conicalflask | 2026-12-19 09:47:05 UTC | #101
 
 If somebody sends to an address you've already spent from, you can move the coins to an address you haven't spent from. If there's a real, ongoing attack, and the coins are stolen before arriving in a safe address, the sender has lost their money, not you.
 
 Bitcoin addresses are single use. If I send to an address you gave me in the past for a different send, I have *no way* of knowing that you still have the keys (and are the only person in possession of the keys) to spend from that address.
 
 I also have no way of knowing either in the former case, mind, but if you give me an address, and I send to it, the responsibility is on you. If I send to an address I *think* you have sole control over, the responsibility is on me.
+
+Even in the case of silent payments, you should be confirming that the payment code hasn't been taken down from whatever mechanism you found it via originally, before sending. What if the person you're sending to was previously relying solely on ColdCard-derived entropy?
+
+-------------------------
+
+Danblitz | 2026-12-19 11:20:46 UTC | #102
+
+[quote="sjors, post:84, topic:3789"]
+But what if it’s later revealed that it was a complete nothing-burger?
+
+[/quote]
+
+We are moving to a block increase for full POQ anyway, so what a few more bytes, blocks are hardly full these days with demand so weak. Everyone is moving away from 256.
+
+-------------------------
+
+Nuh | 2026-12-19 13:22:04 UTC | #103
+
+Oh so we are going to have block size increase but script expressivity and freedom is too controversial, good to know.
+
+-------------------------
+
+ThomasV | 2026-12-19 15:03:00 UTC | #104
+
+[quote="sipa, post:1, topic:3789"]
+An *opt-in* Tripwire feature may still be useful, but unlike the earlier approach that would have covered all secp521r1 use (except when paired with SHRINCS), this doesn’t require being part of the same proposal and can be discussed separately, or could even be added later through a separate consensus change. For example, a new leaf type could be added with similar semantics to the leaf type discussed below, except opting in to the Tripwire, while the initial leaf type would remain unencumbered. It also opens the door to exploring alternative forms of opting in to disabling, for example through [Miner Lockdown](https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U/m/htpzI5r3AgAJ?pli=1), or the [SCRAM](https://delvingbitcoin.org/t/the-need-for-an-expectation-of-ecc-disabling-in-new-output-types/3485/100) idea that allows explicitly identifying a lockdown trigger UTXO. Thus, in the interest of making progress on the core proposal itself, we drop Tripwire entirely from it.
+
+[/quote]
+
+As much as I am happy to see that the mandatory Tripwire has been removed, I think an *opt-in* version would be desirable *in this soft fork*. It could take the form of a new opcode: someone suggested `OP_TRIPWIRE_<curve>`in the other thread. An opcode makes sense for an opt-in feature, because the decision to use it is at the leaf level. Its existence would not impact users who do not want it, so it would likely not raise as much opposition as the mandatory tripwire.
+
+-------------------------
+
+
+mtnk2005 | 2026-12-19 16:56:16 UTC | #105
+
+I'd like to add one point that hasn't been mentioned yet: if we allow standalone `secp256k1`, then Phase A of [BIP-361](https://github.com/bitcoin/bips/blob/0920e60638546bbb982dd5f2b7ad21a9f4617ea6/bip-0361.mediawiki) ("Permitted sends are from legacy scripts to PQ scripts") becomes difficult to implement. This is because, from a `bc1z` address alone, there is no way to tell whether it contains standalone `secp256k1` or not, making it difficult to determine whether sending to that address should be permitted. This is one of the reasons why I lean toward not allowing standalone `secp256k1`.
+
+-------------------------
+
+moonsettler | 2026-12-19 16:55:14 UTC | #106
+
+[quote="mtnk2005, post:105, topic:3789, full:true"]
+because, from a `bc1z` address alone, there is no way to tell whether it contains standalone `secp256k1` or not, making it difficult to determine whether sending to that address should be permitted.
+[/quote]
+
+This is not an issues, given proper implementation. Address type is not the only thing that can be used to differentiate, we also have script leaf versions in P2MR. Allowing c0 as is and implementing waystone rules in c2 still gives you the same discretionary power in the future.
+
+-------------------------
+
+sipa | 2026-12-19 16:58:36 UTC | #107
+
+[quote="suhailsaqan, post:96, topic:3789, full:true"]
+Regarding signature serialization, does the 131-byte P-521 signature refer to the signature itself excluding the sighash byte? Since Waystone references BIP342 but uses the public key prefix approach from CHECKSIGMUX, I wasnt sure whether the usual BIP-342 behavior applies (131 bytes by default, 132 with an explicit sighash), or whether a sighash byte is always required as in CHECKSIGMUX. This is important for hybrid signatures
+[/quote]
+
+The listed signature sizes are for the components of the hybrids. As stated, a secp521k1+SHRINCS spend would include at least:
+* The public key:
+  * 2 WU for the `OP_PUSHDATA1`
+    * 1 WU for the opcode itself
+    * 1 WU for the length argument
+  * 115 WU for the hybrid pubkey data
+    * 1 WU for the prefix byte
+    * 66 WU for the secp521r1 pubkey component
+    * 48 WU for the SHRINCS pubkey components
+* Signature
+  * 3 WU for the CompactSize length encoding of the witness stack element.
+  * 131 WU for the secp521r1 signature component
+  * 5777 WU for the SHRINCS signature component
+  * (optionally) 1 WU for the sighash type byte
+* 1 WU for the `OP_CHECKSIG`
+
+So 6029 or 6030 WU altogether.
+
+[quote="suhailsaqan, post:98, topic:3789"]
+I might be missing something, but anthropics writeup doesnt even explain how the P-521 base point G was actually chosen.
+[/quote]
+
+The choice of the generator is not relevant for security. Any point is equally good, it's just a convention. We don't know the origin of the secp256k1 generator either (though the fact that $(2^{-1} \bmod n)\cdot G$ has an unrealistically small X coordinate gives a hint to how it was created).
+
+-------------------------
+
+mtnk2005 | 2026-12-19 17:08:00 UTC | #108
+
+[quote="moonsettler, post:106, topic:3789"]
+This is not an issues, given proper implementation. Address type is not the only thing that can be used to differentiate, we also have script leaf versions in P2MR. Allowing c0 as is and implementing waystone rules in c2 still gives you the same discretionary power in the future.
+
+[/quote]
+
+If I understand correctly, when sending a transaction to a `bc1z` address, you don't know the leaf versions because they are contained in the witness. At the time of sending, you only know the segwit version and the Merkle root. The leaf versions can only been determined when the coins at that `bc1z` address are spent, by which point it may already be too late.
+
+-------------------------
+
+moonsettler | 2026-12-19 17:24:40 UTC | #109
+
+
+[quote="mtnk2005, post:108, topic:3789"]
+The leaf versions can only been determined when the coins at that `bc1z` address are spent, by which point it may already be too late.
+[/quote]
+
+Why would it be too late? You could even disable c0 spends altogether or require a pre-committment scheme. The c2 leaves would spend normally. (So the address could still be considered "PQ" is my point - well actually it can't for other reasons).
+
+Conclusions from my argument also conflict with previous arguments. Bummer.
+
+-------------------------
+
+mtnk2005 | 2026-12-19 17:22:50 UTC | #110
+
+Sorry, perhaps I didn't explain it clearly. BIP-361 Phase A is not intended to prohibit any spending; all coins can still be spent. Rather, it prohibits sending coins to legacy addresses, such as those starting with `1` or `bc1q` etc.
+
+However, if a `bc1z` address corresponds to a script that contains **only** standalone `secp256k1`, there is no way to determine whether that address should be allowed to receive coins.
+
+(I'm assuming that "PQ scripts" in BIP-361 includes both `SHRINCS` and `secp521r1`, although I understand that `secp521r1` is actually not post-quantum.)
+
+-------------------------
+
+moonsettler | 2026-12-19 17:26:17 UTC | #111
+
+[quote="mtnk2005, post:110, topic:3789"]
+although I understand that `secp521r1` is actually not post-quantum
+[/quote]
+
+Yes it might need a new address type anyhow if that is the mission statement. But I'm not liking where my reasoning leads to anyhow. (Back to tripwire and stuff, even baked into the proposal and explicitly opt-in it's a can of worms).
+
+-------------------------
+
+conicalflask | 2026-12-19 18:15:41 UTC | #112
+
+secp256k1-only optionality makes absolutely no difference here. bc1z, under Waystone, can have only secp521r1. BIP-361 would be disabling sending to bc1z, secp256k1-only optionality or no (unless it made the assumption that all bc1z has a SHRINCs path, which, again, the option of a secp256k1-only path has no bearing on). There's very little reason for anyone using bc1z to *not* include a SHRINCs path, though.
+
+-------------------------
+
+sipa | 2026-12-19 18:16:54 UTC | #113
+
+[quote="mtnk2005, post:105, topic:3789, full:true"]
+I’d like to add one point that hasn’t been mentioned yet: if we allow standalone `secp256k1`, then Phase A of [BIP-361](https://github.com/bitcoin/bips/blob/0920e60638546bbb982dd5f2b7ad21a9f4617ea6/bip-0361.mediawiki) (“Permitted sends are from legacy scripts to PQ scripts”) becomes difficult to implement. This is because, from a `bc1z` address alone, there is no way to tell whether it contains standalone `secp256k1` or not, making it difficult to determine whether sending to that address should be permitted. This is one of the reasons why I lean toward not allowing standalone `secp256k1`.
+[/quote]
+
+Sorry, I think this is a terrible reason for wanting that. Waystone doesn't include a standalone secp256k1 option simply because it is a proposal to migrate to secp521r1.
+
+Outlawing sending to old addresses (or old cryptography) is not something I see the ecosystem finding consensus about. It's something I can see fork coins attempt in case of a catastrophic break, but that is not a design goal. The very purpose of migrating away from secp256k1 is to avoid a situation in which such drastic measures would even be considered.
+
+Also note that Waystone isn't a PQC migration to begin with, so it wouldn't make a difference whether it had secp256k1 or not.
+
+-------------------------
+
+ekzyis | 2026-12-20 04:43:38 UTC | #114
+
+Regarding the argument that bc1z addresses should signal which coins are safe: Taproot deliberately made outputs look the same regardless of which scripts they commit to, and I think that was a good decision. Every new output type reveals something, but designing one so that it labels which coins are exposed or migrated makes observability a design goal, and that's the part that breaks with Taproot's design philosophy.
+
+I think the ideal is that observers can't tell whether an output is vulnerable, rather than knowing it is (P2TR) or that it is safe against a weakened secp256k1 (Waystone), since a clean list of exposed coins invites debates about freezing them. I'm not sure yet which side I land on (whether Waystone should allow standalone secp256k1 or not).
+
+@darioAnongba, @ckuemmerle and @gmaxwell made related points I agree with [here](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/8), [here](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/83) and [here](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/59).
+
+-------------------------
+
+sipa | 2026-12-19 19:50:17 UTC | #115
+
+
+[quote="ekzyis, post:114, topic:3789"]
+Regarding the argument that bc1z addresses should signal which coins are safe: Taproot deliberately made outputs look the same regardless of which scripts they commit to, and I think that was a good decision. Every new output type reveals something, but designing one so that it labels which coins are exposed or migrated makes observability a design goal, and that’s the part that breaks with Taproot’s design philosophy.
+[/quote]
+
+FWIW, the goal of Taproot wasn't just much making outputs indistinguishable, but making *spends* indistinguishable (by incentivizing the same key path spend for everyone). That of course implies indistinguishable outputs too, but we should generally assume that every output gets spent. From a privacy perspective, that means the effect of output indistinguishability is a temporary effect only. The real goal was to never reveal spending policy at all (except in uncooperative cases where the script needs to be revealed).
+
+I was arguing for that just [over a month ago](https://delvingbitcoin.org/t/should-wallets-default-to-taproot-or-segwit-receive-addresses-while-some-services-still-reject-bc1p/3056/3) still. But the latest developments and erosion of confidence in 256-bit elliptic curve cryptograhpy make this untenable.
+
+So, much as I hate accepting that reality, Waystone is giving up on that vision. There is literally no way to maintain that goal while moving to new and separate cryptosystems (secp521r1 and SHRINCS), because spends will always reveal what cryptosystem they're using.
+
+-------------------------
+
+Faycal | 2026-12-20 01:08:57 UTC | #116
+
+I agree that the objective is systemic exposure. The question @ckuemmerle and @sjors raised above still seems open to me. A wallet that cannot use a standalone secp256k1 leaf has two choices: it can adopt the stronger construction, or it can keep issuing today's outputs, including Taproot with visible keys. The former reduces exposure and the latter preserves it. The proposal already made this trade once, when it dropped Tripwire, and with it the mandatory SHRINCS backup, for the sake of adoption.
+
+Which of the two happens depends on whose exposure we are counting. The majority of users, the majority of outputs, the majority of value, and a small number of custodians holding much of that value are four different populations, and each could justify a different strategy. In the [census at block 978,959](https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637/3), 5,285,389 BTC was held on 8,976,102 hashed scripts whose key or script had already been published on Bitcoin. Half of that value sat on 125 of them and 90% on 7,081. Some of it has moved since, as @gmaxwell notes: the largest of these scripts, with 248,598 BTC, was emptied into addresses never spent from within eighty blocks. By value, then, this exposure is first a matter of a small number of scripts rather than the majority of users.
+
+What adoption rates for those two choices does the exclusion assume, and for which of these populations?
+
+-------------------------
+
+shafemtol | 2026-12-20 02:10:43 UTC | #117
+
+To those interested in standalone secp256k1 on Waystone, I just posted this for your consideration and further discussion:
+[Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire](https://delvingbitcoin.org/t/stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire/3838)
+
+-------------------------
+
+Nuh | 2026-12-20 07:53:13 UTC | #118
+
+If we had GSR;
+1. Wallets would be capable of expressing any and all locking constructions imaginable. 
+2. They would be able to provide ZK proofs to users, that they can go verify anywhere, that their address was constructed based on any arbitrary rules this proposal or any out-of-consensus proposal might imagine.
+
+But the downside is that this changes maintaining bitcoin core from a political position to a janitorial position.
 
 -------------------------
 

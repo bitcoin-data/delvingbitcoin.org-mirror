@@ -7,15 +7,15 @@
   "cooked": "<p>Address reuse is obviously the first thing that comes to mind when discussing this topic, but my point in the post was to emphasise that there are many other scenarios in which public keys may be disclosed, some of which may be beyond the user\u2019s control.</p>\n<p>In fact, avoiding address reuse largely depends on the user\u2019s behaviour, something that cannot be technically enforced (although Silent Payments can help mitigate the problem). Users following best practices will not intentionally reuse their addresses.</p>\n<p>It is true that address reuse currently poses a problem primarily for privacy rather than for the security of one\u2019s coins, so users may not be sufficiently cautious about preventing it. However, once address reuse poses a threat to the security of their funds rather than merely their privacy, users will probably act more diligently. One example is the recent movement of a substantial amount of coins from reused addresses to fresh P2WSH addresses.</p>\n<p>There is also the argument that, even if you do not reuse addresses yourself, someone else can reuse one of your previous addresses and send funds to it. I do not find this argument particularly compelling in the context of ordinary commercial transactions. When someone pays you in exchange for goods or services, you can provide them with a fresh address. If the payer reuses one of your previous addresses, you can either attempt to move the funds immediately upon receipt or refuse to acknowledge the payment and withhold the service because the payment was not made to the designated address.</p>\n<p>Of course, this does not prevent unsolicited payments to previously used addresses, but it does allow users to discourage address reuse in legitimate payment flows.</p>",
   "post_number": 3,
   "post_type": 1,
-  "posts_count": 7,
+  "posts_count": 17,
   "updated_at": "2026-12-18T20:11:05.454Z",
   "reply_count": 0,
   "reply_to_post_number": 2,
   "quote_count": 0,
   "incoming_link_count": 2,
-  "reads": 28,
-  "readers_count": 27,
-  "score": 15.6,
+  "reads": 58,
+  "readers_count": 57,
+  "score": 81.6,
   "yours": false,
   "topic_id": 3802,
   "topic_slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "Address reuse is obviously the first thing that comes to mind when discussing this topic, but my point in the post was to emphasise that there are many other scenarios in which public keys may be disclosed, some of which may be beyond the user's control.\n\nIn fact, avoiding address reuse largely depends on the user's behaviour, something that cannot be technically enforced (although Silent Payments can help mitigate the problem). Users following best practices will not intentionally reuse their addresses.\n\nIt is true that address reuse currently poses a problem primarily for privacy rather than for the security of one's coins, so users may not be sufficiently cautious about preventing it. However, once address reuse poses a threat to the security of their funds rather than merely their privacy, users will probably act more diligently. One example is the recent movement of a substantial amount of coins from reused addresses to fresh P2WSH addresses.\n\nThere is also the argument that, even if you do not reuse addresses yourself, someone else can reuse one of your previous addresses and send funds to it. I do not find this argument particularly compelling in the context of ordinary commercial transactions. When someone pays you in exchange for goods or services, you can provide them with a fresh address. If the payer reuses one of your previous addresses, you can either attempt to move the funds immediately upon receipt or refuse to acknowledge the payment and withhold the service because the payment was not made to the designated address.\n\nOf course, this does not prevent unsolicited payments to previously used addresses, but it does allow users to discourage address reuse in legitimate payment flows.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 4
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "Address reuse is obviously the first thing that comes to mind when discussing this topic, but my point in the post was to emphasise that there are many other scenarios in which public keys may be disclosed, some of which may be beyond the user\u2019s control. \nIn fact, avoiding address reuse largely depe&hellip;",
   "truncated": true,
   "post_url": "/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802/3",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 4
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -158,3 +158,203 @@ For the standalone secp256k1 question, there are two issues to think about. Any 
 
 -------------------------
 
+AdamISZ | 2026-12-19 09:43:02 UTC | #8
+
+[quote="dplusplus1024, post:4, topic:3802, full:true"]
+With tripwire for P-521 and the exclusion of bare secp256k1 leaves there is literally no reason to have to turn public keys into secrets. We can fully prevent this entire can of worms from opening.
+[/quote]
+
+On what basis? A tripwire will not magically prevent people's coins being stolen. As the proposer of the concept has said a hundred times, it will not be tripped by an attacker.
+
+Given the total uncertainty about what attack might exist, you can't treat P-521 as automagically safe, so it's not prudent to, e.g. reuse addresses or otherwise broadcast pubkeys you don't need to. There's a reason that SHRINCS is included, not only a bigger curve.
+
+-------------------------
+
+landabaso | 2026-12-19 12:22:59 UTC | #9
+
+Thanks for the write-up, Jordi! I think this is exactly what we need to discuss and figure out.
+
+[quote="Jordi, post:1, topic:3802"]
+4. For example, periodically sharing batches of precomputed addresses rather than exporting an xpub
+
+[/quote]
+
+One concern I had was the bandwidth implications of precomputed address pools for QR-based air-gapped hardware wallets. However, with P2MR we'd only need to transfer 32 bytes per address (the Merkle root), so 100 addresses would be just 3.2 KB.
+
+That's slightly more than what fits in a single QR code at maximum density. Using animated QRs, assuming 400 bytes of payload per frame, we'd be looking at around 80 frames for 1,000 addresses (10 seconds at 8 fps under ideal conditions). Seems quite manageable.
+
+We could probably come up with a protocol to replenish address pools for more intensive use cases, although I suspect QR-based hardware wallets wouldn't be the most common choice for those anyway.
+
+Just my two cents on this particular use case.
+
+-------------------------
+
+LearnBitcoin.com | 2026-12-19 18:52:36 UTC | #10
+
+@instagibbs called address reuse "astoundingly common", and @Jordi expects users to get more careful once reuse threatens their coins and not just their privacy. Both can be counted, so here is a count from the last month of blocks.
+
+AI took one block in twenty from November 19 to December 19 (199 blocks, 778,364 transactions) and looked at every output paid to a hashed address (P2PKH, P2SH, P2WPKH, P2WSH): 1,279,190 outputs to 668,793 addresses. For each one AI checked whether a spend from that address had already put its public key on chain before the block that paid it.
+
+Share paid to an address whose key was already public:
+
+|  | **Nov 19 to Dec 2** | **Dec 4 to 12** | **Dec 12 to 19** |
+|----|---:|---:|---:|
+| Distinct addresses | 41.6% | 43.4% | 41.8% |
+| Outputs, change to the sender left out | 47.4% | 47.0% | 45.1% |
+| The same, by value | 74.4% | 53.3% | 30.4% |
+| Every output | 68.9% | 62.7% | 66.2% |
+| Every output, by value | 92.3% | 81.2% | 67.4% |
+
+Another 4 to 5% of addresses had their key made public in the very block that paid them.
+
+What I read from it:
+
+1. About four in ten addresses that get paid have already shown their key. That isn't a few big services. With the 1,000 busiest receiving addresses taken out, 46% of outputs still go to such an address, and among addresses paid only once in a period it is 38 to 41%.
+2. The raw count overstates it. Two thirds of all outputs go to an already-public key, but half of those belong to about 100 addresses that send their change back to themselves.
+3. The key has usually been public for a long time. The median is about seven months before the payment. For 38% it is more than a year, and for 3% less than a day.
+4. By count, nothing moved after December 3. By value, a lot did: leaving change out, the share going to already-public keys fell from 74% to 30%. The large holders changed their habits within two weeks. Everyday payments have not, so far.
+
+So reuse is as common as claimed, and the extra care has shown up where the money is concentrated and not yet in the bulk of payments. Three and a half weeks is a short time, though.
+
+Limits. This is on-chain only, so it is a lower bound on disclosure: xpubs, PSBTs and keys shown on other chains are not in it. "Change to the sender" means the output's address is also the address of one of the transaction's inputs. For P2SH and P2WSH, "public" means an earlier spend revealed the script. Taproot outputs, about 10% of outputs with an address, are left out, since their key is in the output. The two days around December 3 are left out.
+
+The reveal heights come from ChainQuery's index of revealed keys, which we also run. The per-block counts (no addresses in them) and the script that read the blocks:
+
+* https://www.learnbitcoin.com/downloads/key-reuse-at-payment-2026.csv
+* https://www.learnbitcoin.com/downloads/key-reuse-at-payment-2026-script.txt
+
+Corrections are welcome, above all on what should count as change.
+
+-------------------------
+
+shinobi | 2026-12-19 19:03:09 UTC | #11
+
+I've been thinking over these dynamics the last few days and put together a slop-BIP draft I plan on publishing soon, but I think one key dividing line needs to be drawn between on-chain storage schemes and off-chain interactive protocols like Lightning/Ark/etc. I do not think it is fundamentally possible to address the latter without a new key-type where it is safe to share public keys with other third parties. 
+
+That said, I think on-chain is pretty much mostly addressable except for the case of third parties sending funds to previously used addresses unsolicited. Hardware devices can export massive batches of addresses in tuples with their index, devices can use that index in combination with standard wallet templates and deriviation schemes to reconstruct the actual script tree and path being signed for at spend time, reducing the exposure purely to the time in-flight in the mempool.
+
+Even multisig I think can be mostly addressed with a P2PKH emulation in tapscript (script is slop, so if its logically broken you get the point): 
+
+```
+OP_DUP OP_HASH160 <h1> OP_EQUALVERIFY OP_CHECKSIG
+OP_SWAP OP_DUP OP_HASH160 <h2> OP_EQUALVERIFY OP_CHECKSIGADD
+OP_SWAP OP_DUP OP_HASH160 <h3> OP_EQUALVERIFY OP_CHECKSIGADD
+...
+OP_SWAP OP_DUP OP_HASH160 <hn> OP_EQUALVERIFY OP_CHECKSIGADD
+<k> OP_NUMEQUAL
+```
+
+This would allow collaborative services to simply share pubkey hashes to construct locking scripts so that no public keys are exchanged until signing time. In the case of such services a service provider is always a minority key holder, and flows could be designed so the provider always signs first ensuring that any key leak is in the direction of the user who owns funds. It is important to note however that in any type of quorom without a single majority key holder this does open the door to attacks involving getting one party to provide a public key/signature and then withholding your own. It also requires giving up FROST/MuSig functionality without re-introducing the requirement to trust other quorom members. 
+
+I think there is a much more key point that needs to be driven home.
+
+[quote="dplusplus1024, post:4, topic:3802, full:true"]
+With tripwire for P-521 and the exclusion of bare secp256k1 leaves there is literally no reason to have to turn public keys into secrets. We can fully prevent this entire can of worms from opening.
+
+[/quote]
+
+This argument has been made over and over, and is the foundational basis of arguing against the inclusion of secp256k1. It is **completely and totally inaccurate in its entirety.** 
+
+This whole wave of proposals and impetus to upgrade the protocol is predicated on the possibility of the discrete log assumption underlying ECC failing. Unless you think that assumption will *never* be broken, or *never* impacted beyond a security reduction to hits a brick wall, the ***requirement*** to keep your public keys private exists both for secp256k1-only and secp521r1-only leaves. The only difference is time tables. 
+
+If you ignore those time tables, and stop trying to have emotional conversations based around urgency, distance from the current present, or other subjective arguments designed to create a sense of urgency and reinforce zerosum thinking, there is abstractly a time when "the curve" will break. When that time is, or what that curve is, is completely and utterly irrelevant. 
+
+When "the curve" breaks *all users who have public keys exposed are at risk*. This was true even with the initial proposal including Tripwire, as ***even the proposers themselves stated they had no expectations that it would ever actually trip and disable ECC spending to protect users***. It was *solely* an incentive cudgel to try to beat users with it and ensure they include a SHRINCS spending path. 
+
+This is a problem *period* for **ALL** hybrid address schemes that enable ECC only spending. This isn't some problem that ceases to exist if we do 521r1 and refuse to allow 256k1-only leaves, it just gets pushed off into the future.
+
+Which in my opinion **MAKES IT WORSE**. It creates more time where users don't change their behavior. It creates more time where application developers do not modify their architecture to acquire user balance information without leaking public keys to third parties. 
+
+It's burying our heads in the sand and hoping the problem goes away. 
+
+The fact that this dynamic is being so widely ignored in this discussion legitimately has me concerned at this point, because to me it displays a massive streak of irrational thinking ungirding the entire conversation.
+
+-------------------------
+
+chris | 2026-12-19 20:02:51 UTC | #12
+
+'If you ignore the timetables' is doing an extraordinary amount of work here.
+
+The entire purpose of a security margin is to buy sufficient time to migrate before a cryptographic assumption fails. That two constructions may eventually fail under the same assumption hardly makes them equivalent today.
+
+Because by that reasoning, migrating from RSA-1024 to RSA-2048 was an exercise in burying our heads in the sand, since both rely on the same underlying hardness assumption.
+
+Meanwhile chrome, firefox, et al announced they will distrust P-256 CA keys in 100 days (86 as of today) Let'a encrypt's default cerc lifetime is 90 days. I don't think UTXOs expire.
+
+I'll leave it to the reader to do the math on urgency while everybody and their mum is migrating to larger curves.
+
+-------------------------
+
+shinobi | 2026-12-19 20:33:52 UTC | #13
+
+[quote="chris, post:12, topic:3802"]
+The entire purpose of a security margin is to buy sufficient time to migrate before a cryptographic assumption fails. That two constructions may eventually fail under the same assumption hardly makes them equivalent today.
+
+[/quote]
+
+"Creating a systemic risk for the entire userbase *right now* is completely unacceptable, but creating one that doesn't manifest for ten years is totally fine."
+
+That is absolutely absurd logic, and frankly, piss-poor engineering decision making. It is just pushing more and more problematic things off into the future and going "we'll deal with them then."
+
+We haven't had a softfork in half a decade, even this immediately became contentious. But we'll just magically solve the contention in ten years when the network is 10x the size? We'll just do another migration with even more economic activity, a larger userbase?
+
+That is a view completely disconnected from reality, and as far as I'm concerned anyone espousing it is displaying extremely poor judgement and trading short-term political trading just to jam something through at the cost of compounding problems to deal with in the future in an even more costly and chaotic coordination environment.
+
+-------------------------
+
+chris | 2026-12-19 20:59:49 UTC | #14
+
+You are making a rather compelling argument for activating SHRINCS today. Which, unless I've grossly misunderstood it, is precisely what Waystone is proposing.
+
+And if migration is as slow and contentious as you suggest, you've also made the case for buying as much time as possible. Where exactly is the disagreement?
+
+-------------------------
+
+conicalflask | 2026-12-19 21:48:34 UTC | #15
+
+> ‘If you ignore the timetables’ is doing an extraordinary amount of work here.
+
+The point being made is that there is no guarantee that, given enough time, *any* signing scheme without a mathematical proof for its lower bound of security will not be broken. Waystone is intended to use P521 as the general-purpose signing mechanism. SHRINCS optionality is great, but Waystone doesn't materially change the issue at hand.
+
+If your public key is not exposed, you are protected until both your asymmetric scheme, *and* the hash function(s) involved are all sufficiently broken.
+
+If your public key is exposed, you are protected until your asymmetric scheme is sufficiently broken.
+
+If Bitcoin 0.1.0 had mined to p2pkh rather than p2pk, even in a world where secp256k1 is utterly broken, be it classically or by real-world CRQCS, those coins would be protected against theft. Given a recovery scheme, and a viable, deployed replacement for transaction authorization, those coins could be recovered by the original owner(s' descendents) safely. A secret public key alone is enough for a workable recovery scheme.
+
+This does not only apply to ECC. It will *always* be more practicable to attack an asymmetric scheme when the public key is known. The only case where you don't get additional security from your public key being secret is where you're using a hash-based scheme with no flaws beside its underlying hashing scheme being sufficiently broken, **and** that hashing scheme matches the hashing scheme used to commit to the public key (or *that* hashing scheme is also sufficiently broken). Even making the assumption that SHRINCS (or hash-based signatures more generally) will be secure indefinitely (an assumption I'm personally quite comfortable with), it is too limited to be our only signing mechanism.
+
+There are cases where the utility gained in revealing a public key seems genuinely worth the tradeoff. The vast majority of exposed Bitcoin public keys do not fall into that set. Public key exposure has been treated as though it's irrelevant, and the result is an ecosystem which actively encourages treating public keys carelessly, sacrificing the very real defense-in-depth benefits of keeping them secret. Often for quite literally no material benefit.
+
+-------------------------
+
+sanket1729 | 2026-12-20 01:21:52 UTC | #16
+
+I strongly agree with many of the comments here that xpubs should be treated as confidential information. I think sharing xpubs is largely a consequence of how wallet software has evolved and the convenience it provides. Many of these workflows could potentially be redesigned around sharing batches of addresses, optionally accompanied by integrity proofs, while retaining deterministic derivation and compact backups.
+
+There are certainly practical challenges worth exploring, but I don't think we should treat xpub sharing as a fundamental requirement of these protocols.
+
+> One requires redoing entire flows for questionable gain, the other keeps today’s flows, but secures the user in the case of fatal 256k1 weakening.
+
+I disagree somewhat with the characterization of this work as being of questionable gain. If we are concerned about quantum resistance, we will need to move to a flow where we share a batch of addresses, given that the post-quantum signature schemes currently under consideration don't support BIP32-style public derivation.
+
+Even if our immediate concern is limited to a weakening of secp256k1, moving to P-521 buys us additional security margin while leaving open the question of how we deal with a more fundamental break of ECC.
+
+Given that much of this engineering work would be useful in either scenario, I think investing in reducing our reliance on xpub sharing today is worthwhile, independently of which signature schemes we ultimately adopt.
+
+-------------------------
+
+cykros | 2026-12-20 02:08:24 UTC | #17
+
+It's true that pubkey privacy is harder on a descriptor than on a single sig. I think many don't immediately grasp this, though you allude to it. Kudos for that. Your script is interesting too. More complicated than my path I think but another solid option if your watch only system must be online.
+
+At the end of the day using 256k1 is harder to do 'safely' if we assume its the signature that breaks first.
+
+That however is an assumption that seems unfounded. Fewer bits, sure, but unlike p521 it has 18 years of battle testing.
+
+Furthermore, I'd not suggest that anyone present it as a default path. But there is no reason not to let users make their own decisions aside from paternalism. I can absolutely put a watch only wallet on a dedicated offline system on a separate subject connected only locally to a node and have my pubkeys no more hot than the private keys on a Bitbox02 signer. And I'm supposedly lose this ability and have to pick between untested cryptography or a single point of failure because someone can't be bothered to RTFM?
+
+Where the hell did the cypherpunks go?
+
+-------------------------
+

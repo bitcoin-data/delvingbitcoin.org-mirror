@@ -841,3 +841,13 @@ Which is not an argument against having the extreme option as well! But come on.
 
 -------------------------
 
+sanket1729 | 2026-12-20 07:13:07 UTC | #6
+
+I wouldn’t assume high-volume custodians will default to stateless signing just because their signers replicate and fail over. In a typical enterprise Kubernetes setup, pods are replaceable, while a shared database holds durable counters and leases coordinate workers. Custodians already face the same non-reuse requirement when allocating deposit addresses, along with several standard issues that come with distributed systems at scale, which require synchronizing counters across multiple online entities via a shared database. If a failover causes the same address to be issued to two customers, the transaction alone can’t tell you whom to credit.
+
+The same rule applies to a SHRINCS signing slot. Reserve it durably before use, and never reissue it after a crash, failover, or restore. Custodians that can enforce that across their signing fleet could use SF. 
+
+SL-only seems like a natural fit for cold wallets that sign infrequently and expect to replace or restore an offline HSM from a static backup.
+
+-------------------------
+

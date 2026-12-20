@@ -18,13 +18,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-12-16T20:18:24.559Z",
-  "last_posted_at": "2026-12-16T20:18:24.629Z",
-  "posts_count": 1,
+  "last_posted_at": "2026-12-20T00:55:15.232Z",
+  "posts_count": 2,
   "reply_count": 0,
   "like_count": 0,
-  "views": 80,
-  "participant_count": 1,
-  "word_count": 433,
+  "views": 104,
+  "participant_count": 2,
+  "word_count": 525,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -44,12 +44,19 @@
       "avatar_template": "/letter_avatar_proxy/v4/letter/q/9e8a1a/{size}.png"
     },
     "last_poster": {
-      "id": 2197,
-      "username": "Q-Day",
+      "id": 2026,
+      "username": "Faycal",
       "name": null,
-      "avatar_template": "/letter_avatar_proxy/v4/letter/q/9e8a1a/{size}.png"
+      "avatar_template": "/letter_avatar_proxy/v4/letter/f/e19adc/{size}.png"
     },
     "participants": [
+      {
+        "id": 2026,
+        "username": "Faycal",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/f/e19adc/{size}.png",
+        "post_count": 1
+      },
       {
         "id": 2197,
         "username": "Q-Day",

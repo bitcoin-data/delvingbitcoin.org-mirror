@@ -986,3 +986,16 @@ Happy to keep tracking the evolving drafts.
 
 -------------------------
 
+sanket1729 | 2026-12-20 06:45:42 UTC | #17
+
+[quote="nothingmuch, post:3, topic:3723"]
+Personally I can only see strong reasons to *avoid* x-only (while the rest of the reply is focusing on key derivation, this opinion applies to all of the p521 support)
+
+[/quote]
+
+Strong agree. I’m strongly in favor of keeping the y-parity bit for P-521. I’ve worked on Taproot tooling in the `rust-bitcoin` and `rust-miniscript` ecosystem, including MuSig2 descriptors, and x-only keys have been a major headache. The tricky part is keeping track of which point a key represents as it moves through derivation, aggregation, and Taproot tweaking.
+
+[BIP 327](https://bips.dev/327/#applying-tweaks) is a good example of that dance. You start with compressed individual keys, then distinguish between plain tweaks and x-only tweaks on the aggregate key. An x-only tweak can require negating the aggregate point before applying the tweak, and that sign change has to be carried forward. When you finally sign, you have to account for the parity of the tweaked aggregate key and, separately, the parity of the aggregate nonce. I found that sequence genuinely difficult to reason about, especially when tracing a descriptor all the way through to signing.
+
+-------------------------
+

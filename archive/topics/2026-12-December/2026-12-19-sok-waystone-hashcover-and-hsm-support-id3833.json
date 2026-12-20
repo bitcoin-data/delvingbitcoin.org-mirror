@@ -1,0 +1,62 @@
+{
+  "id": 3833,
+  "title": "SoK: Waystone, Hashcover, and HSM support",
+  "fancy_title": "SoK: Waystone, Hashcover, and HSM support",
+  "slug": "sok-waystone-hashcover-and-hsm-support",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 65,
+      "name": "signing-devices",
+      "slug": "signing-devices"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-19T19:28:54.604Z",
+  "last_posted_at": "2026-12-19T19:28:54.677Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 2,
+  "views": 64,
+  "participant_count": 1,
+  "word_count": 2782,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1540,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1540,
+      "username": "arbedout",
+      "name": "arbedout",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/arbedout/{size}/2489_2.png"
+    },
+    "last_poster": {
+      "id": 1540,
+      "username": "arbedout",
+      "name": "arbedout",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/arbedout/{size}/2489_2.png"
+    },
+    "participants": [
+      {
+        "id": 1540,
+        "username": "arbedout",
+        "name": "arbedout",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/arbedout/{size}/2489_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1598,3 +1598,43 @@ Is bad in highsight, at that time many like you were probably running their mout
 
 -------------------------
 
+sjors | 2026-12-19 21:25:44 UTC | #85
+
+I find the arguments for picking a bigger EC curve plausible, given the selective blessing and discouraging by the NSA. We'll know once they publish something. Which brings me to...
+
+*I'm still not convinced of the "quickly" part of your title.*
+
+It's theoretically possible that waiting until after the attack is disclosed is too late, but nothing in the public statements I've read so far suggests that this is the case. Maybe I missed something (from primary sources, including anonymous NYT quotes and Schneier's "reliable source").
+
+The NSA advisory seems to me clearly about long-term concerns: harvest-now-decrypt-later (HNDL), as well as new hardware purchases where far-future firmware updates might be spoofed. Hardware procurement is a slow process. They don't want to be tossing expensive machines in the bin upon delivery. So it makes sense to recommend this based on even the slightest hint of structure in the curve. Especially when you're already moving to post-quantum.
+
+All the named big tech companies have government customers, including national security folks, so they have the same motive to move quickly (they might also care about consumers, which includes heads of state these days).
+
+[quote="real-or-random, post:1, topic:3588"]
+The NYT reports that the labs believed the attack could be refined, and that they halted their work on it and agreed to restrict further work at the NSA’s request
+[/quote]
+
+That's not how I read it. My impression is that they merely found a (potential) weakness in the curve, and they stopped short of implementing even a rudimentary attack. Making the model actually implement something often results in "my earlier estimate was wildly off, you do need the galaxy computer".
+
+Adding to that, if the AI lab employees were not cryptographers they would have a hard time gut-checking the result. Conversely the cryptographers they showed it to later might not be experienced vibe coders. And given their usual pedantic / protective attitude, they might not even let the cryptographers challenge the model.
+
+But it gets worse. My agent dug this up: ^[See [Anthropic's research](https://www.anthropic.com/research/discovering-cryptographic-weaknesses)]
+
+> Researchers at Anthropic then spent several hundred hours learning enough cryptography research to validate the model’s claim, and to prepare [the research paper](https://anthropic.com/document/aes_mobius_bridge.pdf) itself, which we are releasing along with this blog post.
+
+I'm all for doing your own research, but if they did their own research, and that's how they  came up with the $100M–$1B figure, I'd want someone else to reproduce these numbers.
+
+A lot hinges on those figures. They're the only thing that implies imminent(ish) signature forgery.
+
+My current guess is that cryptographers saw a real structural flaw, while the Anthropic folks blurred out a poorly verified number.
+
+The NYT's wording is also incoherent.^[[NYT 2026-12-09](https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html)] The journalists are not cryptographers and we don't know if their sources were:
+
+> Anthropic’s researchers estimated it would cost hundreds of millions to billions of dollars to crack the standard, elliptic curve cryptography, [...]. But they acknowledged that it was a possibility, according to five people with knowledge of the meeting [...].
+
+To our ears, this budget sounds like HNDL is *already* cheap (and so is forgery). But that makes the followup nonsensical: "But they acknowledged that it was a possibility" - there was nothing left to acknowledge!
+
+HNDL is essentially free if you wait long enough. The billion dollars is what lets a government do it earlier. If a specific timeframe was mentioned, but not reported, then it makes more sense. If something was indeed "acknowledged", perhaps they were reluctant to call the attack practical initially, but were pressed to give a number. And that spooked people.
+
+-------------------------
+

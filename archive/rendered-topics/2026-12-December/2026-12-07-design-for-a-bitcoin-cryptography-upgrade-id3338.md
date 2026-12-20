@@ -3916,3 +3916,15 @@ Thank you all for your comments. We've made some significant changes to the prop
 
 -------------------------
 
+ThomasV | 2026-12-19 14:49:49 UTC | #236
+
+Script leaves known to the attacker are not just an edge case: lightning channel counterparties, multisig cosigners, Ark/Spark operators, etc. I think `OP_TRIPWIRE` would be useful, at least for scripts shared with others. I am surprised it was not proposed in the Waystone proposal.
+
+-------------------------
+
+moonsettler | 2026-12-19 16:43:13 UTC | #237
+
+Have to admit the more I think and argue about keeping public keys private as an option that might have security payouts with some probability, the more it sounds like bargaining... As in stages of grief. It works on paper, but trying to apply it to protocols we are used to and love just goes horrible.
+
+-------------------------
+

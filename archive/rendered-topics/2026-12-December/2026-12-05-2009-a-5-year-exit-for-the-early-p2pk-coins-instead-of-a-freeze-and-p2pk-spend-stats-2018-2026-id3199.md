@@ -278,3 +278,51 @@ i also fixed a date in the first post. block 978,806 is from 4 dec, so the row i
 
 -------------------------
 
+jonathanbulkeley | 2026-12-19 13:10:42 UTC | #9
+
+[quote="shridlock, post:1, topic:3199"]
+this is an idea for what to do with the early P2PK coins if old signatures get broken. it is the first of three parts and the most urgent one, and it needs no new signature scheme. i wouldn’t post it if something in it didn’t add up for me. if it doesn’t add up for you, show me where
+
+[/quote]
+
+Thanks for counting the P2PK spends nobody had posted. Your math works, including 6.5 BTC per block for five years and 32.5 years at 1 BTC.
+
+Regarding whether a thief can hold someone back, I see one way. Waiting coins open in script-hash order, so once keys can be broken a thief can post claims for every unclaimed coin and fill the line. An owner who posted years before the break keeps his destination, but he may still wait behind all of those claims for up to five years. Since the chain already timestamps each posting, postings that landed before a trigger could go ahead of later ones. That keeps the cap and the fixed order within each group, and it takes away the thief's main lever against prepared owners.
+
+Two related designs may be worth reading through and adding to your prior art. Doug Ellsley's PWLR is also P2PK-only, with a 1 BTC per block cap that halves as redemptions grow ( https://github.com/dlite-hub/bips/blob/ab9fcf95b33c38c5008719c69905a7c72442f074/bip-pwlr.md ). My pq-settlement draft uses the same rule you do for the posted transaction, where a pre-signed spend anchored before the trigger wins, but it escrows contested spends instead of capping exits ( https://github.com/jonathanbulkeley/pq-settlement ).
+
+-------------------------
+
+shridlock | 2026-12-20 00:20:00 UTC | #10
+
+thanks for checking the math. you found what my first question asked for, in a narrower case than you wrote
+
+my line has no trigger, it runs from the day the rules start. with nobody else waiting a 50 BTC coin opens within 8 blocks. so an owner who posted years before the break is long out when the thief comes
+
+it hits the owner still waiting on that day. say owners of 100,000 BTC come in the weeks before a break, that is about 107 days of line. then the thief posts his claims, and as rule 4 is written each one with a lower hash goes in front of people who were already waiting. they keep their coins but wait behind him for years
+
+you'd put postings from before a trigger ahead. i'd do it without one. a thief can leave a canary alone until his claims are in, but he can't move them into an earlier block. so in rule 4 the next coin should be the waiting one from the earliest block, and inside a block the one with the lowest hash, as now. then nobody who posted before the thief waits behind him. the cost is that a fee buys an earlier block, so a place can be bought after all, but only ahead of those posting at the same time
+
+PWLR starts from the freeze, lets the coins out at 1 BTC per block, later less, and at least three quarters of what comes out goes to miners, also when the owner redeems it himself. in yours a tx signed before the trigger wins too, but a coin nobody defends goes to whoever signs when the window ends, and in your main rules nothing spreads that out
+
+i can't edit my first post any more, so the new rule 4 and both designs stay in this reply
+
+-------------------------
+
+jonathanbulkeley | 2026-12-20 05:50:37 UTC | #11
+
+[quote="shridlock, post:10, topic:3199"]
+thanks for checking the math. you found what my first question asked for, in a narrower case than you wrote
+
+[/quote]
+
+The block-first ordering fixes it. Nobody who posted before the thief can end up behind him, and the fee only reorders people posting at the same time, which seems like the right outcome.
+
+
+One question that I think decides whether it works. What does a claim have to prove when it's posted? If it can be posted without knowing the key, a thief who expects a break could post claims on every P2PK coin early and hold the front of the line before the real owners arrive. If it has to prove the key at posting time, that can't happen.
+
+
+Your summary of ES8 is fair. A pre-trigger signature wins, an undefended coin goes to whoever signs when the window ends, and the main rules don't spread recoveries out. That's left to a separate rate limit if the community wants one. Doug can speak better to PWLR's numbers than I can.
+
+-------------------------
+

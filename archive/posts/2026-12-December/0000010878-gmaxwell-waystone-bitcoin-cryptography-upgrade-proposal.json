@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"optout\" data-post=\"56\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/optout/48/1693_2.png\" class=\"avatar\"> optout:</div>\n<blockquote>\n<p>If a user is worried about a secp256k1 Q day, he <strong>should not</strong> leave a <strong>secp256k1-only</strong> option open (decided at address creation-time).</p>\n<p>If a user is not worried about a secp256k1 Q day, he can continue to use \u201clegacy\u201d segwit/taproot addresses.</p>\n<p>For an existing output, the user can choose which spend path to use, but cannot choose which spend paths are open. It\u2019s possible to choose not to use a spend path, but it\u2019s not possible to \u201cclose\u201d an existing spend path. So I don\u2019t see the value of a secp256k1-only option within P2MR, unless I misunderstand some part of the picture.</p>\n</blockquote>\n</aside>\n<p>I\u2019m struggling to understand why some can\u2019t seem to understand how this position is mistaken.</p>\n<p>For the umpteenth time:  If the vulnerable leaf (and the xpub to generate it) is not yet disclosed to a potential attacker, that path is not yet \u2018open\u2019. The user can just move funds using a secure path.  They may have some race right as the attack is discovered as a result, but that may be an economically rational risk considering vs fee considerations for frequently used and lower value coins. Using an old output type doesn\u2019t help because it doesn\u2019t have an option of a secure move alternative.  Supporters of this proposal must inherently understand it, because the proposal adopts 521r which is helpful under the same sorts of conditions.</p>\n<p>Unrevealed scripts cannot just be \u201cguessed\u201d \u2013 not without off network private information such as an xpub. Which is again, why having 521r in this proposal does not moot having something stronger.</p>\n<p>It is also not the case that someone (foolishly IMO) unconcerned about the security of k1 should be equally happy just using prior address types: major parties have been *quite* explicit about their desire to increase the value of their coins by creating forks which reduce the supply of coins by disabling the coins of anyone less proactive in upgrading.  Someone with no concern about k1\u2019s security should still very much want to be able to recapture the market value of their own coins lost to those forks by being able to sell on them which requires having a spending path they wouldn\u2019t disable.</p>\n<p>So the loss of functional isn\u2019t an irrelevancy, it\u2019s a real loss.</p>",
   "post_number": 59,
   "post_type": 1,
-  "posts_count": 101,
+  "posts_count": 114,
   "updated_at": "2026-12-18T16:29:03.977Z",
   "reply_count": 5,
   "reply_to_post_number": 56,
   "quote_count": 1,
-  "incoming_link_count": 79,
-  "reads": 110,
-  "readers_count": 109,
-  "score": 756.8,
+  "incoming_link_count": 85,
+  "reads": 125,
+  "readers_count": 124,
+  "score": 820.0,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 21
+      "count": 23
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 15
+      "count": 17
     },
     {
       "id": "heart",
@@ -87,7 +87,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 22,
+  "reaction_users_count": 24,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,
