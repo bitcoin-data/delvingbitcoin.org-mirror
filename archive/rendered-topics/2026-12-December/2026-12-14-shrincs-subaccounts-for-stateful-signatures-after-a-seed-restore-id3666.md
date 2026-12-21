@@ -416,3 +416,21 @@ Bruce
 
 -------------------------
 
+sjors | 2026-12-21 07:15:06 UTC | #25
+
+[quote="oren-z0, post:23, topic:3666"]
+Why can’t we rely on the outpoint alone, without any randomness? Only because two wallets might try to recover the same seed at the same time, thus creating the same recovery transaction with the same OP_RETURN?
+[/quote]
+
+It's mainly to reprotect against replay. But if you were to rely on the outpoint alone, you also need to make sure you have your full transaction history recovered before deciding what account to use next. Otherwise it becomes a mess the next time you need to recover.
+
+-------------------------
+
+oren-z0 | 2026-12-21 09:32:50 UTC | #26
+
+I don't understand. To create a new account you pick a UTXO and use it to calculate the new account-index (or sequence of indexes, to avoid collisions). Then you sign a transaction that spends the UTXO into the first address of that new account, and wait for 6 confirmations. If the UTXO was already spent, the transaction will not confirm.
+
+If the transaction did not confirm because of low fee, you can still RBF it (with stateless SHRINCS). It will still be from the same outpoint to the same first address.
+
+-------------------------
+

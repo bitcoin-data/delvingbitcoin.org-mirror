@@ -2,20 +2,20 @@
   "id": 11023,
   "name": "Jonas Schnelli",
   "username": "jonasschnelli",
-  "avatar_template": "/user_avatar/delvingbitcoin.org/jonasschnelli/{size}/2808_2.png",
+  "avatar_template": "/user_avatar/delvingbitcoin.org/jonasschnelli/{size}/3229_2.png",
   "created_at": "2026-12-20T00:54:28.888Z",
   "cooked": "<p>I\u2019m new to this discussion, so take this FWIW.</p>\n<p>Adding P-521 here is a good step,\u2026hashstone and Waystone are very close now. Looking at the remaining difference around standalone secp256k1 in bc1z, two things seem most important to me, in this order:</p>\n<p>1. Reaching consensus. The worst outcome is stalling over a relatively narrow disagreement and shipping nothing. With the tripwire dropped and P-521 on both sides, keeping momentum toward a clean upgrade should be the top priority.</p>\n<p>2. Long-term viability and calming markets. Since bc1q/bc1p remain untouched for anyone who still wants standalone secp256k1, I\u2019m hesitant about allowing standalone k1 inside bc1z. Wallets will naturally default to it to save vBytes, which weakens the actual migration and doesn\u2019t really clear the 256-bit ECC risk markets are currently pricing in.</p>\n<p>Soft-forking standalone k1 into P2MR later (if 256-bit curves hold up) is straightforward; removing it once wallets depend on it is not.</p>\n<p>So while I appreciate the simplicity of Hashstone\u2019s script approach, I lean toward leaving standalone secp256k1 out of bc1z for now,\u2026 as long as getting consensus stays the main goal.</p>",
   "post_number": 17,
   "post_type": 1,
-  "posts_count": 17,
+  "posts_count": 40,
   "updated_at": "2026-12-20T00:54:28.888Z",
-  "reply_count": 0,
+  "reply_count": 3,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 5,
-  "reads": 29,
-  "readers_count": 28,
-  "score": 60.8,
+  "incoming_link_count": 88,
+  "reads": 70,
+  "readers_count": 69,
+  "score": 574.0,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 7
     }
   ],
   "moderator": false,
@@ -61,13 +61,23 @@
   "post_url": "/t/hashstone-hashcover-p-521/3835/17",
   "reactions": [
     {
+      "id": "+1",
+      "type": "emoji",
+      "count": 4
+    },
+    {
       "id": "heart",
       "type": "emoji",
-      "count": 2
+      "count": 3
+    },
+    {
+      "id": "-1",
+      "type": "emoji",
+      "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 8,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

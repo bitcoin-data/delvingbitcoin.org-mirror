@@ -7,15 +7,15 @@
   "cooked": "<p>secp256k1-only optionality makes absolutely no difference here. bc1z, under Waystone, can have only secp521r1. BIP-361 would be disabling sending to bc1z, secp256k1-only optionality or no (unless it made the assumption that all bc1z has a SHRINCs path, which, again, the option of a secp256k1-only path has no bearing on). There\u2019s very little reason for anyone using bc1z to <em>not</em> include a SHRINCs path, though.</p>",
   "post_number": 112,
   "post_type": 1,
-  "posts_count": 114,
+  "posts_count": 128,
   "updated_at": "2026-12-19T18:15:41.141Z",
   "reply_count": 0,
   "reply_to_post_number": 110,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 57,
-  "readers_count": 56,
-  "score": 16.4,
+  "reads": 80,
+  "readers_count": 79,
+  "score": 36.0,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "secp256k1-only optionality makes absolutely no difference here. bc1z, under Waystone, can have only secp521r1. BIP-361 would be disabling sending to bc1z, secp256k1-only optionality or no (unless it made the assumption that all bc1z has a SHRINCs path, which, again, the option of a secp256k1-only path has no bearing on). There's very little reason for anyone using bc1z to *not* include a SHRINCs path, though.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "secp256k1-only optionality makes absolutely no difference here. bc1z, under Waystone, can have only secp521r1. BIP-361 would be disabling sending to bc1z, secp256k1-only optionality or no (unless it made the assumption that all bc1z has a SHRINCs path, which, again, the option of a secp256k1-only pa&hellip;",
   "truncated": true,
   "post_url": "/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/112",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

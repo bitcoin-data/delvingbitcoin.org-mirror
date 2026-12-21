@@ -1,0 +1,67 @@
+{
+  "id": 3868,
+  "title": "UR3: repair frames for animated QR codes, for post-quantum PSBTs",
+  "fancy_title": "UR3: repair frames for animated QR codes, for post-quantum PSBTs",
+  "slug": "ur3-repair-frames-for-animated-qr-codes-for-post-quantum-psbts",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    },
+    {
+      "id": 65,
+      "name": "signing-devices",
+      "slug": "signing-devices"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-21T01:43:42.244Z",
+  "last_posted_at": "2026-12-21T01:43:42.324Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 33,
+  "participant_count": 1,
+  "word_count": 778,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/optimized/2X/9/92032269adcfb26cdaa5283dff76e30290a08b11_2_1024x576.png",
+  "user_id": 1713,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1713,
+      "username": "onedigitmoney",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/o/b782af/{size}.png"
+    },
+    "last_poster": {
+      "id": 1713,
+      "username": "onedigitmoney",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/o/b782af/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 1713,
+        "username": "onedigitmoney",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/o/b782af/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

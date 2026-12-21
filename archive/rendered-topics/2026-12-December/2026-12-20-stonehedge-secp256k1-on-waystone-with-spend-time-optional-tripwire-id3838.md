@@ -1,18 +1,20 @@
 # Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire
 
-shafemtol | 2026-12-20 02:35:18 UTC | #1
+shafemtol | 2026-12-20 23:07:30 UTC | #1
 
 Here is a quick draft of a proposal that I would like to post for comments and discussion.
 
 --- 
 
-The current [Waystone proposal](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789) omits standalone `secp256k1` option, as part of its goal is to migrate away from `secp256k1`.
+The current [Waystone proposal](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789) omits a standalone `secp256k1` option, as part of its goal is to migrate away from `secp256k1`.
 
 Some people have expressed a wish to be able to keep using standalone `secp256k1` as long as there is no proof of a practical attack on it, while maintaining the ability to use a more secure alternative such as SHRINCS or P-521 at the time of spending, should `secp256k1` later turn out to be insecure.
 
-While a demonstrated practical attack of `secp256k1` warrants protective measures on exposed keys and an eventual migration away from `secp256k1` altogether, some users may still want the option to use `secp256k1`, e.g. if their coins are of low enough value that a larger signature would be prohibitively expensive and they deem the attack too expensive to steal such small coins.
+Further, while a demonstrated practical attack of `secp256k1` warrants protective measures on exposed keys and an eventual migration away from `secp256k1` altogether, some users may still want the option to use `secp256k1`, e.g. if their coins are of low enough value that a larger signature would be prohibitively expensive and they deem the attack too expensive to steal such small coins.
 
 This proposal adds standalone `secp256k1` as a key type to Waystone, protected by a tripwire mechanism that prevents accidental or malicious use of the old key after triggering, while at the same time maintaining the option to use a hidden `secp256k1` "tripwire override" key to spend the funds even after the tripwire has triggered.
+
+The tripwire mechanism described here is adapted from the current [Tripwire proposal](https://gnusha.org/pi/bitcoindev/6D3D9B68-E125-48E5-8654-ABD6A77E5228@taoeffect.com/T/#m1a489ff0b7aab325968ad0238d17115c1d6b0ffc) as well as ideas discussed in the original [email thread](https://gnusha.org/pi/bitcoindev/yHRpA2LEJ2AugT4W2KiWO3ggSims4GuHBkr6rWtE-e1uVC2wh3ZqD4bUDyxXq1iEuPrezhZZeqDoG7uBLNvjbW0sk_UTorI1Pkz6LcKhXRA=@wuille.net/#t) on the bitcoindev mailing list.
 
 ## Specification
 
@@ -30,11 +32,13 @@ The tripwire is triggered by any transaction carrying an `OP_RETURN` with the fo
 
 As in the original Tripwire proposal, the trigger does not affect transactions within the same block, only those in every subsequent block.
 
-## Possible improvements
+## Possible improvements and further ideas
 
 The inner key $K_1$ could itself hide another key and so on, which could be used for multiple tripwire/override levels, for example to differentiate between long-range and short-range attacks.
 
-The outer key $K_0$ could be made implicit in the script, with the signing key always part of the signature itself and the leaf hash implicitly committing to $K_0$. This would make tripwire override spends as small as pre-tripwire spends.
+The outer key $K_0$ could be made implicit in the script, with the signing key always part of the signature itself and the leaf hash implicitly committing to $K_0$. This would save 32 bytes for tripwire-override spends, making them just as small as pre-tripwire spends. An extra byte may be added to indicate which key is being used.
+
+The same idea could be used to provide P-521 keys with a tripwire that can be overridden at spend time.
 
 ## Rationale
 
@@ -64,9 +68,11 @@ This provides for more ways to prove an attack.
 
 For example, Taproot outputs can have their key-path spends disabled by having the internal key derive from a NUMS point. This makes the corresponding private key unknown to anyone who cannot break the security of the curve. The exposed public key is the internal key plus a tweak, so even if the internal key is a known NUMS point, an attacker cannot distinguish it from any other point on the curve. An attacker going after Taproot outputs therefore risks performing a key-path spend on an output with a supposedly unspendable key path. The spend itself cannot automatically trigger the tripwire, as the victim would have to provide the tweak value in order to prove that the public key was actually a NUMS point.
 
+See Anthony Towns' [reply](https://gnusha.org/pi/bitcoindev/aj9SkwXqdRbuVZxH@erisian.com.au/) on the original email thread.
+
 ### Why allow any SHA-256 hash as a NUMS? Why not other values that are not SHA-256 hashes?
 
-There are some additional cryptographic assumptions implied when basing the NUMS on an arbitrary hash output. I do not think those assumptions are an issue for the purpose of this tripwire mechanism.
+As noted in the current Tripwire proposal, there are some additional cryptographic assumptions implied when basing the NUMS on an arbitrary hash output. I do not think those assumptions are an issue for the purpose of this tripwire mechanism.
 
 If an entity intends to prove a break without putting P2TR unspendable-key-path coins at risk by attacking a known NUMS, they can use an arbitrary NUMS that they know nobody else has used.
 
@@ -129,6 +135,52 @@ shafemtol | 2026-12-20 04:26:22 UTC | #5
 In your scenario K<sub>1</sub> would be derived from the xpub and the read-only wallet knows how to open the commitment?
 [/quote]
 Yes, if you were to use the current xpub system to derive addresses. For SHRINCS you would need something different anyway, in that case something similar could be used here that maybe only shows the leaf hash at most.
+
+-------------------------
+
+moonsettler | 2026-12-20 12:18:03 UTC | #6
+
+[quote="shafemtol, post:5, topic:3838"]
+For SHRINCS you would need something different anyway
+[/quote]
+
+Easiest is to use hybrid/additive SHRINCS as an option and reuse the SHRINCS pub. Keep using EC only, till it becomes uncomfortable, the script hashes would be differentiated by the EC pub derived by a read only wallet.
+
+However, if the security assumption is that the xpub or exact script details do not leak, then the scheme is not secure under today's standards. Trusting a hardware device with address generation is also a huge departure from independently verifiable xpub derivation based address gen.
+
+-------------------------
+
+shafemtol | 2026-12-20 13:51:28 UTC | #7
+
+[quote="moonsettler, post:6, topic:3838"]
+However, if the security assumption is that the xpub or exact script details do not leak, then the scheme is not secure under today’s standards.
+[/quote]
+In a scenario where you need a potential adversary to be able to generate all addresses from some small starting value like an xpub, and you don't trust secp256k1 to hold against them, then do note for one that there exists no secure scheme with a standalone secp256k1 leaf, other than through some kind of tripwire mechanism that disables all secp256k1 keys that the adversary may be aware of.
+
+The current scheme allows for a wallet that forgoes the override key during wallet setup, instead deriving $K_0$ directly from the xpub. Then you would have to rely on a separate P-521 or (static) SHRINCS leaf as a fallback in case the tripwire triggers.
+
+The only alternative way I can see for an override in this scenario is a static override key that the adversary only learns the hash of. Revealing this would enable the override on _all addresses_ in the wallet, meaning it would only be applicable for smaller wallets and you should empty the wallet immediately once revealed. You could do this in the current scheme as well, with a separate leaf with a static override key, that the adversary only learns the leaf hash of.
+
+[quote="moonsettler, post:6, topic:3838"]
+Trusting a hardware device with address generation is also a huge departure from independently verifiable xpub derivation based address gen.
+[/quote]
+There are other ways a hardware device could cheat here, like giving the wrong xpub. A more secure way to verify addresses would be to load the same securely generated seed into two devices from two independent vendors and verify that they give the same set of addresses.
+
+-------------------------
+
+moonsettler | 2026-12-20 14:06:59 UTC | #8
+
+[quote="shafemtol, post:7, topic:3838"]
+In a scenario where you need a potential adversary to be able to generate all addresses from some small starting value like an xpub, and you don’t trust secp256k1 to hold against them, then do note for one that there exists no secure scheme with a standalone secp256k1 leaf, other than through some kind of tripwire mechanism that disables all secp256k1 keys that the adversary may be aware of.
+[/quote]
+
+I just showed you one off-hand. But yes, it's not just from the xpub. There are other public pieces that need to be exported. Maybe it would help to highlight the difference where an address generated by the wallet may have a defunct "fuse" worst case, instead of public keys not derivable from seed. I keep thinking about independent verification by an other offline device, but hashes are indeed unforgiving.
+
+[quote="shafemtol, post:7, topic:3838"]
+There are other ways a hardware device could cheat here, like giving the wrong xpub.
+[/quote]
+
+Hence why I said independently verifiable. It would be a foolish way to try to cheat because repeating the same process on an other implementation would catch that immediately.
 
 -------------------------
 

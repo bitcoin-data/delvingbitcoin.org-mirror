@@ -18,13 +18,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-12-16T20:18:24.559Z",
-  "last_posted_at": "2026-12-20T00:55:15.232Z",
-  "posts_count": 2,
-  "reply_count": 0,
+  "last_posted_at": "2026-12-20T12:52:32.081Z",
+  "posts_count": 4,
+  "reply_count": 1,
   "like_count": 0,
-  "views": 104,
-  "participant_count": 2,
-  "word_count": 525,
+  "views": 164,
+  "participant_count": 4,
+  "word_count": 680,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -44,12 +44,26 @@
       "avatar_template": "/letter_avatar_proxy/v4/letter/q/9e8a1a/{size}.png"
     },
     "last_poster": {
-      "id": 2026,
-      "username": "Faycal",
+      "id": 1989,
+      "username": "Danblitz",
       "name": null,
-      "avatar_template": "/letter_avatar_proxy/v4/letter/f/e19adc/{size}.png"
+      "avatar_template": "/letter_avatar_proxy/v4/letter/d/6bbea6/{size}.png"
     },
     "participants": [
+      {
+        "id": 1959,
+        "username": "cykros",
+        "name": "Cykros",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cykros/{size}/3045_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1989,
+        "username": "Danblitz",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/d/6bbea6/{size}.png",
+        "post_count": 1
+      },
       {
         "id": 2026,
         "username": "Faycal",

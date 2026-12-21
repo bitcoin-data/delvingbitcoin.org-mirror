@@ -478,3 +478,335 @@ So while I appreciate the simplicity of Hashstone's script approach, I lean towa
 
 -------------------------
 
+AdamISZ | 2026-12-20 10:42:06 UTC | #18
+
+[quote="jonasschnelli, post:17, topic:3835"]
+Long-term viability and calming markets.
+[/quote]
+
+Calming markets can't be the direct goal, no matter how attractive that is.
+
+[quote="jonasschnelli, post:17, topic:3835"]
+I’m hesitant about allowing standalone k1 inside bc1z. Wallets will naturally default to it to save vBytes, which weakens the actual migration and doesn’t really clear the 256-bit ECC risk markets are currently pricing in.
+[/quote]
+
+Again, markets (as in bitcoin price) cannot be the way to decide this.
+
+On the substantial point: if users of wallets are deciding based on the cheapest option, they simply won't migrate at all. If they migrate it's to actually achieve some change in security. Then the question is why do you want to *prevent* them doing that if they are choosing to do a 'weaker' upgrade, i.e. one that defends against some threats but not others. Because you are specifically, here, arguing for that: to prevent users having an upgrade.
+
+If it helps to be concrete: suppose user A currently uses taproot specifically for certain functionality (example: Liana). Suppose they want to keep using that and they don't think there is any risk of a fast, cheap break (are they dumb? maybe, heck I don't know! but do you have the right to tell them they're wrong?) on secp256k1, while they do credit a long at-rest risk, i.e. holding their funds for 6 months in not-PQAI outputs bothers them. And they like the idea of keeping the cheapest version of their existing Liana-style functionality. This user will choose a pure 256 leaf if given the option.
+
+-------------------------
+
+cykros | 2026-12-20 10:44:17 UTC | #19
+
+I don't oppose the clueless user defaults, but I'm not sure how you put those in at a protoocol level. If it's a matter of guidance for wallet devs though, yes. 
+
+The criticism about pubkeys being hard to secure I think is more valid than some who haven't used descriptor wallets sometimes can recognize. You can't just export addresses to a watch only and expect to be able to write PSBT's without some other workaround. Doing this safely does take some clever approaches, which can include clever networking for a watch only system (to be offline but connected to a node that's online), or clever use of tapscript.
+
+But that said freedom without the freedom to ignore best practices and shoot yourself in the foot isn't freedom at all. We already handle this all the time reasonably though; I see no reason it should be any different in this case.
+
+-------------------------
+
+cykros | 2026-12-20 10:48:33 UTC | #20
+
+Softforking it in later is anything but straightforward. Softforking anything ever is not straight forward. The code may be easy to write but getting it deployed most certainly is non-trivial, especially since it is expected to be something most users are not going to be making use of.
+
+-------------------------
+
+conicalflask | 2026-12-20 11:12:49 UTC | #21
+
+I don't see how descriptors change anything. A descriptor tells you how to derive addresses. On an xpub-based watch-only wallet derivation happens on the hot side. On a JABOA watch-only wallet, the derivation happens on the cold side.
+
+The issue you've probably encountered with this setup is gap limits. With xpub-based watch-only wallets, the resulting PSBTs hint to the signer how to derive the relevant key. With JABOA, you need to manually jump the gap limit(s; for change addresses and receiving addresses) on the cold wallet side (assuming you're signing for addresses beyond it), or have wallet state. There's no reason we *couldn't* support the same hinting for addresses to simplify things (the address list would contain tuples instead). We just don't.
+
+-------------------------
+
+Danblitz | 2026-12-20 12:47:24 UTC | #22
+
+[quote="AdamISZ, post:18, topic:3835"]
+Again, markets (as in bitcoin price) cannot be the way to decide this.
+
+[/quote]
+
+This is a ridiculous atitudine, if btc price goes to zero no one will care of its properties no matter how much die hard bitcoiners will scream trustless and descentalization, it may as well be internet points.
+
+-------------------------
+
+moonsettler | 2026-12-21 01:53:35 UTC | #23
+
+[quote="MattCorallo, post:5, topic:3835"]
+the Bitcoin system today relies on sharing public keys in many, many, many ways - hardware wallets share xpubs with potentially-compromised host systems, multisig setups share xpubs with potentially-malicious co-signers, layer-two networks are only possible with effecient multisig and public key derivation and mixing
+[/quote]
+
+I agree with this part. Sadly it would be very unwise to try handle public keys expressed in script as secrets with security impact.
+
+I don't agree with the rest of the post. Matt is completely wrong about his assumptions. This proposal allows for constructing quantum hard at rest scripts (with all the details public) containing secp256k1 only leaves that kill quantum hardness on that particular address once used. This creates a spend time optionality that is highly desirable given the uncertainty we are currently in about the timeliness of the full PQ migration.
+
+-------------------------
+
+ekzyis | 2026-12-20 17:02:49 UTC | #24
+
+cACK. I have expressed my arguments [here](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/122):
+
+[quote="ekzyis, post:122, topic:3789"]
+I support the [Hashstone](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835) proposal because I think not including a standalone secp256k1 leaf is too prescriptive for consensus, an (optional) standalone secp256k1 leaf would ease migration, and using the bc1z prefix to distinguish vulnerable coins seems antithetical to bitcoin to me. I think we could come up with better ways to know if an address we didn’t generate ourselves is safe before we send to it, instead of relying on a prefix, if we can’t agree that it’s the recipient’s responsibility to begin with.
+[/quote]
+
+Regarding xpubs: I think, despite their name, extended public keys aren't meant to be public, because that would be a privacy concern. They are also already a security concern: an xpub together with any non-hardened child private key reveals the parent private key. It's unfortunate that they now become an even bigger security concern.
+
+-------------------------
+
+bkeroack | 2026-12-20 19:17:35 UTC | #25
+
+I'd like to suggest a variant with a different curve lineup, so a P2MR leaf has four options:
+
+* secp256k1 (sig size: 64 B, security: 2^128, relative cost vs BIP340: 1x)
+* Decaf448 (sig size: 112 B, security: 2^223, cost: \~5x)
+* satp521d1 (sig size: 132 B, security: 2^260, cost: \~6-7x)
+* SHRINCS (sig size: 548+ B, post-quantum, as specified)
+
+Decaf448 is a middle step: most of a 521-bit curve's margin, standardized (RFC 9496), prime order, and somewhat cheaper to verify.
+
+satp521d1 takes P-521's 66-byte slot as a transparently-derived, non-NIST curve. It uses the same field and a = −3, so the arithmetic costs the same, but b is the smallest value giving a prime-order curve and a prime-order twist (the same rule as the Bos–Costello–Longa–Naehrig NUMS curves), not a SHA-1 hash of an unexplained seed. P-521's twist has small factors.
+
+One separate point: I'd charge each curve its measured verify cost (weights 248 and 364) instead of 201, so worst-case block validation time doesn't go up. The price is some witness padding on single-signature spends.
+
+Drafts: [satp521d1](https://github.com/epochbtc/bips/blob/four-schemes/bip-satp521d1-tapscript.md) · [Decaf448](https://github.com/epochbtc/bips/blob/four-schemes/bip-decaf448-tapscript.md)
+
+-------------------------
+
+MattCorallo | 2026-12-20 21:15:09 UTC | #26
+
+[quote="moonsettler, post:23, topic:3835"]
+I agree with this part. Sadly it would be very unwise to try handle public keys expressed in script as secrets with security impact.
+
+I don’t agree with the rest of the post. Matt is completely wrong about his assumptions. This proposal allows for constructing quantum hard at rest scripts (with all the details public) containing secp256k1 only leaves that kill quantum hardness on that particular address once used. This creates a spend time optionality that is highly desirable given the uncertainty we are currently in about the timeliness of the full PQ migration.
+
+[/quote]
+
+I'm honestly confused here - the "optionality" you describe *only works* in the event that the public keys in the leaf branches are kept secret. If they are somehow made known to an attacker, the fact that you have PQ keys in your merkle tree no longer matters - an attacker who can somehow compute the 256-bit EC private key can freely steal your coins.
+
+-------------------------
+
+oren-z0 | 2026-12-20 22:04:43 UTC | #27
+
+[quote="jamesob, post:1, topic:3835"]
+3. 521r curve verification will be added to `CHECKSIG` et al. in segwit v2 scripts using a Schnorr-based secp521r1 signature scheme (66-byte public keys and 131-byte signatures).
+
+[/quote]
+
+Please consider adding a hybrid of P-521 and secp256k1:
+
+* The public key would be a concatenation of the two public keys in a fixed order (for example, secp256k1 first).
+* The signature would be a concatenation of the two signatures in the same order.
+
+This can already be done as a 2-of-2 multisig script, but the UX of a native hybrid would be simpler to implement in a "singlesig"-like wallet.
+
+-------------------------
+
+jonasschnelli | 2026-12-20 22:22:44 UTC | #28
+
+
+[quote="AdamISZ, post:18, topic:3835, full:true"]
+[quote="jonasschnelli, post:17, topic:3835"]
+Long-term viability and calming markets.
+
+[/quote]
+
+Calming markets can't be the direct goal, no matter how attractive that is.
+
+[/quote]
+
+Fair point,… phrasing it as "calming markets" makes it sound like pleasing Wall Street or reacting to short-term price, which I agree shouldn't drive consensus.
+
+Where I partially disagree is ignoring the market altogether. Bitcoin no longer exists in a pure technical vacuum: the DAA preserves liveness at lower prices, not absolute attack resistance. Bitcoin's security against both rational miners (via sunk-capex market punishment) and external attackers (via the absolute cost of honest hash vs. idle ASIC overhang) depends on real economic confidence and liquid markets. Price discovery is noisy, but pretending protocol security is completely decoupled from economic confidence ignores how Nakamoto consensus actually works. So I agree we shouldn't optimize for market sentiment, but completely tuning it out isn't realistic anymore IMO.
+
+[quote="AdamISZ, post:18, topic:3835, full:true"]
+If it helps to be concrete: suppose user A currently uses taproot specifically for certain functionality (example: Liana). Suppose they want to keep using that and they don't think there is any risk of a fast, cheap break (are they dumb? maybe, heck I don't know! but do you have the right to tell them they're wrong?) on secp256k1, while they do credit a long at-rest risk, i.e. holding their funds for 6 months in not-PQAI outputs bothers them. And they like the idea of keeping the cheapest version of their existing Liana-style functionality. This user will choose a pure 256 leaf if given the option.
+
+[/quote]
+
+On the P2MR / Liana point: fair enough, I wasn't aware of that specific case. That said, workarounds do exist in the meantime (e.g., Liana already supports P2WSH, which hides pubkeys at rest, even if it gives up MAST efficiency/privacy).
+
+Also, HWWs will need firmware updates for P2MR (bc1z) anyway. So to me the real question is whether Waystone's P-521/SHRINCS signing work causes a significant extra delay compared to Hashstone,.. and whether avoiding that delay justifies weakening bc1z.
+
+To be blunt, IMO it doesn't. If we take the 256-bit ECC risk seriously enough to ship a new output type, allowing potentially broken standalone k1 leaves inside bc1z,… effectively shipping a cryptographic fix that isn't actually a fix in all cases,…isn't a tradeoff worth making.
+
+-------------------------
+
+AdamISZ | 2026-12-20 22:40:44 UTC | #29
+
+[quote="jonasschnelli, post:28, topic:3835"]
+Also, HWWs will need firmware updates for P2MR (bc1z) anyway. So to me the real question is whether Waystone’s P-521/SHRINCS signing work causes a significant extra delay compared to Hashstone,.. and whether avoiding that delay justifies weakening bc1z.
+[/quote]
+
+A couple of things on that: I don't believe it's correct to characterize this as weakening bc1z, at all. The same strength is available, for however you define strength, as it's a superset of functionality over Waystone.
+
+On HWW support, there's a thread by @arbedout under implementation which is quite striking: there's more device support for 521 than for existing Schnorr, under that survey. Well I'm sure it's a complex discussion however you look at it, but again, we're talking about a superset here, so that's an orthogonal conversation I guess.
+
+-------------------------
+
+moonsettler | 2026-12-20 23:22:33 UTC | #30
+
+[quote="MattCorallo, post:26, topic:3835"]
+the “optionality” you describe *only works* in the event that the public keys in the leaf branches are kept secret.
+[/quote]
+
+Hash locks are quantum hard. You spent a lot of time on LN, should be familiar with it.
+
+-------------------------
+
+ckuemmerle | 2026-12-20 23:26:37 UTC | #31
+
+I support the Hashstone proposal (which could be also called Waystone plus non-hybrid secp256k1 support) as it provides, for now, the ability for a post-256k1 and post-quantum migration while retaining the ability for a fee-efficient usage of the network as long as a practical 256k1 attack is not economical (which could be, based on what is public knowledge, frankly, be the case for a very very long time especially for smaller UTXOs).
+
+A subtlety that I have not seen discussed enough here is that it is in fact not necessary to have any public keys in any leaf branches; it is possible to encode any spending condition using hashed keys in leaves (via OP_DUP OP_SHA256 and OP_EQUALVERIFY) so that even revealing the full spending script does not reveal in any public key.
+
+It is totally possible and reasonable to implement wallet defaults for P2MR such that they are never based on xpubs or the availability of public keys on hot devices so that elliptic-curve public keys only touch a potentially insecure environment at signing time.
+
+Not going for this wallet model misses also another opportunity: We have talked about public perception of the soft fork here. The coming soft fork certainly can and should be seen as a step towards post-quantum signature design in the Bitcoin protocol due to the availability of SHRINCS and the hashed addresses.
+
+Sticking and promoting a wallet design, @MattCorallo, that still makes it ok to share, for example, P-521 public keys with potentially non-trusted parties creates an attack surface that would be avoided if wallets already now transition to a design mindset that keeps elliptic curve public keys confidential (a better terminology is maybe "verification key" than "public key" in the context of mixed-architecture blockchain signature schemes). What if the cryptographically relevant quantum computer arrives more quickly than you anticipate?
+
+From this perspective, I consider Hashstone as a proposal that promotes better post-quantum security best-practices than Waystone, which is another reason why I support such a proposal.
+
+-------------------------
+
+ckuemmerle | 2026-12-20 23:36:11 UTC | #32
+
+Agreed. It makes a difference for every-day users if sharing public key information is privacy-relevant (as it used to be; it is reasonable for many bitcoin users to not care as much about privacy) or security-relevant (as it becomes in a world in which there are so far underestimated attack vectors, classical or quantum ones). 
+
+Let's not underestimate the intelligence and changed incentives of institutions, wallet developers and Bitcoin users to deal with this new situation.
+
+-------------------------
+
+MattCorallo | 2026-12-20 23:40:18 UTC | #33
+
+[quote="moonsettler, post:30, topic:3835"]
+Hash locks are quantum hard. You spent a lot of time on LN, should be familiar with it.
+
+[/quote]
+
+You entirely ignored my comment and just responded to a random quote of it? Yes, of course I'm aware hashlocks aren't trivially broken, but if I know what's inside the hash its not "locked" anymore - if public keys are revealed to an attacker, then I know exactly what's inside the hash and its no longer providing anything at all.
+
+-------------------------
+
+jonasschnelli | 2026-12-20 23:58:57 UTC | #34
+
+
+[quote="AdamISZ, post:29, topic:3835, full:true"]
+A couple of things on that: I don't believe it's correct to characterize this as weakening bc1z, at all. The same strength is available, for however you define strength, as it's a superset of functionality over Waystone.
+
+On HWW support, there's a thread by @arbedout under implementation which is quite striking: there's more device support for 521 than for existing Schnorr, under that survey. Well I'm sure it's a complex discussion however you look at it, but again, we're talking about a superset here, so that's an orthogonal conversation I guess.
+
+[/quote]
+
+Fair point on "superset",… I think we're just using "weakening" in two different senses: ceiling vs. floor.
+
+Agreed that Hashstone doesn't lower the ceiling (users can still construct the exact same P-521/SHRINCS outputs). What it lowers is the floor of what bc1z itself guarantees.
+
+Similar to TLS 1.3 intentionally dropping legacy ciphers even though TLS 1.2 was a superset,… the point isn't denying capability, it's establishing a clear minimum baseline for the new output type rather than relying on wallet defaults.
+
+One small clarification on @arbedout's survey: that covers institutional HSMs, and the 11/13 support is for P-521 ECDSA. Both Waystone and Hashstone specify P-521 Schnorr (0/13) and SHRINCS (0/13), while BIP-340 sits at 2–3/13.
+
+So at least on the HSM side, keeping standalone k1 Schnorr doesn't really avoid firmware/module updates either way.
+
+Anyway, I think we've boiled it down to the core tradeoff (strict floor vs. superset optionality),… appreciate the back-and-forth.
+
+-------------------------
+
+moonsettler | 2026-12-21 01:57:39 UTC | #35
+
+[quote="MattCorallo, post:33, topic:3835"]
+if public keys are revealed to an attacker, then I know exactly what’s inside the hash and its no longer providing anything at all
+[/quote]
+
+That's not what I meant. I meant the public (script) detail is just the hash and the pubkey. The hash acts like a "fuse", once "blown" the contract is not post-quantum and the address should not be used after. Until the fuse is intact, you can always use the SHRINCS hybrid leaf and be safe. This adds spend time optionality.
+
+Something like this at it's simplest:
+```text
+                      [root]
+                     /      \
+[seckp256k1 + hash lock]  [secp256k1 + SHRINCS]
+```
+
+-------------------------
+
+MattCorallo | 2026-12-21 03:02:07 UTC | #36
+
+[quote="moonsettler, post:35, topic:3835"]
+That’s not what I meant.
+
+[/quote]
+
+Thanks for clarifying what you meant. Its worth noting that the justification for the "keep public keys private" in the OP here explicitly mentions the fee cost, which this would somewhat break, quoting:
+
+[quote="jamesob, post:1, topic:3835"]
+The most utilitarian is that one highly economical mode of both (i) protecting from a libsecp break and (ii) making efficient chain use is to have a P2MR output with a secp-alone leaf and then an alternate leaf that is some combination of 521r and/or SPHINCS.
+
+[/quote]
+
+However, you make a valid point for those who aren't fee-sensitive but still want to expose their public keys to untrusted devices prior to spend. Of course, now we're splitting hairs on fee-sensitivity as we're blowing something like 50 witness bytes on the hash check + preimage and if we're very marginally less fee-sensitive we could just as well sign with 521r1. Also worth pointing out that this only "fixes" the "keep public keys private" security model for those who failed to get there because they used a hardware wallet, efficient sync protocol, or a watch-only wallet, not for those who reuse addresses, so I don't think it is particularly compelling in the question of making the model workable in practice.
+
+-------------------------
+
+rgrant | 2026-12-21 03:16:29 UTC | #37
+
+[quote="jonasschnelli, post:34, topic:3835"]
+the floor of what bc1z itself guarantees
+
+[/quote]
+
+This is a surveillance argument.  Did this bc1z wallet properly vaccinate its user?
+
+I don't think surveillance arguments should be used in Bitcoin.
+
+I think we should be fine not knowing.  Individual users have plenty of incentive to get this right for themselves.
+
+-------------------------
+
+ckuemmerle | 2026-12-21 03:41:22 UTC | #38
+
+> However, you make a valid point for those who aren’t fee-sensitive but still want to expose their public keys to untrusted devices prior to spend. Of course, now we’re splitting hairs on fee-sensitivity as we’re blowing something like 50 witness bytes on the hash check + preimage and if we’re very marginally less fee-sensitive we could just as well sign with 521r1.
+
+I would not dismiss raising the dust limit and costs for individuals even by a few percent very lightly. Those bytes will stay on the chain forever, hurting decentralization. It would be better to design a consensus change that works well not only for the current bitcoiner (or current practices at institutions you are in touch with) but also for users which maybe have not yet joined the network but will in many years from now, when fees rates are very high, or who use that output type when a CRQC is real.
+
+-------------------------
+
+AdamISZ | 2026-12-21 09:48:02 UTC | #39
+
+[quote="jonasschnelli, post:34, topic:3835"]
+Anyway, I think we’ve boiled it down to the core tradeoff (strict floor vs. superset optionality),… appreciate the back-and-forth.
+[/quote]
+
+But why is a strict floor relevant?
+
+The strict floor of p2sh or p2wsh is zero security.
+
+Edit: I should at least address your analogy:
+
+[quote="jonasschnelli, post:34, topic:3835"]
+Similar to TLS 1.3 intentionally dropping legacy ciphers even though TLS 1.2 was a superset,… the point isn’t denying capability, it’s establishing a clear minimum baseline for the new output type rather than relying on wallet defaults.
+[/quote]
+
+Versioning in protocols like TLS has a very clear role: this is a 2 party communication protocol. Both parties' security (authentication, secrecy) is a function of the protocol chosen.
+
+A payment protocol like Bitcoin is fundamentally different. My choice, as receiver, of the kind of lock I use for the money you send me, is none of your business, as the sender. Which is why we've happily used scripthash addresses; they were desirable for other reasons unrelated to security (size, mainly, I guess, but also privacy in a weak sense, though that only comes properly with taproot/mast/merkle roots), and they make the security of the receiver opaque. That's as it should be.
+
+-------------------------
+
+Franky | 2026-12-21 11:11:14 UTC | #40
+
+cACK
+
+Thank you for this proposal. I think it's the perfect middle-ground proposal concept with the minimal amount of changes necessary that can actually get across the finish line. 
+
+I believe the Waystone development team includes incredibly talented developers and is well-resourced, so I encourage the Hashstone team to test, integrate, and build upon their development work as it gets released (as I believe you are already doing), with the minimal necessary changes/simplifications to allow standalone secp256k1. 
+
+(Of course, check their work security issues too... and report any findings...)
+
+If the fight for network adoption comes down to secp256k1 inclusion rather than how reviewed or trusted the implementations are, I genuinely believe it's possible either Hashstone is adopted exclusively and/or both Hashstone and Waystone are adopted as separate address types.
+
+-------------------------
+

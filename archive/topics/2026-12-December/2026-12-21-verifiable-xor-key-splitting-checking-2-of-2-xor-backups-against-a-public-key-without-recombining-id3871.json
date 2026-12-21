@@ -1,0 +1,57 @@
+{
+  "id": 3871,
+  "title": "Verifiable XOR key splitting: checking 2-of-2 XOR backups against a public key without recombining",
+  "fancy_title": "Verifiable XOR key splitting: checking 2-of-2 XOR backups against a public key without recombining",
+  "slug": "verifiable-xor-key-splitting-checking-2-of-2-xor-backups-against-a-public-key-without-recombining",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-21T05:26:05.908Z",
+  "last_posted_at": "2026-12-21T05:26:05.963Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 19,
+  "participant_count": 1,
+  "word_count": 212,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 2282,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2282,
+      "username": "hatgit",
+      "name": "Steven Hatzakis",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/hatgit/{size}/3237_2.png"
+    },
+    "last_poster": {
+      "id": 2282,
+      "username": "hatgit",
+      "name": "Steven Hatzakis",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/hatgit/{size}/3237_2.png"
+    },
+    "participants": [
+      {
+        "id": 2282,
+        "username": "hatgit",
+        "name": "Steven Hatzakis",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/hatgit/{size}/3237_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

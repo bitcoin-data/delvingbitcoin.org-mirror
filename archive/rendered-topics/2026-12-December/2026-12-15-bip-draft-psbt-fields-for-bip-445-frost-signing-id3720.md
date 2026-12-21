@@ -39,3 +39,17 @@ Bruce
 
 -------------------------
 
+jeanpablojp | 2026-12-20 20:02:19 UTC | #4
+
+Hi Bruce,
+
+Your suggestion showed me that no PSBTv2 vector had a second input, so I made session 10 PSBTv2, built as v2 with no conversion and no `PSBT_GLOBAL_TX_MODIFIABLE`:
+
+https://github.com/jeanpablojp/bips/commit/64f1c1db984ca338771e97c509101a7adb64c724
+
+I left the handoff out. Wherever the other wallet's signature lands in the session, in v0 or v2, the FROST roles produce the same bytes, as you saw with libwally, so a vector for it wouldn't test anything this draft specifies.
+
+Thanks for the review.
+
+-------------------------
+

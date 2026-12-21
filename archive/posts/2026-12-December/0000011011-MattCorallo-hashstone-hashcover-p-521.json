@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"darioAnongba\" data-post=\"6\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/darioanongba/48/2811_2.png\" class=\"avatar\"> darioAnongba:</div>\n<blockquote>\n<p>Once Waystone dropped tripwire, any p521 leaf with a hidden SHRINCS fallback relies on the exact same pubkey-secrecy model against a broader ECC break. Is the argument that p521 can have exposed pubkeys and not k1 for some reason?</p>\n</blockquote>\n</aside>\n<p>I do not believe that there are current proposals for quantum- (or full-EC-break-)proof changes to Bitcoin. What Waystone (and now Hashstone) purport to provide is an option for those who are worried about the latest claims of breakthroughs in 256-bit EC cryptanalysis. There is no reason to think that these breakthroughs apply to 521-bit EC.</p>\n<aside class=\"quote no-group quote-modified\" data-username=\"darioAnongba\" data-post=\"6\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/darioanongba/48/2811_2.png\" class=\"avatar\"> darioAnongba:</div>\n<blockquote>\n<p>On freeze forks: you\u2019re right that a fork targeting secp256k1 would disable k1 leaves inside P2MR too. As gmaxwell clarified on the Waystone thread, the point isn\u2019t keeping the k1 path alive on a freezer fork. It\u2019s giving k1 skeptics and fee-sensitive users a reason to move into P2MR now with a hidden SHRINCS branch, so their coins can\u2019t be frozen if someone pushes that fork later.</p>\n</blockquote>\n</aside>\n<p>I do not think either this or Waystone has a material difference here, and I do not think we should be optimizing for enabling a \u201cfreezer fork\u201d, rather seeking to migrate so many coins that there is no need for anyone to consider such a fork because the funds theft is immaterial.</p>\n<aside class=\"quote no-group\" data-username=\"darioAnongba\" data-post=\"6\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/darioanongba/48/2811_2.png\" class=\"avatar\"> darioAnongba:</div>\n<blockquote>\n<p>What you\u2019re warning against is bad wallet policy, which Waystone also cannot fix.</p>\n</blockquote>\n</aside>\n<p>No, nothing can prevent wallets from doing stupid things, but we can make it clear to bitcoiners what their wallet is doing - having an address type which is clearly identified as safe from the 256-bit EC attack Anthropic, OpenAI, and others say they have is a very useful property in the context of many arguing that we should sell them snakeoil under the same banner :).</p>",
   "post_number": 7,
   "post_type": 1,
-  "posts_count": 17,
+  "posts_count": 40,
   "updated_at": "2026-12-19T22:23:20.877Z",
   "reply_count": 0,
   "reply_to_post_number": 6,
   "quote_count": 1,
-  "incoming_link_count": 0,
-  "reads": 39,
-  "readers_count": 38,
-  "score": 7.8,
+  "incoming_link_count": 2,
+  "reads": 76,
+  "readers_count": 75,
+  "score": 40.2,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"darioAnongba, post:6, topic:3835\"]\nOnce Waystone dropped tripwire, any p521 leaf with a hidden SHRINCS fallback relies on the exact same pubkey-secrecy model against a broader ECC break. Is the argument that p521 can have exposed pubkeys and not k1 for some reason?\n\n[/quote]\n\nI do not believe that there are current proposals for quantum- (or full-EC-break-)proof changes to Bitcoin. What Waystone (and now Hashstone) purport to provide is an option for those who are worried about the latest claims of breakthroughs in 256-bit EC cryptanalysis. There is no reason to think that these breakthroughs apply to 521-bit EC.\n\n[quote=\"darioAnongba, post:6, topic:3835\"]\nOn freeze forks: you\u2019re right that a fork targeting secp256k1 would disable k1 leaves inside P2MR too. As gmaxwell clarified on the Waystone thread, the point isn\u2019t keeping the k1 path alive on a freezer fork. It\u2019s giving k1 skeptics and fee-sensitive users a reason to move into P2MR now with a hidden SHRINCS branch, so their coins can\u2019t be frozen if someone pushes that fork later.\n\n[/quote]\n\nI do not think either this or Waystone has a material difference here, and I do not think we should be optimizing for enabling a \"freezer fork\", rather seeking to migrate so many coins that there is no need for anyone to consider such a fork because the funds theft is immaterial.\n\n[quote=\"darioAnongba, post:6, topic:3835\"]\nWhat you\u2019re warning against is bad wallet policy, which Waystone also cannot fix.\n\n[/quote]\n\nNo, nothing can prevent wallets from doing stupid things, but we can make it clear to bitcoiners what their wallet is doing - having an address type which is clearly identified as safe from the 256-bit EC attack Anthropic, OpenAI, and others say they have is a very useful property in the context of many arguing that we should sell them snakeoil under the same banner :).",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "I do not believe that there are current proposals for quantum- (or full-EC-break-)proof changes to Bitcoin. What Waystone (and now Hashstone) purport to provide is an option for those who are worried about the latest claims of breakthroughs in 256-bit EC cryptanalysis. There is no reason to think t&hellip;",
   "truncated": true,
   "post_url": "/t/hashstone-hashcover-p-521/3835/7",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

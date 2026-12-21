@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"MattCorallo\" data-post=\"5\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/m/e47c2d/48.png\" class=\"avatar\"> MattCorallo:</div>\n<blockquote>\n<p>This proposal does not accomplish this goal. Instead, it doubles down on the popular fallacy that Bitcoin can be \u201cprotected\u201d by simply wishing hard enough that the Bitcoin ecosystem will be rewritten to avoid exposing public keys</p>\n</blockquote>\n</aside>\n<p>Once Waystone dropped tripwire, any p521 leaf with a hidden SHRINCS fallback relies on the exact same pubkey-secrecy model against a broader ECC break. Is the argument that p521 can have exposed pubkeys and not k1 for some reason?</p>\n<blockquote>\n<p>any such proposed fork would simply disable them in new spending paths as much as they would old ones</p>\n</blockquote>\n<p>you\u2019re right that a fork targeting secp256k1 would disable k1 leaves inside P2MR too. As gmaxwell clarified on the Waystone thread, the point isn\u2019t keeping the k1 path alive on a freezer fork. It\u2019s giving k1 skeptics and fee-sensitive users a reason to move into P2MR now with a hidden SHRINCS branch, so their coins can\u2019t be frozen if someone pushes that fork later.</p>\n<p>What you\u2019re warning against is bad wallet policy, which Waystone also cannot fix.</p>",
   "post_number": 6,
   "post_type": 1,
-  "posts_count": 17,
+  "posts_count": 40,
   "updated_at": "2026-12-19T22:22:11.154Z",
   "reply_count": 1,
   "reply_to_post_number": 5,
   "quote_count": 1,
   "incoming_link_count": 1,
-  "reads": 38,
-  "readers_count": 37,
-  "score": 32.6,
+  "reads": 76,
+  "readers_count": 75,
+  "score": 85.2,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 4
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 4
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

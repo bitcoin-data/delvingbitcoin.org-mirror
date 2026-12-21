@@ -1,0 +1,51 @@
+{
+  "id": 3881,
+  "title": "Fixed-SHRINCS-key with HD-ECC keys: good combo for HD and PQ?",
+  "fancy_title": "Fixed-SHRINCS-key with HD-ECC keys: good combo for HD and PQ?",
+  "slug": "fixed-shrincs-key-with-hd-ecc-keys-good-combo-for-hd-and-pq",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-21T07:30:26.419Z",
+  "last_posted_at": "2026-12-21T07:30:26.470Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 21,
+  "participant_count": 1,
+  "word_count": 761,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1001,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1001,
+      "username": "optout",
+      "name": "Opt Out",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/optout/{size}/1693_2.png"
+    },
+    "last_poster": {
+      "id": 1001,
+      "username": "optout",
+      "name": "Opt Out",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/optout/{size}/1693_2.png"
+    },
+    "participants": [
+      {
+        "id": 1001,
+        "username": "optout",
+        "name": "Opt Out",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/optout/{size}/1693_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

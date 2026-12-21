@@ -7,15 +7,15 @@
   "cooked": "<p>If we had GSR;</p>\n<ol>\n<li>Wallets would be capable of expressing any and all locking constructions imaginable.</li>\n<li>They would be able to provide ZK proofs to users, that they can go verify anywhere, that their address was constructed based on any arbitrary rules this proposal or any out-of-consensus proposal might imagine.</li>\n</ol>\n<p>But the downside is that this changes maintaining bitcoin core from a political position to a janitorial position.</p>",
   "post_number": 118,
   "post_type": 1,
-  "posts_count": 114,
+  "posts_count": 128,
   "updated_at": "2026-12-20T07:53:13.163Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": 114,
   "quote_count": 0,
-  "incoming_link_count": 1,
-  "reads": 15,
-  "readers_count": 14,
-  "score": 7.8,
+  "incoming_link_count": 6,
+  "reads": 70,
+  "readers_count": 69,
+  "score": 79.0,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "If we had GSR;\n1. Wallets would be capable of expressing any and all locking constructions imaginable. \n2. They would be able to provide ZK proofs to users, that they can go verify anywhere, that their address was constructed based on any arbitrary rules this proposal or any out-of-consensus proposal might imagine.\n\nBut the downside is that this changes maintaining bitcoin core from a political position to a janitorial position.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,20 @@
   "excerpt": "If we had GSR; \n\nWallets would be capable of expressing any and all locking constructions imaginable.\nThey would be able to provide ZK proofs to users, that they can go verify anywhere, that their address was constructed based on any arbitrary rules this proposal or any out-of-consensus proposal mig&hellip;",
   "truncated": true,
   "post_url": "/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/118",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    },
+    {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -18,13 +18,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-12-19T19:28:54.604Z",
-  "last_posted_at": "2026-12-19T19:28:54.677Z",
-  "posts_count": 1,
+  "last_posted_at": "2026-12-21T00:44:12.025Z",
+  "posts_count": 3,
   "reply_count": 0,
-  "like_count": 2,
-  "views": 64,
-  "participant_count": 1,
-  "word_count": 2782,
+  "like_count": 5,
+  "views": 150,
+  "participant_count": 2,
+  "word_count": 3122,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -44,10 +44,10 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/arbedout/{size}/2489_2.png"
     },
     "last_poster": {
-      "id": 1540,
-      "username": "arbedout",
-      "name": "arbedout",
-      "avatar_template": "/user_avatar/delvingbitcoin.org/arbedout/{size}/2489_2.png"
+      "id": 50,
+      "username": "MattCorallo",
+      "name": "Matt Corallo",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/m/e47c2d/{size}.png"
     },
     "participants": [
       {
@@ -55,6 +55,13 @@
         "username": "arbedout",
         "name": "arbedout",
         "avatar_template": "/user_avatar/delvingbitcoin.org/arbedout/{size}/2489_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 50,
+        "username": "MattCorallo",
+        "name": "Matt Corallo",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/e47c2d/{size}.png",
         "post_count": 1
       }
     ]

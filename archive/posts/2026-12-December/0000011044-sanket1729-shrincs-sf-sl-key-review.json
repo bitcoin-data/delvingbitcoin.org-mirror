@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 1,
-  "reads": 5,
-  "readers_count": 4,
-  "score": 6.0,
+  "incoming_link_count": 2,
+  "reads": 19,
+  "readers_count": 18,
+  "score": 28.6,
   "yours": false,
   "topic_id": 3808,
   "topic_slug": "shrincs-sf-sl-key-review",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "I wouldn\u2019t assume high-volume custodians will default to stateless signing just because their signers replicate and fail over. In a typical enterprise Kubernetes setup, pods are replaceable, while a shared database holds durable counters and leases coordinate workers. Custodians already face the same non-reuse requirement when allocating deposit addresses, along with several standard issues that come with distributed systems at scale, which require synchronizing counters across multiple online entities via a shared database. If a failover causes the same address to be issued to two customers, the transaction alone can\u2019t tell you whom to credit.\n\nThe same rule applies to a SHRINCS signing slot. Reserve it durably before use, and never reissue it after a crash, failover, or restore. Custodians that can enforce that across their signing fleet could use SF. \n\nSL-only seems like a natural fit for cold wallets that sign infrequently and expect to replace or restore an offline HSM from a static backup.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "I wouldn\u2019t assume high-volume custodians will default to stateless signing just because their signers replicate and fail over. In a typical enterprise Kubernetes setup, pods are replaceable, while a shared database holds durable counters and leases coordinate workers. Custodians already face the sam&hellip;",
   "truncated": true,
   "post_url": "/t/shrincs-sf-sl-key-review/3808/6",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

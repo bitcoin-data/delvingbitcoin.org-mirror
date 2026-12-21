@@ -36,3 +36,24 @@ On the construction itself, Fawkescoin (Bonneau and Miller, 2014) may be a usefu
 
 -------------------------
 
+cykros | 2026-12-20 10:53:18 UTC | #3
+
+These proposals should never be treated as anything other than academic. The contract made at the time the UTXO's were created must not be modified by anyone other than the one(s) who hold the keys to the existing contract.
+
+You'd be wiping out things like the Bitcoin Puzzle, and in general meddling in property that isn't yours to make decisions about. Coins whose keys can be cracked are salvage.
+
+Market price fluctuation is a terrible reason to undermine the sanctity of property.
+
+-------------------------
+
+Danblitz | 2026-12-20 12:53:14 UTC | #4
+
+[quote="cykros, post:3, topic:3758"]
+Market price fluctuation is a terrible reason to undermine the sanctity of property.
+
+[/quote]
+
+Property without security is meaningless, so what if you have a phone if I can just take it from you without any recurse? How is that property? Even Satoshi said that in case of security break everyone will have to move on, how come you know better than him?
+
+-------------------------
+

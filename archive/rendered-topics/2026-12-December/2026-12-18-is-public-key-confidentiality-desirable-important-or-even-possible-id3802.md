@@ -358,3 +358,71 @@ Where the hell did the cypherpunks go?
 
 -------------------------
 
+MattCorallo | 2026-12-21 01:01:01 UTC | #18
+
+[quote="Jordi, post:3, topic:3802"]
+There is also the argument that, even if you do not reuse addresses yourself, someone else can reuse one of your previous addresses and send funds to it. I do not find this argument particularly compelling in the context of ordinary commercial transactions.
+
+[/quote]
+
+I agree address reuse in commerce (ie someone buying something) isn't something to be concerned about, and is, in fact, already fairly uncommon. Outside of commerce, however, its much more common. Address reuse is also considered best-practice for larger institutions. If you're an institution that occasionally sends Bitcoin to an exchange or brokerage, you have a whitelisted address for each destination. You then build up processes and internal controls so that various people have to sign off on transfers by comparing the destination to the existing whitelist. While its possible to replace these setups with a "list of addresses for the exchange" approach, I'm not sure that's a good future (of course ideally we'd replace it with a whitelisted xpub instead, but that would be equivalent for this topic).
+
+[quote="sanket1729, post:16, topic:3802"]
+I disagree somewhat with the characterization of this work as being of questionable gain. If we are concerned about quantum resistance, we will need to move to a flow where we share a batch of addresses, given that the post-quantum signature schemes currently under consideration don’t support BIP32-style public derivation.
+
+[/quote]
+
+I have a much more optimistic take about the future - with the rapid advancements of LLMs in math, there's a really good chance that we have material breakthroughs in our confidence in various PQ schemes. It is not all that unlikely that we get as far as a constructive proof next year that P != BQP and can use that to build PQC that has some of the nice mathematical structure we need. In such a world, paying the cost to rewrite huge parts of the Bitcoin ecosystem only to find we don't need it seems like quite a waste.
+
+Edit: Maybe to expand on this a bit - rewriting the bitcoin ecosystem to avoid xpubs and public key exposure is a multi-year effort across a ton of vendors with lots of coordination required. Long before that work could complete I'd expect us to have a ton of additional information - either a P!=BQP proof and a great way forward or a total break of EC and an urgent migration to SHRINCS.
+
+-------------------------
+
+sjors | 2026-12-21 07:34:14 UTC | #19
+
+[quote="MattCorallo, post:18, topic:3802"]
+While its possible to replace these setups with a “list of addresses for the exchange” approach
+[/quote]
+
+I'm not worried about institutions. They can handle 1000-page compliance forms, they can learn a safe way to avoid address reuse if we design one.
+
+My only concern with address reuse is regular retail wallet users. They should use a k1 + p521 hybrid by default. But the risk is that wallet implementers give users a k1-only path, without (correctly) implementing reuse-detection.
+
+[quote="MattCorallo, post:18, topic:3802"]
+Maybe to expand on this a bit - rewriting the bitcoin ecosystem to avoid xpubs and public key exposure is a multi-year effort across a ton of vendors with lots of coordination required.
+[/quote]
+
+Indeed it is. The question is whether we should allow this work to start happening (with real money, which is the only way work actually happens) or if we pre-empt it at the protocol level. More charitably: if we only allow it with p521 training-wheels, since a mistake there is not fatal yet.
+
+-------------------------
+
+conicalflask | 2026-12-21 09:54:53 UTC | #20
+
+Besides wallets implementing reuse detection, warning users about things which might unnecessarily leak public keys, etc, as someone who has limited pubkey exposure to only specific circumstances where I consider the tradeoff worth it for years, three relatively small things would quite significantly improve the experience:
+
+* `recvaddr()` and `changeaddr()` descriptors. See: https://github.com/spesmilo/electrum/issues/5353
+* Origin information on the `ADDR` argument for `addr()` (and above). Analogous to key origin, only with multi-origin support. Perhaps an additional, optional fingerprint for the public key itself.
+* A common format for exporting/importing wallet transaction history from a JABOA watch-only wallet to an airgapped signing environment, as an alternative to running a full node stack on an airgapped machine with massive state shuttled over an external drive.
+
+It should be pointed out that most PQ options **do not** allow for unhardened key derivation. Work to reduce dependence on xpubs is valuable regardless of your opinion on the merit of not unnecessarily disclosing public keys. For stateful constructions which require repeat signing, I wonder whether commitment to a merkle tree of pregenerated single-use public keys may be workable.
+
+-------------------------
+
+joostjager | 2026-12-21 10:15:34 UTC | #21
+
+Regarding institutional address whitelisting, the existing [Blinded Address Accumulator proposal](https://github.com/wizardsardine/blinded-address-accumulator/blob/9984217877b44bb702bba68448e4b641eed75a02/bip-blinded-address-accumulator.md?utm_source=chatgpt.com) could be a useful building block. It allows institutions to authenticate fresh receiving addresses against a previously approved Merkle root without sharing xpubs. Address freshness would still need to be managed, but much of the existing approval workflow could be preserved.
+
+-------------------------
+
+AdamISZ | 2026-12-21 10:22:37 UTC | #22
+
+[quote="sjors, post:19, topic:3802"]
+My only concern with address reuse is regular retail wallet users. They should use a k1 + p521 hybrid by default. But the risk is that wallet implementers give users a k1-only path, without (correctly) implementing reuse-detection.
+[/quote]
+
+Implicit in that "should" is that you know what is dangerous and what isn't. If we did know, there wouldn't be much to discuss (OK there'd still be a fair amount! But less arguing...). Even though I see where you're coming from in risk assessment, the reality is we can't be sure so we have to be thinking about multiple scenarios/outcomes.
+
+Btw implementing reuse-detection isn't exactly rocket science, right. I'm not saying wallet devs will do everything right, but how can you analyze the system from that point of view. Surely you have to stop  at "the more sensible choices is/are practically very do-able" not at "it's impossible to fuck up" which is obviously nonsense, it's always possible. If a whole brigade of devs *and users* (because no users are not in zero-information: if the devs are making wallets that don't do what they want, they will find out and stop using it) are determined to do something *you* think is unsafe, just ignoring that "brigade" is the only sensible thing for you as a protocol dev to do.
+
+-------------------------
+

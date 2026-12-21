@@ -1,0 +1,67 @@
+{
+  "id": 3861,
+  "title": "Private proofs of P2MR spending rules before the first deposit",
+  "fancy_title": "Private proofs of P2MR spending rules before the first deposit",
+  "slug": "private-proofs-of-p2mr-spending-rules-before-the-first-deposit",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 6,
+      "name": "miniscript",
+      "slug": "miniscript"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-20T20:31:31.994Z",
+  "last_posted_at": "2026-12-20T20:31:32.075Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 59,
+  "participant_count": 1,
+  "word_count": 1920,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 503,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 503,
+      "username": "vnprc",
+      "name": "Evan",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/vnprc/{size}/983_2.png"
+    },
+    "last_poster": {
+      "id": 503,
+      "username": "vnprc",
+      "name": "Evan",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/vnprc/{size}/983_2.png"
+    },
+    "participants": [
+      {
+        "id": 503,
+        "username": "vnprc",
+        "name": "Evan",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/vnprc/{size}/983_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

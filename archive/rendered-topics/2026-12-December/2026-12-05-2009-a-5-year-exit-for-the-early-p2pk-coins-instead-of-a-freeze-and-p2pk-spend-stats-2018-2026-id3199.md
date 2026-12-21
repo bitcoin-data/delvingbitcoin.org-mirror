@@ -326,3 +326,9 @@ Your summary of ES8 is fair. A pre-trigger signature wins, an undefended coin go
 
 -------------------------
 
+shridlock | 2026-12-20 21:31:33 UTC | #12
+
+it has to prove the key, at posting time. what goes on chain is the signed tx itself, and nodes check its signature when it lands, the same check it would get in a block. a posting that fails counts for nothing and holds no place in the line. so a thief can post only for keys he has already broken
+
+-------------------------
+

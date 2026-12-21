@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"jamesob\" data-post=\"1\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/jamesob/48/271_2.png\" class=\"avatar\"> jamesob:</div>\n<blockquote>\n<p>The most utilitarian is that one highly economical mode of both (i) protecting from a libsecp break and (ii) making efficient chain use is to have a P2MR output with a secp-alone leaf and then an alternate leaf that is some combination of 521r and/or SPHINCS.</p>\n</blockquote>\n</aside>\n<p>This proposal does not accomplish this goal. Instead, it doubles down on the popular fallacy that Bitcoin can be \u201cprotected\u201d by simply wishing hard enough that the Bitcoin ecosystem will be rewritten to avoid exposing public keys. As you\u2019re well aware this is entirely unrealistic outside of fairly constrained scenarios - the Bitcoin system today relies on sharing public keys in many, many, many ways - hardware wallets share xpubs with potentially-compromised host systems, multisig setups share xpubs with potentially-malicious co-signers, layer-two networks are only possible with effecient multisig and public key derivation and mixing, addresses reuse is rampant in many popular wallets and considered \u201cbest practice\u201d in enterprise security environments to allow for address whitelisting.</p>\n<p>I\u2019m incredibly concerned about the apparent willingness to sell snake oil as the security model for the future of the Bitcoin system.</p>\n<aside class=\"quote no-group\" data-username=\"jamesob\" data-post=\"1\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/jamesob/48/271_2.png\" class=\"avatar\"> jamesob:</div>\n<blockquote>\n<p>Bringing k1 along also ensures that future consensus participants can\u2019t incidentally retire Bitcoin\u2019s original crypto system by, for example, freezing \u201cold, unsafe\u201d output types.</p>\n</blockquote>\n</aside>\n<p>This proposal does nothing to address or change the status quo in this regard. While I share your concern that people might push for the disabling of secp256k1 spending paths in a way that leads to seizure of Bitcoin and damages the Bitcoin system as a result, having more or less secp256k1 spending paths available in the system does not change that - any such proposed fork would simply disable them in new spending paths as much as they would old ones.</p>",
   "post_number": 5,
   "post_type": 1,
-  "posts_count": 17,
+  "posts_count": 40,
   "updated_at": "2026-12-19T21:23:53.074Z",
-  "reply_count": 1,
+  "reply_count": 2,
   "reply_to_post_number": null,
   "quote_count": 1,
-  "incoming_link_count": 4,
-  "reads": 45,
-  "readers_count": 44,
-  "score": 64.0,
+  "incoming_link_count": 9,
+  "reads": 84,
+  "readers_count": 83,
+  "score": 146.8,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 5
     }
   ],
   "moderator": false,
@@ -63,16 +63,16 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 3
     },
     {
       "id": "heart",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 5,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

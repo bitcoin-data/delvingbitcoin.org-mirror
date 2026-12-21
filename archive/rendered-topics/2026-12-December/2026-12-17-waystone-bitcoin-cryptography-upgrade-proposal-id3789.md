@@ -1637,3 +1637,205 @@ But the downside is that this changes maintaining bitcoin core from a political 
 
 -------------------------
 
+ThomasV | 2026-12-20 15:15:14 UTC | #119
+
+Refining my suggestion from yesterday: instead of a new opcode, Waystone could reserve one bit of the key-type prefix byte to express opt-in future disabling of a key. The meaning of the bit would be "this key may be disabled by a future soft fork, and I made sure that another spending path exists in the tree".
+
+Compared to an opcode or a new leaf type added later:
+
+* it costs zero bytes
+* it is bound to the key, agnostic about the script structure
+* consent is recorded from the date of activation of the first soft fork, so a later tripwire soft fork covers every flagged coins, not only outputs created after it.
+
+This requires defining the bit now. The bit expresses consent, it does not prove that a backup path exists. Wallets and signers should set it only when the tree has a SHRINCS leaf.
+
+-------------------------
+
+esneider | 2026-12-20 18:05:15 UTC | #120
+
+[quote="ThomasV, post:104, topic:3789"]
+As much as I am happy to see that the mandatory Tripwire has been removed, I think an *opt-in* version would be desirable *in this soft fork*. It could take the form of a new opcode: someone suggested `OP_TRIPWIRE_<curve>`in the other thread. An opcode makes sense for an opt-in feature, because the decision to use it is at the leaf level. Its existence would not impact users who do not want it, so it would likely not raise as much opposition as the mandatory tripwire.
+
+[/quote]
+
+I'd like to second and expand on this use case.
+
+As wallet providers, we are currently seeing many users worried and asking how to make their coins quantum-safe. It would be great to be able to give them peace of mind that their coins are safe, regardless of their level of expertise, without having to pay significantly higher fees today (i.e. SHRINCS spends).
+
+To avoid paying high fees before q-day, we could offer a script that commits to both EC and SHRINCS leaves, use EC today, and start using SHRINCS only after q-day. This would be safe if we could guarantee there won't be any address reuse: if the user has UTXOs for which the EC branch is known, come q-day, they are up for the taking by a quantum attacker.
+
+Alas, we can't guarantee that. There are many situations where, in practice, users end up with reused addresses:
+
+* An exchange asks to whitelist a static withdrawal address.
+* A merchant prints a QR code with an on-chain address.
+* A service provider processes a refund to an on-chain payment by selecting an address from the payment's input.
+* A recurring payer decides to reuse the same address instead of requesting a new one.
+
+We've seen all of these and others, many times.
+
+An opt-in tripwire gives them a clear way out: even under address reuse, after q-day, their coins are safe. Many users are looking for this kind of assurance today. It'd be nice to avoid making them migrate to a SHRINCS-only script (hybridized, though that's beside the point).
+
+-------------------------
+
+sipa | 2026-12-20 17:58:19 UTC | #121
+
+[quote="ThomasV, post:119, topic:3789"]
+This requires defining the bit now. The bit expresses consent, it does not prove that a backup path exists.
+[/quote]
+
+I don't think that's realistic. Without an ability to rely on what the future ecosystem will decide, people can set it or use it for whatever purpose. And if that happens, a future change that actually disables would be confiscatory.
+
+But I don't think it's necessary. The pubkey prefix byte semantics could just be that any unknown prefix makes the pubkey anyonecanspend. That makes it unappealing for anyone to use, and leaves its semantics free to be defined later. The downside is of course that it can only be used once softforked in, but I'm doubtful anyone would really use it before that point anyway.
+
+My preference would still be a separate leaf type instead, because it avoids the need to reveal PQ keys you'd want to use only after disabling earlier (for cost and privacy). Even with flag bits on public keys as you suggest, users probably want them in separate leaves for those reasons.
+
+-------------------------
+
+ekzyis | 2026-12-20 16:53:47 UTC | #122
+
+[quote="sipa, post:115, topic:3789"]
+we should generally assume that every output gets spent.
+[/quote]
+
+I agree that's the cautious assumption for privacy when spending, but does it match reality? We can't agree on how many coins are lost, Satoshi's included. For debates about freezing coins, I think the cautious assumption is the opposite: that many outputs stay unspent for a long time, and nobody can tell lost coins from dormant ones.
+
+[quote="sipa, post:115, topic:3789"]
+From a privacy perspective, that means the effect of output indistinguishability is a temporary effect only.
+[/quote]
+
+I think this is where we disagree: "temporary" can mean years for dormant coins, or forever for lost ones which aren't vulnerable to something. For debates about freezing coins, which only ever target unspent outputs, the window before a spend is what matters. I care less about whether my spend will be private if I can't be sure I'll be able to spend at all.
+
+Maybe we also see differently how serious a freeze debate might become in the near or long-term future. This is how I think about it:
+
+| | **Dormant** | **Lost** |
+|---|---|---|
+| **Vulnerable** | Leave alone. Owner is responsible for migrating in time. | **Contested:** freeze, or let blackhats/whitehats take them? |
+| **Not vulnerable** | Leave alone | Leave alone forever |
+
+So in 3 of the 4 cases we should leave them alone, and we can't distinguish them from the fourth. We can know which coins are vulnerable, but we cannot know which are lost. Freezing them is IMO worse than self-proclaimed whitehats taking them (see the Coldcard incident), and even that has received justified criticism.
+
+I support the [Hashstone](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835) proposal because I think not including a standalone secp256k1 leaf is too prescriptive for consensus, an (optional) standalone secp256k1 leaf would ease migration, and using the bc1z prefix to distinguish vulnerable coins seems antithetical to bitcoin to me. I think we could come up with better ways to know if an address we didn't generate ourselves is safe before we send to it, instead of relying on a prefix, if we can't agree that it's the recipient's responsibility to begin with.
+
+-------------------------
+
+sipa | 2026-12-20 17:35:35 UTC | #123
+
+[quote="ekzyis, post:122, topic:3789"]
+For debates about freezing coins, which only ever target unspent outputs, the window before a spend is what matters. I care less about whether my spend will be private if I can’t be sure I’ll be able to spend at all.
+[/quote]
+
+That's fair. I was only commenting on what Taproot was aiming to achieve in terms of privacy, not on the freezing debate in this context.
+
+[quote="ekzyis, post:122, topic:3789"]
+Freezing them is IMO worse than self-proclaimed whitehats taking them (see the Coldcard incident), and even that has received justified criticism.
+[/quote]
+
+Absolutely.
+
+[quote="ekzyis, post:122, topic:3789"]
+I think we could come up with better ways to know if an address we didn’t generate ourselves is safe before we send to it, instead of relying on a prefix, if we can’t agree that it’s the recipient’s responsibility to begin with.
+[/quote]
+
+I think I haven't been clear about why I think this information is valuable. Protecting their coins is absolutely the recipient's responsibility. I think there may be some social value in being able to observe what software and services, not individual users, aren't upgrading to better cryptography, but this is a minor point.
+
+The main signal we get from seeing coins migrate, if that is a reliable signal, then if migration happens at scale it makes it clear how little value a freezing fork attempt would have. Nothing can be done about lost coins, but in a fortuitous scenario where a large part of active coins do migrate, it seems extremely valuable that this fact is uncontestable. Doubt about how much is exposed to secp256k1 will only encourage freezing, or make freezing forks more appealing.
+
+I believe the Bitcoin ecosystem needs to move off secp256k1, as a whole, to the extent possible. Options which include using plain secp256k1 while hiding that fact have a high probability of not achieving that.
+
+-------------------------
+
+conicalflask | 2026-12-20 17:58:56 UTC | #124
+
+> I think there may be some social value in being able to observe what software and services, not individual users, aren’t upgrading to better cryptography, but this is a minor point.
+
+I agree, but I don't see how this has anything to do with whether or not bc1z supports an optional secp256k1-only path. Even in the case of black box services like exchanges, their cryptographic choices are revealed at spend time; any time you withdraw from an exchange, you can observe their spend path. Deposits also give you a UTXO to watch. Unless the assumption is that some services might choose to include a secp256k1-only spend-path, and then not use it?
+
+In a more general sense, I'm not sure it's even *possible* for software and services to hide their cryptographic choices (beyond, I suppose, things like not revealing that you're using multisig key agg).
+
+For the same reason, the option of a secp256k1-only spendpath doesn't really remove our ability to see what cryptography is being adopted more generally. It only means we can't point at a *specific* UTXO and make a claim about how it's being secured (unless it's in an address which has already been spent from).
+
+-------------------------
+
+shinobi | 2026-12-20 19:20:41 UTC | #125
+
+[quote="mtnk2005, post:105, topic:3789, full:true"]
+I’d like to add one point that hasn’t been mentioned yet: if we allow standalone `secp256k1`, then Phase A of [BIP-361](https://github.com/bitcoin/bips/blob/0920e60638546bbb982dd5f2b7ad21a9f4617ea6/bip-0361.mediawiki) (“Permitted sends are from legacy scripts to PQ scripts”) becomes difficult to implement. This is because, from a `bc1z` address alone, there is no way to tell whether it contains standalone `secp256k1` or not, making it difficult to determine whether sending to that address should be permitted. This is one of the reasons why I lean toward not allowing standalone `secp256k1`.
+
+[/quote]
+
+So you don't want to enable that because then you can't implement a slow walk towards freezing other people's money? Good. That even more of a reason to implement it as far as I'm concerned.
+
+-------------------------
+
+ThomasV | 2026-12-20 20:35:40 UTC | #126
+
+[quote="sipa, post:121, topic:3789"]
+My preference would still be a separate leaf type instead, because it avoids the need to reveal PQ keys you’d want to use only after disabling earlier (for cost and privacy). Even with flag bits on public keys as you suggest, users probably want them in separate leaves for those reasons.
+
+[/quote]
+
+I was not suggesting putting the ECC key and its PQ backup in the same leaf. Indeed, for cost and privacy, users would choose to use separate leaves most of the time. However, I do
+not think that separation should be enforced, that's why I suggested to drop the leaf type. My point is that the tripwire should be a property of a key's curve, and Waystone already moved such properties from leaf versions into the key prefix. A tripwired leaf type would reintroduce the leaf-type split Waystone removed, and would tie tripwire status to how keys are grouped into leaves.
+
+-------------------------
+
+vnprc | 2026-12-20 20:37:41 UTC | #127
+
+I had the same idea so I had Astra build it for me. You don't need GSR or any other soft fork. https://delvingbitcoin.org/t/private-proofs-of-p2mr-spending-rules-before-the-first-deposit/3861
+
+-------------------------
+
+ThomasV | 2026-12-20 20:45:17 UTC | #128
+
+[quote="sipa, post:121, topic:3789"]
+I don’t think that’s realistic. Without an ability to rely on what the future ecosystem will decide, people can set it or use it for whatever purpose. And if that happens, a future change that actually disables would be confiscatory.
+
+[/quote]
+
+That's a fair point. I do not know if you are right on that, but if you are, then the tripwire bit would need to be introduced together with the tripwire itself. Perhaps this would have been less controversial if it had been proposed as opt-in? The initial proposal made the tripwire mandatory, and now Waystone drops it completely. How about a middle ground?
+
+-------------------------
+
+shafemtol | 2026-12-20 21:12:12 UTC | #129
+
+[quote="ekzyis, post:122, topic:3789"]
+I think not including a standalone secp256k1 leaf is too prescriptive for consensus, an (optional) standalone secp256k1 leaf would ease migration
+[/quote]
+[quote="sipa, post:123, topic:3789"]
+Doubt about how much is exposed to secp256k1 will only encourage freezing, or make freezing forks more appealing.
+[/quote]
+[Stonehedge](https://delvingbitcoin.org/t/stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire/3838), which extends Waystone with a standalone secp256k1 key type, addresses both these issues. It has a "mandatory" secp256k1 tripwire with a spend-time option to bypass the tripwire with a key hidden inside the outer key.
+
+-------------------------
+
+bruce-104 | 2026-12-20 23:02:56 UTC | #130
+
+Following up on [my earlier test](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/44), I’ve published a [synthetic Waystone regtest fixture and offline replay](https://github.com/bruce-104/waystone-recovery-replay/tree/eb933b368491e8637266284a376951e1dae09a55).
+
+The first payment was signed through a modified Gorilla wallet. The second used the same restored 10,001-sat output with a different destination, and was signed by a separate C++ reference implementation. Both were mined on separate copies of the regtest chain and checked after restart. The replay verifies the saved PSBTs and block proofs without signing or mining. I haven’t reproduced the second payment through Gorilla.
+
+Would anyone working on another wallet like to try the restore and spend? The useful check is whether it finds the same outpoint, reconstructs the same recovery leaf and proof, and signs through its usual interface. The signature doesn’t need to be byte-identical.
+
+Thanks,
+Bruce
+
+*AI disclosure: I used AI to help prepare the fixture and run the checks.*
+
+-------------------------
+
+Nuh | 2026-12-21 03:37:22 UTC | #131
+
+This proves the spending rules, but without GSR you can't express any and all spending rules. So few years from now someone decides that the sky is falling again and we need new cryptography again, then we have to do this consensus drama again.
+
+-------------------------
+
+sjors | 2026-12-21 07:10:37 UTC | #132
+
+[quote="sipa, post:115, topic:3789"]
+So, much as I hate accepting that reality, Waystone is giving up on that vision. There is literally no way to maintain that goal while moving to new and separate cryptosystems (secp521r1 and SHRINCS), because spends will always reveal what cryptosystem they’re using.
+[/quote]
+
+This seems too pessimistic. The choice of cryptosystem is revealed at spending time, so as long as people roughly agree one when they should switch to harder leaves, it'll still be reasonabily uniform. People moving very large amounts might stand out because they err on the side of safety, but those amounts already stand out.
+
+-------------------------
+

@@ -7,15 +7,15 @@
   "cooked": "<p>\u2018If you ignore the timetables\u2019 is doing an extraordinary amount of work here.</p>\n<p>The entire purpose of a security margin is to buy sufficient time to migrate before a cryptographic assumption fails. That two constructions may eventually fail under the same assumption hardly makes them equivalent today.</p>\n<p>Because by that reasoning, migrating from RSA-1024 to RSA-2048 was an exercise in burying our heads in the sand, since both rely on the same underlying hardness assumption.</p>\n<p>Meanwhile chrome, firefox, et al announced they will distrust P-256 CA keys in 100 days (86 as of today) Let\u2019a encrypt\u2019s default cerc lifetime is 90 days. I don\u2019t think UTXOs expire.</p>\n<p>I\u2019ll leave it to the reader to do the math on urgency while everybody and their mum is migrating to larger curves.</p>",
   "post_number": 12,
   "post_type": 1,
-  "posts_count": 17,
+  "posts_count": 22,
   "updated_at": "2026-12-19T20:02:51.039Z",
   "reply_count": 2,
   "reply_to_post_number": 11,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 32,
-  "readers_count": 31,
-  "score": 36.4,
+  "reads": 47,
+  "readers_count": 46,
+  "score": 54.4,
   "yours": false,
   "topic_id": 3802,
   "topic_slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -69,11 +69,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

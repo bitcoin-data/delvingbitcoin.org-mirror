@@ -133,3 +133,34 @@ My hope for this thread is to systematize knowledge of the current state of play
 
 -------------------------
 
+arbedout | 2026-12-21 00:37:56 UTC | #2
+
+One update and one clarification:
+
+The update: Hashstone was proposed approximately two minutes after I posted this thread, so now both proposals - Hashstone and Waystone - include the 521r curve.
+
+The clarification:
+
+From the Hashstone.org website: "521r curve verification will be added to `CHECKSIG` et al. in tapscript using a Schnorr-based secp521r1 signature scheme".
+
+And from the Waystone thread: "The supported public key type combinations are 1. A `secp521r1` (aka P-521) Schnorr-based signature scheme with 66 byte pubkeys and 131 byte signatures."
+
+I goofed here, neither proposal supports P512-R1 over ECDSA, both are Schnorr only - which makes question 2 obsolete / incoherent, and also makes the situation a bit more concerning, as it seems that whichever of the leading proposals is activated, neither will have out-of-the box HSM support as of today.
+
+A revised question 2, then: "Are you using an HSM that allows for custom code to be deployed (e.g. Securosys with VaultCode, Entrust with CodeSafe? And if so, are you planning on implementing SHRINCS or P512-R1 Schnorr support via these mechanisms?"
+
+(Mea culpa for the error, and thanks to @jonasschnelli for pointing it out).
+
+-------------------------
+
+MattCorallo | 2026-12-21 00:52:38 UTC | #3
+
+[quote="arbedout, post:1, topic:3833"]
+and here’s the table for all of the different/larger proposed ECC curves in the Waystone and Hashcover proposals:
+
+[/quote]
+
+Its worth noting that a big challenge with many of these HSMs is that there isn't any BIP 32 derivation support for the larger curves (at least according to some brief research we did last week). Thus, it seems to me that there isn't much reason to think its worth caring about 521r1 (or any larger curve) ECDSA (and, in fact, the current Waystone proposal explicitly doesn't include 521r1 ECDSA). That, of course, doesn't mean we shouldn't care about *software* support for 521r1, which is quite robust and allows for many wallets to do very quick migration from 256k1, but hardware seems likely to lag no matter what. Would love to be proven wrong, however!
+
+-------------------------
+

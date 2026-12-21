@@ -7,15 +7,15 @@
   "cooked": "<p>I appreciate the addition of P-521. Waystone and Hashstone seem to be converging, with the most contentious issue remaining whether standalone secp256k1 should be allowed in P2MR.</p>\n<p>Would you be open to leaving standalone secp256k1 out of P2MR for a year, giving us time to better understand the implications of the developments reported by Anthropic and OpenAI, as well as any further research involving open-source models?</p>\n<p>If, a year from now, no serious weakness has been demonstrated and further research gives us good reason to remain confident in secp256k1, we could revisit its inclusion through a subsequent soft fork. I think reaching consensus on that would be considerably easier under those circumstances.</p>\n<p>In the meantime, those who consider secp256k1 sufficiently secure in the medium term could continue using existing output types for everyday transactions, although I acknowledge that this comes at the cost of not having a SHRINCS fallback for those funds.</p>\n<p>The advantage of this approach is that we retain the option to add standalone secp256k1 later, whereas removing it once millions of users have adopted it would be considerably more difficult.</p>",
   "post_number": 2,
   "post_type": 1,
-  "posts_count": 17,
+  "posts_count": 40,
   "updated_at": "2026-12-19T20:24:46.013Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 1,
-  "reads": 49,
-  "readers_count": 48,
-  "score": 14.8,
+  "incoming_link_count": 14,
+  "reads": 94,
+  "readers_count": 93,
+  "score": 118.8,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "I appreciate the addition of P-521. Waystone and Hashstone seem to be converging, with the most contentious issue remaining whether standalone secp256k1 should be allowed in P2MR.\n\nWould you be open to leaving standalone secp256k1 out of P2MR for a year, giving us time to better understand the implications of the developments reported by Anthropic and OpenAI, as well as any further research involving open-source models?\n\nIf, a year from now, no serious weakness has been demonstrated and further research gives us good reason to remain confident in secp256k1, we could revisit its inclusion through a subsequent soft fork. I think reaching consensus on that would be considerably easier under those circumstances.\n\nIn the meantime, those who consider secp256k1 sufficiently secure in the medium term could continue using existing output types for everyday transactions, although I acknowledge that this comes at the cost of not having a SHRINCS fallback for those funds.\n\nThe advantage of this approach is that we retain the option to add standalone secp256k1 later, whereas removing it once millions of users have adopted it would be considerably more difficult.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -56,13 +61,18 @@
   "post_url": "/t/hashstone-hashcover-p-521/3835/2",
   "reactions": [
     {
+      "id": "+1",
+      "type": "emoji",
+      "count": 2
+    },
+    {
       "id": "-1",
       "type": "emoji",
       "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

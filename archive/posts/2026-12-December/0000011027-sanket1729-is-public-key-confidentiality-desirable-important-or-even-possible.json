@@ -7,15 +7,15 @@
   "cooked": "<p>I strongly agree with many of the comments here that xpubs should be treated as confidential information. I think sharing xpubs is largely a consequence of how wallet software has evolved and the convenience it provides. Many of these workflows could potentially be redesigned around sharing batches of addresses, optionally accompanied by integrity proofs, while retaining deterministic derivation and compact backups.</p>\n<p>There are certainly practical challenges worth exploring, but I don\u2019t think we should treat xpub sharing as a fundamental requirement of these protocols.</p>\n<blockquote>\n<p>One requires redoing entire flows for questionable gain, the other keeps today\u2019s flows, but secures the user in the case of fatal 256k1 weakening.</p>\n</blockquote>\n<p>I disagree somewhat with the characterization of this work as being of questionable gain. If we are concerned about quantum resistance, we will need to move to a flow where we share a batch of addresses, given that the post-quantum signature schemes currently under consideration don\u2019t support BIP32-style public derivation.</p>\n<p>Even if our immediate concern is limited to a weakening of secp256k1, moving to P-521 buys us additional security margin while leaving open the question of how we deal with a more fundamental break of ECC.</p>\n<p>Given that much of this engineering work would be useful in either scenario, I think investing in reducing our reliance on xpub sharing today is worthwhile, independently of which signature schemes we ultimately adopt.</p>",
   "post_number": 16,
   "post_type": 1,
-  "posts_count": 17,
+  "posts_count": 22,
   "updated_at": "2026-12-20T01:21:52.942Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 2,
-  "reads": 16,
-  "readers_count": 15,
-  "score": 28.2,
+  "incoming_link_count": 3,
+  "reads": 36,
+  "readers_count": 35,
+  "score": 57.2,
   "yours": false,
   "topic_id": 3802,
   "topic_slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

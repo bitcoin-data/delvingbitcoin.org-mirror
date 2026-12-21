@@ -79,3 +79,49 @@ Past security incidents have produced surprising price reactions.
 
 -------------------------
 
+Danblitz | 2026-12-20 12:38:04 UTC | #5
+
+[quote="jonathanbulkeley, post:3, topic:3834"]
+Do you have a source for the 30% figure on 100k–200k BTC?
+
+[/quote]
+
+More like a few hundred millions dollars flash sale, dropped the price from 60k to 40k range once it triggered the stop loses.
+
+-------------------------
+
+jonathanbulkeley | 2026-12-20 14:13:32 UTC | #6
+
+[quote="Phlebas, post:4, topic:3834"]
+Past security incidents have produced surprising price reactions.
+
+[/quote]
+
+Thanks, this is exactly the kind of evidence this thread needs. There seems to be a pattern in the data. Each of these was either a small theft or a bug patched before disclosure, and reactions still ranged from up 18% to down 50%. So they tell us how markets price disclosed, contained risk, but nothing yet about ongoing theft at scale.
+
+That's one of several gaps. To keep the thread broad, here are the areas where data would help most:
+
+* **Market reaction at scale.** Large thefts where the coins kept moving afterwards, such as Bitfinex in 2016 or Bybit in 2025, and large releases of long-dormant coins, such as the Mt. Gox repayments in 2024. The weeks after matter as much as the first day.
+* **How fast migration happens.** Adoption curves for past upgrades like SegWit and Taproot, and any public migration plans from exchanges, custodians and wallet makers.
+* **Who holds the exposed coins.** How many distinct holders sit behind the dormant supply, how much exposure exists only off-chain through shared xpubs and similar, and how many coins are held up by insolvency, lost cosigners or inheritance rather than lost keys.
+* **How holders respond.** Beyond the warnings study, any evidence on what actually gets people to move, such as wallet-specific notices, exchange prompts or fee incentives.
+
+Sources with everything, please, so it can all be checked.
+
+Here are two more related data points. In the Litecoin case, the recovered 85,034 LTC from the March exploit was pegged back into MWEB and the resulting output frozen, with little price impact (postmortem: https://litecointalk.io/t/litecoin-mweb-security-incident-postmortem/81584). And a warning alone can move positioning fast. On 3 December, our MSXI positioning index fell 48 points in one hour with nothing stolen, and 7-day BTC implied volatility ran 63% above 77-day implied volatility the next day. I can share the underlying series if anyone wants to check it.
+
+-------------------------
+
+jonathanbulkeley | 2026-12-21 11:04:20 UTC | #7
+
+[quote="Phlebas, post:4, topic:3834"]
+I do think a chain split would be likely in that scenario.
+
+[/quote]
+
+@Phlebas, one more thought on your chain-split scenario. 
+
+Your Third Option post from last December, separating proof of ownership from moving coins, goes a long way toward answering it. It's timely too, given Adam Back's comment on X today about Satoshi moving his coins. If owners can commit to a rescue before a break without moving anything, the early holders people worry about most, Satoshi's included, never have to move coins ahead of time, so there's nothing for the market to react to. And if a break does come, every committed coin is one an attacker can't take, which shrinks the pool the two chains would be fighting over. Leo Wandersleb's poison-pill proposal and Paradigm's PACTs rest on the same idea, and ES8's pre-trigger evidence is one way to make such commitments count at consensus. It only helps owners who still hold their keys, so the lost coins remain the hard core of the freeze question.
+
+-------------------------
+

@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"ekzyis\" data-post=\"114\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/ekzyis/48/1694_2.png\" class=\"avatar\"> ekzyis:</div>\n<blockquote>\n<p>Regarding the argument that bc1z addresses should signal which coins are safe: Taproot deliberately made outputs look the same regardless of which scripts they commit to, and I think that was a good decision. Every new output type reveals something, but designing one so that it labels which coins are exposed or migrated makes observability a design goal, and that\u2019s the part that breaks with Taproot\u2019s design philosophy.</p>\n</blockquote>\n</aside>\n<p>FWIW, the goal of Taproot wasn\u2019t just much making outputs indistinguishable, but making <em>spends</em> indistinguishable (by incentivizing the same key path spend for everyone). That of course implies indistinguishable outputs too, but we should generally assume that every output gets spent. From a privacy perspective, that means the effect of output indistinguishability is a temporary effect only. The real goal was to never reveal spending policy at all (except in uncooperative cases where the script needs to be revealed).</p>\n<p>I was arguing for that just <a href=\"https://delvingbitcoin.org/t/should-wallets-default-to-taproot-or-segwit-receive-addresses-while-some-services-still-reject-bc1p/3056/3\">over a month ago</a> still. But the latest developments and erosion of confidence in 256-bit elliptic curve cryptograhpy make this untenable.</p>\n<p>So, much as I hate accepting that reality, Waystone is giving up on that vision. There is literally no way to maintain that goal while moving to new and separate cryptosystems (secp521r1 and SHRINCS), because spends will always reveal what cryptosystem they\u2019re using.</p>",
   "post_number": 115,
   "post_type": 1,
-  "posts_count": 114,
+  "posts_count": 128,
   "updated_at": "2026-12-19T19:50:17.640Z",
-  "reply_count": 0,
+  "reply_count": 2,
   "reply_to_post_number": null,
   "quote_count": 1,
-  "incoming_link_count": 10,
-  "reads": 52,
-  "readers_count": 51,
-  "score": 105.0,
+  "incoming_link_count": 12,
+  "reads": 77,
+  "readers_count": 76,
+  "score": 175.4,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 3
+      "count": 6
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 3
+      "count": 6
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 3,
+  "reaction_users_count": 6,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

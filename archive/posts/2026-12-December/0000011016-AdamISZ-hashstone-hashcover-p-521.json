@@ -7,15 +7,15 @@
   "cooked": "<p>concept ACK from me. I think maximum optionality is the way to go.</p>\n<p>Is it going to be a bit of a cluster trying to figure out the right way to use it, and there\u2019ll be dangers? Sure. There\u2019ll be dangers whatever we do. But at least we\u2019ll be able to adjust as we go.</p>",
   "post_number": 12,
   "post_type": 1,
-  "posts_count": 17,
+  "posts_count": 40,
   "updated_at": "2026-12-19T23:12:30.654Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 29,
-  "readers_count": 28,
-  "score": 20.8,
+  "reads": 65,
+  "readers_count": 64,
+  "score": 43.0,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,
