@@ -7,15 +7,15 @@
   "cooked": "<p>Besides wallets implementing reuse detection, warning users about things which might unnecessarily leak public keys, etc, as someone who has limited pubkey exposure to only specific circumstances where I consider the tradeoff worth it for years, three relatively small things would quite significantly improve the experience:</p>\n<ul>\n<li><code>recvaddr()</code> and <code>changeaddr()</code> descriptors. See: <a href=\"https://github.com/spesmilo/electrum/issues/5353\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Imported wallets send change back to \"from address\". address-reuse \u00b7 Issue #5353 \u00b7 spesmilo/electrum \u00b7 GitHub</a></li>\n<li>Origin information on the <code>ADDR</code> argument for <code>addr()</code> (and above). Analogous to key origin, only with multi-origin support. Perhaps an additional, optional fingerprint for the public key itself.</li>\n<li>A common format for exporting/importing wallet transaction history from a JABOA watch-only wallet to an airgapped signing environment, as an alternative to running a full node stack on an airgapped machine with massive state shuttled over an external drive.</li>\n</ul>\n<p>It should be pointed out that most PQ options <strong>do not</strong> allow for unhardened key derivation. Work to reduce dependence on xpubs is valuable regardless of your opinion on the merit of not unnecessarily disclosing public keys. For stateful constructions which require repeat signing, I wonder whether commitment to a merkle tree of pregenerated single-use public keys may be workable.</p>",
   "post_number": 20,
   "post_type": 1,
-  "posts_count": 22,
+  "posts_count": 30,
   "updated_at": "2026-12-21T09:54:53.827Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 2,
-  "reads": 11,
-  "readers_count": 10,
-  "score": 12.2,
+  "reads": 35,
+  "readers_count": 34,
+  "score": 32.0,
   "yours": false,
   "topic_id": 3802,
   "topic_slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "Besides wallets implementing reuse detection, warning users about things which might unnecessarily leak public keys, etc, as someone who has limited pubkey exposure to only specific circumstances where I consider the tradeoff worth it for years, three relatively small things would quite significantly improve the experience:\n\n* `recvaddr()` and `changeaddr()` descriptors. See: https://github.com/spesmilo/electrum/issues/5353\n* Origin information on the `ADDR` argument for `addr()` (and above). Analogous to key origin, only with multi-origin support. Perhaps an additional, optional fingerprint for the public key itself.\n* A common format for exporting/importing wallet transaction history from a JABOA watch-only wallet to an airgapped signing environment, as an alternative to running a full node stack on an airgapped machine with massive state shuttled over an external drive.\n\nIt should be pointed out that most PQ options **do not** allow for unhardened key derivation. Work to reduce dependence on xpubs is valuable regardless of your opinion on the merit of not unnecessarily disclosing public keys. For stateful constructions which require repeat signing, I wonder whether commitment to a merkle tree of pregenerated single-use public keys may be workable.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "Besides wallets implementing reuse detection, warning users about things which might unnecessarily leak public keys, etc, as someone who has limited pubkey exposure to only specific circumstances where I consider the tradeoff worth it for years, three relatively small things would quite significantl&hellip;",
   "truncated": true,
   "post_url": "/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802/20",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

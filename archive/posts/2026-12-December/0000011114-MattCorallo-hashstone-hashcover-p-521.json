@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"moonsettler\" data-post=\"35\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/moonsettler/48/38_2.png\" class=\"avatar\"> moonsettler:</div>\n<blockquote>\n<p>That\u2019s not what I meant.</p>\n</blockquote>\n</aside>\n<p>Thanks for clarifying what you meant. Its worth noting that the justification for the \u201ckeep public keys private\u201d in the OP here explicitly mentions the fee cost, which this would somewhat break, quoting:</p>\n<aside class=\"quote no-group\" data-username=\"jamesob\" data-post=\"1\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/jamesob/48/271_2.png\" class=\"avatar\"> jamesob:</div>\n<blockquote>\n<p>The most utilitarian is that one highly economical mode of both (i) protecting from a libsecp break and (ii) making efficient chain use is to have a P2MR output with a secp-alone leaf and then an alternate leaf that is some combination of 521r and/or SPHINCS.</p>\n</blockquote>\n</aside>\n<p>However, you make a valid point for those who aren\u2019t fee-sensitive but still want to expose their public keys to untrusted devices prior to spend. Of course, now we\u2019re splitting hairs on fee-sensitivity as we\u2019re blowing something like 50 witness bytes on the hash check + preimage and if we\u2019re very marginally less fee-sensitive we could just as well sign with 521r1. Also worth pointing out that this only \u201cfixes\u201d the \u201ckeep public keys private\u201d security model for those who failed to get there because they used a hardware wallet, efficient sync protocol, or a watch-only wallet, not for those who reuse addresses, so I don\u2019t think it is particularly compelling in the question of making the model workable in practice.</p>",
   "post_number": 36,
   "post_type": 1,
-  "posts_count": 40,
+  "posts_count": 196,
   "updated_at": "2026-12-21T03:02:07.260Z",
-  "reply_count": 1,
+  "reply_count": 2,
   "reply_to_post_number": 35,
   "quote_count": 2,
   "incoming_link_count": 1,
-  "reads": 28,
-  "readers_count": 27,
-  "score": 15.4,
+  "reads": 80,
+  "readers_count": 79,
+  "score": 61.0,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"moonsettler, post:35, topic:3835\"]\nThat\u2019s not what I meant.\n\n[/quote]\n\nThanks for clarifying what you meant. Its worth noting that the justification for the \"keep public keys private\" in the OP here explicitly mentions the fee cost, which this would somewhat break, quoting:\n\n[quote=\"jamesob, post:1, topic:3835\"]\nThe most utilitarian is that one highly economical mode of both (i) protecting from a libsecp break and (ii) making efficient chain use is to have a P2MR output with a secp-alone leaf and then an alternate leaf that is some combination of 521r and/or SPHINCS.\n\n[/quote]\n\nHowever, you make a valid point for those who aren't fee-sensitive but still want to expose their public keys to untrusted devices prior to spend. Of course, now we're splitting hairs on fee-sensitivity as we're blowing something like 50 witness bytes on the hash check + preimage and if we're very marginally less fee-sensitive we could just as well sign with 521r1. Also worth pointing out that this only \"fixes\" the \"keep public keys private\" security model for those who failed to get there because they used a hardware wallet, efficient sync protocol, or a watch-only wallet, not for those who reuse addresses, so I don't think it is particularly compelling in the question of making the model workable in practice.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "Thanks for clarifying what you meant. Its worth noting that the justification for the \u201ckeep public keys private\u201d in the OP here explicitly mentions the fee cost, which this would somewhat break, quoting: \n\nHowever, you make a valid point for those who aren\u2019t fee-sensitive but still want to expose t&hellip;",
   "truncated": true,
   "post_url": "/t/hashstone-hashcover-p-521/3835/36",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 2
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

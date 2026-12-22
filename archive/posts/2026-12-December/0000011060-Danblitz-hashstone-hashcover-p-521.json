@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"AdamISZ\" data-post=\"18\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/adamisz/48/418_2.png\" class=\"avatar\"> AdamISZ:</div>\n<blockquote>\n<p>Again, markets (as in bitcoin price) cannot be the way to decide this.</p>\n</blockquote>\n</aside>\n<p>This is a ridiculous atitudine, if btc price goes to zero no one will care of its properties no matter how much die hard bitcoiners will scream trustless and descentalization, it may as well be internet points.</p>",
   "post_number": 22,
   "post_type": 1,
-  "posts_count": 40,
+  "posts_count": 196,
   "updated_at": "2026-12-20T12:47:24.263Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": 18,
   "quote_count": 1,
   "incoming_link_count": 3,
-  "reads": 55,
-  "readers_count": 54,
-  "score": 26.0,
+  "reads": 84,
+  "readers_count": 83,
+  "score": 51.8,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"AdamISZ, post:18, topic:3835\"]\nAgain, markets (as in bitcoin price) cannot be the way to decide this.\n\n[/quote]\n\nThis is a ridiculous atitudine, if btc price goes to zero no one will care of its properties no matter how much die hard bitcoiners will scream trustless and descentalization, it may as well be internet points.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "This is a ridiculous atitudine, if btc price goes to zero no one will care of its properties no matter how much die hard bitcoiners will scream trustless and descentalization, it may as well be internet points.",
   "truncated": true,
   "post_url": "/t/hashstone-hashcover-p-521/3835/22",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

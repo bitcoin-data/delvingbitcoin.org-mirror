@@ -7,15 +7,15 @@
   "cooked": "<p>Very happy to see work on this. The underlying address export mechanism seems valuable independently of Hashstone, and could already benefit P2WPKH users today.</p>\n<p>I\u2019d also distinguish between supporting public key confidentiality and enforcing it. Unless the signing device blocks silent public key exports through its other interfaces, malware could still harvest keys.</p>\n<p>An opt-in firmware mode enforcing confidentiality would complement this proposal nicely. I recently suggested something along these lines to Trezor: <a href=\"https://github.com/trezor/trezor-firmware/issues/8592?utm_source=chatgpt.com\" rel=\"noopener nofollow ugc\">https://github.com/trezor/trezor-firmware/issues/8592</a></p>",
   "post_number": 2,
   "post_type": 1,
-  "posts_count": 2,
+  "posts_count": 4,
   "updated_at": "2026-12-21T10:03:03.550Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 2,
-  "reads": 10,
-  "readers_count": 9,
-  "score": 12.0,
+  "incoming_link_count": 6,
+  "reads": 33,
+  "readers_count": 32,
+  "score": 71.6,
   "yours": false,
   "topic_id": 3858,
   "topic_slug": "querying-for-balances-without-public-keys",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "Very happy to see work on this. The underlying address export mechanism seems valuable independently of Hashstone, and could already benefit P2WPKH users today.\n\nI'd also distinguish between supporting public key confidentiality and enforcing it. Unless the signing device blocks silent public key exports through its other interfaces, malware could still harvest keys.\n\nAn opt-in firmware mode enforcing confidentiality would complement this proposal nicely. I recently suggested something along these lines to Trezor: [https://github.com/trezor/trezor-firmware/issues/8592](https://github.com/trezor/trezor-firmware/issues/8592?utm_source=chatgpt.com)",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,20 @@
   "excerpt": "Very happy to see work on this. The underlying address export mechanism seems valuable independently of Hashstone, and could already benefit P2WPKH users today. \nI\u2019d also distinguish between supporting public key confidentiality and enforcing it. Unless the signing device blocks silent public key ex&hellip;",
   "truncated": true,
   "post_url": "/t/querying-for-balances-without-public-keys/3858/2",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    },
+    {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

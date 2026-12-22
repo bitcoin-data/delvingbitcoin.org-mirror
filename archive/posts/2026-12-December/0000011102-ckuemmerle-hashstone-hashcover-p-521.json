@@ -7,15 +7,15 @@
   "cooked": "<p>I support the Hashstone proposal (which could be also called Waystone plus non-hybrid secp256k1 support) as it provides, for now, the ability for a post-256k1 and post-quantum migration while retaining the ability for a fee-efficient usage of the network as long as a practical 256k1 attack is not economical (which could be, based on what is public knowledge, frankly, be the case for a very very long time especially for smaller UTXOs).</p>\n<p>A subtlety that I have not seen discussed enough here is that it is in fact not necessary to have any public keys in any leaf branches; it is possible to encode any spending condition using hashed keys in leaves (via OP_DUP OP_SHA256 and OP_EQUALVERIFY) so that even revealing the full spending script does not reveal in any public key.</p>\n<p>It is totally possible and reasonable to implement wallet defaults for P2MR such that they are never based on xpubs or the availability of public keys on hot devices so that elliptic-curve public keys only touch a potentially insecure environment at signing time.</p>\n<p>Not going for this wallet model misses also another opportunity: We have talked about public perception of the soft fork here. The coming soft fork certainly can and should be seen as a step towards post-quantum signature design in the Bitcoin protocol due to the availability of SHRINCS and the hashed addresses.</p>\n<p>Sticking and promoting a wallet design, <a class=\"mention\" href=\"/u/mattcorallo\">@MattCorallo</a>, that still makes it ok to share, for example, P-521 public keys with potentially non-trusted parties creates an attack surface that would be avoided if wallets already now transition to a design mindset that keeps elliptic curve public keys confidential (a better terminology is maybe \u201cverification key\u201d than \u201cpublic key\u201d in the context of mixed-architecture blockchain signature schemes). What if the cryptographically relevant quantum computer arrives more quickly than you anticipate?</p>\n<p>From this perspective, I consider Hashstone as a proposal that promotes better post-quantum security best-practices than Waystone, which is another reason why I support such a proposal.</p>",
   "post_number": 31,
   "post_type": 1,
-  "posts_count": 40,
+  "posts_count": 196,
   "updated_at": "2026-12-20T23:26:37.517Z",
   "reply_count": 0,
   "reply_to_post_number": 26,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 34,
-  "readers_count": 33,
-  "score": 11.8,
+  "reads": 78,
+  "readers_count": 77,
+  "score": 35.6,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "I support the Hashstone proposal (which could be also called Waystone plus non-hybrid secp256k1 support) as it provides, for now, the ability for a post-256k1 and post-quantum migration while retaining the ability for a fee-efficient usage of the network as long as a practical 256k1 attack is not economical (which could be, based on what is public knowledge, frankly, be the case for a very very long time especially for smaller UTXOs).\n\nA subtlety that I have not seen discussed enough here is that it is in fact not necessary to have any public keys in any leaf branches; it is possible to encode any spending condition using hashed keys in leaves (via OP_DUP OP_SHA256 and OP_EQUALVERIFY) so that even revealing the full spending script does not reveal in any public key.\n\nIt is totally possible and reasonable to implement wallet defaults for P2MR such that they are never based on xpubs or the availability of public keys on hot devices so that elliptic-curve public keys only touch a potentially insecure environment at signing time.\n\nNot going for this wallet model misses also another opportunity: We have talked about public perception of the soft fork here. The coming soft fork certainly can and should be seen as a step towards post-quantum signature design in the Bitcoin protocol due to the availability of SHRINCS and the hashed addresses.\n\nSticking and promoting a wallet design, @MattCorallo, that still makes it ok to share, for example, P-521 public keys with potentially non-trusted parties creates an attack surface that would be avoided if wallets already now transition to a design mindset that keeps elliptic curve public keys confidential (a better terminology is maybe \"verification key\" than \"public key\" in the context of mixed-architecture blockchain signature schemes). What if the cryptographically relevant quantum computer arrives more quickly than you anticipate?\n\nFrom this perspective, I consider Hashstone as a proposal that promotes better post-quantum security best-practices than Waystone, which is another reason why I support such a proposal.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "I support the Hashstone proposal (which could be also called Waystone plus non-hybrid secp256k1 support) as it provides, for now, the ability for a post-256k1 and post-quantum migration while retaining the ability for a fee-efficient usage of the network as long as a practical 256k1 attack is not ec&hellip;",
   "truncated": true,
   "post_url": "/t/hashstone-hashcover-p-521/3835/31",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

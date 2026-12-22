@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"AdamISZ\" data-post=\"29\" data-topic=\"3835\" data-full=\"true\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/adamisz/48/418_2.png\" class=\"avatar\"> AdamISZ:</div>\n<blockquote>\n<p>A couple of things on that: I don\u2019t believe it\u2019s correct to characterize this as weakening bc1z, at all. The same strength is available, for however you define strength, as it\u2019s a superset of functionality over Waystone.</p>\n<p>On HWW support, there\u2019s a thread by <a class=\"mention\" href=\"/u/arbedout\">@arbedout</a> under implementation which is quite striking: there\u2019s more device support for 521 than for existing Schnorr, under that survey. Well I\u2019m sure it\u2019s a complex discussion however you look at it, but again, we\u2019re talking about a superset here, so that\u2019s an orthogonal conversation I guess.</p>\n</blockquote>\n</aside>\n<p>Fair point on \u201csuperset\u201d,\u2026 I think we\u2019re just using \u201cweakening\u201d in two different senses: ceiling vs. floor.</p>\n<p>Agreed that Hashstone doesn\u2019t lower the ceiling (users can still construct the exact same P-521/SHRINCS outputs). What it lowers is the floor of what bc1z itself guarantees.</p>\n<p>Similar to TLS 1.3 intentionally dropping legacy ciphers even though TLS 1.2 was a superset,\u2026 the point isn\u2019t denying capability, it\u2019s establishing a clear minimum baseline for the new output type rather than relying on wallet defaults.</p>\n<p>One small clarification on <a class=\"mention\" href=\"/u/arbedout\">@arbedout</a>\u2019s survey: that covers institutional HSMs, and the 11/13 support is for P-521 ECDSA. Both Waystone and Hashstone specify P-521 Schnorr (0/13) and SHRINCS (0/13), while BIP-340 sits at 2\u20133/13.</p>\n<p>So at least on the HSM side, keeping standalone k1 Schnorr doesn\u2019t really avoid firmware/module updates either way.</p>\n<p>Anyway, I think we\u2019ve boiled it down to the core tradeoff (strict floor vs. superset optionality),\u2026 appreciate the back-and-forth.</p>",
   "post_number": 34,
   "post_type": 1,
-  "posts_count": 40,
+  "posts_count": 196,
   "updated_at": "2026-12-20T23:58:57.221Z",
-  "reply_count": 2,
+  "reply_count": 3,
   "reply_to_post_number": 29,
   "quote_count": 1,
-  "incoming_link_count": 2,
-  "reads": 37,
-  "readers_count": 36,
-  "score": 42.2,
+  "incoming_link_count": 7,
+  "reads": 83,
+  "readers_count": 82,
+  "score": 111.6,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 3
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"moonsettler\" data-post=\"23\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/moonsettler/48/38_2.png\" class=\"avatar\"> moonsettler:</div>\n<blockquote>\n<p>I agree with this part. Sadly it would be very unwise to try handle public keys expressed in script as secrets with security impact.</p>\n<p>I don\u2019t agree with the rest of the post. Matt is completely wrong about his assumptions. This proposal allows for constructing quantum hard at rest scripts (with all the details public) containing secp256k1 only leaves that kill quantum hardness on that particular address once used. This creates a spend time optionality that is highly desirable given the uncertainty we are currently in about the timeliness of the full PQ migration.</p>\n</blockquote>\n</aside>\n<p>I\u2019m honestly confused here - the \u201coptionality\u201d you describe <em>only works</em> in the event that the public keys in the leaf branches are kept secret. If they are somehow made known to an attacker, the fact that you have PQ keys in your merkle tree no longer matters - an attacker who can somehow compute the 256-bit EC private key can freely steal your coins.</p>",
   "post_number": 26,
   "post_type": 1,
-  "posts_count": 40,
+  "posts_count": 196,
   "updated_at": "2026-12-20T21:15:09.325Z",
   "reply_count": 2,
   "reply_to_post_number": 23,
   "quote_count": 1,
   "incoming_link_count": 1,
-  "reads": 38,
-  "readers_count": 37,
-  "score": 52.6,
+  "reads": 80,
+  "readers_count": 79,
+  "score": 91.0,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 4
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 4
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

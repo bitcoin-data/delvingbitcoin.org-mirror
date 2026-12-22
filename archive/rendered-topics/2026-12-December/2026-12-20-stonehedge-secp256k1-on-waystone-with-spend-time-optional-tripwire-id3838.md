@@ -184,3 +184,99 @@ Hence why I said independently verifiable. It would be a foolish way to try to c
 
 -------------------------
 
+cryptoquick | 2026-12-21 16:14:09 UTC | #9
+
+Tripwires are inelegant, paternalistic, assume a lot, and don't make any sense from a game theoretic or economic incentive standpoint.
+
+Additionally, with so few curve options, they run a real risk of blocking all network spends, even hybrid commitments that would otherwise be perfectly safe, because that's part of the point of hybrid constructions; even if one cryptosystem is broken, not all are, so it's not unsafe. You can still use broken cryptography in the sense that cryptographers use if you take reasonable precautions. So, a tripwire is unnecessarily prescriptive and coercive.
+
+Also, the other part of the point of hybrid constructions is that you don't have a reduction in security assumptions. So, secp256k1 must be used even after ECDLP concerns are proven, out of an abundance of caution, and fortunately it's also not that expensive to keep that in your P2MR wallet descriptor, comparatively.
+
+Wallets should commit to every variety or hybrid construction, but it should ultimately be left to the users and things like BIP 362 to thoughtfully inform users as they use Bitcoin for its intended purpose, as a permissionless and trustless monetary network.
+
+Devs should do better to understand their stewardship role and giving actual users options, not making arbitrary protocol decisions that don't make any sense and then shoving them down their throats.
+
+Hashstone is elegant because it preserves all existing use cases that are still safe against long exposure, resolves long exposure vulnerabilities that are present in P2TR, provides the efficient MAST construction absent in P2WSH, doesn't overcomplicate things with novel tripwires, and includes a larger curve in case people want it (a clever compromise over their earlier Hashcover proposal).
+
+-------------------------
+
+moonsettler | 2026-12-21 16:16:13 UTC | #10
+
+[quote="cryptoquick, post:9, topic:3838"]
+Tripwires are inelegant, paternalistic, assume a lot, and don’t make any sense from a game theoretic or economic incentive standpoint.
+[/quote]
+
+Yes, but worst of all, unreliable in the end. If you want to make sure of your personal security, you have to assume they will fail.
+
+-------------------------
+
+cryptoquick | 2026-12-21 16:22:32 UTC | #11
+
+All cryptography has a half life. That's why the algorithmic agility afforded by P2MR is so critical in this moment.
+
+-------------------------
+
+cryptoquick | 2026-12-21 16:27:22 UTC | #12
+
+Also, if people really want to FAFO with tripwire commitments in their wallets, I'm actually fine with that, so long as it's voluntary and ideally done as a completely separate SegWit version, not done with SegWit v2 as done in P2MR, so that it is abundantly obvious that bc1z addresses run very little risk of disabling cryptosystems they're currently using even in hybrid commitments.
+
+It all seems like a very blunt instrument but I would prefer to see actual BIPs for these things because the devil's always in the details and there are far too many things that remain unclear, unspecified, and easily objectionable.
+
+-------------------------
+
+shafemtol | 2026-12-21 16:32:39 UTC | #13
+
+[quote="cryptoquick, post:9, topic:3838"]
+they run a real risk of blocking all network spends
+[/quote]
+I'm not sure what you are replying to here. With the **spend-time override** ability described here, there is no risk of the tripwire blocking a spend.
+
+-------------------------
+
+cryptoquick | 2026-12-21 16:37:49 UTC | #14
+
+Then what is the point of a tripwire that can be overridden?
+
+Outer keys aren't exposed under P2MR, so that's nonsense.
+
+And there's little practical difference between a tripwire as you explain it and BIP 362, which also warns users about exposed public keys, except yours has more cryptographic handwaving.
+
+We shouldn't be putting into consensus that which belongs in the application layer.
+
+-------------------------
+
+shafemtol | 2026-12-21 22:23:09 UTC | #15
+
+[quote="cryptoquick, post:14, topic:3838"]
+Outer keys aren’t exposed under P2MR, so that’s nonsense.
+[/quote]
+Sure, until the first time a spending transaction for the given address is broadcast. Do you expect address reuse to somehow disappear under P2MR? And what about short-range attacks? Do users deserve to have their coins taken away from them if they reuse addresses or don't follow the latest developments about attacks on secp256k1 before spending?
+
+-------------------------
+
+cryptoquick | 2026-12-22 01:01:56 UTC | #16
+
+> Sure, until the first time a spending transaction for the given address is broadcast.
+
+Assumption 1: That people will always want to broadcast their transactions to public mempools.
+
+> Do you expect address reuse to somehow disappear under P2MR?
+
+Assumption 2: BIP 362 is never implemented in wallets
+
+> And what about short-range attacks?
+
+Assumption 3: That people won't use hybrid constructions (the term used in BIP 360 is short exposure attack, to be precise)
+
+> Do users deserve to have their coins taken away from them if they reuse addresses or don’t follow the latest developments about attacks on secp256k1 before spending?
+
+Assumption 4: Users need protocol decisions made for them instead of doing the work to give them the tools to understand what works and what doesn't
+
+We are proving those assumptions in real time.
+
+You have not disproven or addressed fully really any of my concerns, but if you want to play with fancy cryptographic schemes, I would recommend you redo this as an application layer BIP that augments and extends BIP 362.
+
+There is no legitimate reason to include this or any tripwire in consensus. It is wisest to put similar functionality in wallets and layers and build better software that way.
+
+-------------------------
+

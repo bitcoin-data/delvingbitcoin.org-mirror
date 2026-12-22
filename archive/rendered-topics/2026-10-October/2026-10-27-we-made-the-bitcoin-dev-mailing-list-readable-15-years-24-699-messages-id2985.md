@@ -98,3 +98,27 @@ https://www.learnbitcoin.com/archive/topics/quantum
 
 -------------------------
 
+LearnBitcoin.com | 2026-12-21 18:40:41 UTC | #10
+
+A new addition today: the Bitcoin Core IRC meetings, a page per meeting.
+
+https://www.learnbitcoin.com/archive/meetings
+
+672 meetings, September 24, 2015 to last Thursday: 553 weekly meetings, 98 wallet meetings (October 2018 to April 2023) and 21 P2P meetings (August 2020 to June 2021). A page gives the chair, who spoke, the `#topic` lines as an agenda, and then every line as typed, with an anchor per line so one line can be cited. 
+
+Example: https://www.learnbitcoin.com/archive/meetings/2019/10-17
+
+Where the lines come from. The meeting bot's own records at achow101.com/ircmeetings, one per meeting, which hold no hosts. I cut each record again by the markers (`#startmeeting` to `#endmeeting`). AI compared 27 meetings, two a year, with AJ's whole-day logs at erisian.com.au: every speaker's line count and every topic agreed. Each page links the bot's record and the same day at erisian.com.au and gnusha.org.
+
+Three meetings have no record. The first two (September 24 and October 1, 2015) were held before the bot was used; their lines are from the Wayback Machine's copy of bitcoinstats.com, from 19:00 UTC to the line that calls the meeting over. On December 22, 2016 the bot was away and the chair typed the markers anyway; that one is from gnusha's log. Each page says how it was cut. 
+
+Nicks. A nick is tied to a person's page only on published evidence: the participant tables in bitcoincore.org's meeting summaries (2015 to 2018), or a GitHub account of the same handle whose own profile gives the name. That ties 62 nicks to 55 people, who wrote 82% of the lines. The other 277 nicks are shown as typed, with no link and no name. No tie is made by guessing, and a pseudonym is not tied to a name its owner has not tied it to. If your nick is tied wrongly, or you would rather it were not tied at all, tell me and it comes off.
+
+What it is not: it is only the meetings, not the channel. Joins, quits and the meeting bot's notices are left out; email addresses and telephone numbers are obscured. There are no summaries. 
+
+BIP pages and release pages now list the meetings that name them in a topic line (BIP 324's page has 33). New meetings are picked up from the bot's records once a week.
+
+Corrections welcome, here or by email.
+
+-------------------------
+

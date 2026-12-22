@@ -23,13 +23,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-12-16T03:31:57.591Z",
-  "last_posted_at": "2026-12-20T06:45:42.009Z",
-  "posts_count": 17,
-  "reply_count": 9,
+  "last_posted_at": "2026-12-21T15:39:26.900Z",
+  "posts_count": 18,
+  "reply_count": 10,
   "like_count": 30,
-  "views": 966,
-  "participant_count": 11,
-  "word_count": 7872,
+  "views": 1039,
+  "participant_count": 12,
+  "word_count": 8528,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -49,10 +49,10 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png"
     },
     "last_poster": {
-      "id": 14,
-      "username": "sanket1729",
-      "name": "Sanket Kanjalkar",
-      "avatar_template": "/user_avatar/delvingbitcoin.org/sanket1729/{size}/13_2.png"
+      "id": 1398,
+      "username": "eigmax",
+      "name": "Stephen Duan",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/eigmax/{size}/2315_2.png"
     },
     "participants": [
       {
@@ -61,13 +61,6 @@
         "name": "Pieter Wuille",
         "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
         "post_count": 4
-      },
-      {
-        "id": 143,
-        "username": "roasbeef",
-        "name": "",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png",
-        "post_count": 2
       },
       {
         "id": 189,
@@ -82,6 +75,20 @@
         "name": "Davidson",
         "avatar_template": "/letter_avatar_proxy/v4/letter/d/9d8465/{size}.png",
         "post_count": 2
+      },
+      {
+        "id": 143,
+        "username": "roasbeef",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 1744,
+        "username": "jla",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/j/6de8d8/{size}.png",
+        "post_count": 1
       },
       {
         "id": 1745,
@@ -126,10 +133,10 @@
         "post_count": 1
       },
       {
-        "id": 1744,
-        "username": "jla",
-        "name": null,
-        "avatar_template": "/letter_avatar_proxy/v4/letter/j/6de8d8/{size}.png",
+        "id": 1398,
+        "username": "eigmax",
+        "name": "Stephen Duan",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/eigmax/{size}/2315_2.png",
         "post_count": 1
       }
     ]

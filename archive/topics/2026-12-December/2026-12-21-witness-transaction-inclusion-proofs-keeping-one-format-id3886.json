@@ -1,0 +1,62 @@
+{
+  "id": 3886,
+  "title": "Witness transaction inclusion proofs: keeping one format",
+  "fancy_title": "Witness transaction inclusion proofs: keeping one format",
+  "slug": "witness-transaction-inclusion-proofs-keeping-one-format",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 18,
+      "name": "bitcoin-core",
+      "slug": "bitcoin-core"
+    },
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-21T15:07:43.134Z",
+  "last_posted_at": "2026-12-21T15:07:43.194Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 2,
+  "views": 47,
+  "participant_count": 1,
+  "word_count": 356,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1356,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1356,
+      "username": "jeanpablojp",
+      "name": "JP",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jeanpablojp/{size}/2279_2.png"
+    },
+    "last_poster": {
+      "id": 1356,
+      "username": "jeanpablojp",
+      "name": "JP",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jeanpablojp/{size}/2279_2.png"
+    },
+    "participants": [
+      {
+        "id": 1356,
+        "username": "jeanpablojp",
+        "name": "JP",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jeanpablojp/{size}/2279_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

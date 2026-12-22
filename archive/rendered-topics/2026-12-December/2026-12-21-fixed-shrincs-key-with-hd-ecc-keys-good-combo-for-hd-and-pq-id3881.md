@@ -74,3 +74,60 @@ Reference: [1] "Waystone: Bitcoin cryptography upgrade proposal" https://delving
 
 -------------------------
 
+moonsettler | 2026-12-21 15:51:17 UTC | #2
+
+I think secp256k1 + SHRINCS is better than "salting", because it adds a layer of protection against footguns related to the stateful spend paths and also masks the reuse of the SHRINCS pub until that path is opened.
+
+The secp256k1 leaf should be guarded by an additional hash-lock (gating but not binding) for a fully PQ script under the usual security assumptions about privacy of details and public keys.
+
+-------------------------
+
+shesek | 2026-12-22 02:52:00 UTC | #3
+
+[quote="optout, post:1, topic:3881"]
+Unlinkability suffers when switching to PQ spend. When the SHRINCS spend path is used, the fixed public key S is revealed, thus spent coins become linkable. \[...\]
+
+With SHRINCS, if stateful signatures are used, state-management rules apply. Reusing a stateful one-time leaf allows signature forgery.
+
+[/quote]
+
+If Q day approaches and since coins are going to be linked anyway, it seems reasonable for users to sweep all their coins into a new wallet with no EC-only spend paths.
+
+However as you note there's a reuse footgun with the SHRINCS stateful path (that applies for same-tx cross-input sigs too), and there's also going to be a considerable fee cost for the SHRINCS signatures (esp with stateless, but stateful too).
+
+There's an interesting proposal by @JeremyRubin that can help avoid cross-input reuse as well as reduce signature sizes and costs, by enabling a single signature to authorize multiple inputs. It's available here: [Scoped Authorization Delegation for P2MR](https://jeremyrubin.github.io/regscript/guide/text/scoped-authorization-delegation.html).
+
+> **Motivation**
+>
+> Several outputs can share a signing policy and still require distinct input digests. That can mean repeating a large post-quantum signature for each input, or using a separate one-time key for each signature. The creator of a new output can instead let it follow a spend from an existing tree. The delegation leaf fixes which subtree can authorize the spend. Merely showing that subtree as a sibling in a control block does not prove that the source spent through it.
+
+Historically cross-input sig sharing was frowned upon because it incentivizes address reuse. But maybe worth reconsidering for PQC world?
+
+-------------------------
+
+optout | 2026-12-22 05:22:58 UTC | #4
+
+[quote="moonsettler, post:2, topic:3881"]
+The secp256k1 leaf should be guarded by an additional hash-lock (gating but not binding) for a fully PQ script under the usual security assumptions about privacy of details and public keys.
+[/quote]
+
+The point is that the construction should be such that:
+- an EC spend does not reveal any info shared across all derived addresses, as that would make them linkable once spent via EC (in the script tree constructions sibling script hashes are revealed as well)
+- A watch-only wallet is possible, so a wallet in the possession of public keys can construct all addresses, all script hashes.
+
+This is possible with salting, and probably by other hashing or hash-lock mechanisms as well.
+
+-------------------------
+
+optout | 2026-12-22 05:29:29 UTC | #5
+
+[quote="shesek, post:3, topic:3881"]
+If Q day approaches and since coins are going to be linked anyway, it seems reasonable for users to sweep all their coins into a new wallet with no EC-only spend paths.
+[/quote]
+
+In the setup I've described, the SHRINCS path is there mostly as a fallback, and the EC path is used (due to the HD features and/or lower fee). The SHRINCS path is there for the case of an EC doom day, to give a safe migration option should that happen.
+
+I agree that in such a scenario, when most/all UTXOs are to be migrated, and they will be linked anyway, cross-input signature aggregation makes a lot of sense.
+
+-------------------------
+

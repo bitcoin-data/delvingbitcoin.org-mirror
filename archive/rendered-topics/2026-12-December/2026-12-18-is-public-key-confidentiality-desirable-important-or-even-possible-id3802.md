@@ -426,3 +426,106 @@ Btw implementing reuse-detection isn't exactly rocket science, right. I'm not sa
 
 -------------------------
 
+sjors | 2026-12-21 11:53:25 UTC | #23
+
+[quote="AdamISZ, post:22, topic:3802"]
+Even though I see where you’re coming from in risk assessment
+[/quote]
+
+It's also based on what I think is the second-easiest to actually implement, therefore likely to happen. The easiest to implement is just k1; no advice needed. Adding a second library and then requiring a hybrid signature comes after that. If the wallet author is not worried about k1, they'll ignore the advice. If they are, but they also want to users to have a k1-only option, they'll add that on top. Our advice then is: add reuse detection.
+
+-------------------------
+
+joostjager | 2026-12-21 14:04:34 UTC | #24
+
+Beyond the overlap in address generation workflows that Sanket points out, I think there may also be overlap in state management.
+
+A signer tracking which ECC public keys it has disclosed faces similar challenges to one tracking consumed stateful SHRINCS signing slots: persistent state, rollback protection, multiple devices and recovery. In neither case can the state reliably be reconstructed from blockchain history, since signing may have taken place without broadcasting a transaction.
+
+[Sjors's subaccount proposal](https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666?utm_source=chatgpt.com) seems applicable here too. A fresh hardened derivation namespace after seed restoration could establish both trustworthy SHRINCS signing state and a fresh set of ECC keys whose public keys have never left the signer.
+
+This makes me wonder how much of the engineering required to support ECC public key confidentiality could be shared with the work on stateful SHRINCS.
+
+-------------------------
+
+MattCorallo | 2026-12-21 16:31:50 UTC | #25
+
+[quote="sjors, post:19, topic:3802"]
+I’m not worried about institutions. They can handle 1000-page compliance forms, they can learn a safe way to avoid address reuse if we design one.
+
+My only concern with address reuse is regular retail wallet users. They should use a k1 + p521 hybrid by default. But the risk is that wallet implementers give users a k1-only path, without (correctly) implementing reuse-detection.
+
+[/quote]
+
+[quote="sjors, post:19, topic:3802"]
+The question is whether we should allow this work to start happening (with real money, which is the only way work actually happens) or if we pre-empt it at the protocol level. More charitably: if we only allow it with p521 training-wheels, since a mistake there is not fatal yet.
+
+[/quote]
+
+I think that's fair, but my point was less that such a transition is impossible and much more that such a transition requires years of work across the ecosystem with lots of vendors (including ones serving institutions) having to choose to prioritize such a transition in a world where they're busy adding novel cryptography for each of the 40 blockchains they support, all of which are going a different direction on cryptography. I do not think that such a transition is possible in the short term and is very likely to be unnecessary or at least not worthwhile in the long-term (either because we prove breaking 521-bit EC is in NP or because we all end up using SHRINCS anyway, at which point "keep your public keys private" is not a security model anyone cares about again).
+
+-------------------------
+
+MattCorallo | 2026-12-21 16:35:45 UTC | #26
+
+[quote="joostjager, post:24, topic:3802"]
+This makes me wonder how much of the engineering required to support ECC public key confidentiality could be shared with the work on stateful SHRINCS.
+
+[/quote]
+
+My very strong view is that no one should, and that no one will, bother to implement SHRINCS signing as their normal path today (with some large custodian exceptions). Thus, in the short term, the question is largely moot - any SHRINCS implementations will only bother with stateless because its not a normal path, only an emergency backup. Still, doing SHRINCS stateful is a design question that an individual signer can address, whereas keeping public keys private is something that requires ecosystem cooperation in any context where you have more than a trivial single-key wallet (that doesn't allow seed export).
+
+This fits into the question around long-term vs short-term - in the short-term, where we want people to urgently migrate away from 256k1 as the only cryptography underpinning the system we must make no assumptions about substantial UX overhauls that require ecosystem-wide collaboration. In the long-run we should optimize for things that are likely to be issues in the long-run, which *might* include SHRINCS signing, but almost certainly won't include a desire for a "public keys are private" trust model.
+
+-------------------------
+
+shinobi | 2026-12-21 19:39:14 UTC | #27
+
+[quote="MattCorallo, post:25, topic:3802"]
+I think that’s fair, but my point was less that such a transition is impossible and much more that such a transition requires years of work across the ecosystem with lots of vendors (including ones serving institutions) having to choose to prioritize such a transition in a world where they’re busy adding novel cryptography for each of the 40 blockchains they support, all of which are going a different direction on cryptography.
+
+[/quote]
+
+If you are seriously arguing that wallets switching to Electrum protocol, a decade old protocol, with multiple mature server implementations, is "years of work" that is an "impossible transition" but everyone implementing two new cryptographic protocols is something we can accomplish and activate for migration within the next few months, that is ridiculous.
+
+If that is what you are arguing, then I am done taking you seriously on any level in this discussion.
+
+-------------------------
+
+MattCorallo | 2026-12-21 20:06:23 UTC | #28
+
+[quote="shinobi, post:27, topic:3802"]
+If you are seriously arguing that wallets switching to Electrum protocol
+
+[/quote]
+
+Come on man, I know tensions are high, but let's be charitable to each others' arguments rather than trying to knock down strawmen. Obviously there's more to migrating to a "public keys are private" model than just the sync protocol - the OP has some great examples of some of the cost, as does the rest of this thread.
+
+-------------------------
+
+moonsettler | 2026-12-21 22:46:25 UTC | #29
+
+> Is public-key confidentiality desirable, important, or even possible?
+
+I'm currently leaning towards no. But we could leave that possibility open for future R&D, why not? Let wallet devs bang their heads against the wall! We should however start with sane constructions that are actually secure without that assumption as "standard".
+
+-------------------------
+
+shridlock | 2026-12-22 01:07:10 UTC | #30
+
+[quote="sjors, post:23, topic:3802"]
+add reuse detection
+[/quote]
+
+if it looks only at bitcoin, a key that was used on another chain gets past it
+
+at block 980,869 (20 dec) 111,152 addresses with 123,091 BTC were never spent from on bitcoin, but their key is public on another chain, almost all of it on Bitcoin Cash. most of that BTC is on addresses that held coins at the 2017 split, so there was something to claim
+
+you wrote in [2792](https://delvingbitcoin.org/t/2792/11) that frivolous hard forks will keep happening. say there is replay protection like in 2017 and the owner claims through the k1 leaf. the bitcoin hasn't moved, but its key is public now. moving it to a fresh address after the split and before the claim avoids that
+
+so i'd make the advice one line longer. a key counts as used once it signed on any chain, and the wallet asks if the key was ever used in another wallet, because it can't see that
+
+how i count, what the count misses and a page to look up an address are in my open repo, [is-my-key-public](https://github.com/shridlock/is-my-key-public), MIT
+
+-------------------------
+

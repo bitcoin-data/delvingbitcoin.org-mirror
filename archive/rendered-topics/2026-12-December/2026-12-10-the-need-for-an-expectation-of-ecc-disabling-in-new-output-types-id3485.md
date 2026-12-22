@@ -1523,3 +1523,19 @@ This is my real point; you can't design protocols to have no footguns from stron
 
 -------------------------
 
+ajtowns | 2026-12-22 09:04:16 UTC | #109
+
+[quote="sipa, post:103, topic:3485"]
+Opt-in constructions are still possible, but can be added/discussed separately.
+[/quote]
+
+I don't think it's very compelling, but a benefit of doing an opt-in SCRAM and p2mr at the same time is you'd get some blockspace saving. That, is, make the p2mr leaf construction be `H(leaf version, leaf script, SCRAM-hash)` and have the witness control block be:
+
+ * P = merkle path to leaf
+ * V = leaf version
+ * S = two-byte SCRAM selector (choosing 0..16 of the utxos from the SCRAM output)
+
+Then calculate the SCRAM-hash from the selector plus output, then trace the leaf back up to the root. That way, the SCRAM commitment is implicit in the merkle path, and you save 32 witness bytes.
+
+-------------------------
+

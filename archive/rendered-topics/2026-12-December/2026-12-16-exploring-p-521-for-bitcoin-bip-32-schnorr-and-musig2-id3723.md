@@ -999,3 +999,47 @@ Strong agree. Iâ€™m strongly in favor of keeping the y-parity bit for P-521. Iâ€
 
 -------------------------
 
+eigmax | 2026-12-21 15:44:30 UTC | #18
+
+I looked at the multisignature side of this question: two-round MuSig2 on P-521 where the challenge is a 256-bit integer used without reduction.
+
+**Paper:** [A 256-Bit Challenge for Two-Round Schnorr Multisignatures on P-521](https://github.com/GOATNetwork/MuSig2-P521/blob/1f6646d34350d639adb760d3d5bc33862e4c11a9/docs/paper/MuSig2-P521.pdf)
+
+**Why the existing MuSig2 proof doesn't carry over directly.** The MuSig2 paper by Nick, Ruffing and Seurin ([NRS](https://eprint.iacr.org/2020/1261)) proves security in two steps:
+
+- **Theorem 2** covers plain MuSig2, where every key gets a random weight.
+- **Theorem 3** covers MuSig2, the variant used by BIP 327 and libp521, where the second key gets weight 1. It does this by reduction to Theorem 2: rescale the aggregate key by some nonzero $t$ and the challenge by $t^{-1}$. The verification equation is unchanged, and the simulation relies on a uniform challenge in $\mathbb{F}_n$ still being uniform after multiplying by $t^{-1}$.
+
+With a 256-bit challenge that last step fails. A uniform integer in $[0, 2^{256})$ multiplied by $t^{-1}$ is not uniform in $[0, 2^{256})$; it is spread over a different subset of $\mathbb{F}_n$. So Theorem 3 cannot be reused. The paper instead adapts the Theorem 2 argument to handle the weight-1 key directly, without ever rescaling the challenge. Single-signer Schnorr has no key aggregation and no such rescaling step, so this is consistent with the single-signer result above.
+
+**What is analyzed.** Untweaked, two-nonce MuSig2:
+
+- ordered lists of distinct keys, with a 512-bit list digest;
+- 528-bit weights and binding values reduced mod $n$, with weight 1 at the second position;
+- a 256-bit challenge.
+
+In the security game the adversary sees each session's nonce pair before choosing that session's list and message. The honest key may sit at any position, including the unit-weight one. Nonces are ideal and independent. The reduction extracts the honest signer's own secret key.
+
+**Result.** For a classical algebraic adversary in the ROM with at most $s$ signing sessions, there is an AOMDL solver with $2s+1$ challenges and at most $2s$ logarithm queries such that
+
+$$\mathrm{Adv}^{\mathrm{EUF\text{-}CMA}} \le \mathrm{Adv}^{\mathrm{AOMDL}} + \Delta.$$
+
+The challenge width contributes exactly
+
+$$C(s + sB + 1)\cdot 2^{-256},$$
+
+where $B$ and $C$ bound binding and challenge records, including private reads. The remaining terms cost about $2^{-512}$ to $2^{-521}$ per target, so this term dominates $\Delta$.
+
+The main technical point: a fresh binding value triggers a nested challenge read. The proof shows that scanning only earlier challenge records suffices for the final rank argument, and that every target a fresh challenge could hit is fixed before that challenge is drawn.
+
+**Reading the bound.** Like NRS Theorem 2, this is a reduction, not a bit-security number. A number comes from plugging in a hardness assumption for AOMDL on P-521 and query budgets; Corollary 1 does this transfer. The challenge term grows roughly like $s\,Q^2/2^{256}$ for $Q$ hash queries and $s$ sessions. It reaches 1 near $Q \approx 2^{128}$ for one session, $2^{113}$ for $2^{30}$ sessions, and $2^{96}$ for $2^{64}$ sessions. So with a 256-bit challenge the reduction supports roughly a 128-bit-class guarantee, not the nominal 256 bits of P-521. For comparison, NRS's $26q^3/2^{256}$ for secp256k1 MuSig2 reaches 1 near $q \approx 2^{84}$. The proofs have different shapes, so this is only an order-of-magnitude comparison. These are losses in the reduction, not known attacks.
+
+**What it does not cover.** The theorem excludes:
+
+- concrete nonce derivation;
+- tweaks, adaptor signatures and repeated keys;
+- randomized batch verification;
+- adversaries working on raw bytes. The game is stated over typed group elements and scalars with no raw hash port, so the 132- vs 131-byte encoding is also outside it.
+
+-------------------------
+

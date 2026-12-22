@@ -1839,3 +1839,181 @@ This seems too pessimistic. The choice of cryptosystem is revealed at spending t
 
 -------------------------
 
+moonsettler | 2026-12-21 14:34:34 UTC | #133
+
+[quote="sjors, post:132, topic:3789"]
+This seems too pessimistic.
+[/quote]
+
+We could always move on to some ZKP proof system that perfectly hides contract details allows for arbitrary witness aggregation if we cared about privacy in a post-quantum setting. As things are now however, I'm reluctant to take any arguments regarding "anon sets" on bitcoin seriously.
+
+-------------------------
+
+erickcestari | 2026-12-21 15:32:54 UTC | #134
+
+[quote="sipa, post:121, topic:3789"]
+a future change that actually disables would be confiscatory.
+
+[/quote]
+
+Isn't this already how Bitcoin works? OP_NOP2 became CLTV and OP_NOP3 became CSV, and OP_SUCCESSx and unknown leaf versions are there for the same reason.
+
+The flag would be the same thing, just explicit and opt-in. Whoever sets it knows that spend may become invalid one day. Maybe I'm missing something, but I'm not sure why it would be confiscatory here and not for the upgrade hooks we already have.
+
+If I understand the definition right, it might also apply to the alternatives. Giving a meaning later to unknown anyonecanspend prefixes, or deciding the disabling rules of a separate leaf type later, also seems like a later change restricting keys people already used.
+
+-------------------------
+
+sipa | 2026-12-21 18:49:21 UTC | #135
+
+[quote="erickcestari, post:134, topic:3789"]
+Isn’t this already how Bitcoin works? OP_NOP2 became CLTV and OP_NOP3 became CSV, and OP_SUCCESSx and unknown leaf versions are there for the same reason.
+[/quote]
+
+There is a spectrum, but I think there are at least two differences:
+
+1. Reserving particular things for future extension ("OP_NOP4 has no semantics and may end up meaning anything in the future") is very different from giving them an intended meaning ("may be disabled later if insecure") without implementing that meaning.
+2. Later extension mechanisms (leaf types, OP_SUCCESSx, unknown public key types) are all completely insecure (dropping *all* script or pubkey enforcement), so there can be no incentive to use it whatsoever, regardless of what one might believe about future semantics.
+
+Perhaps aspect (1) is enough, and we can all agree that nobody should use things intended for future extensibility. Applying that to this situation would mean semantics of "ignore the value of bit X, it is reserved for future expansion" would suffice, but also probably nobody should be using it anyway until it's clear what its semantics would be.
+
+If we want to have the stronger aspect (2), the semantics need to be "using this bit makes the pubkey (or the entire script) anyonecanspend". So I'd argue for this as it has maximum extensibility, and given that people shouldn't be using the bit anyway, it seems very little is lost.
+
+-------------------------
+
+erickcestari | 2026-12-21 19:36:57 UTC | #136
+
+[quote="sipa, post:135, topic:3789"]
+Applying that to this situation would mean semantics of “ignore the value of bit X, it is reserved for future expansion” would suffice, but also probably nobody should be using it anyway until it’s clear what its semantics would be.
+
+[/quote]
+
+Thanks for the explanation. I think a opt-in tripwire is a third option, close to (1): the bit is reserved, but for one specific future meaning instead of any meaning. A tripwire only works if people opt in before it activates. With pure reservation (1) nobody should set the bit, and with anyonecanspend (2) nobody can, so in both cases the tripwire protects nothing.
+
+So the meaning has to be fixed in advance, but narrowly. Today, bit X is ignored by consensus. A future soft fork may only make spends that use a key with bit X set invalid, and may not give the bit any other meaning. Wallets should set it only on keys whose spend path the user is willing to see disabled, with another path available to spend the funds.
+
+Committing to that meaning now also makes activation much easier if the tripwire is ever needed, since the rule was agreed in advance and only affects keys that opted in.
+
+-------------------------
+
+show1225 | 2026-12-21 22:10:00 UTC | #137
+
+Dear Developers and community,
+
+Could we make mandatory PQC leaves + ECC leaves design back to Waystone (**without expected disablement of ECC leaves**)?
+If we make a SHRINCS leaf mandatory, we could at least expect addresses which does not expose ECC leaves are quantum safe (as long as wallet devs are doing right and users do not use ECC leaves anymore).
+
+-------------------------
+
+moonsettler | 2026-12-21 22:51:07 UTC | #138
+
+[quote="show1225, post:137, topic:3789"]
+If we make a SHRINCS leaf mandatory
+[/quote]
+
+Impossible to enforce, but even if it was possible I would vehemently oppose it.
+
+-------------------------
+
+sipa | 2026-12-21 23:22:07 UTC | #139
+
+[quote="show1225, post:137, topic:3789"]
+Could we make mandatory PQC leaves + ECC leaves design back to Waystone (**without expected disablement of ECC leaves**)?
+[/quote]
+
+The entire point of expected disabling was incentivizing people to have PQC leaves, so that the actual disabling - if need be - isn't confiscatory. We can't make PQC leaves mandatory.
+
+-------------------------
+
+uNetworkingAB | 2026-12-22 00:46:24 UTC | #140
+
+secp256k1 is suspected of having \~85 bit security after the new AI breakthrough. That means (if the suspicion is correct) it will cost a classical computer at least 10 billion dollars to "crack" one single address. Most addresses hold less than 10 billion dollars and most wallet software don't reuse addresses. This means you need to crack 85 bit in 10 minutes. No classical computer can pull that off.
+
+Meanwhile both secp256k1 and P-521 are quantum insecure; they will fall equally to Shor's algorithm at roughly the same time if fault tolerant quantum computers ever arrive. The difference between breaking secp256k1 and P-521 is not huge for a quantum computer (2x qubits, 8x circuit depth). If secp256k1 becomes broken by quantum, P-521 will only have a few years left. Then it too becomes broken and the same "structural problem". And if P-521 is broken, address reuse becomes just as suicidal as it is for secp256k1.
+
+Is it really worth a civil war / die on a hill over this? Can't we just put all the OP-codes in a P2MR bag and let the industry do its thing? The industry moved 1.6 million BTC to safer hashed addresses in just 2 weeks, showing it is capable of making its own decisions.
+
+If people die with a reused address exposing secp256k1 or P-521 makes the same problem when quantum comes around. The solution is to not reuse addresses and for that it doesn't matter which ECC size is used (oversimplifying but mostly correct for small hodlers; big ETF custodians should always use SHRINCS).
+
+Also, I would think that incentives would be bigger if people can adopt the new P2MR output type with the "exit pods" (P-521, SHRINCS) ready, without needing higher fees. If the adoption of the new "exit pods" comes with mandatory higher fees, you actually have an incentive to stay on the old output type until shit hits the fan - causing a postponed problem.
+
+-------------------------
+
+AlanSchaefer | 2026-12-22 02:46:02 UTC | #141
+
+I support Waystone.
+
+> «Meanwhile both secp256k1 and P-521 are quantum insecure»
+
+Nobody is suggesting that P-521 is quantum-resistant. P-521 was included as a pragmatic compromise to facilitate adoption, retain the useful properties of elliptic curve cryptography, and provide a greater security margin while transitioning towards stronger cryptography. From classical attacks (not quantum) , 521 is exponentially more safer than 256.
+
+The original proposal explicitly described P-521 as an option to ease adoption, with SHRINCS as the long-term foundation.
+
+> «Is it really worth a civil war / die on a hill over this?»
+
+Perhaps you should ask the Hashstone proponents why they insist on incorporating standalone secp256k1 into a cryptographic upgrade in order to pursue an explicitly stated philosophical and governance agenda.
+
+From the Hashstone proposal itself:
+
+> «Bringing k1 along also ensures that future consensus participants can’t incidentally retire Bitcoin’s original crypto system by, for example, freezing “old, unsafe” output types.»
+
+This is not simply about providing users with greater freedom. It is also about deliberately making future cryptographic agility more difficult.
+
+Presenting that architectural choice purely as a matter of user optionality obscures the main explicitly declared objectives. It is also gaslighting people because Waystone is not removing k1, you can still use it. 
+
+Ironically, perpetuating systemic exposure to a potentially vulnerable cryptographic primitive could increase the likelihood of precisely the contentious consensus changes you claim to want to avoid.
+
+The purpose of a cryptographic upgrade should be a real upgrade, not to manufacture resistance to it... or carrying the potential vulnerable cryptography within your proposal.
+
+-------------------------
+
+optout | 2026-12-22 05:51:03 UTC | #142
+
+[quote="uNetworkingAB, post:140, topic:3789"]
+That means (if the suspicion is correct) it will cost a classical computer at least 10 billion dollars to “crack” one single address.
+[/quote]
+
+Nothing is known, it's all speculation, but there is this hypothetical argument:
+
+It MAY be possible that the attack is such, that there is a large upfront cost (e.g. constructing huge lookup tables), but once that's done, the marginal cost to break ANY address is practically 0. A few past cryptographic attacks had this property. Under this assumption, the argument "my key hold too little to justify an attack" has no logic to it.
+(Disclaimer: I'm not aware of any details, I'm just paraphrasing the argument from others.)
+
+-------------------------
+
+ajtowns | 2026-12-22 07:10:07 UTC | #143
+
+[quote="sipa, post:1, topic:3789"]
+This does not include an option for standalone `secp256k1`. We strongly feel that a proposal whose explicit purpose is introducing stronger cryptography to Bitcoin would fail at its goal if broad adoption of it would still not reduce reliance on 256-bit ECC. Further, it is useful to be able to observe on chain what funds have actually moved to the stronger cryptographic assumptions.
+[/quote]
+
+I wonder if consensus is the right lever for that goal, as compared to wallet policy/best practices.
+
+We've seen very significant losses of funds due to wallet implementations falling a long way below best practices:
+
+ * use of a weak PRNG for private key generation
+   * 2020-12 [lubian.com theft](https://milksad.info/posts/research-update-14/) for ~130,000 BTC
+   * 2023-06 [libbitcoin/milksad](https://milksad.info/) for ~30 BTC
+   * 2026-05 [ill bloom](https://illbloom.org/) for ~33 BTC
+   * 2026-07 [coldcard](https://news.bitcoin.com/featured/the-coldcard-exploit-explained-who-lost-bitcoin-and-whos-at-risk/) for ~1,700 BTC
+ * weak nonce generation
+   * 2026-12 [ledger](https://www.ledger.com/blog-os-randomness-signatures-technical-report) for perhaps 1-10 BTC
+ * nonce reuse
+   * 2025-04: [bots sweep vulnerable funds within minutes](https://www.coindesk.com/tech/2026/11/20/bitcoin-bots-pounced-within-seconds-when-researchers-exposed-their-keys)
+
+Particularly with the introduction of stateful SHRINCS signing, wallets following best practices will continue to be extremely important for the security of funds.
+
+I guess what I'm suggesting is that rather than focusing on trying to use consensus logic to limit people from doing dumb things, it might be better to have a wallet best practices/interop BIPs that does that instead, so define descriptors for `p521+p256` hybrid signature checks and don't define a descriptor for a `p256` sig check alone. If you have the "post-AI wallet bip" say "don't use other descriptors" then even wallets that want to offer secp256k1-only paths can default to a "BIP-POSTAI safe mode" to disable any secp256k1-only descriptors, eg.
+
+Having "secp256k1 must be hybrid" be a wallet best practice rather than trying to enforce it consensus (in a similar way to  "don't reuse addresses" and "don't reuse nonces") seems like it makes consensus logic more flexible (eg implementing hybrid singatures by specifying multiple checksig ops rather than one with a hybrid public-key would immediately allow ["k-of-n secp256k1 + 1-of-1 shrincs"](https://delvingbitcoin.org/t/separate-leaf-types-for-ecc-and-pqc-scripts/3288/13)) while still getting most of the benefit of "funds that move to the new address type are mostly secure against an ECC break" (which is provisional on the wallet following best practices anyway).
+
+I think if we want the transition to post-256k1 signatures to not be a total disaster there will need to be a bit more auditing of new wallet software than we've had in the past, with a bit more in-depth tracking of wallet/exchange updates than [whentaproot](https://whentaproot.org/#support) -- not just "are they safe against sep256k1 breaking" but "do they handle stateful SHRINCS sensibly", "do they generate privkeys / nonces correctly", "do they handle backup/recovery safely", "can you export/import the descriptors to/from a different wallet", etc.
+
+Personally, in addition to the k-of-n ECC example, I find the following arguments more compelling vs the ability to have an on-chain metric for stronger than p256k1 security:
+
+ * `or(secp256k1, shrincs)` is a reasonable option for people who wish to continue using p256k1 but also want the option to dump coins if a premature "disable-secp" forkcoin appears ([ref](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/118))
+ * bitcoin should dance with the one that brung it and be friendly to tinkerers ([ref](https://x.com/darosior/status/2134480690242863176))
+ * consensus validation logic should be as simple as possible
+ * if there are reasonable disagreements as to how things should work, where possible, they should be decided by competition in the marketplace, not by a dominant group elevating their preferred policy to "consensus"
+
+-------------------------
+

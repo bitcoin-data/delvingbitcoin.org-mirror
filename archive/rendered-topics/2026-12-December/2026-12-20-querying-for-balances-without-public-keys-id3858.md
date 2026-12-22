@@ -980,3 +980,17 @@ An opt-in firmware mode enforcing confidentiality would complement this proposal
 
 -------------------------
 
+shinobi | 2026-12-21 16:15:40 UTC | #3
+
+I think with how derivation paths are isolated, as long as keys for new address types are derived properly without using old derivation paths this can be properly scoped and isolated for the new address type only, so it shouldn't require a complete lockdown of public key material in general, and exporting anything related to legacy address types should not pose a risk to key-material for the new addresses.
+
+-------------------------
+
+shesek | 2026-12-22 03:35:59 UTC | #4
+
+I would also mention under *Motivation* that exporting a list of pre-generated addresses is the *only* option with SHRINCS in the P2MR tree, since it doesn't support unhardened derivation. Wallets would have to implement something like this even if they don't care about hiding EC pubkeys.
+
+Also happy to see you working on this, thank you. :)
+
+-------------------------
+

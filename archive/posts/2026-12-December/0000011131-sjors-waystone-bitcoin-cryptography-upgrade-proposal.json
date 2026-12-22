@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"sipa\" data-post=\"115\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/sipa/48/1100_2.png\" class=\"avatar\"> sipa:</div>\n<blockquote>\n<p>So, much as I hate accepting that reality, Waystone is giving up on that vision. There is literally no way to maintain that goal while moving to new and separate cryptosystems (secp521r1 and SHRINCS), because spends will always reveal what cryptosystem they\u2019re using.</p>\n</blockquote>\n</aside>\n<p>This seems too pessimistic. The choice of cryptosystem is revealed at spending time, so as long as people roughly agree one when they should switch to harder leaves, it\u2019ll still be reasonabily uniform. People moving very large amounts might stand out because they err on the side of safety, but those amounts already stand out.</p>",
   "post_number": 132,
   "post_type": 1,
-  "posts_count": 128,
+  "posts_count": 139,
   "updated_at": "2026-12-21T07:10:37.503Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 1,
   "incoming_link_count": 3,
-  "reads": 23,
-  "readers_count": 22,
-  "score": 19.6,
+  "reads": 81,
+  "readers_count": 80,
+  "score": 51.2,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"sipa, post:115, topic:3789\"]\nSo, much as I hate accepting that reality, Waystone is giving up on that vision. There is literally no way to maintain that goal while moving to new and separate cryptosystems (secp521r1 and SHRINCS), because spends will always reveal what cryptosystem they\u2019re using.\n[/quote]\n\nThis seems too pessimistic. The choice of cryptosystem is revealed at spending time, so as long as people roughly agree one when they should switch to harder leaves, it'll still be reasonabily uniform. People moving very large amounts might stand out because they err on the side of safety, but those amounts already stand out.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "This seems too pessimistic. The choice of cryptosystem is revealed at spending time, so as long as people roughly agree one when they should switch to harder leaves, it\u2019ll still be reasonabily uniform. People moving very large amounts might stand out because they err on the side of safety, but thos&hellip;",
   "truncated": true,
   "post_url": "/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/132",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -1,0 +1,67 @@
+{
+  "id": 3921,
+  "title": "Hybrid Post-Quantum BOLT 8",
+  "fancy_title": "Hybrid Post-Quantum BOLT 8",
+  "slug": "hybrid-post-quantum-bolt-8",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 4,
+      "name": "lightning",
+      "slug": "lightning"
+    },
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 33,
+      "name": "p2p",
+      "slug": "p2p"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-22T05:56:25.924Z",
+  "last_posted_at": "2026-12-22T05:56:25.988Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 51,
+  "participant_count": 1,
+  "word_count": 1514,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 143,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 143,
+      "username": "roasbeef",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png"
+    },
+    "last_poster": {
+      "id": 143,
+      "username": "roasbeef",
+      "name": "",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png"
+    },
+    "participants": [
+      {
+        "id": 143,
+        "username": "roasbeef",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/roasbeef/{size}/160_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

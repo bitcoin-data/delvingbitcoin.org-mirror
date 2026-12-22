@@ -54,3 +54,98 @@ Feedback welcome.
 
 -------------------------
 
+AdamISZ | 2026-12-21 12:56:58 UTC | #2
+
+Even better: keep going!
+
+In Hashstone we have the set of all subsets (minus the null set), so $2^3 -1=7$.
+
+But we can have the set of all *sets* of subsets, generalizing your proposal, giving us $2^{2^3-1}-1=127$ possibilities.
+
+But many of those possibilities aren't logical, security wise. It wouldn't be logical to allow P-521 alone but not allow it in combination. The property you want is apparently called "upward closed", i.e. if you allow A you also allow A combined with B (but not necessarily the reverse!). Then apparently we get what are called the Dedekind numbers: 2, 3, 6, 20, 128... ; except two options make little sense: allow (no schemes used), which is trivially insecure, or (allow no schemes) which is trivially unspendable. So think of it more like 0, 1, 4, 18, ... for 0 signing schemes, 1 signing scheme, etc etc. So if we have 3 signing schemes we can have 18 leaves.
+
+Unfortunately if we discover there are 9 plausible signing schemes (and - there are quite a lot of post-quantum candidates!), the number of policies is so astronomical mathematicians have only just barely found a way to compute it :slight_smile: It's around $10^{41}$ apparently.
+
+So with this 'ultra-mega-Waystone' where you have different policies for controlling what is allowed in (1 address type or something like that), you can't even fit it in .. well, anything, you can't compute it. Whereas the hashstone approach you have $2^9-1$ or 500ish leaves.
+
+Interesting.
+
+-------------------------
+
+Michael18 | 2026-12-21 14:16:57 UTC | #3
+
+Thanks, this is an interesting framing.
+
+I’m not trying to define a general policy framework for an arbitrary number of future signature schemes. My suggestion is more narrowly scoped to the current three schemes under discussion (secp256k1, secp521r1, and SHRINCS).
+
+The specific concern is about \*\*risk concentration\*\* on a single elliptic curve inside the new output type:
+
+\- Bare secp256k1 reintroduces the exact assumption the new address type is meant to reduce reliance on.
+
+\- Bare secp521r1 creates a new single-curve dependency. Given that P-521 is still fully broken by Shor’s algorithm and has received less long-term adversarial scrutiny in the Bitcoin context than secp256k1, I think it is reasonable to discourage it as a standalone option.
+
+Requiring at least one additional scheme (either the other curve or SHRINCS) when using elliptic curves is a simple heuristic to avoid that concentration, while still keeping pure SHRINCS available as the conservative post-quantum choice.
+
+I agree that once the number of plausible schemes grows large, carefully enumerating allowed combinations becomes impractical, and the “provide the primitives, let wallets decide” approach scales better. But with only three schemes on the table right now, I think it is still reasonable to discuss whether certain high-risk singletons should be excluded from the consensus-allowed set.
+
+-------------------------
+
+AdamISZ | 2026-12-21 14:46:53 UTC | #4
+
+[quote="Michael18, post:3, topic:3867"]
+I think it is still reasonable to discuss whether certain high-risk singletons should be excluded from the consensus-allowed set.
+[/quote]
+
+I think that, here, "they can be excluded by not using them, instead of by a consensus rule" should be considered the right answer. It's easier, more elegant, less disruptive. I think trying to force people into what to use is a false trail (I guess you figured that out already :) ) --- not as an absolute principle, but in this special case (which we never had before in Bitcoin) where we're creating a new output type because of what we *don't* know: we don't know what is and isn't safe.
+
+[quote="Michael18, post:3, topic:3867"]
+\- Bare secp256k1 reintroduces the exact assumption the new address type is meant to reduce reliance on.
+[/quote]
+
+No, it doesn't. The output's security is not dependent on 256. Its security can be *reduced* to that for a user that chooses to do so, for *one specific spend*. This distinction is not just academic, it's *massively* practical, because even if I've used 256 in the past my future spend is not bound to use it.
+
+-------------------------
+
+Michael18 | 2026-12-21 16:04:56 UTC | #5
+
+Thanks for the replies.
+
+On the first point: I agree that Bitcoin generally prefers minimal consensus rules. My concern is more about the incentives created by the new output type. If the cheapest options are single-curve (especially pure P-521), many wallets and users will default to them.
+
+On the second point: You’re right that a P2MR output is not inherently dependent on secp256k1. However, if a large share of \`bc1z\` outputs end up with only a bare secp256k1 or bare P-521 leaf, the systemic reliance on a single elliptic curve remains in practice.
+
+Between the two current proposals, I actually prefer Hashstone over Waystone.  
+
+Waystone bans pure secp256k1 but still allows pure P-521. In my view, pure P-521 is the more problematic singleton: it is still fully broken by quantum attacks, has received less long-term scrutiny in the Bitcoin context, and could attract users simply because it is cheaper than hybrids or SHRINCS.  
+
+If we are not going to restrict both single-curve options, I find the fully permissive approach of Hashstone more consistent than banning only secp256k1 while leaving pure P-521 available.
+
+-------------------------
+
+Danblitz | 2026-12-21 20:11:03 UTC | #6
+
+[quote="Michael18, post:5, topic:3867"]
+secp256k1
+
+[/quote]
+
+That is weak to AI, that's why we are here, did you forgot? In best case scenario it has 85 bits, but could be worse with precomputation tables, p521 is safe from AI and better for quantum since you need twice the qbits. And don't say that you demand proof, bitcoiners have no standing to demand anything and must operate in the same low information environment as everyone else. With so much at stake you have to assume the worst. Everyone is moving of secp256k1, bitcoin should be the only stupid child still on 256?
+
+-------------------------
+
+Michael18 | 2026-12-22 00:49:51 UTC | #7
+
+I understand the concern about potential weaknesses in smaller curves and the desire to move to larger parameters.
+
+A few clarifications on my position:
+
+\- I am not claiming that secp256k1 is proven broken. My point is narrower: when designing a new output type, I am cautious about simply replacing one elliptic curve singleton (secp256k1) with another (secp521r1).
+
+\- secp521r1 does provide a larger classical security margin and would require more qubits under Shor’s algorithm. However, it remains fully vulnerable to a sufficiently large quantum computer, just like secp256k1. The difference is quantitative, not qualitative.
+
+That said, I think the better approach is to let wallet providers and users choose their own spending paths, while making sure the risks of each option are clearly communicated.
+
+If one day secp256k1 is shown to be broken, confidence in other elliptic curves (including P-521) will likely be affected as well. Given that uncertainty, I prefer leaving the choice to users and wallets rather than encoding strong restrictions at the consensus level. The important part is education about the trade-offs of each spending path, not forcing a particular combination.
+
+-------------------------
+

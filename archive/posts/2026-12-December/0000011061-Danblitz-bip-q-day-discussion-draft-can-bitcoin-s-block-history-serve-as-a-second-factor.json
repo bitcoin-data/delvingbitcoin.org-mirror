@@ -13,8 +13,8 @@
   "reply_to_post_number": 3,
   "quote_count": 1,
   "incoming_link_count": 2,
-  "reads": 12,
-  "readers_count": 11,
+  "reads": 13,
+  "readers_count": 12,
   "score": 12.4,
   "yours": false,
   "topic_id": 3758,
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"cykros, post:3, topic:3758\"]\nMarket price fluctuation is a terrible reason to undermine the sanctity of property.\n\n[/quote]\n\nProperty without security is meaningless, so what if you have a phone if I can just take it from you without any recurse? How is that property? Even Satoshi said that in case of security break everyone will have to move on, how come you know better than him?",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "Property without security is meaningless, so what if you have a phone if I can just take it from you without any recurse? How is that property? Even Satoshi said that in case of security break everyone will have to move on, how come you know better than him?",
   "truncated": true,
   "post_url": "/t/bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor/3758/4",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

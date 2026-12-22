@@ -851,3 +851,57 @@ SL-only seems like a natural fit for cold wallets that sign infrequently and exp
 
 -------------------------
 
+jonasnick | 2026-12-21 11:15:52 UTC | #7
+
+Let me try to summarize your suggestions as I understand them:
+
+- Keep the 48-byte SHRINCS public key, which allows the signer to choose between stateful (SF) and stateless (SL) signing at signing time.
+- Additionally support a 32-byte SL-only public key, saving 17 witness bytes per spend.
+- Consider a 32-byte SF-only public key, allowing protocols to restrict the permitted signing methods and associated transaction weights.
+- Consider a 64-byte public key combining independently generated SF and SL keys, potentially from different wallets.
+- Independently of the signature scheme, consider Scoped Authorization Delegation to amortize a single signature over multiple transaction inputs.
+
+I understand you're particularly interested in the second suggestion.
+
+I agree that the argument for bundling a stateless recovery path with every stateful key doesn't imply that every stateless key should come with a stateful component. We should update the BIP's rationale to cover that.
+
+I think there's a good case for specifying a stateless-only key generation algorithm.
+I'd like wallet developers to opt into the stateful optimization only after carefully considering the state management requirements.
+
+The question of how to generate and import SL-only keys also came up in the BIP pull request ([jaromil](https://github.com/bitcoin/bips/pull/2407#issuecomment-7638434923), [ChiliChilton](https://github.com/bitcoin/bips/pull/2407#issuecomment-7821902416), [00xJS](https://github.com/bitcoin/bips/pull/2407#issuecomment-7877738757)).
+BIP 363 [describes how to disable a signing component](https://github.com/SHRINCS/shrincs-bip/blob/72c56c18557e030ac49fe7ade8ba054685540d03/SHRINCS.md#disabling-a-signing-component), but leaves key derivation and import for these variants unspecified.
+
+I see two ways to address this.
+
+1. Specify how to generate and import 48-byte SL-only keys by deriving a pseudorandom value from the seed in place of `sf_root`.
+2. Introduce a 32-byte SL-only key type as you suggest.
+
+The advantage of (1) is that someone observing a stateless spend needn't learn whether the wallet supports stateful signing.
+Using a public constant for `sf_root` would give that up.
+Adoption of (2) would split the anonymity set of stateless spends, affecting even users who stick with ordinary SHRINCS.
+
+With (2), the key type itself tells you that only SL signatures are accepted.
+But as @conduition [pointed out previously](https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128/3), if Script permits `OP_SIZE` on large stack elements, you can distinguish SF and SL signatures by length.
+For example, this script would require an SL signature under an ordinary 48-byte SHRINCS key.
+In your example of immediate SF spending and timelocked SL recovery, you could use the same comparison to apply the relative timelock only to SL signatures.
+
+So (2) would let you express an SL-only policy directly in the key type and save the extra script bytes.
+I'm skeptical that the 17-byte saving alone warrants an additional key type, given that it amounts to less than 0.3% of the combined public key and signature size.
+
+-------------------------
+
+JeremyRubin | 2026-12-22 00:19:57 UTC | #8
+
+how about it's just 32 bytes, without a key type, and allow validation under either?
+
+This allows for also in theory a motivated party to make keys that are ambiguous, if you want to do a bunch of hash grinding to find a "Hermaphroditic" key.
+
+But for regular users it will be either one or the other.
+
+If you're doing a protocol, you can just open the commitments one layer to show what you got or do the size trick if really needed, we could also just allow an explicit key byte in this case.
+
+
+edit: without a key type meaning a unique key type, which depending on how the proposal is put together could be either no byte or a shared marker.
+
+-------------------------
+

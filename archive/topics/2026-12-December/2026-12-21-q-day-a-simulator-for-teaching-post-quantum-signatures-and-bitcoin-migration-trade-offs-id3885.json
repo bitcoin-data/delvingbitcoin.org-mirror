@@ -1,0 +1,62 @@
+{
+  "id": 3885,
+  "title": "Q-Day: a simulator for teaching post-quantum signatures and Bitcoin migration trade-offs",
+  "fancy_title": "Q-Day: a simulator for teaching post-quantum signatures and Bitcoin migration trade-offs",
+  "slug": "q-day-a-simulator-for-teaching-post-quantum-signatures-and-bitcoin-migration-trade-offs",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 34,
+      "name": "simulation",
+      "slug": "simulation"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-21T14:34:11.492Z",
+  "last_posted_at": "2026-12-21T14:34:11.562Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 28,
+  "participant_count": 1,
+  "word_count": 151,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1904,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1904,
+      "username": "bgb4",
+      "name": null,
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bgb4/{size}/2744_2.png"
+    },
+    "last_poster": {
+      "id": 1904,
+      "username": "bgb4",
+      "name": null,
+      "avatar_template": "/user_avatar/delvingbitcoin.org/bgb4/{size}/2744_2.png"
+    },
+    "participants": [
+      {
+        "id": 1904,
+        "username": "bgb4",
+        "name": null,
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bgb4/{size}/2744_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

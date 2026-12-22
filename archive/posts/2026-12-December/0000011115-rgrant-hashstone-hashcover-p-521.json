@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"jonasschnelli\" data-post=\"34\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/jonasschnelli/48/3229_2.png\" class=\"avatar\"> jonasschnelli:</div>\n<blockquote>\n<p>the floor of what bc1z itself guarantees</p>\n</blockquote>\n</aside>\n<p>This is a surveillance argument.  Did this bc1z wallet properly vaccinate its user?</p>\n<p>I don\u2019t think surveillance arguments should be used in Bitcoin.</p>\n<p>I think we should be fine not knowing.  Individual users have plenty of incentive to get this right for themselves.</p>",
   "post_number": 37,
   "post_type": 1,
-  "posts_count": 40,
+  "posts_count": 196,
   "updated_at": "2026-12-21T03:16:29.040Z",
   "reply_count": 0,
   "reply_to_post_number": 34,
   "quote_count": 1,
-  "incoming_link_count": 2,
-  "reads": 28,
-  "readers_count": 27,
-  "score": 30.4,
+  "incoming_link_count": 3,
+  "reads": 75,
+  "readers_count": 74,
+  "score": 60.0,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

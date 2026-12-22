@@ -434,3 +434,21 @@ If the transaction did not confirm because of low fee, you can still RBF it (wit
 
 -------------------------
 
+sjors | 2026-12-21 11:58:35 UTC | #27
+
+> you pick a UTXO
+
+How do decide which one? How do you know which UTXO you picked when recovering a second time? You quickly end up with a large brute force search against every past UTXO, which you might not have the complete list of, multiplied by the gap limit you picked, and each address to search must be derived by a potentially slow hardware wallet.
+
+-------------------------
+
+oren-z0 | 2026-12-21 12:56:16 UTC | #28
+
+You only need to go over the stateless SHRINCS transactions.
+
+Even if it was a stateful transaction, the marker that this transaction might be an account-creation could have been inside nLocktime lower bytes or nSequence - and without any RNG.
+
+For privacy reasons, I would prefer that wallets wouldn't scream "Recovery" via OP_RETURNs.
+
+-------------------------
+

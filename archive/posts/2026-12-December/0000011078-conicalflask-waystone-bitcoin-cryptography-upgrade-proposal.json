@@ -7,15 +7,15 @@
   "cooked": "<blockquote>\n<p>I think there may be some social value in being able to observe what software and services, not individual users, aren\u2019t upgrading to better cryptography, but this is a minor point.</p>\n</blockquote>\n<p>I agree, but I don\u2019t see how this has anything to do with whether or not bc1z supports an optional secp256k1-only path. Even in the case of black box services like exchanges, their cryptographic choices are revealed at spend time; any time you withdraw from an exchange, you can observe their spend path. Deposits also give you a UTXO to watch. Unless the assumption is that some services might choose to include a secp256k1-only spend-path, and then not use it?</p>\n<p>In a more general sense, I\u2019m not sure it\u2019s even <em>possible</em> for software and services to hide their cryptographic choices (beyond, I suppose, things like not revealing that you\u2019re using multisig key agg).</p>\n<p>For the same reason, the option of a secp256k1-only spendpath doesn\u2019t really remove our ability to see what cryptography is being adopted more generally. It only means we can\u2019t point at a <em>specific</em> UTXO and make a claim about how it\u2019s being secured (unless it\u2019s in an address which has already been spent from).</p>",
   "post_number": 124,
   "post_type": 1,
-  "posts_count": 128,
+  "posts_count": 139,
   "updated_at": "2026-12-20T17:58:56.736Z",
   "reply_count": 0,
   "reply_to_post_number": 123,
   "quote_count": 0,
-  "incoming_link_count": 3,
-  "reads": 59,
-  "readers_count": 58,
-  "score": 26.8,
+  "incoming_link_count": 4,
+  "reads": 82,
+  "readers_count": 81,
+  "score": 51.4,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "> I think there may be some social value in being able to observe what software and services, not individual users, aren\u2019t upgrading to better cryptography, but this is a minor point.\n\nI agree, but I don't see how this has anything to do with whether or not bc1z supports an optional secp256k1-only path. Even in the case of black box services like exchanges, their cryptographic choices are revealed at spend time; any time you withdraw from an exchange, you can observe their spend path. Deposits also give you a UTXO to watch. Unless the assumption is that some services might choose to include a secp256k1-only spend-path, and then not use it?\n\nIn a more general sense, I'm not sure it's even *possible* for software and services to hide their cryptographic choices (beyond, I suppose, things like not revealing that you're using multisig key agg).\n\nFor the same reason, the option of a secp256k1-only spendpath doesn't really remove our ability to see what cryptography is being adopted more generally. It only means we can't point at a *specific* UTXO and make a claim about how it's being secured (unless it's in an address which has already been spent from).",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "I think there may be some social value in being able to observe what software and services, not individual users, aren\u2019t upgrading to better cryptography, but this is a minor point. \n\nI agree, but I don\u2019t see how this has anything to do with whether or not bc1z supports an optional secp256k1-only p&hellip;",
   "truncated": true,
   "post_url": "/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/124",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

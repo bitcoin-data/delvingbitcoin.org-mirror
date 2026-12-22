@@ -7,15 +7,15 @@
   "cooked": "<p>Refining my suggestion from yesterday: instead of a new opcode, Waystone could reserve one bit of the key-type prefix byte to express opt-in future disabling of a key. The meaning of the bit would be \u201cthis key may be disabled by a future soft fork, and I made sure that another spending path exists in the tree\u201d.</p>\n<p>Compared to an opcode or a new leaf type added later:</p>\n<ul>\n<li>it costs zero bytes</li>\n<li>it is bound to the key, agnostic about the script structure</li>\n<li>consent is recorded from the date of activation of the first soft fork, so a later tripwire soft fork covers every flagged coins, not only outputs created after it.</li>\n</ul>\n<p>This requires defining the bit now. The bit expresses consent, it does not prove that a backup path exists. Wallets and signers should set it only when the tree has a SHRINCS leaf.</p>",
   "post_number": 119,
   "post_type": 1,
-  "posts_count": 128,
+  "posts_count": 139,
   "updated_at": "2026-12-20T15:15:14.918Z",
   "reply_count": 1,
   "reply_to_post_number": 104,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 65,
-  "readers_count": 64,
-  "score": 53.0,
+  "reads": 86,
+  "readers_count": 85,
+  "score": 87.2,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 4
     }
   ],
   "moderator": false,
@@ -69,11 +69,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 4
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

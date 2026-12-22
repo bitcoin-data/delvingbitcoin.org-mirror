@@ -386,3 +386,9 @@ Bruce
 
 -------------------------
 
+ekzyis | 2026-12-22 10:29:04 UTC | #4
+
+Thank you for this post! I opened a [draft PR](https://github.com/bitcoinfuzz/bitcoinfuzz/pull/762) to bitcoinfuzz for differential fuzzing of SHRINCS implementations.
+
+-------------------------
+
