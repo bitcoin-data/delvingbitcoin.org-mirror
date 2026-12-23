@@ -7,15 +7,15 @@
   "cooked": "<p>As is Delving tradition, there has been a big scrum in this thread so far. Rather than replying in isolation to various points, I have the following general statement to make:</p>\n<hr>\n<p>The fundamental difference between Hashstone and Waystone at this point is simple: Hashstone allows users to continue to use secp256k1 on its own in an environment that introduces new crypto systems, and Waystone does not.</p>\n<p>The Waystone group, based on the structure of their 3 proposals so far, seems to have drawn a line in the sand on this point. They do not want to allow the bare use of 256k1 in the new output type.</p>\n<p>In previous discussions, it has been difficult to get them to spell out what their goals are in doing this. I think I\u2019m able to fairly characterize the goals with two points:</p>\n<ol>\n<li>\n<p>They think it valuable to have the address prefix \u201cbc1z\u201d indicates something like \u201cPQAI safety.\u201d</p>\n</li>\n<li>\n<p>They want to make sure that wallet implementers don\u2019t \u201cshortcut\u201d and simply implement bare secp256k1 coins in the new output type \u2013 even if alongside e.g. SHRINCS leaves \u2013 and thus \u201cendanger\u201d users via address reuse or similar.</p>\n</li>\n</ol>\n<hr>\n<p>My brief responses to this are as follows:</p>\n<h2><a name=\"p-11168-h-1-bc1z-safe-1\" class=\"anchor\" href=\"#p-11168-h-1-bc1z-safe-1\" aria-label=\"Heading link\"></a>1. \u201cbc1z = safe\u201d</h2>\n<p>Even if we assumed that normal users care about addresses (they don\u2019t), and could be relied on to pay close attention to them, the way that safely managing bitcoin works in practice is to put scrutiny on the whole wallet itself (as we have been reminded numerous times this year).</p>\n<p>If you\u2019re using a maligned wallet that implicitly sets all your private keys to \u201c4\u201d, you may have generated a \u201cbc1z\u201d address, but your coins aren\u2019t safe.</p>\n<p>In that case, training users to think \u201cbc1z = safe\u201d is actually a footgun, because misconfigured uses and maligned wallets will never be safe. So we\u2019re back to the reality that safety amounts to auditing wallets, and recommending good ones. A \u201cblessed\u201d address prefix may be more harm than good.</p>\n<p>The other possible reason that you may want a \u201csafe\u201d address prefix is to have metrics and optics around how many coins have migrated off secp256k1. I personally don\u2019t think this is a valuable measure, because (again) it doesn\u2019t tell you anything about actual safety.</p>\n<p>Designing consensus for market optics also seems antithetical, if that is actually anyone\u2019s goal.</p>\n<p>Additionally, others like <a class=\"mention\" href=\"/u/rob1ham\">@Rob1Ham</a> have pointed out that if we see an ECC-general break, then 521r is broken too and all of the sudden your metric of \u201csafe addresses\u201d is broken as well.</p>\n<h2><a name=\"p-11168-h-2-guiding-wallet-developers-away-from-harm-2\" class=\"anchor\" href=\"#p-11168-h-2-guiding-wallet-developers-away-from-harm-2\" aria-label=\"Heading link\"></a>2. \u201cGuiding wallet developers away from harm\u201d</h2>\n<p>Drawing the line at \u201cno 256k1\u201d is a strange place to put hard guardrails around guiding wallet implementers.</p>\n<p>There are so many perilous possible uses of bitcoin script (are you going to rule out OP_TRUE as well?), and wallet implementers are the most qualified to judge how they want to construct the wallet they\u2019re offering to the public.</p>\n<p>If the public wants a no-256k1 wallet, then someone can make that wallet and offer it.</p>\n<p>If the public wants a <code>{leaf0 = 256k1, leaf1 = SHRINCS}</code>, which I expect will be a popular option, then someone should have the tools to offer that, too.</p>",
   "post_number": 43,
   "post_type": 1,
-  "posts_count": 196,
+  "posts_count": 241,
   "updated_at": "2026-12-21T15:47:34.853Z",
   "reply_count": 3,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 2,
-  "reads": 63,
-  "readers_count": 62,
-  "score": 112.6,
+  "reads": 81,
+  "readers_count": 80,
+  "score": 146.2,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 5
+      "count": 7
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 4
+      "count": 6
     },
     {
       "id": "-1",
@@ -77,7 +77,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 7,
+  "reaction_users_count": 9,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -529,3 +529,27 @@ how i count, what the count misses and a page to look up an address are in my op
 
 -------------------------
 
+joostjager | 2026-12-22 16:21:27 UTC | #31
+
+One possible extension would be to include off-chain public key exposure.
+
+If I understand the current implementation correctly, you're storing fingerprints of Bitcoin addresses. What about storing domain-separated hashes of the public keys themselves instead? This would prevent someone who only knows an address from determining whether its public key has been reported as exposed.
+
+The registry could then also accept submissions from services that receive xpubs, such as Trezor's Blockbook backend, in the form of tagged hashes of those xpubs.
+
+Wallets could check their public keys and xpubs against the registry locally to detect known exposure beyond the blockchain.
+
+Validating submissions and preventing spam would be additional challenges, but initially accepting contributions from established wallet infrastructure providers might be a reasonable starting point.
+
+-------------------------
+
+shridlock | 2026-12-23 00:16:31 UTC | #32
+
+yes, it's fingerprints of addresses. for what the chains show i'd keep that, anyone can find it there anyway, and a user has an address to type in, not a key
+
+for off-chain exposure i agree, there it has to be a tagged hash of the key like you say. i'd make it a separate list. anything in mine can be checked against the chains, a report can't. if each provider publishes its own hashes, nobody has to take in reports or filter spam
+
+no match only means nobody reported it, so for a restored seed i'd still take sjors's fresh subaccount from your #24 and keep its xpub on the signer
+
+-------------------------
+

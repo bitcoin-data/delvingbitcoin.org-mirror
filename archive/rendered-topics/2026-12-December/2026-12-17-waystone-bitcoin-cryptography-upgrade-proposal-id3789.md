@@ -1004,7 +1004,7 @@ This isn't a good reason to ACK it, imo. A person wanting secp256k1 only pays su
 
 -------------------------
 
-neha | 2026-12-18 19:42:04 UTC | #75
+neha | 2026-12-22 20:19:13 UTC | #75
 
 [quote="edil.medeiros, post:25, topic:3789"]
 If you consider 256k1 fine, just keep using Taproot (or Segwit if you’re concerned with exposing public keys). If you want a SHRINCS fallback while continuing to spend with 256k1 alone, I understand the convenience, but that fallback doesn’t protect your coins against an attacker who can satisfy the 256k1 leaf.
@@ -1014,7 +1014,7 @@ If you consider 256k1 fine, just keep using Taproot (or Segwit if you’re conce
 But these are *exactly* the reasons why people want the opportunity to have a bare secp256k1 leaf.
 
 1. They want to use tapscript (which they can't in other output types), and they do not want a bare secp256k1 public key on chain (which P2TR requires)
-2. They would like the option to include a SHRINCS or P-251 leaf that they can decide to use (or not) at spend time, evaluating the risk
+2. They would like the option to include a SHRINCS or P-521 leaf that they can decide to use (or not) at spend time, evaluating the risk
 3. They intend to keep the secp256k1 public key private, and if they don't, they understand the risk they are taking.
 
 I am not saying I agree with this positioning, but I don't think it's wise to dismiss it. It's real and there are hard tradeoffs here.
@@ -2014,6 +2014,384 @@ Personally, in addition to the k-of-n ECC example, I find the following argument
  * bitcoin should dance with the one that brung it and be friendly to tinkerers ([ref](https://x.com/darosior/status/2134480690242863176))
  * consensus validation logic should be as simple as possible
  * if there are reasonable disagreements as to how things should work, where possible, they should be decided by competition in the marketplace, not by a dominant group elevating their preferred policy to "consensus"
+
+-------------------------
+
+AntoineP | 2026-12-22 11:15:16 UTC | #144
+
+Most of these are fair points which deserve a response, but this one is just a strawman:
+
+[quote="ajtowns, post:143, topic:3789"]
+they should be decided by competition in the marketplace, not by a dominant group elevating their preferred policy to “consensus”
+[/quote]
+
+This paints authors as trying to impose specific preferences to Bitcoin users top-down, playing into the earlier accusations of "developer paternalism". This framing really muddies the important debate here.
+
+What we are proposing is a set of consensus rules that Bitcoin users could adopt to enable migration away from secp256k1. It is perfectly reasonable for Bitcoin users to prefer that the new output type not include a spending path relying on the very cryptography they seek to migrate away from. For instance, if they consider a secp256k1 break a systemic threat, they may believe a sham migration that merely perpetuates reliance on secp256k1 in a more convoluted form could jeopardize their only shot at preserving the very network their consensus rules define.
+
+Now you may argue this is better achieved through wallet standards, and introducing a secp256k1 spending path at the consensus level doesn't materially harm the chances at successfully migrating. That's a legitimate debate worth having. But i don't think characterizing Bitcoin users collectively adopting stricter consensus rules to preserve a shared property of the system as "imposing their preferences" is particularly helpful: that is how Bitcoin has always worked. (And who i this "dominant group" you refer to here? Developer proposing these rules? Bitcoin users deciding they are in their best interest?)
+
+-------------------------
+
+Specter1 | 2026-12-22 11:35:06 UTC | #145
+
+[quote="ajtowns, post:143, topic:3789"]
+I guess what I’m suggesting is that rather than focusing on trying to use consensus logic to limit people from doing dumb things, it might be better to have a wallet best practices/interop BIPs that does that instead,
+
+[/quote]
+
+I actually think this is a clever proposal, although in some ways it feels like a softer version of what we’ve been trying to achieve from the beginning. We’re still trying to steer users away from standalone secp256k1, just through wallet standards rather than consensus rules.
+
+Would these be recommendations or actual requirements? If they’re just recommendations, to what extent would wallets actually follow them, especially once the current sense of urgency fades? And if they’re requirements, who enforces them? That opens up a whole new debate.
+
+> If there are reasonable disagreements as to how things should work, where possible, they should be decided by competition in the marketplace, not by a dominant group elevating their preferred policy to “consensus”.
+
+I wish we’d move away from this idea that the Waystone authors are trying to impose something on Bitcoin users. They’re proposing what they believe is the best solution based on their experience and judgement, just as the Hashstone authors are.
+
+By the same reasoning, couldn’t we argue that Hashstone supporters are trying to impose the inclusion of standalone secp256k1 on users who specifically want an upgrade that moves Bitcoin away from relying on it?
+
+The Waystone authors have already made significant concessions by allowing secp256k1 in hybrids and dropping tripwire. That hardly strikes me as evidence of a group unwilling to compromise.
+
+Everyone has their own expectations of this upgrade, but at some point, how much can you change a proposal before it defeats its original purpose? Reducing Bitcoin’s reliance on 256-bit elliptic curves was one of the main reasons Waystone was proposed in the first place.
+
+There are also people out there who don’t want their own security to depend on an unknown number of users properly managing a spending option whose long-term security is increasingly being questioned. If enough of them get it wrong, the consequences could become systemic and affect even those who did everything right.
+
+-------------------------
+
+ajtowns | 2026-12-22 13:12:25 UTC | #146
+
+[quote="AntoineP, post:144, topic:3789"]
+What we are proposing is a set of consensus rules that Bitcoin users could adopt to enable migration away from secp256k1. It is perfectly reasonable for Bitcoin users to prefer that the new output type not include a spending path relying on the very cryptography they seek to migrate away from.
+[/quote]
+
+Yes, it is perfectly reasonable that people might think that is a good idea. It's likewise perfectly reasonable that people might think that's a bad idea.
+
+[quote="AntoineP, post:144, topic:3789"]
+Now you may argue this is better achieved through wallet standards,
+[/quote]
+
+I think that when there are different groups with reasonable differences of opinion, they should be able to follow those opinions while continuing to use Bitcoin.
+
+I don't think setting wallet standards will convince people not to do something they want to do -- people who want to continue to use secp256k1 instead of P-521 (if such a group even actually exists) will just write/use wallets that follow different standards, or enable an "advanced, disable best practices" toggle or similar.
+
+What it does is:
+ * allow both groups to immediately migrate their own coins to their preferred model
+ * provide a way to measure adoption without trying to force it (by tracking wallet support, rather than address type adoption)
+ * provide a way to codify and promote related best practices in areas that the industry is already falling short
+
+[quote="AntoineP, post:144, topic:3789"]
+But i don’t think characterizing Bitcoin users collectively adopting stricter consensus rules to preserve a shared property of the system as “imposing their preferences” is particularly helpful:
+[/quote]
+
+That depends on what you mean by "Bitcoin users collectively adopting".
+1. If there's little (informed) disagreement, and substantial (informed) support, then sure, I agree. I don't think that describes the situation today.
+2. Conversely, if there is a large amount of disagreement, then overriding that disagreement is precisely "imposing their preferences".
+3. As an in-between option, maybe there's initially disagreement, and that disagreement is resolved over time by discussion -- if so, that's just (1) with extra steps.
+
+Whether you find that helpful or not doesn't change what's happening, though.
+
+The remaining "paternalism" in Waystone is fairly small compared to the initial proposal -- previously the tripwire for P-521-only paths was mandatory, and "k-of-n P-521 + 1-of-1 SHRINCS" was impossible to construct, as the presence of any SHRINCS signature meant all signatures needed to be SHRINCS hybrids. I believe Waystone only rules out things like "k-of-n secp256k1 + 1-of-1 SHRINCS".
+
+[quote="Specter1, post:145, topic:3789"]
+By the same reasoning, couldn’t we argue that Hashstone supporters are trying to impose the inclusion of standalone secp256k1 on users who specifically want an upgrade that moves Bitcoin away from relying on it?
+[/quote]
+
+The Waystone proposal doesn't move "Bitcoin" away from relying on secp256k1 -- p2pk, p2pkh, p2wpkh, p2wsh and p2tr all provide ways of securing funds that are only as secure as secp256k1 are, and those paths must continue to be validated if Waystone is activated. What it does is provide a path for Bitcoin users to move away from relying on secp256k1 in a way that is globally measurable. Hashstone provides roughly the same path for Bitcoin users to move away, but forgoes the globally measurable feature in favour of more flexibility. So that's where I make the distinction at a technical level: one path gives users a superset of the options for how they secure their own funds. (The same approach/argument applies to APO/CTV versus TEMPLATEHASH/CSFS, for example)
+
+Choosing a path that lacks those options for the users that want them is the dominant group imposing their will over the objections of the other group -- even if the path is just the ossification approach of not doing any fork at all. If the other group is essentially trivial (perhaps it's just a handful of people that don't actually use bitcoin at all, or a hypothetical group that exist only in thought experiments), then at some point that's fine, of course -- at some point you do have to put the "rough" in "rough consensus". I think the default course of action at the protocol level should be to let people do whatever they want with their own funds, though, particularly when the code to achieve that seems simpler and more flexible.
+
+[quote="AntoineP, post:144, topic:3789"]
+(And who i this “dominant group” you refer to here? Developer proposing these rules? Bitcoin users deciding they are in their best interest?)
+[/quote]
+
+The developers, sponsors, advocates, custodians, hodlers, etc who support ignoring/overriding the concerns of the people who disagree. For the group to be dominant, it usually needs to be both large and powerful.
+
+-------------------------
+
+Specter1 | 2026-12-22 13:15:02 UTC | #147
+
+[quote="ajtowns, post:146, topic:3789"]
+I think the default course of action at the protocol level should be to let people do whatever they want with their own funds, though, particularly when the code to achieve that seems simpler and more flexible.
+
+[/quote]
+
+I have no issue with the relatively small number of experienced users here who want standalone k1 being free to make their own choices. But how representative are they of the wider Bitcoin user base?
+
+What about the millions of ordinary users who aren’t following these discussions and may have no idea what risks come with choosing standalone secp256k1?
+
+Will their wallets clearly explain those risks, or will they simply be presented with a cheaper option and assume it’s safe to use?
+
+I’m all for letting people make their own choices. I’m just not convinced they’ll necessarily be informed ones.
+
+> The Waystone proposal doesn’t move “Bitcoin” away from relying on secp256k1 – p2pk, p2pkh, p2wpkh, p2wsh and p2tr all provide ways of securing funds that are only as secure as secp256k1 are, and those paths must continue to be validated if Waystone is activated.
+
+I agree that Waystone doesn’t eliminate Bitcoin reliance on k1 overnight. That was never my point.
+
+But there’s a difference between maintaining backwards compatibility with existing output types and actively carrying standalone secp256k1 into the next generation of Bitcoin addresses.
+
+I also think you’re overlooking something when you describe the tradeoff as measurability versus flexibility. What about the incentives each proposal creates for wallet developers and users?
+
+If standalone k1 remains the cheapest and most familiar option in the new output type, how confident are we that, five or ten years from now, we’ll have meaningfully reduced our reliance on it?
+
+Preserving existing spending options is one thing. Making them available in every future output type is another.
+
+-------------------------
+
+moonsettler | 2026-12-22 13:51:16 UTC | #148
+
+[quote="Specter1, post:147, topic:3789"]
+I have no issue with the relatively small number of experienced users here who want standalone k1 being free to make their own choices. But how representative are they of the wider Bitcoin user base?
+[/quote]
+
+Let's not kid ourselves! It would most likely be the majority of users (given the verifiable information available today), but also likely the minority of the coins. Treasury amounts (custodians and whales) are not at all fee sensitive and very likely will go for the highest security assurances available (and triple wrap).
+
+What should be considered however is many custodians are using "homecooked" multi-chain ECDSA MPC afaik, and that will not be compatible with bitcoin specific security measures outright. So if you make it too hard for them to use the new output type with their existing audited hardened setup and processes, they might not migrate at all.
+
+-------------------------
+
+Franky | 2026-12-22 14:12:06 UTC | #149
+
+
+[quote="Specter1, post:147, topic:3789"]
+If standalone k1 remains the cheapest and most familiar option in the new output type, how confident are we that, five or ten years from now, we’ll have meaningfully reduced our reliance on it?
+
+[/quote]
+
+
+If five or ten years from now, secp256k1 still is not practically broken by enough margin to have meaningfully reduced its use in bitcoin, then none of these incredibly urgent proposals to migrate people off of secp256k1 based on news of potentially imminent breaks by frontier AI ultimately mattered anyway.
+
+I understand some "no secp256k1 leaf" proponents may be concerned not about a certain break but about tail risk, and I agree that's a reasonable concern. (In fact, I share the concern! Bitcoin should absolutely include stronger cryptography than it does today, and it's a shame it wasn't already implemented before a 'crisis' made it 'urgent'.)
+
+Nevertheless, I suspect if that regime change scenario doesn't come to pass then people who felt coerced to migrate fully off of secp256k1 to gain the tail risk protection provided by bc1z will not look kindly on those who they feel coerced them off of the cheaper option that turned out to still be perfectly fine a decade later ... especially if it's a higher fee rate environment.
+
+-------------------------
+
+shinobi | 2026-12-22 16:42:20 UTC | #150
+
+[quote="AntoineP, post:144, topic:3789"]
+This paints authors as trying to impose specific preferences to Bitcoin users top-down,
+
+[/quote]
+
+You literally are. That is exactly what this proposal is. 
+
+Now let me be clear, no one rationally engaging in this discussion is claiming you guys are just "imposing this on Bitcoin" as if you can flip a switch and impose it on the network without network actors' consent and decision to run rules that enforce it, but the proposal itself is objectively a prescriptive set of security mechanisms designed intentionally to specifically enable your preferences (security risks, responses to those risks, etc.) over other preferences at the consensus level.
+
+-------------------------
+
+AntoineP | 2026-12-22 17:05:17 UTC | #151
+
+[quote="shinobi, post:150, topic:3789"]
+[quote="AntoineP, post:144, topic:3789"]
+This paints authors as trying to impose specific preferences to Bitcoin users top-down,
+[/quote]
+
+You literally are. That is exactly what this proposal is.
+[/quote]
+
+No. This proposal is for Bitcoin users to impose restrictions on themselves, like they do with any other consensus rule. Nothing top down in that.
+
+Pretending it is is insulting and doing a disservice to the discourse on an important issue.
+
+-------------------------
+
+ChiliChilton | 2026-12-22 18:57:52 UTC | #152
+
+Draft 1. BIP 360 / P2MR output questions
+
+Some output-layer questions on BIP 360 / P2MR, since Waystone, Hashstone and the Dec 7 design all build on it:
+
+1. BIP 360 says existing tapscript "can be used in P2MR outputs without modification", but PR #2431 shows the smaller P2MR witness shrinks the BIP 342 sigops budget, so some multi-check scripts valid in P2TR fail in P2MR. Should the BIP say this explicitly before wallets port scripts?
+2. BIP 360 v0.13 restored execution of single-leaf (depth-zero) trees, but at least one P2MR+SHRINCS prototype still treats them as anyone-can-spend "as in BIP 360 0.12" and treats leaf version 0xc0 as undefined. Can the proposals state which BIP 360 version and leaf-version set their code follows?
+3. P2MR and P2ST both claim SegWit v2, and P2ST now caps stack elements at 520 bytes, which seems to rule out SHRINCS signatures as single elements unless chunked. Is there a plan to settle v2 between them, and how would SHRINCS fit in P2ST?
+4. Since P2MR only hides secp256k1 keys until a leaf is spent or reused, how should wallets describe the protection of standalone-secp256k1 leaves if secp256k1 turns out to be classically weakened?
+
+Draft 2. P-521 and opt-in Tripwire questions
+
+A few questions on P-521 and any future opt-in Tripwire:
+
+1. P-521's margin over secp256k1 is large against generic classical attacks, but quantum resource needs grow roughly with curve size. Is P-521 meant only as a hedge against a classical secp256k1 break, with SHRINCS as the only quantum hedge? If so, should wallets be told that plainly?
+
+2. Hybrid keys (SHRINCS+P-521, and the version that also adds secp256k1) need every component to sign. What happens if the P-521 key is lost, or a custodian's HSM cannot do P-521 Schnorr? Is a separate SHRINCS leaf the recommended escape?
+
+3. For opt-in Tripwire proposals: what makes an attacker who can break the curve spend the trigger, and what protects ECC spends that land in the trigger block itself?
+
+4. The Dec 7 prototype lets a wallet build an ECC-only tree. Review findings on shrincs.review also report that single-leaf trees can be spent by anyone and skip the Tripwire check. Will any opt-in design require a PQC fallback leaf, and will it follow BIP 360 0.13.0, which runs single-leaf scripts?
+
+Draft 3. Wallet standards and smaller stateless signatures
+
+Thanks for spinning out Waystone and dropping mandatory Tripwire — that removes a major consensus blocker. Two pieces from the earlier review are still open regardless of where the standalone `k1` debate lands:
+
+1. Even with `bc1z` forbidding standalone `k1`, a UTXO isn't meaningfully "safe against a weakened `k1`" if a wallet picks a stateful SHRINCS path without hardened counter storage (where one RBF/backup reuse collapses forgery work) or uses a cooperative 2-of-2 leaf without a witness-size cap (letting a counterparty force a 5,777 B stateless spend). So `@ajtowns`' point about needing serious wallet-interop/audit standards applies either way.
+2. Separately, Yukon's `shrincspl-us` Lean-verified stateless submissions are now down to **2,754 B** signatures (vs. BIP 363's 5,777 B stateless path, albeit proved under classical ROM + up to \~63B signing cycles / 3.74M compressions). Before locking SHRINCS's stateless parameters for consensus, it seems worth checking whether a smaller stateless construction reduces the pressure to rely on stateful signing in the first place — and documenting the exact QROM/hardware-signer trade-offs.
+
+Draft 4. BIP 361 migration questions
+
+A few questions on BIP 361 as it stands on master (last edited 2026-04-17):
+
+1. Phase B depends on rescue protocols, but none is specified, and the BIP itself says it "remains to be seen" how much supply they can cover. Could the authors say whether Phase B is meant to be unable to activate until a rescue BIP with measured coverage is deployed?
+2. The timeline puts Phase A about 3 years after activation and Phase B 2 years after that, while the motivation cites CRQC estimates of 2027–2030. If activation slips, Phase B may land after that window. Has a trigger based on evidence, rather than a date, been considered?
+3. "PQ scripts" isn't defined. Under Waystone, a bc1z output can contain only P-521. Would Phase A allow sends to it?
+4. Would Phase B invalidate ECDSA checks inside hash-based Script constructions such as QSB, PQB and PQSB, and pre-signed heir or recovery transactions?
+
+My preference is still to ship the new output type and SHRINCS first, and to decide legacy-coin policy separately, with the rescue rules written down before any cutoff is scheduled.
+
+-------------------------
+
+Danblitz | 2026-12-22 19:38:10 UTC | #153
+
+[quote="uNetworkingAB, post:140, topic:3789"]
+That means (if the suspicion is correct) it will cost a classical computer at least 10 billion dollars to “crack” one single address.
+
+[/quote]
+
+Probably 10billion if you buy the servers from scratch, but if you already have the datacenters, you could point them to ECC and if the attack works precomputation tables then is over.
+
+[quote="uNetworkingAB, post:140, topic:3789"]
+If secp256k1 becomes broken by quantum, P-521 will only have a few years left
+
+[/quote]
+
+A few years is a lot, and it could be more because is qbit is harder and harder to add.
+
+-------------------------
+
+mda | 2026-12-22 20:25:57 UTC | #154
+
+So far these are my conclusions, someone else may have completely different opinions. I would store larger amounts in secp256k1 addresses with SHRINCS rescue, smaller ones could be tried with P-521 addresses with SHRINCS rescue. If secp256k1 becomes broken and there are no backdoors in P-521 then rescue everything to P-521. If both secp256k1 and P-521 are broken that's too bad, I don't like address reuse and stateless SHRINCS are huge.
+
+-------------------------
+
+plutoshine | 2026-12-22 21:28:51 UTC | #155
+
+I have a very strong credence in there being something of substance behind the rumours that the security behind EC is only something like n^(1/3) instead of the n^(1/2) we assumed until now. Therefore, I will not be using sec256k1 once stronger crypto becomes an option in Bitcoin, be that under Waystone, Hashstone, or whatever.
+
+With the above in mind, I would pick Waystone over Hashstone if the decision was only mine. However, I also don't think this is a hill worth dying upon. Hashstone allows me to migrate away from sec256k1, which is what matters most to me. And if my suspicions are right that we're just a few months away from vulnerabilities in 256-bit EC being announced, I reckon that the Hashstone support for sec256k1 will end up going the way of P2PK: technically still available if you want to get your hands dirty, but not an option that most wallets will offer.
+
+Anyway, people are framing the inclusion/exclusion of sec256k1 as something existential for Bitcoin, but I think we will be fine either way. In summary, though I prefer Waystone and will not be using sec256k1 myself, I'll be supportive of Hashstone if most of the community ends up leaning towards it. Again, this is a very small hill to die upon!
+
+-------------------------
+
+Franky | 2026-12-22 21:34:49 UTC | #156
+
+[quote="AntoineP, post:151, topic:3789"]
+No. This proposal is for Bitcoin users to impose restrictions on themselves, like they do with any other consensus rule. Nothing top down in that.
+
+Pretending it is is insulting and doing a disservice to the discourse on an important issue.
+
+[/quote]
+
+I was not convinced by your earlier argument [here](https://delvingbitcoin.org/t/the-need-for-an-expectation-of-ecc-disabling-in-new-output-types/3485/105) that not building a set of migration options is like choosing a block size or ledger type (account vs utxo). Block weight and ledger type are scalar parameters. For these types of things, having a second value is logically incoherent. A block cannot be both 4MB and 32MB. 
+
+However, valid signatures are a set of valid values in bitcoin. Multiple signature types already coexist in bitcoin. Adding another valid value (like a option with secp256k1 leafs) does not remove anything from the set. 
+
+Block size is an unavoidable trade-off inherent to the bitcoin system. Forbidding P2MR outputs with a secp256k1-only leaf is not. Forbidding is a choice, not a system constraint. 
+
+I do not believe it is fair to say that posters who make this distinction are being insulting or doing a disservice to the discourse.
+
+-------------------------
+
+dplusplus1024 | 2026-12-22 22:22:53 UTC | #157
+
+I think this could be a good middle ground. I've already made my support for disallowing bare secp256k1 leaves in P2MR known, but if they do make their way into the new output type, we could use BIP numbers to denote what policies a wallet supports.
+
+For example:
+
+* BIP 500 wallets could do any combination of any signatures.
+
+* BIP 501 wallets could do any combination minus bare secp256k1.
+
+* BIP 502 wallets would treat public keys as private secrets.
+
+* BIP 503 wallets wouldn't treat public keys as secrets (and would thus require you to migrate your coins if a break in ECC were to occur).
+
+* BIP 504 wallets would be PQ-only, with no bare ECC leaves.
+
+* BIP 505 wallets would have no PQ leaves at all.
+
+Then if I design my wallet my way, say, 501 + 503, I can put that prominently on my website. It's hard to look at a descriptor and see what it's actually doing, whereas it's easy to say "I use BIP 501" and immediately know what to do if there's an issue with the signature type(s) you're relying on.
+
+I should mention this isn't my first choice; I'm just trying to find common ground, since gmaxwell and others seem to think that wallet devs should be in charge of making their own rules (or offering optionality). I'd personally rather see the original Waystone proposal with tripwire (at the leaf version level). In my view that would clean up this whole mess of creating different BIPs. RIP tripwire.
+
+-------------------------
+
+jonasschnelli | 2026-12-22 23:55:37 UTC | #158
+
+In case anyone overlooked it: Anthropic released "Notes on a design for a Bitcoin cryptography upgrade," with their internal Claude model analyzing Waystone (presumably).
+
+https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade
+
+-------------------------
+
+erickcestari | 2026-12-23 00:09:58 UTC | #159
+
+(post deleted by author)
+
+-------------------------
+
+erickcestari | 2026-12-23 00:09:54 UTC | #160
+
+AFAIK, it's analysing the original proposal, not the Waystone proposal.
+
+-------------------------
+
+LearnBitcoin.com | 2026-12-23 00:24:58 UTC | #161
+
+@jonasschnelli we posted a short reader's map of it this evening, with our measured block-space numbers next to the note's: https://delvingbitcoin.org/t/3972
+
+As @erickcestari says, it reviews the December 7 design. It never names Waystone or Hashstone, and its Tripwire chapter is partly overtaken by the revision. Most of the rest (contracts, backup keys, validation cost, block space) applies to any P2MR output with a curve leaf and a SHRINCS backup.
+
+-------------------------
+
+moonsettler | 2026-12-23 02:44:29 UTC | #162
+
+It's perfectly reasonable to create BIPs and even standard libs for specific "best practice" wallet constructs. The examples are pretty bad verbatim, but we get the point. waystone could be a BIP overlay on hashstone (almost).
+
+-------------------------
+
+AntoineP | 2026-12-23 09:27:25 UTC | #163
+
+[quote="ajtowns, post:146, topic:3789"]
+Yes, it is perfectly reasonable that people might think that is a good idea. It’s likewise perfectly reasonable that people might think that’s a bad idea.
+[/quote]
+
+Nobody disputes that. The implications of a disagreement here aren't great, so i hope one of us can convince the other.
+
+[quote="ajtowns, post:146, topic:3789"]
+I think that when there are different groups with reasonable differences of opinion, they should be able to follow those opinions while continuing to use Bitcoin.
+[/quote]
+
+That.. Sounds good in abstract but obviously depends on the source of disagreement? For instance if some people want looser constraints on the size of blocks, and other prefer the more restrictive ones, that may not be possible.
+
+[quote="ajtowns, post:146, topic:3789"]
+I don’t think setting wallet standards will convince people not to do something they want to do
+[/quote]
+
+Agree.
+
+[quote="ajtowns, post:146, topic:3789"]
+2. Conversely, if there is a large amount of disagreement, then overriding that disagreement is precisely “imposing their preferences”.
+[/quote]
+
+Depends on each side's "elasticity". This may very well lead to a split.
+
+[quote="ajtowns, post:146, topic:3789"]
+Whether you find that helpful or not doesn’t change what’s happening, though.
+[/quote]
+
+I was just calling out your tribal rhetoric, because i hope we both agree that (3) is preferable to (2) (either the overriding or split version), and some have been [d](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/18)e[s](https://delvingbitcoin.org/t/hashcover-safeguard-ecc-break-with-mimimal-change/3559/49)p[e](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/155)r[a](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/142)t[e](https://delvingbitcoin.org/t/the-need-for-an-expectation-of-ecc-disabling-in-new-output-types/3485/43) to turn this into an "us versus them" issue which pushes everyone more toward (2) rather than (3).
+
+[quote="ajtowns, post:146, topic:3789"]
+The remaining “paternalism” in Waystone is fairly small compared to the initial proposal –
+[/quote]
+
+Flexibility isn't a goal in isolation. A proposal needs to be evaluated against the tradeoffs involved in providing that flexibility. I think we really need to argue about goals here, proposals are downstream of that.
+
+[quote="ajtowns, post:146, topic:3789"]
+I think the default course of action at the protocol level should be to let people do whatever they want with their own funds, though, particularly when the code to achieve that seems simpler and more flexible.
+[/quote]
+
+I don't think anybody on either side of this debate disagree with that.
 
 -------------------------
 

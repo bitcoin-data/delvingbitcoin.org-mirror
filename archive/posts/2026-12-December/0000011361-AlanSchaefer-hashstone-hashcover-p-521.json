@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"gmaxwell\" data-post=\"142\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/g/fbc32d/48.png\" class=\"avatar\"> gmaxwell:</div>\n<blockquote>\n<p>In the interest of good discourse, please respond to the Alan below to confirm that the <em>Waystone</em> authors rejected choice of address type-- the move he\u2019s attributing without attribution to hashstone (maybe they also did)-- but Alans logic of \u201cIf this were genuinely about user freedom, there should be no fundamental objection to making\u201d applies to anyone denying people a choice.</p>\n</blockquote>\n</aside>\n<p>Criticizing Waystone does not make Hashstone a better proposal.</p>\n<p>The burden remains on Hashstone proponents to explain why standalone secp256k1 should be carried into a cryptographic upgrade specifically intended to reduce dependence on it.</p>\n<p>Major technology companies are already preparing transitions away from potentially vulnerable elliptic curve cryptography. Recent security warnings and AI-driven mathematical advances deserve serious technical consideration, not dismissal on philosophical grounds.</p>\n<p>Meanwhile, Hashstone explicitly states:</p>\n<blockquote>\n<p>\u00abBringing k1 along also ensures that future consensus participants can\u2019t incidentally retire Bitcoin\u2019s original crypto system by, for example, freezing \u201cold, unsafe\u201d output types.\u00bb</p>\n</blockquote>\n<p>The governance objective is written in black and white. It is not something I have inferred.</p>\n<p>Deliberately undermining future cryptographic agility to pursue a governance objective is fundamentally at odds with sound security engineering.</p>\n<p>I find this agenda-first approach unacceptable. Attacking Waystone does nothing to resolve this fundamental problem with Hashstone.</p>\n<p>A cryptographic upgrade should be designed around security requirements, not around an attempt to influence the outcome of a separate governance dispute.</p>",
   "post_number": 144,
   "post_type": 1,
-  "posts_count": 196,
+  "posts_count": 241,
   "updated_at": "2026-12-22T04:53:41.379Z",
   "reply_count": 1,
   "reply_to_post_number": 142,
   "quote_count": 1,
-  "incoming_link_count": 1,
-  "reads": 40,
-  "readers_count": 39,
-  "score": 33.0,
+  "incoming_link_count": 2,
+  "reads": 66,
+  "readers_count": 65,
+  "score": 58.2,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

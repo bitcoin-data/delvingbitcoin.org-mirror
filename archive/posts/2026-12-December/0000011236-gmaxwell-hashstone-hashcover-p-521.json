@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"jonasschnelli\" data-post=\"51\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/jonasschnelli/48/3229_2.png\" class=\"avatar\"> jonasschnelli:</div>\n<blockquote>\n<p>whereas honest, fee-minimizing wallets will rationally default to standalone k1</p>\n</blockquote>\n</aside>\n<p>Where are these fee minimizing wallets? are they in the room with us right now? <img src=\"https://delvingbitcoin.org/images/emoji/twitter/stuck_out_tongue.png?v=16\" title=\":stuck_out_tongue:\" class=\"emoji\" alt=\":stuck_out_tongue:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>\n<p>wallets pretty uniformly massively overpay fees, core is among the best in efficient mode and yet it\u2019s habitually recommending 5x to 10x the fee necessary for the _next block_ when set to 10 block target-- the cause is obvious, users pay the fees while developers get flak for stuck transactions.</p>\n<p>This is a lot of speculation to justify removing optional functionality which is desired and can could be reasonably used\u2026 not every output is some precious life savings cold wallet that demands better than 80 bits of security.</p>\n<p>We live in a world where the most respected hardware wallet companies can\u2019t manage to generate seeds or nonces securely, in spite of decades of BIP specs full of warnings.  But what drives that is that these are invisible and largely undetectable failures.   Focusing on using bare k1 when it would be inappropriate and detrimental is obsessing over a small concern because it\u2019s a thing people feel like they can control, even though it\u2019s completely dominated by considerations we can\u2019t tell.    If something like hashstone is deployed, loss will come not someone using k1 when that wasn\u2019t really what they wanted.  It\u2019ll come from nonces being computed insecurely, private keys being computed insecurely, reuse of stateful shrincs, etc.</p>\n<p>and it\u2019ll come from people failing to upgrade at all because the upgrade got unnecessarily mired in drama because of people who put too much weight on controlling the actions of others to just get the tools into peoples hand and let everyone else-- who all happen to know a thing or two as well-- take care of themselves and their friends/customers/etc.    It\u2019s penny wise and pound foolish to limit functionality to at best make a dubious improvement to risk\u2019s that are dwarfed by things that we can\u2019t control.</p>\n<p>If anything \u2013 the potential for someone to make a deceptive footgun wallet that makes people think they\u2019re secure against recent and anticipated advances but really gives them just k1 is useful because the same irresponsible morons would just as well generate the wallet seed/nonce from a timestamp seeded PRNG,  and people would be protected by their opportunity to screw up in a way that\u2019s actually visible. <img src=\"https://delvingbitcoin.org/images/emoji/twitter/slight_smile.png?v=16\" title=\":slight_smile:\" class=\"emoji\" alt=\":slight_smile:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>\n<p>The kind of logic avoiding the functionality would have refused to add CLTV/CSV because they enable payment channels, which carry their own risks and predictably will result in some funds loss (as they have). \u2026 actually it\u2019s even worse: CLTV/CSV took real engineering work and came with some procedurally induced risk to the ecosystem\u2026 but in this case it\u2019s withholding the functionality that adds complexity to the proposals if anything does.</p>\n<p>Difference uses have different security requirements, and we\u2019re in a particular period of uncertainty at the moment. That\u2019s a time for flexibility and avoiding any presumption that anyone knows whats best in the future much less what\u2019s best for a stranger.</p>\n<p>If people are given less secure options, warned against them-- and they choose to use them no one will hold that against the Bitcoin system or at least no one that doesn\u2019t have an axe to grind and wasn\u2019t just looking for an insult to lob.  Funds lost to transaction fees are at least as real as funds lost to fantastic cryptographic attacks-- and with a system where the most secure signatures are 8kb and N*8-kb for thresholds, the prospect of astronomical transaction fees is very real.  But no one in these discussions is demanding the *choice* to use huge signatures be withheld due to potential (even likely) ecosystem effects.  No one is demanding that r1 could only be used with k1 (due to the potential of unknown or engineered weaknesses that impact one and not the other) even though they\u2019d be right to do so under the framework that everyone gets a say in everyone elses security.</p>\n<p>In all likelihood I think wallet developers will tend to over-secure (e.g. recommend k1+r1 or even exclusive use of hash based signatures) for the same reason wallets tend to overpay fees, to the extent they vary from recommendations at all.  The cost of too much is on the user, while the cost of to little will tend to get heaped on the software author (unless they recommended against it).   But even if they don\u2019t over-secure people can always be warned off of solutions that don\u2019t meet their security needs, the same as they are now based on 100 other considerations.  Sometimes the advice will even be good.</p>",
   "post_number": 57,
   "post_type": 1,
-  "posts_count": 196,
+  "posts_count": 241,
   "updated_at": "2026-12-21T21:42:25.134Z",
   "reply_count": 3,
   "reply_to_post_number": 51,
   "quote_count": 1,
-  "incoming_link_count": 1383,
-  "reads": 89,
-  "readers_count": 88,
-  "score": 7157.8,
+  "incoming_link_count": 1985,
+  "reads": 117,
+  "readers_count": 116,
+  "score": 10228.4,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 16
+      "count": 18
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 12
+      "count": 14
     },
     {
       "id": "heart",
@@ -72,7 +72,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 16,
+  "reaction_users_count": 18,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

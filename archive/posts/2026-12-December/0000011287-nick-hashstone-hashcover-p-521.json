@@ -7,15 +7,15 @@
   "cooked": "<p>I agree with gmax.</p>\n<p>What people use is actually what matters and a recommendation from core along with hashstone would likely have most wallets making sane choices.</p>\n<p>It seems to be a good amount of work to do bare secp256k1 and say with a straight face you won\u2019t have to worry about where your pubkeys have been later.</p>\n<p>Those that yolo can win yolo prizes, but I have a feeling not many will, since this is literally money after all.</p>\n<p>let them build the \u201cI think this is a psyop but I want an out just in case\u201d wallet.</p>",
   "post_number": 98,
   "post_type": 1,
-  "posts_count": 196,
+  "posts_count": 241,
   "updated_at": "2026-12-21T23:49:26.941Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 0,
-  "reads": 47,
-  "readers_count": 46,
-  "score": 54.4,
+  "incoming_link_count": 1,
+  "reads": 69,
+  "readers_count": 68,
+  "score": 78.8,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 3
+      "count": 4
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 3
     },
     {
       "id": "heart",
@@ -72,7 +72,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 3,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

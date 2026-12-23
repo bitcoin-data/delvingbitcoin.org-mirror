@@ -131,3 +131,28 @@ I agree that in such a scenario, when most/all UTXOs are to be migrated, and the
 
 -------------------------
 
+moonsettler | 2026-12-22 13:34:32 UTC | #6
+
+[quote="optout, post:4, topic:3881"]
+The point is that the construction should be such that:
+
+* an EC spend does not reveal any info shared across all derived addresses, as that would make them linkable once spent via EC (in the script tree constructions sibling script hashes are revealed as well)
+* A watch-only wallet is possible, so a wallet in the possession of public keys can construct all addresses, all script hashes.
+[/quote]
+
+Agreed and the logistics are a bit uncomfortable, but yes, it's possible within sane limits. The read only wallet only needs to hold the indexed hash book.
+
+#### Scenario 1.
+
+I'm thinking about a 3 device setup where 1 is amnesiac and only participates in the setup. 1 holds the secrets and has a very narrow interface and is not trusted with seed derivation or address generation, and 1 like a traditional phone wallet.
+
+You have to verify the seed entropy you have to verify the xpub/spub derivation, and ofc you need to generate a few thousand fuses. An offline amnesiac PC running opensource code can do that (even a seedsigner style mini PC). The hww would be able to derive the secrets from the seed ofc.
+
+This construction is less convenient somewhat (once) but significantly more secure.
+
+#### Scenario 2.
+
+If you were to be able to trust a phone app with forgetting secrets, then you could also export an xpriv for the hash-lock generation and use the hww as your primary trusted device and generate the hash book on the phone and not persist the xpriv. That's an option, I'm not sure it's worth it, but it does protect from post-setup hacks / exploits / malware / forensic search.
+
+-------------------------
+

@@ -7,13 +7,13 @@
   "tags": [],
   "tags_descriptions": {},
   "created_at": "2026-12-22T04:09:06.662Z",
-  "last_posted_at": "2026-12-22T04:09:06.713Z",
-  "posts_count": 1,
+  "last_posted_at": "2026-12-22T19:37:12.634Z",
+  "posts_count": 3,
   "reply_count": 0,
-  "like_count": 0,
-  "views": 37,
-  "participant_count": 1,
-  "word_count": 110,
+  "like_count": 1,
+  "views": 121,
+  "participant_count": 2,
+  "word_count": 281,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -44,6 +44,13 @@
         "username": "JeremyRubin",
         "name": "Jeremy Rubin",
         "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 31,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/instagibbs/{size}/28_2.png",
         "post_count": 1
       }
     ]

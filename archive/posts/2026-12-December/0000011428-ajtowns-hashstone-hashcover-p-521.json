@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"jamesob\" data-post=\"1\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/jamesob/48/271_2.png\" class=\"avatar\"> jamesob:</div>\n<blockquote>\n<p>For SHRINCS, we add a dedicated opcode. This allows us to keep the large witness elements necessary for SHRINCS confined to a single opcode, and makes all changes backwards compatible to a P2TR environment.</p>\n</blockquote>\n</aside>\n<p>FWIW, I don\u2019t think that makes much sense: (a) putting shrincs signatures into p2tr leaves still leaves the coin vulnerable to secp256k1 breaks via the key path, and without a secp256k1 break, a shrincs spend is just more complicated and expensive than a secp256k1 spend; (b) with a new address type, reusing the existing CHECKSIG opcodes and just keying off pubkey length or length+prefix for whether a large signature is permissable should work fine.</p>\n<p>Also, would be easier if the default branch on the hashstone/bips repo was the current version of the proposal.</p>",
   "post_number": 191,
   "post_type": 1,
-  "posts_count": 196,
+  "posts_count": 241,
   "updated_at": "2026-12-22T08:01:34.349Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 1,
-  "incoming_link_count": 1,
-  "reads": 30,
-  "readers_count": 29,
-  "score": 71.0,
+  "incoming_link_count": 2,
+  "reads": 70,
+  "readers_count": 69,
+  "score": 104.0,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 4
+      "count": 5
     }
   ],
   "moderator": true,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 4
+      "count": 5
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 4,
+  "reaction_users_count": 5,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

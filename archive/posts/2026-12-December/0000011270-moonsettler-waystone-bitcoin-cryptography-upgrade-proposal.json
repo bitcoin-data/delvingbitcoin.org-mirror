@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"show1225\" data-post=\"137\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/s/a183cd/48.png\" class=\"avatar\"> show1225:</div>\n<blockquote>\n<p>If we make a SHRINCS leaf mandatory</p>\n</blockquote>\n</aside>\n<p>Impossible to enforce, but even if it was possible I would vehemently oppose it.</p>",
   "post_number": 138,
   "post_type": 1,
-  "posts_count": 139,
+  "posts_count": 159,
   "updated_at": "2026-12-21T22:51:07.701Z",
   "reply_count": 0,
   "reply_to_post_number": 137,
   "quote_count": 1,
   "incoming_link_count": 4,
-  "reads": 50,
-  "readers_count": 49,
-  "score": 30.0,
+  "reads": 81,
+  "readers_count": 80,
+  "score": 36.2,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -58,11 +58,11 @@
     {
       "id": "-1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

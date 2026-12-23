@@ -7,15 +7,15 @@
   "cooked": "<blockquote>\n<p>Is public-key confidentiality desirable, important, or even possible?</p>\n</blockquote>\n<p>I\u2019m currently leaning towards no. But we could leave that possibility open for future R&amp;D, why not? Let wallet devs bang their heads against the wall! We should however start with sane constructions that are actually secure without that assumption as \u201cstandard\u201d.</p>",
   "post_number": 29,
   "post_type": 1,
-  "posts_count": 30,
+  "posts_count": 32,
   "updated_at": "2026-12-21T22:46:25.220Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 15,
-  "readers_count": 14,
-  "score": 8.0,
+  "reads": 27,
+  "readers_count": 26,
+  "score": 40.4,
   "yours": false,
   "topic_id": 3802,
   "topic_slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "> Is public-key confidentiality desirable, important, or even possible?\n\nI'm currently leaning towards no. But we could leave that possibility open for future R&D, why not? Let wallet devs bang their heads against the wall! We should however start with sane constructions that are actually secure without that assumption as \"standard\".",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "Is public-key confidentiality desirable, important, or even possible? \n\nI\u2019m currently leaning towards no. But we could leave that possibility open for future R&amp;D, why not? Let wallet devs bang their heads against the wall! We should however start with sane constructions that are actually secure wit&hellip;",
   "truncated": true,
   "post_url": "/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802/29",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 2
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

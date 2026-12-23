@@ -149,3 +149,18 @@ If one day secp256k1 is shown to be broken, confidence in other elliptic curves 
 
 -------------------------
 
+Danblitz | 2026-12-22 18:54:42 UTC | #8
+
+[quote="Michael18, post:7, topic:3867"]
+If one day secp256k1 is shown to be broken, confidence in other elliptic curves (including P-521) will likely be affected as well. Given that uncertainty, I prefer leaving the choice to users and wallets rather than encoding strong restrictions at the consensus level. The important part is education about the trade-offs of each spending path, not forcing a particular combination.
+
+[/quote]
+
+This is a classic developer cop-out, throw the responsibility on the user. Most users have no idea with an encryption key pair is, they just use a wallet, and when secp256k1 is broken not if, a lot of coins will be left vulnerable, same how it was with gold card. Do you think they will be able to migrate in time? 
+
+Btc gets a lot of pass press already and is seen as insecure due to stupid stuff like gold card, let's not forget bitcoiners pushed to cold wallets, the whole obsession with "not your coins not your coins", and the community always washes their hands of any responsibility. 
+
+The quantum points matter, because adding qubits is not simple, is not linear as with normal CPUs, the bigger curve could buy years, when they tried to factor 21 they reduced the number of qbits due to the errors.
+
+-------------------------
+

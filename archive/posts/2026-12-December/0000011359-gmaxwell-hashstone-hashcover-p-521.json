@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"MattCorallo\" data-post=\"137\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/m/e47c2d/48.png\" class=\"avatar\"> MattCorallo:</div>\n<blockquote>\n<p>More generally, though, proposals are not made in a vacuum - the recommendations specifications make, including the implied ones, <em>do</em> impact the decisions wallets make.</p>\n</blockquote>\n</aside>\n<p>Not entirely untrue, but that was an avoidable error on your part and the other waystone authors.  You could have taken feedback but instead you responded lecturing that your paternalism was necessary (in your case) or empathized the importance of 5d-chess with the freezer\u2019s (in Pieter\u2019s case). The result is that you\u2019ve ceded some influence on norms to authors with a (IMO) clearly superior, more bitcoin-aligned, and more publicly acceptable proposal.</p>\n<p>I\u2019d like to move past who proposed what and focus on getting everyone the plain and simple security upgrade they need, and not try tying other agendas to it.</p>\n<p>In the interest of good discourse, please respond to the Alan below to confirm that the <em>Waystone</em> authors rejected choice of address type-- the move he\u2019s attributing without attribution to hashstone (maybe they also did)-- but Alans logic of \u201cIf this were genuinely about user freedom, there should be no fundamental objection to making\u201d applies to anyone denying people a choice.</p>",
   "post_number": 142,
   "post_type": 1,
-  "posts_count": 196,
+  "posts_count": 241,
   "updated_at": "2026-12-22T04:46:59.743Z",
   "reply_count": 3,
   "reply_to_post_number": 137,
   "quote_count": 1,
-  "incoming_link_count": 17,
-  "reads": 41,
-  "readers_count": 40,
-  "score": 198.2,
+  "incoming_link_count": 226,
+  "reads": 64,
+  "readers_count": 63,
+  "score": 1262.8,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 6
+      "count": 7
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 6
+      "count": 7
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 6,
+  "reaction_users_count": 7,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

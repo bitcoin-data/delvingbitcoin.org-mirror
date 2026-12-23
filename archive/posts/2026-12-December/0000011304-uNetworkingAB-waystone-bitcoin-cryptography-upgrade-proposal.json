@@ -7,15 +7,15 @@
   "cooked": "<p>secp256k1 is suspected of having ~85 bit security after the new AI breakthrough. That means (if the suspicion is correct) it will cost a classical computer at least 10 billion dollars to \u201ccrack\u201d one single address. Most addresses hold less than 10 billion dollars and most wallet software don\u2019t reuse addresses. This means you need to crack 85 bit in 10 minutes. No classical computer can pull that off.</p>\n<p>Meanwhile both secp256k1 and P-521 are quantum insecure; they will fall equally to Shor\u2019s algorithm at roughly the same time if fault tolerant quantum computers ever arrive. The difference between breaking secp256k1 and P-521 is not huge for a quantum computer (2x qubits, 8x circuit depth). If secp256k1 becomes broken by quantum, P-521 will only have a few years left. Then it too becomes broken and the same \u201cstructural problem\u201d. And if P-521 is broken, address reuse becomes just as suicidal as it is for secp256k1.</p>\n<p>Is it really worth a civil war / die on a hill over this? Can\u2019t we just put all the OP-codes in a P2MR bag and let the industry do its thing? The industry moved 1.6 million BTC to safer hashed addresses in just 2 weeks, showing it is capable of making its own decisions.</p>\n<p>If people die with a reused address exposing secp256k1 or P-521 makes the same problem when quantum comes around. The solution is to not reuse addresses and for that it doesn\u2019t matter which ECC size is used (oversimplifying but mostly correct for small hodlers; big ETF custodians should always use SHRINCS).</p>\n<p>Also, I would think that incentives would be bigger if people can adopt the new P2MR output type with the \u201cexit pods\u201d (P-521, SHRINCS) ready, without needing higher fees. If the adoption of the new \u201cexit pods\u201d comes with mandatory higher fees, you actually have an incentive to stay on the old output type until shit hits the fan - causing a postponed problem.</p>",
   "post_number": 140,
   "post_type": 1,
-  "posts_count": 139,
+  "posts_count": 159,
   "updated_at": "2026-12-22T00:46:24.951Z",
-  "reply_count": 1,
+  "reply_count": 2,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 3,
-  "reads": 46,
-  "readers_count": 45,
-  "score": 59.2,
+  "incoming_link_count": 4,
+  "reads": 85,
+  "readers_count": 84,
+  "score": 107.0,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 4
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 4
     },
     {
       "id": "-1",
@@ -72,7 +72,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 3,
+  "reaction_users_count": 5,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

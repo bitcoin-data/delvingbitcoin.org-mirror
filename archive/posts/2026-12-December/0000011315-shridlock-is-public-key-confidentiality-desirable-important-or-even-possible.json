@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"sjors\" data-post=\"23\" data-topic=\"3802\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/sjors/48/59_2.png\" class=\"avatar\"> sjors:</div>\n<blockquote>\n<p>add reuse detection</p>\n</blockquote>\n</aside>\n<p>if it looks only at bitcoin, a key that was used on another chain gets past it</p>\n<p>at block 980,869 (20 dec) 111,152 addresses with 123,091 BTC were never spent from on bitcoin, but their key is public on another chain, almost all of it on Bitcoin Cash. most of that BTC is on addresses that held coins at the 2017 split, so there was something to claim</p>\n<p>you wrote in <a href=\"https://delvingbitcoin.org/t/2792/11\">2792</a> that frivolous hard forks will keep happening. say there is replay protection like in 2017 and the owner claims through the k1 leaf. the bitcoin hasn\u2019t moved, but its key is public now. moving it to a fresh address after the split and before the claim avoids that</p>\n<p>so i\u2019d make the advice one line longer. a key counts as used once it signed on any chain, and the wallet asks if the key was ever used in another wallet, because it can\u2019t see that</p>\n<p>how i count, what the count misses and a page to look up an address are in my open repo, <a href=\"https://github.com/shridlock/is-my-key-public\" rel=\"noopener nofollow ugc\">is-my-key-public</a>, MIT</p>",
   "post_number": 30,
   "post_type": 1,
-  "posts_count": 30,
+  "posts_count": 32,
   "updated_at": "2026-12-22T01:07:10.575Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": 23,
   "quote_count": 1,
-  "incoming_link_count": 1,
-  "reads": 11,
-  "readers_count": 10,
-  "score": 7.2,
+  "incoming_link_count": 20,
+  "reads": 26,
+  "readers_count": 25,
+  "score": 125.2,
   "yours": false,
   "topic_id": 3802,
   "topic_slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"sjors, post:23, topic:3802\"]\nadd reuse detection\n[/quote]\n\nif it looks only at bitcoin, a key that was used on another chain gets past it\n\nat block 980,869 (20 dec) 111,152 addresses with 123,091 BTC were never spent from on bitcoin, but their key is public on another chain, almost all of it on Bitcoin Cash. most of that BTC is on addresses that held coins at the 2017 split, so there was something to claim\n\nyou wrote in [2792](https://delvingbitcoin.org/t/2792/11) that frivolous hard forks will keep happening. say there is replay protection like in 2017 and the owner claims through the k1 leaf. the bitcoin hasn't moved, but its key is public now. moving it to a fresh address after the split and before the claim avoids that\n\nso i'd make the advice one line longer. a key counts as used once it signed on any chain, and the wallet asks if the key was ever used in another wallet, because it can't see that\n\nhow i count, what the count misses and a page to look up an address are in my open repo, [is-my-key-public](https://github.com/shridlock/is-my-key-public), MIT",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "if it looks only at bitcoin, a key that was used on another chain gets past it \nat block 980,869 (20 dec) 111,152 addresses with 123,091 BTC were never spent from on bitcoin, but their key is public on another chain, almost all of it on Bitcoin Cash. most of that BTC is on addresses that held coins&hellip;",
   "truncated": true,
   "post_url": "/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802/30",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

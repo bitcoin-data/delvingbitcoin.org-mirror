@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"Specter1\" data-post=\"65\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/specter1/48/3098_2.png\" class=\"avatar\"> Specter1:</div>\n<blockquote>\n<p>And what if the attacker\u2019s objective isn\u2019t financial gain, but rather to undermine confidence in Bitcoin itself?</p>\n</blockquote>\n</aside>\n<p>then they can just reorg the crap out of bitcoin and  double-spend against merchants, etc.  Bitcoin has a hard dependency on economic security.  Obviously it\u2019s good to minimize when it\u2019s cheap to do so, but it can\u2019t be escaped.  Attacks that have a marginal cost many time the value of outputs may be a risk that some frequent transactors may choose to take-- just as people choose to take similar risks with the livelyness, online hot funds, and massive software surface increases  requirements of lightning in exchange for lower transaction costs (or routing income).</p>\n<p>maybe they will sometimes make *bad* decisions-- but that isn\u2019t really your concern. If people were not allowed to make decisions that other\u2019s considered obviously bad then bitcoin would not exist!  Because in the beginning (and maybe still today!) most people consider it to be a very bad idea that will make people lose whatever they put into it.  I\u2019m grateful many people didn\u2019t listen, but especially grateful that they had the *choice* available to not listen.</p>\n<aside class=\"quote no-group\" data-username=\"Specter1\" data-post=\"66\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/specter1/48/3098_2.png\" class=\"avatar\"> Specter1:</div>\n<blockquote>\n<p>Aren\u2019t we just moving the problem from the protocol to the wallets?</p>\n</blockquote>\n</aside>\n<p>We all share the same protocol, we all don\u2019t have to share the same wallet software.  This is a critical distinction.</p>\n<p>As far as the advice-- it says its \u2018for everyday spends\u2019 \u2013 maybe it\u2019s not disclosed well enough but what business do we have worrying if someone loses $50 to some fantastic attack when the alternative would be losing it even more assuredly to fees?</p>",
   "post_number": 67,
   "post_type": 1,
-  "posts_count": 196,
+  "posts_count": 241,
   "updated_at": "2026-12-21T22:23:46.518Z",
   "reply_count": 2,
   "reply_to_post_number": 65,
   "quote_count": 2,
-  "incoming_link_count": 1,
-  "reads": 67,
-  "readers_count": 66,
-  "score": 58.4,
+  "incoming_link_count": 2,
+  "reads": 89,
+  "readers_count": 88,
+  "score": 97.8,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 4
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 3
     },
     {
       "id": "heart",
@@ -72,7 +72,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

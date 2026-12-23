@@ -7,13 +7,13 @@
   "tags": [],
   "tags_descriptions": {},
   "created_at": "2026-12-03T21:22:24.038Z",
-  "last_posted_at": "2026-12-07T08:53:49.971Z",
-  "posts_count": 8,
+  "last_posted_at": "2026-12-22T12:20:51.582Z",
+  "posts_count": 9,
   "reply_count": 1,
-  "like_count": 49,
-  "views": 9910,
-  "participant_count": 7,
-  "word_count": 677,
+  "like_count": 51,
+  "views": 10400,
+  "participant_count": 8,
+  "word_count": 785,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -33,10 +33,10 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png"
     },
     "last_poster": {
-      "id": 1863,
-      "username": "fairsayan",
-      "name": "DP",
-      "avatar_template": "/user_avatar/delvingbitcoin.org/fairsayan/{size}/2707_2.png"
+      "id": 1945,
+      "username": "qiucai6",
+      "name": "JIANHUI ZHU",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/qiucai6/{size}/2796_2.png"
     },
     "participants": [
       {
@@ -61,10 +61,10 @@
         "post_count": 1
       },
       {
-        "id": 96,
-        "username": "sipa",
-        "name": "Pieter Wuille",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "id": 1818,
+        "username": "GianIac",
+        "name": "gianiac",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/gianiac/{size}/2666_2.png",
         "post_count": 1
       },
       {
@@ -82,10 +82,17 @@
         "post_count": 1
       },
       {
-        "id": 1818,
-        "username": "GianIac",
-        "name": "gianiac",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/gianiac/{size}/2666_2.png",
+        "id": 96,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1945,
+        "username": "qiucai6",
+        "name": "JIANHUI ZHU",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/qiucai6/{size}/2796_2.png",
         "post_count": 1
       }
     ]

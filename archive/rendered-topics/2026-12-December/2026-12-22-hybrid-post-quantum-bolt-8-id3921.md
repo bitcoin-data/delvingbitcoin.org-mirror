@@ -218,3 +218,10 @@ final handshake protocol name:
 
 -------------------------
 
+ahmet-kurt | 2026-12-22 18:17:14 UTC | #2
+
+Hi Laolu,
+I find it a little surprising that there is no mention of PQLN in any of your posts regarding post-quantum Lightning. We proposed PQ versions of 5 off-chain layers of Lightning and later, I even ran 2 PQLN nodes on mainnet (I posted on my X acc). You commented on my initial delving bitcoin post but I think no one else gave any further comments on the thread. I invite all (you first) to dig into PQLN and compare it with your proposal so we can decide on the best way forward!
+
+-------------------------
+

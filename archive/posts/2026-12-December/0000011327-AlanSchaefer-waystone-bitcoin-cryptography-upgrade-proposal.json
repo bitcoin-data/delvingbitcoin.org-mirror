@@ -7,15 +7,15 @@
   "cooked": "<p>I support Waystone.</p>\n<blockquote>\n<p>\u00abMeanwhile both secp256k1 and P-521 are quantum insecure\u00bb</p>\n</blockquote>\n<p>Nobody is suggesting that P-521 is quantum-resistant. P-521 was included as a pragmatic compromise to facilitate adoption, retain the useful properties of elliptic curve cryptography, and provide a greater security margin while transitioning towards stronger cryptography. From classical attacks (not quantum) , 521 is exponentially more safer than 256.</p>\n<p>The original proposal explicitly described P-521 as an option to ease adoption, with SHRINCS as the long-term foundation.</p>\n<blockquote>\n<p>\u00abIs it really worth a civil war / die on a hill over this?\u00bb</p>\n</blockquote>\n<p>Perhaps you should ask the Hashstone proponents why they insist on incorporating standalone secp256k1 into a cryptographic upgrade in order to pursue an explicitly stated philosophical and governance agenda.</p>\n<p>From the Hashstone proposal itself:</p>\n<blockquote>\n<p>\u00abBringing k1 along also ensures that future consensus participants can\u2019t incidentally retire Bitcoin\u2019s original crypto system by, for example, freezing \u201cold, unsafe\u201d output types.\u00bb</p>\n</blockquote>\n<p>This is not simply about providing users with greater freedom. It is also about deliberately making future cryptographic agility more difficult.</p>\n<p>Presenting that architectural choice purely as a matter of user optionality obscures the main explicitly declared objectives. It is also gaslighting people because Waystone is not removing k1, you can still use it.</p>\n<p>Ironically, perpetuating systemic exposure to a potentially vulnerable cryptographic primitive could increase the likelihood of precisely the contentious consensus changes you claim to want to avoid.</p>\n<p>The purpose of a cryptographic upgrade should be a real upgrade, not to manufacture resistance to it\u2026 or carrying the potential vulnerable cryptography within your proposal.</p>",
   "post_number": 141,
   "post_type": 1,
-  "posts_count": 139,
+  "posts_count": 159,
   "updated_at": "2026-12-22T02:46:02.670Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 0,
-  "reads": 40,
-  "readers_count": 39,
-  "score": 23.0,
+  "incoming_link_count": 1,
+  "reads": 77,
+  "readers_count": 76,
+  "score": 50.4,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

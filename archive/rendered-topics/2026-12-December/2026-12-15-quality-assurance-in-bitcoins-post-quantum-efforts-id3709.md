@@ -392,3 +392,42 @@ Thank you for this post! I opened a [draft PR](https://github.com/bitcoinfuzz/bi
 
 -------------------------
 
+bruno | 2026-12-22 11:09:38 UTC | #5
+
+Hi Bruce,
+
+Thanks for sharing this! I agree that comparing the exact set of recovered outpoints provides a stronger test oracle.
+
+I also found it particularly interesting that, in your standalone example, 124 incomplete scans still recovered the exact expected set of outputs. This suggests that even exact set equality can mask gaps in discovery coverage.
+
+I think it would be useful to explicitly distinguish three properties in the recovery suite:
+- Discovery correctness: Does the restored wallet recover exactly the expected set of unspent outpoints?
+- Discovery coverage: Has the wallet examined all the derivation paths and transaction history required by the fixture?
+- Spendability: Can the restored wallet successfully spend each expected output through the intended post-quantum recovery path under the simulated failure conditions?
+Another interesting direction would be to use property-based testing to generate different transaction histories, including change outputs, varying derivation indices, and spending patterns, while maintaining an independent model of the expected UTXO set.
+
+This would also help distinguish failures in wallet discovery from failures in reconstructing and satisfying the post-quantum spending conditions.
+
+-------------------------
+
+bruno | 2026-12-22 11:09:51 UTC | #6
+
+Thanks, I'm going to review it.
+
+-------------------------
+
+bruce-104 | 2026-12-22 13:59:40 UTC | #7
+
+Thanks Bruno.
+
+I agree that discovery coverage needs to be checked separately from discovery correctness. Recovering the expected outputs doesn't necessarily establish that the scan was complete.
+
+I'm extending the recovery tests to report each of the three properties separately. The next step is to verify recovery and spendability across two independent wallet implementations, once compatible implementations are available.
+
+I'll let you know how this progresses.
+
+Thanks,
+Bruce
+
+-------------------------
+

@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"show1225\" data-post=\"137\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/s/a183cd/48.png\" class=\"avatar\"> show1225:</div>\n<blockquote>\n<p>Could we make mandatory PQC leaves + ECC leaves design back to Waystone (<strong>without expected disablement of ECC leaves</strong>)?</p>\n</blockquote>\n</aside>\n<p>The entire point of expected disabling was incentivizing people to have PQC leaves, so that the actual disabling - if need be - isn\u2019t confiscatory. We can\u2019t make PQC leaves mandatory.</p>",
   "post_number": 139,
   "post_type": 1,
-  "posts_count": 139,
+  "posts_count": 159,
   "updated_at": "2026-12-21T23:22:07.777Z",
   "reply_count": 0,
   "reply_to_post_number": 137,
   "quote_count": 1,
-  "incoming_link_count": 1,
-  "reads": 51,
-  "readers_count": 50,
-  "score": 45.2,
+  "incoming_link_count": 5,
+  "reads": 82,
+  "readers_count": 81,
+  "score": 86.4,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

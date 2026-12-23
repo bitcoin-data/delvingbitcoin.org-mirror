@@ -1638,3 +1638,11 @@ HNDL is essentially free if you wait long enough. The billion dollars is what le
 
 -------------------------
 
+ChiliChilton | 2026-12-22 19:03:18 UTC | #86
+
+Reply to sjors on urgency
+
+Agree completely that Anthropic's $100M–$1B estimate and the NYT wording shouldn't be treated as proof of imminent forgery without independent cryptanalysis. The "quickly" argument doesn't require imminent forgery, though — it depends on **lead time**: soft-fork activation, wallet/HSM hardening (especially if stateful SHRINCS is involved), and migrating exposed UTXOs take years. If we wait until a reproducible attack is public, lead time collapses to zero. Preparing P2MR + P-521 + stateless PQ options now is a hedge against long migration latency, not a bet that `k1` breaks next quarter.
+
+-------------------------
+

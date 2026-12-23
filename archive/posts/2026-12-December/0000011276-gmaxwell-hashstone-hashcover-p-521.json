@@ -7,15 +7,15 @@
   "cooked": "<p>I suspect the public discourse on all this is tainted by a clash between two minority groups:</p>\n<ol>\n<li>\n<p>people and businesses that are stuck coping and defending short term market price by downplaying concerns of K1\u2019s security and overplaying the practical effect of mitigation like trying to conceal the pubkey purely because they literally have no other option than using k1 at the moment. \u2013 it\u2019s the best they can do right now, no surprise some people are committed to the position that it\u2019s enough!</p>\n</li>\n<li>\n<p>People who are anxious and are catastophizing concerns about k1 security in ways that actively contradict the best available information and if anything are wildly pessimistic without supporting justification and overly dismissive of techniques that likely provide some benefit for some users (e.g. avoiding reuse, breaking up larger outputs, and avoiding pubkey disclosure where not needed), partially in an attempt to compensate for the exaggerations of the other group. \u2026and maybe a bit because prime field ECC security story was very stable for atypically long some people have just never really experienced a cryptosystem break/weakening before.</p>\n</li>\n</ol>\n<p>Everyone should keep in mind all these discussions (here and in the twit verse) are tiny little bubbles, and won\u2019t be representative of behavior in a bigger audience or when people actually have choices available for how they secure their coins.</p>\n<p>Both sides of this are fatiguing people, creating unnecessary political risk, and potentially slowing deployment of new choices which essentially everyone wants to have.</p>\n<p>To the first: Stop selling, insisting k1 is safe is making <em>this</em> audience more afraid of it. To the second: have some faith. Bitcoin doesn\u2019t work if most of the people  are idiots most of the time, we can give people choices and it will be okay.. and if it\u2019s not it was doomed to begin with. <img src=\"https://delvingbitcoin.org/images/emoji/twitter/slight_smile.png?v=16\" title=\":slight_smile:\" class=\"emoji\" alt=\":slight_smile:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>",
   "post_number": 90,
   "post_type": 1,
-  "posts_count": 196,
+  "posts_count": 241,
   "updated_at": "2026-12-22T02:16:32.977Z",
   "reply_count": 2,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 2,
-  "reads": 55,
-  "readers_count": 54,
-  "score": 166.0,
+  "reads": 75,
+  "readers_count": 74,
+  "score": 215.0,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 7
+      "count": 10
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 7
+      "count": 10
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 7,
+  "reaction_users_count": 10,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

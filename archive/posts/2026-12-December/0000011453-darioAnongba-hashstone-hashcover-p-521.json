@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"cmd\" data-post=\"194\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/cmd/48/388_2.png\" class=\"avatar\"> cmd:</div>\n<blockquote>\n<p>I think both sides are at an impasse.</p>\n</blockquote>\n</aside>\n<p>I wouldn\u2019t say this yet. Most of the conversation has been monopolised by a handful of accounts here, most among them are not authors of the proposal (and sound like bots?)</p>\n<p>In the grand scheme of the proposal, we\u2019re only discussing a tiny discrepancy and we yet have to hear from the other Waystone authors.</p>\n<p>I say we give it time</p>",
   "post_number": 196,
   "post_type": 1,
-  "posts_count": 196,
+  "posts_count": 241,
   "updated_at": "2026-12-22T10:46:24.900Z",
   "reply_count": 0,
   "reply_to_post_number": 194,
   "quote_count": 1,
-  "incoming_link_count": 0,
-  "reads": 4,
-  "readers_count": 3,
-  "score": 0,
+  "incoming_link_count": 4,
+  "reads": 72,
+  "readers_count": 71,
+  "score": 64.4,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"cmd, post:194, topic:3835\"]\nI think both sides are at an impasse.\n\n[/quote]\n\nI wouldn't say this yet. Most of the conversation has been monopolised by a handful of accounts here, most among them are not authors of the proposal (and sound like bots?) \n\nIn the grand scheme of the proposal, we're only discussing a tiny discrepancy and we yet have to hear from the other Waystone authors. \n\nI say we give it time",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,20 @@
   "excerpt": "I wouldn\u2019t say this yet. Most of the conversation has been monopolised by a handful of accounts here, most among them are not authors of the proposal (and sound like bots?) \nIn the grand scheme of the proposal, we\u2019re only discussing a tiny discrepancy and we yet have to hear from the other Waystone&hellip;",
   "truncated": true,
   "post_url": "/t/hashstone-hashcover-p-521/3835/196",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 2
+    },
+    {
+      "id": "robot",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

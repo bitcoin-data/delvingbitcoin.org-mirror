@@ -1,0 +1,64 @@
+{
+  "id": 3953,
+  "title": "Freestone: opt-in Tripwire per leaf on top of Hashstone?",
+  "fancy_title": "Freestone: opt-in Tripwire per leaf on top of Hashstone?",
+  "slug": "freestone-opt-in-tripwire-per-leaf-on-top-of-hashstone",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-22T16:42:03.092Z",
+  "last_posted_at": "2026-12-22T19:01:26.491Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 2,
+  "views": 100,
+  "participant_count": 2,
+  "word_count": 581,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 90,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 90,
+      "username": "MiguelMedeiros",
+      "name": "Miguel Medeiros",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/miguelmedeiros/{size}/80_2.png"
+    },
+    "last_poster": {
+      "id": 2212,
+      "username": "ChiliChilton",
+      "name": "Chili Chilton",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/chilichilton/{size}/3162_2.png"
+    },
+    "participants": [
+      {
+        "id": 90,
+        "username": "MiguelMedeiros",
+        "name": "Miguel Medeiros",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/miguelmedeiros/{size}/80_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 2212,
+        "username": "ChiliChilton",
+        "name": "Chili Chilton",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/chilichilton/{size}/3162_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -429,3 +429,276 @@ For the data table, the number of ECC-only `bc1z` outputs is one more thing nobo
 
 -------------------------
 
+shridlock | 2026-12-22 13:19:56 UTC | #25
+
+one source to fix, in "exposure off the bitcoin chain". the 129,653 BTC at block 979,179 is from [my list](https://delvingbitcoin.org/t/3255/12), and ChainQuery's report credits it too. at block 980,869 (20 dec) it's 123,091 BTC on 111,152 addresses
+
+it counts P2PKH and P2WPKH addresses whose key was used on another chain and never shown on bitcoin. Bitcoin Cash was read once by my own node, to 6 dec. Litecoin, Dogecoin, Dash and Zcash are from public datasets that end earlier. other forks are not read, so it's a lower bound
+
+-------------------------
+
+jonathanbulkeley | 2026-12-22 13:26:28 UTC | #26
+
+[quote="shridlock, post:25, topic:3834"]
+one source to fix, in “exposure off the bitcoin chain”. the 129,653 BTC at block 979,179 is from [my list](https://delvingbitcoin.org/t/3255/12), and ChainQuery’s report credits it too.
+
+[/quote]
+
+Thanks for the correction, and sorry for the wrong credit. I'll update the row to your list, with the newer figure of 123,091 BTC on 111,152 addresses at block 980,869 (20 December), when I post the data from the census run, which is chugging along now.
+
+-------------------------
+
+LearnBitcoin.com | 2026-12-22 14:09:46 UTC | #27
+
+@jonathanbulkeley @AntPower three things: a correction to our post 15, the edge cases we left open there, and the coin-age column.
+
+**Correction.** In post 15 we wrote that P2PK, bare multisig and P2TR outputs always count. For bare multisig that is wrong, and thanks to Jonathan for catching it. The report has the rule that applies: the walker records a bare multisig output as exposed from the moment it is created, but its balance never reaches the BTC total. So the 5,623,418 BTC at block 980,886 is:
+
+- Always exposed, 1,863,660 BTC: P2PK (1,694,376) and P2TR (169,284), nothing else.
+- Exposed by a spend, 3,759,758 BTC: P2PKH, P2WPKH, P2SH and P2WSH addresses.
+
+**Bare multisig at block 980,886**, every key slot checked against the curve. That is 2,568,398 outputs holding 60.1 BTC, and none of it is in our total.
+
+| Key slots | Outputs | BTC |
+|---|---|---|
+| Every slot a valid key | 1,653,845 | 43.77 |
+| Some valid, some not | 895,154 | 16.26 |
+| No valid key | 19,384 | 0.08 |
+| Malformed | 15 | 0.0001 |
+
+The mixed row by shape: 1 valid of 2 is 118,238 outputs and 9.95 BTC, 1 valid of 3 is 258,075 and 2.09 BTC, 2 valid of 3 is 518,841 and 4.21 BTC. A caution on the top row: a curve check passes random data about half the time, so it includes data-carrying outputs whose payload happens to be a valid x-coordinate.
+
+**Keys that are not valid points**, same block:
+
+| Case | Outputs | BTC | In our total |
+|---|---|---|---|
+| P2TR, x not on the curve | 74 | 0.0844 | Yes |
+| of which all-zero | 12 | 0.00009 | Yes |
+| P2PK, compressed key, x not on the curve | 5 | 0.00027 | Yes |
+| P2PK, hybrid key (0x06/0x07) | 5 | 0.00003 | No |
+| P2PK, 0x04 key not on the curve | 22 | 0.00099 | No |
+
+The walker does no curve check of its own. One of the five hybrid keys is a valid point (2,817 sats), so we miss that output. Against a rule of "at least one valid key", we count about 0.085 BTC too much on these and up to 60 BTC too little on bare multisig. On 5.62M BTC that is 0.001%.
+
+**Coin age.** The column will be in the walk starting with Sunday's snapshot, December 27. So your census can use the same bands: coin age is the snapshot's block height minus the height of the block that created the output, counted in blocks, with a year taken as 52,560 blocks. The bands are under 52,560 blocks, 52,560 to 262,799, 262,800 to 525,599, and 525,600 or more. Each band is split into always exposed and exposed by a spend, and the four bands sum to the snapshot's total. We'll post the table with its block height after Sunday's walk.
+
+-------------------------
+
+jonathanbulkeley | 2026-12-22 14:19:09 UTC | #28
+
+[quote="LearnBitcoin.com, post:27, topic:3834"]
+three things: a correction to our post 15, the edge cases we left open there, and the coin-age column.
+
+[/quote]
+
+@LearnBitcoin.com That settles it. Thanks for the speedy response, and for the curve breakdown. @AntPower, it answers the edge cases you raised: together they come to about 0.001% of the total, so the method question is closed for the BTC figures.
+
+Our 981,048 census runs with its own curve check on, so I'll post its breakdown next to yours with the updated table hopefully this afternoon (it took a while to run). It's a key-level count rather than an address-level one, so any differences should show where the two methods part ways.
+
+-------------------------
+
+jonathanbulkeley | 2026-12-23 10:00:56 UTC | #29
+
+**December 21-22 Census Summary**
+
+**In brief**
+
+The total of about 5.6M exposed BTC and the broad story of the December drop are already public from Glassnode, ChainQuery and Darkfost. This census, run for this thread, confirms them at block 981,048, with 5.62M BTC exposed, 27.9% of the value in the UTXO set. The net fall of 1.55M BTC since November 8 combines about 2.53M less exposed value in coins created before November 8 with 0.98M of new exposure in coins created since. Three things here look to be new.
+
+* **Coin age and cohort, from an open tool.** Net exposed value in coins created in roughly the 11 months before November 8 fell 58% in six weeks, while in coins ten years or older it fell 1.6%. Anyone can rerun the split with duncan0k's tools and the patch below.
+* **Concentration by script.** 428 scripts holding at least 1,000 BTC each account for 43% of all exposed value, and in coins under a year old, 289 scripts hold 71% of it. In coins ten years or older, 1.88M exposed scripts hold 2.02M BTC, mostly P2PK by value, and it takes about 100,000 of them to reach 99.5% of that value. Scripts are not holders in either cohort, and old P2PK coins may sit with far fewer holders than scripts, as the Satoshi-era coins suggest.
+* **A match against exchanges' own published addresses.** Addresses on the lists Binance, OKX and Bitfinex publish hold at least 418,400 exposed BTC on December 21, and none of that matched value is in coins ten years or older. The lists predate the snapshot, and Coinbase publishes no list. Coinbase is being asked to share its data, so the age bands can be filled in.
+
+A fair read is that migration by the controllers of a few hundred large scripts, to output types not exposed by form and without reusing revealed keys or scripts, could remove much of the young exposure. The harder protocol question is coins whose controllers cannot or will not act, though this census cannot identify those coins or say why they remain exposed.
+
+The details follow in that order, with the census checks and the updated table of all sources after them.
+
+**Coin age at 981,048**
+
+Coin age here is the snapshot height minus the height of the block that created the output, with a year taken as 52,560 blocks. The bands are under 52,560 blocks, 52,560 to 262,799, 262,800 to 525,599, and 525,600 or more. This is the definition and the bands ChainQuery (@LearnBitcoin.com) gave in post 27 for the coin-age column it will add from its December 27 snapshot, and it differs from their exposure-age measure, which counts from the block that first revealed the key. Each band is split into outputs exposed by their form (P2PK, P2TR, bare multisig) and outputs exposed by a spend revealing the key or script:
+
+| Coin age | Exposed by form | Exposed by a spend | Total | Share |
+|----|----|----|----|----|
+| Under 1 year | 113,288 | 2,031,574 | 2,144,862 | 38.2% |
+| 1 to 5 years | 54,710 | 1,071,236 | 1,125,946 | 20.0% |
+| 5 to 10 years | 225 | 321,814 | 322,040 | 5.7% |
+| 10 years or more | 1,694,146 | 330,024 | 2,024,170 | 36.0% |
+
+The four bands add up to the full census to the satoshi, in coin count, total value and exposed value. About 58% of exposed BTC is in outputs less than five years old. Exposed outputs ten years or older account for 2.02M BTC, of which about 1.69M is P2PK.
+
+All figures and changes are rounded independently to the nearest BTC from exact satoshi results, so displayed parts, totals and changes can differ by 1 BTC from arithmetic on the rounded figures.
+
+**How exposed value changed by creation cohort**
+
+The unspent outputs at each snapshot are grouped by the height that created them, with the cohort boundaries fixed between snapshots:
+
+| Coins (age on Dec 21) | Nov 8 | Dec 21 | Change |
+|----|----|----|----|
+| Created in the 11 months before Nov 8 | 2,803,531 | 1,167,303 | −1,636,227 |
+| 1 to 5 years old | 1,637,652 | 1,125,946 | −511,706 |
+| 5 to 10 years old | 666,979 | 322,040 | −344,940 |
+| 10 years or more | 2,056,592 | 2,024,170 | −32,423 |
+| Created since Nov 8 | — | 977,559 | +977,559 |
+
+Across the cohorts created before November 8, exposed value was 2.53M BTC lower on December 21, while outputs created since then held 0.98M BTC of exposed value. These are net changes, not a tracing of individual coins. A spent output disappears, and an older output can become exposed when another spend reveals its key or script.
+
+Of the 3.91M BTC in outputs created since November 8 and still unspent, 25% is classified as exposed:
+
+| Type | Exposed | Created since Nov 8 | Share |
+|----|----|----|----|
+| P2WPKH | 479,195 | 2,690,539 | 18% |
+| P2WSH | 193,758 | 581,954 | 33% |
+| P2PKH | 136,345 | 210,819 | 65% |
+| P2SH | 119,872 | 375,779 | 32% |
+| P2TR | 48,389 | 48,389 | 100% |
+
+About 75% of this value is not classified as exposed under the census rules. The exposed quarter consists of P2TR outputs, exposed by form, and outputs whose key or script was revealed by a spend, whether before or after the coins arrived. The 65% for P2PKH and about a third for P2WSH and P2SH are consistent with continued address and script reuse in new outputs. They do not prove it, because the census is key-level, so a key revealed by a spend of another output type also counts. P2TR's 100% is structural.
+
+**How concentrated it is, and how much sits at published exchange addresses**
+
+Here a "script" is one distinct locking script (scriptPubKey). The census groups coins by output type and program, which identifies the script exactly: the hash for the hashed types, the output key for P2TR, the public key for P2PK, and a hash of the whole script for bare multisig. For P2PK, the compressed and uncompressed encodings of the same public key count separately, because they are different scripts and the census keys them by the serialized script bytes. Scripts are ranked by their exposed value within each row of the table. Grouping exposed value by script shows that exposure in young coins sits in a small number of very large scripts, while old exposure is spread thinly:
+
+| Coin age | Exposed scripts | Share in the 100 largest scripts | Scripts holding at least 1,000 BTC | At published exchange addresses |
+|----|----|----|----|----|
+| Under 1 year | 3.10M | 57.8% | 289, holding 71.3% | 267,857 |
+| 1 to 5 years | 9.73M | 58.8% | 77, holding 56.9% | 150,495 |
+| 5 to 10 years | 2.65M | 50.7% | 37, holding 39.2% | 49 |
+| 10 years or more | 1.88M | 7.0% | 35, holding 5.0% | 0 |
+| All | 16.68M | 33.2% | 428, holding 43.2% | 418,400 |
+
+A script can hold outputs in more than one age band, so the band rows overlap and do not add to the All row, which counts each script once across the census.
+
+The 428 scripts holding at least 1,000 BTC each account for 2.43M BTC, and the 44 holding at least 10,000 BTC account for 1.54M (27.5%). In the under-one-year cohort, 289 scripts of that size hold 71.3% of the exposed value, so if whoever controls them can and chooses to move those balances to output types not exposed by form (so not P2TR) without reusing revealed keys or scripts, most of that cohort's exposure could be removed. A script is not a holder, and one holder can control many scripts. That applies to the oldest cohort too. Early P2PK outputs are single-key scripts. Glassnode's dashboard, as of December 22, attributes 1.10M BTC in P2PK outputs to Satoshi, against 1.69M BTC of P2PK in this census. That attribution is Glassnode's, not this census's, and the outputs it covers have not been checked here. It illustrates why a script count should not be read as a count of holders, since many old P2PK scripts could belong to far fewer controllers. In coins ten years or older, the 1,000 largest scripts hold only 12%, and, ranked within that cohort, it takes about 100,000 scripts to reach 99.5% of its exposed value, most of it P2PK by value.
+
+To see how much of this is at exchanges, the census was matched against the addresses three exchanges publish in their proof-of-reserves files:
+
+| Exchange (list date) | Listed addresses still exposed | BTC on the list at its date | Exposed at those addresses on Dec 21 |
+|----|----|----|----|
+| Binance (Dec 1, block 978,255) | 35 of 71 | 633,637 | 134,664 |
+| OKX (Nov 1, block 973,994) | 3,772 of 6,724 | 162,592 | 115,326 |
+| Bitfinex (published list) | 3 of 3 | not stated | 168,410 |
+
+The lists predate the snapshot (OKX November 1, Binance December 1, Bitfinex undated), and Binance was moving coins in early December, so the figures describe these addresses on December 21, not each exchange's position. These are minimum identified balances at the published addresses, not estimates of each exchange's total exposed holdings, and a published address shows what the exchange listed at its date, not proof of control on December 21. Binance's deposit-address file lists no BTC on the Bitcoin network. No address appears in more than one list, so the 418,400 BTC total counts each once. Together the listed addresses hold 49 BTC of exposed coins aged five to ten years and none ten years or older. Of the 1.86M BTC in the 100 largest exposed scripts, 368,110 is at these published addresses. Coinbase publishes no address list, so its share cannot be measured this way. Gate, Bitget and Kraken publish proof-of-reserves reports, but no public BTC address list for them turned up on December 23.
+
+If exchanges can manage migration through their own custody systems, as they have every reason to, the harder protocol question is exposed coins outside them, especially where their controllers cannot or will not act. Assuming the matched balances are still exchange-controlled, the published-address match gives an upper bound on the exposed value outside those addresses:
+
+| Coin age | Exposed | At published exchange addresses | Outside published exchange addresses |
+|----|----|----|----|
+| Under 1 year | 2,144,862 | 267,857 | 1,877,005 |
+| 1 to 5 years | 1,125,946 | 150,495 | 975,451 |
+| 5 to 10 years | 322,040 | 49 | 321,991 |
+| 10 years or more | 2,024,170 | 0 | 2,024,170 |
+| Total | 5,617,017 | 418,400 | 5,198,617 |
+
+Removing the published exchange addresses leaves 5.20M BTC. This is not a measure of holdings outside exchanges, since the lists are incomplete and Coinbase publishes none. Glassnode labels 1.62M exposed BTC as held at exchanges on December 21, and subtracting that from its 5.59M leaves about 4.0M, though its labels are not public and not split by coin age. In the published-address match, none of the 2.02M BTC in exposed outputs ten years or older is at a listed exchange address. Glassnode's labels cannot show the same for that cohort.
+
+**The census at 981,048, and how it was checked**
+
+The first step was an independent reproduction of duncan0k's 975,019 result. A freshly synced archival node and his published tools at commit 85be9f3 matched all six of his table checksums and his stats hash byte for byte, and his exposed total to the satoshi. The same tools were then run at block 981,048, changing only the height and block hash the census tool has built in. On that one method, exposed value fell by 1,547,737 BTC in six weeks, from 7,164,754 (35.6% of the value in the UTXO set) to 5,617,017 (27.9%).
+
+| Type | Nov 8 (975,019) | Dec 21 (981,048) | Change |
+|----|----|----|----|
+| P2WPKH | 2,137,832 | 1,494,061 | −643,771 |
+| P2SH | 1,177,705 | 555,755 | −621,950 |
+| P2PKH | 1,162,511 | 925,688 | −236,823 |
+| P2TR | 222,545 | 168,191 | −54,355 |
+| P2PK | 1,714,619 | 1,694,119 | −20,500 |
+| P2WSH | 749,474 | 779,144 | +29,670 |
+| Bare multisig | 68 | 60 | −8 |
+| Total | 7,164,754 | 5,617,017 | −1,547,737 |
+
+The 20,500 BTC net fall in P2PK is numerically close to the 20,250 and 20,000 BTC early-miner movements CryptoQuant and ChainQuery reported, which is a useful cross-check rather than a tracing of the same coins. ChainQuery's address-level count 162 blocks earlier is 6,401 BTC (0.1%) above this census, with a different method. Split by form and by spend, the census figures at 981,048 are 1,862,370 and 3,754,647 BTC, against Glassnode's 1.86M structural (P2PK and Taproot) and 3.73M from address reuse for December 21. The categories are close but not identical, since the census's by-form figure also includes 60 BTC of bare multisig.
+
+**Exposed supply, all sources**
+
+| Source | Snapshot | Exposed BTC | Method |
+|----|----|----|----|
+| duncan0k census | block 975,019 (Nov 8) | 7,164,754 | Key-level, links every form of a key |
+| arXiv 2612.26891 (published Dec 16) | Nov 30 | 7.24M | Key-level, BIP 362 rules; matches duncan0k per type at 975,019 |
+| ChainQuery | Dec 6 | 7,185,508 | Address-level: an address registry joined to a UTXO walk; compressed P2PK linked to its legacy address, no other linking across forms; bare multisig recorded but left out of the BTC total (their correction, post 27) |
+| Glassnode, CryptoQuant | Dec 3 → Dec 13 | ≈7.27M → ≈6.35M | Headline estimates; methods not fully published; may not be independent |
+| arXiv 2612.26891 | Dec 13 | 6.36M | Same method as its Nov 30 count |
+| ChainQuery | Dec 13, block 979,930 | 6,355,260 | As above |
+| ChainQuery | Dec 20, block 980,886 | 5,623,418 | As above |
+| Darkfost | Dec 21 | 5,612,930 | Address-level, by his description |
+| Glassnode | Dec 21 | 5.59M | 1.86M structural (P2PK, Taproot) and 3.73M from address reuse; method not published |
+| duncan0k's census, rerun | block 981,048 (Dec 21) | 5,617,017 | Same tools and method as at 975,019 |
+
+**Other figures**
+
+* **Who moved.** CryptoQuant attributes about three quarters of the early-December fall to Binance (506,400 BTC) and Upbit (200,000), and labels 1.39M exposed BTC still at exchanges on December 13. ChainQuery finds 91% of the December 13–20 fall was reused P2WPKH (post 15).
+* **How long keys have been public** (ChainQuery, December 20). 46.5% of exposed BTC sits behind keys public for five years or more, and 143,767 BTC became exposed within the last 30 days. This is exposure age, not coin age.
+* **Dormant is not lost.** CryptoQuant reported 20,250 BTC moved from 405 early block rewards between December 3 and 10. ChainQuery's own read of the coinbase outputs finds 20,000 BTC from 400 rewards between December 3 and 9.
+* **Exposure off the Bitcoin chain.** 123,091 BTC on 111,152 addresses at block 980,869 (December 20) sits behind P2PKH and P2WPKH keys that have signed on another chain but never on Bitcoin. Source: @shridlock (post 25), from his list (Delving 3255), which ChainQuery's report also uses. It is a lower bound, since only Bitcoin Cash, Litecoin, Dogecoin, Dash and Zcash are read.
+* **Edge cases in counting.** The curve check at 981,048 agrees with ChainQuery's: P2TR keys not on the curve come to 74 outputs and 0.0844 BTC in both, and bare multisig with no valid key to 19,379 outputs and 0.081 BTC in this census (19,384 in theirs). This census finds 472 P2PK outputs (0.0017 BTC) with invalid keys where ChainQuery lists 32, which looks like a difference in what each counts as P2PK. Together these edge-case outputs hold about 0.17 BTC. A further known classification difference is bare multisig. This census includes about 60 BTC in outputs with a valid key in a multisig slot, while ChainQuery excludes bare multisig from its BTC total (post 27).
+* **Dormant holdings and warnings.** Unchanged from the opening post (Bitcoin Magazine, CryptoQuant, Chainalysis and arXiv 2612.23015).
+
+**Still missing.** Distinct holders behind dormant coins, exposure through xpubs and similar off-chain leaks, coins held up by insolvency, lost cosigners or inheritance, and elliptic-curve-only spending paths inside new output types, which may not be visible until a spend reveals them (raised by @panicfarm in post 22). Age-band data from Coinbase and the other exchanges is missing too. Any ideas for sourcing any of the above would be very helpful.
+
+Thanks to @Danblitz, @Phlebas, @AntPower, @LearnBitcoin.com, @panicfarm and @shridlock for the discussion and data so far.
+
+@duncan0k, the 981,048 runs used your tools with only the height and block hash changed, plus a filter on coin age for the age split; the patch is below. A second pair of eyes from you would be very welcome.
+
+For full disclosure, this took a lot to put together and leaned heavily on LLM help to get it done in a timely fashion.
+
+\[details="The two patches to tools/utxo-census/src/lib.rs"\] Height: `HEIGHT` 975019 → 981048, `BASE_HASH` → 00000000000000000001bc05beb684ece1fece3177f5ac9cdb44244e9d10425c, and the two strings that name the height.
+
+Age filter (unset, the tool behaves exactly as before; your 23 tests pass):
+
+```
++    let min_age: u64 = std::env::var("CENSUS_MIN_AGE").ok().and_then(|v| v.parse().ok()).unwrap_or(0);
++    let max_age: u64 = std::env::var("CENSUS_MAX_AGE").ok().and_then(|v| v.parse().ok()).unwrap_or(u64::MAX);
+...
+             let script = decompress_script(&mut reader)?;
++            let age = HEIGHT - (code >> 1);
++            if age < min_age || age > max_age { parsed += 1; continue; }
+```
+
+Bands were run as inclusive ranges 0–52,559, 52,560–262,799, 262,800–525,599 and 525,600 or more. Malformed values fall back to the defaults, so each run's startup log line is the record of the band actually used. All four runs use the same snapshot and the same scan tables. The filter selects coins by creation height only and does not touch the tables or the exposure test, and each coin's exposure depends only on its own key or script and those tables, so the four disjoint bands partition the full result. Their coin counts, values and exposed values each sum exactly to the full census, and the startup log of every run prints the band it used, all as listed here. Address dump (for the concentration and exchange tables): an optional `CENSUS_DUMP=<file>` writes one line per exposed script (class, program or key in hex, coin count, satoshis) from the existing join, without changing any total. In each band the dump's coin count and satoshis equal that run's exposed totals exactly. Exchange lists: Binance PR01DEC26 hot and cold wallets plus its additional BTC list (BTC network rows, 71 addresses, sha256 ec226cc8…0cab8); OKX reserves report 508756245 (BTC network rows, 6,724 addresses, sha256 c4fd3ad7…4c5759); Bitfinex's wallets.txt in bitfinexcom/pub (the three BTC lines, sha256 b5136c5b…64bc8b). The matching script decodes each address to the census's class and program and warns on any address listed twice; none was. \[/details\]
+
+---
+
+## Part 2 — for the reviewer: how each number was produced, and the checks
+
+**Environment.** GCP VM `btc-census`. Bitcoin Core v32.1.0 (official tarball, SHA256SUMS verified), full archival sync from genesis, `blocksxor=0`. duncan0k/btc-exposure-index at commit 85be9f3: btc-indexer 59 tests pass (1 ignored), self-test "All 128 test vectors verified", utxo-census 23 tests pass.
+
+**975,019 reproduction.**
+
+* Chain list exported to 975,019; last line = his block hash 0000…a1dae6.
+* Scan phase 1: 975,020 blocks, 1,476,123,483 transactions (his README's expected line). Unique published x-coordinates 1,776,932,637 = his `btc-indexer-stats.json`.
+* All six table SHA-256 values in his docs/extraction-rules.md §5.5: OK. Normalised `stats.json` hash: 2757785e8c344efc49e6ea4e632063eda0c0498031e6d8896e5cf21cf792cd3c, as published.
+* `dumptxoutset rollback=975019`: 163,658,747 coins, base hash 0000…a1dae6, nChainTx 1,476,123,483; txoutset_hash 4331da7969c9357813729a743849f577cb056fedd87babf89d44ad0b29cc5026.
+* utxo-census over these: exposed 7,164,754.11893473 of 20,109,207.36373994 BTC. Field-by-field diff against his `results/975019/utxo-census-stats.json`: identical except `tool_version` and the curve-check fields (he ran with `--check-curve`, our reproduction did not). Since every exposed figure matched his with-curve-check output, the flag does not change exposed totals; the 981,048 run used `--check-curve`, as he did.
+
+**981,048 run.**
+
+* H = tip − 100 at the time (tip 981,148). Block 981,048 hash 00000000000000000001bc05beb684ece1fece3177f5ac9cdb44244e9d10425c, block time 2026-12-21 09:43:46 UTC.
+* `dumptxoutset rollback=981048`: 161,007,216 coins; txoutset_hash 51ca3f1f5379410aa4308d19a08d9d2bda1d13db0efe5337fea8415e2be8b586; nChainTx 1,500,429,825.
+* Scan to 981,048: phase 1 = 981,049 blocks, 1,500,429,825 transactions (equals the snapshot's nChainTx). Unique published x-coordinates 1,791,313,471.
+* Census tool patch: in `tools/utxo-census/src/lib.rs`, `HEIGHT` 975019 → 981048, `BASE_HASH` → the 981,048 hash, and the two strings naming the height. Nothing else. Run with `--check-curve`.
+* Result: exposed 5,617,017.05968381 of 20,128,047.94153371 BTC (27.91%). Supply increase 18,840.58 BTC over 6,029 blocks, consistent with a 3.125 BTC subsidy.
+
+**Coin-age split.**
+
+* Patch (about 10 lines): two optional environment variables `CENSUS_MIN_AGE` and `CENSUS_MAX_AGE`; in parse, after reading each coin, coins whose age (`HEIGHT − creation height`) is outside the band are skipped. Unset, the tool behaves exactly as before (23 tests pass with the patch).
+* Why this is valid: in utxo-census, a coin's exposure is decided only by looking up its own key or script hash in the scan's tables (function `join`), or by its class for P2PK, P2TR and bare multisig. It never depends on other coins in the UTXO set. The cross-program step (`cross_program`) only reports keys found in both P2PKH and P2WPKH and does not change any exposed total. So running the census once per band partitions the result.
+* Checks: the four bands' coin counts sum to 161,007,216, their amounts to 2,012,804,794,153,371 sats, and their exposed amounts to 5,617,017.05968381 BTC, each equal to the full census.
+
+**Movement by cohort.**
+
+* Cohorts are fixed creation-height ranges: ≥928,489; 718,249–928,488; 455,449–718,248; ≤455,448 (the 981,048 bands translated to heights). At 975,019 they are ages 0–46,530; 46,531–256,770; 256,771–519,570; ≥519,571, run with the age-patched original tool (built-in height 975,019).
+* Check: the four 975,019 cohorts sum to 7,164,754.11893473 BTC, equal to duncan0k's total.
+* "Created since Nov 8" = ages 0–6,028 at 981,048 (creation heights 975,020–981,048), run against the 981,048 tables.
+* Interpretation limits: (1) each change is net, since an older unexposed coin can become exposed when a spend from its address or key reveals it; (2) the census does not identify holders, so "who moved" comes only from CryptoQuant's labels; (3) for the hashed types, a coin created after November 8 and unspent at 981,048 is exposed only because a spend from the same address or key, before or after the coin arrived, revealed the key; the census cannot say which came first. For P2TR it is exposure by form.
+
+**Claims in the post that are interpretation, not measurement.**
+
+* "about 75% is not classified as exposed": a classification of outputs created since Nov 8 and still unspent, not a tracing of the coins that moved and not proof that no key was ever disclosed elsewhere.
+* "the P2PK fall is close to the early-miner movement": −20,500 BTC versus 20,250 (CryptoQuant) and 20,000 (ChainQuery); not a traced match.
+* "6,401 BTC (0.1%) above ours": different methods and 162 blocks apart; no claim about which part is method and which is movement.
+* "consistent with continued address and script reuse": exposure of new P2PKH, P2SH and P2WSH outputs fits reuse, but a key revealed through another output type also counts.
+* "1.10M BTC attributed to Satoshi": Glassnode's attribution, not ours; we did not check which P2PK outputs it covers.
+* "A fair read" in the brief: opinion. The census shows scripts, not controllers, and cannot show whether keys are lost or owners will act.
+
+-------------------------
+

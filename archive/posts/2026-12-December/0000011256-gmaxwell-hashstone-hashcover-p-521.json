@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"Specter1\" data-post=\"68\" data-topic=\"3835\" data-full=\"true\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/specter1/48/3098_2.png\" class=\"avatar\"> Specter1:</div>\n<blockquote>\n<p>At what point does an individual risk become a systemic one? Or do you believe that no amount of individual exposure to a potential secp256k1 break could constitute a systemic risk to Bitcoin?</p>\n</blockquote>\n</aside>\n<p>No amount of risk that a user understood and voluntarily chose is a systematic risk, and restricting the protocol is the wrong move to solve an education problem.  No matter what any of us do, users can always choose to eat the suppository in spite the big red notice.</p>\n<aside class=\"quote no-group\" data-username=\"moonsettler\" data-post=\"69\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/moonsettler/48/38_2.png\" class=\"avatar\"> moonsettler:</div>\n<blockquote>\n<p>spend time optionality</p>\n</blockquote>\n</aside>\n<p>Though the text there doesn\u2019t suggest there would be an r1 option and the wallet should be encouraged otherwise to preserve spend time choice, if there is already a shrincs branch it would be free to include an r1 option under the same branch.</p>",
   "post_number": 72,
   "post_type": 1,
-  "posts_count": 196,
+  "posts_count": 241,
   "updated_at": "2026-12-21T22:30:38.119Z",
   "reply_count": 1,
   "reply_to_post_number": 68,
   "quote_count": 2,
   "incoming_link_count": 0,
-  "reads": 65,
-  "readers_count": 64,
-  "score": 108.0,
+  "reads": 84,
+  "readers_count": 83,
+  "score": 126.8,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 6
+      "count": 7
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 5
+      "count": 6
     },
     {
       "id": "heart",
@@ -72,7 +72,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 6,
+  "reaction_users_count": 7,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

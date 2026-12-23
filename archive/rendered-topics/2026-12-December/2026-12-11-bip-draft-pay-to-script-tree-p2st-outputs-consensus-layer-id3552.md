@@ -164,3 +164,18 @@ No LLM (so-called “AI” or “SI”) assistants were used in preparing or wor
 
 -------------------------
 
+ChiliChilton | 2026-12-22 19:02:35 UTC | #2
+
+Stack-element limit and SegWit v2
+Point 2 uses 4,619 bytes, the stateful maximum before the Dec 15 change to 4,615.
+
+A few questions on the current P2ST draft (golditree branch, last change Dec 14):
+
+1. This thread's opening post still shows the first draft, which raised witness stack elements to 10,000 bytes for hash-based signatures. Commit cb7d0f2c (Dec 13) changed that to an unconditional 520-byte limit, checked before script decoding. Could the post be updated so reviewers see the current rules?
+2. SHRINCS signatures are 548–4,619 bytes stateful and 5,777 bytes stateless, and OP_CHECKSHRINCS proposes 6,000-byte elements. Under P2ST, could a later OP_SUCCESSx upgrade admit elements over 520 bytes without a hard fork, given the check happens before script decoding?
+3. The Golditree roadmap says a \~2 KB SLINKS signature "splits across four 520-byte witness stack items … or uses an OP_SUCCESSx mode switch". Which opcode reassembles or verifies chunked signatures, and is it specified anywhere yet? A stateless SHRINCS signature would need 12 chunks.
+4. BIP-Golditree notes that the v2/32 assignment conflicts with BIP-360 and BIP-460. Is there a proposed resolution, or an alternative version, if P2MR is chosen?
+5. Since P2ST drops the leaf version byte and uses ScriptLeaf/ScriptBranch tags, how would Waystone- or Hashstone-style leaves, which rely on P2MR leaf versions, map onto P2ST?
+
+-------------------------
+

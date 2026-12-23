@@ -7,15 +7,15 @@
   "cooked": "<p>Thanks for following up, I hope your proposal adds a r521+k1 branch as an OR to the k1 option, in addition to the shrincs.  Because you have the shrincs branch I believe it will cost the users absolutely nothing in the common spend path, and it may be bacon saving if later k1\u2019s weakness becomes material and fees are high enough to make the shrincs path an unattractive rescue option.</p>\n<p>Regarding dummies, I agree. it takes ~1 line of python and one constant to construct a valid 521r1 signature with a static pubkey and nonce (say the ones for a private key of 4).  If someone is going to do something less secure they shouldn\u2019t have an extra incentive to hide it.</p>",
   "post_number": 182,
   "post_type": 1,
-  "posts_count": 196,
+  "posts_count": 241,
   "updated_at": "2026-12-22T07:26:33.921Z",
   "reply_count": 2,
   "reply_to_post_number": 178,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 33,
-  "readers_count": 32,
-  "score": 51.6,
+  "reads": 70,
+  "readers_count": 69,
+  "score": 74.0,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -69,11 +69,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

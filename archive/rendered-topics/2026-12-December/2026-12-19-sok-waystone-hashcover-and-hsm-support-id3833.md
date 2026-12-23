@@ -164,3 +164,13 @@ Its worth noting that a big challenge with many of these HSMs is that there isn'
 
 -------------------------
 
+arbedout | 2026-12-22 18:45:55 UTC | #4
+
+Thanks Matt! Both for catching my ECDSA/Schnorr goof and for the point about BIP32, which I hadn't considered.
+
+I broadly agree with your points, with one small nit that I think is worth picking: from my POV, HSM support for Taproot hasn't been "lagging" (that just implies it's not moving as fast as we might like) so much as stagnant (as in rigor mortis). My guess is that the benefits of moving from ECDSA to Schnorr didn't justify the switching costs for HSM users, and HSM vendors in turn saw little customer demand for Schnorr support, leading to a sort of circular stalemate.
+
+My hunch is that the commercial demand for "post-quantum, post-AI" signature algorithms will lead to a different dynamic, but I'm not sure what that dynamic will be. Part of what I'm hoping to get out of this thread is a better sense of how HSM vendors and their customers think about these things and what their plans are.
+
+-------------------------
+

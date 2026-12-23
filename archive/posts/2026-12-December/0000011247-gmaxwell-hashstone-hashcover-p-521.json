@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group quote-post-not-found\" data-username=\"shinobi\" data-post=\"59\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/shinobi/48/1994_2.png\" class=\"avatar\"> shinobi:</div>\n<blockquote>\n<p>Then they don\u2019t understand Bitcoin, and they should sell their coins.</p>\n</blockquote>\n</aside>\n<p>A bit harsh stated like that-- but making a wallet safe for clueless people is the task of wallets for those audiences, and that\u2019s enabled by providing the creators of those wallets with options and the a task for the ecosystem that recommends them.  It\u2019s absolutely not a task that can be done by the protocol because there are far more ways for them to screw up outside of the protocol.</p>\n<p>If you suppose that the ecosystem will be unable to direct these users to wallets that will meet their needs then all hope for them is lost, and that audience should-- in fact-- take Shinobi\u2019s advice!  After all, if we cannot keep a group of users largely off bad wallets that foist poor tradeoffs onto them then we certainly can\u2019t keep them off wallets that would rob them outright (yet another more likely threat than whats discussed here).</p>",
   "post_number": 64,
   "post_type": 1,
-  "posts_count": 196,
+  "posts_count": 241,
   "updated_at": "2026-12-21T22:13:43.514Z",
   "reply_count": 1,
   "reply_to_post_number": 59,
   "quote_count": 1,
   "incoming_link_count": 1,
-  "reads": 64,
-  "readers_count": 63,
-  "score": 112.8,
+  "reads": 86,
+  "readers_count": 85,
+  "score": 147.2,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 6
+      "count": 8
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 5
+      "count": 7
     },
     {
       "id": "heart",
@@ -72,7 +72,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 6,
+  "reaction_users_count": 8,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

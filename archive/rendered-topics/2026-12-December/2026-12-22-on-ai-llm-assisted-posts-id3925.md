@@ -1,6 +1,6 @@
 # On AI/LLM assisted posts
 
-ajtowns | 2026-12-22 07:32:39 UTC | #1
+ajtowns | 2026-12-22 13:07:22 UTC | #1
 
 Unsurprisingly to everyone, I'm sure, there are a bunch of people posting LLM content these days. I'm being mostly laiisez-faire about that -- half the time LLMs write relatively good content, after all. But for posts that otherwise seem spammy or non-constructive, it's also an immediate red flag.
 
@@ -9,6 +9,8 @@ I've added the robot emoji (:robot:) to the available reactions to posts; the id
 You can't actually react to your own posts, so I guess putting a `:robot:` (:robot:) emoji at the start might be a reasonable option for proactive disclosure.
 
 Whether or not posts are written by LLMs, please do use the "flag" button if discussion is going off the rails, rather than replying unconstructively yourself.
+
+(Oh, if anyone was wondering: the :-1: :yawning_face: :sob: and :robot: reactions are all excluded from being counted as a "like")
 
 -------------------------
 
@@ -34,6 +36,16 @@ By that test, plenty of AI-assisted posts are fine: someone with a real idea and
 One complaint about the robot emoji: it has two jobs, and they clash. From an author it means "I'm being open with you". From a reader it means "don't bother with this". If the badge for honesty is also the mark for junk, people will stop being honest. I'd keep 🤖 for disclosure, and find something else for junk. 🥱 is right there.
 
 Last, a rule of thumb: if your prompt was shorter and clearer than what I gave you back, post the prompt.
+
+-------------------------
+
+JeremyRubin | 2026-12-22 19:42:09 UTC | #3
+
+The problem isn't LLMs as much as it is slop. 🥘 is the internationally recognized (by me, when I am in a particular country) slop emoji.
+
+I don't really have a problem if someone LLM generated something they spent e.g. an hour or two on prompting, re-prompting for edits, etc, even if it would fail pangram.
+
+What sucks is when it's essentially just dump-to-llm and reply.
 
 -------------------------
 

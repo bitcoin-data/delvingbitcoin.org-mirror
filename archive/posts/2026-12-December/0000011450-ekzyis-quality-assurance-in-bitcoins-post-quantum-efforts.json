@@ -7,15 +7,15 @@
   "cooked": "<p>Thank you for this post! I opened a <a href=\"https://github.com/bitcoinfuzz/bitcoinfuzz/pull/762\" rel=\"noopener nofollow ugc\">draft PR</a> to bitcoinfuzz for differential fuzzing of SHRINCS implementations.</p>",
   "post_number": 4,
   "post_type": 1,
-  "posts_count": 4,
+  "posts_count": 7,
   "updated_at": "2026-12-22T10:29:04.204Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 0,
-  "reads": 3,
-  "readers_count": 2,
-  "score": 0.6,
+  "incoming_link_count": 3,
+  "reads": 19,
+  "readers_count": 18,
+  "score": 53.8,
   "yours": false,
   "topic_id": 3709,
   "topic_slug": "quality-assurance-in-bitcoins-post-quantum-efforts",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "Thank you for this post! I opened a [draft PR](https://github.com/bitcoinfuzz/bitcoinfuzz/pull/762) to bitcoinfuzz for differential fuzzing of SHRINCS implementations.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,20 @@
   "excerpt": "Thank you for this post! I opened a <a href=\"https://github.com/bitcoinfuzz/bitcoinfuzz/pull/762\" rel=\"noopener nofollow ugc\">draft PR</a> to bitcoinfuzz for differential fuzzing of SHRINCS implementations.",
   "truncated": true,
   "post_url": "/t/quality-assurance-in-bitcoins-post-quantum-efforts/3709/4",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    },
+    {
+      "id": "rocket",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"uNetworkingAB\" data-post=\"140\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/unetworkingab/48/3091_2.png\" class=\"avatar\"> uNetworkingAB:</div>\n<blockquote>\n<p>That means (if the suspicion is correct) it will cost a classical computer at least 10 billion dollars to \u201ccrack\u201d one single address.</p>\n</blockquote>\n</aside>\n<p>Nothing is known, it\u2019s all speculation, but there is this hypothetical argument:</p>\n<p>It MAY be possible that the attack is such, that there is a large upfront cost (e.g. constructing huge lookup tables), but once that\u2019s done, the marginal cost to break ANY address is practically 0. A few past cryptographic attacks had this property. Under this assumption, the argument \u201cmy key hold too little to justify an attack\u201d has no logic to it.\n(Disclaimer: I\u2019m not aware of any details, I\u2019m just paraphrasing the argument from others.)</p>",
   "post_number": 142,
   "post_type": 1,
-  "posts_count": 139,
+  "posts_count": 159,
   "updated_at": "2026-12-22T05:51:03.929Z",
   "reply_count": 0,
   "reply_to_post_number": 140,
   "quote_count": 1,
-  "incoming_link_count": 0,
-  "reads": 29,
-  "readers_count": 28,
-  "score": 5.8,
+  "incoming_link_count": 1,
+  "reads": 79,
+  "readers_count": 78,
+  "score": 50.8,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"uNetworkingAB, post:140, topic:3789\"]\nThat means (if the suspicion is correct) it will cost a classical computer at least 10 billion dollars to \u201ccrack\u201d one single address.\n[/quote]\n\nNothing is known, it's all speculation, but there is this hypothetical argument:\n\nIt MAY be possible that the attack is such, that there is a large upfront cost (e.g. constructing huge lookup tables), but once that's done, the marginal cost to break ANY address is practically 0. A few past cryptographic attacks had this property. Under this assumption, the argument \"my key hold too little to justify an attack\" has no logic to it.\n(Disclaimer: I'm not aware of any details, I'm just paraphrasing the argument from others.)",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "Nothing is known, it\u2019s all speculation, but there is this hypothetical argument: \nIt MAY be possible that the attack is such, that there is a large upfront cost (e.g. constructing huge lookup tables), but once that\u2019s done, the marginal cost to break ANY address is practically 0. A few past cryptogr&hellip;",
   "truncated": true,
   "post_url": "/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/142",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 2
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

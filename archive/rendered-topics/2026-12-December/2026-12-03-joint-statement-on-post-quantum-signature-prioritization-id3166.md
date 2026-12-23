@@ -72,3 +72,23 @@ The idea is to let holders commit in advance to a post-quantum recovery key for 
 
 -------------------------
 
+qiucai6 | 2026-12-22 12:20:51 UTC | #9
+
+Sorry, this is my doubt—there is no PQC researcher in the true sense here.
+
+There is another question worth pondering:
+
+Why has the Ethereum team ( @Vitalik /@drakefjustin) spent more than 10 years on post-quantum algorithm upgrades without success?
+
+If even a relatively centralized PoS chain is struggling this much,
+
+is upgrading the decentralized PoW Bitcoin really that simple?
+
+Is there some kind of hidden catch or agenda here?  Does this mean the Ethereum team’s research capability in PQC is very poor?
+
+Or is it because Bitcoin Core is extremely strong, and SHRINCS is uniquely excellent?
+
+https://x.com/drakefjustin/status/2087905684180418733?a=I1o8GH30QRfRgYfojZs&s=20
+
+-------------------------
+

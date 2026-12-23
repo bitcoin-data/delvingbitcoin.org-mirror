@@ -57,3 +57,75 @@ Property without security is meaningless, so what if you have a phone if I can j
 
 -------------------------
 
+Q-Day | 2026-12-22 21:31:50 UTC | #5
+
+thanks for the input
+
+I appreciate all the help I can get. Unfortunately, I ll have to ask AI to compare the proposals because I am not deep enough into the technicals...
+
+-------------------------
+
+Q-Day | 2026-12-22 21:40:10 UTC | #6
+
+
+[quote="cykros, post:3, topic:3758, full:true"]
+These proposals should never be treated as anything other than academic. The contract made at the time the UTXO’s were created must not be modified by anyone other than the one(s) who hold the keys to the existing contract.
+
+You’d be wiping out things like the Bitcoin Puzzle, and in general meddling in property that isn’t yours to make decisions about. Coins whose keys can be cracked are salvage.
+
+Market price fluctuation is a terrible reason to undermine the sanctity of property.
+
+[/quote]
+
+I actually agree with your fundamental principle that the spending conditions of existing UTXOs should not be retroactively modified without the consent of their owners.
+
+However, BIP Q-Day is specifically designed as an opt-in mechanism.
+
+Existing unprotected UTXOs would remain unaffected. There would be no mandatory migration, no freezing of existing coins, and no interference with the Bitcoin Puzzle.
+
+Individual owners would simply have the option to establish additional authorization requirements for funds they voluntarily choose to protect.
+
+The motivation is not to stabilize Bitcoin's market price, but to preserve individual control over funds even if conventional signing keys can eventually be recovered through advances in cryptanalysis.
+
+In that respect, I believe the proposal is consistent with the principle of property rights you are defending.
+
+-------------------------
+
+Q-Day | 2026-12-22 21:39:24 UTC | #7
+
+**Proposal Update: From Concept to Working Regtest Implementation**
+
+## BIP Q-Day – From Concept to Working Prototype
+
+Since the initial proposal was published on 16 December, BIP Q-Day has progressed beyond the theoretical stage.
+
+A working reference implementation based on Bitcoin Core v32.1 has now been developed and successfully tested in a controlled regtest environment. With the proposed consensus changes implemented, participating nodes successfully enforced the additional authorization requirements in the tested scenarios.
+
+This is an important milestone: the results demonstrate the technical feasibility of integrating the proposed authorization mechanism into Bitcoin's existing validation framework.
+
+The implementation has undergone an AI-assisted code review, followed by targeted corrections. All eight selected functional regression test groups passed on the corrected implementation.
+
+The updated public repository includes:
+
+* The protocol draft and implementation patch
+
+* Functional test results
+
+* Reproduction instructions and checksums
+
+* Code review findings and subsequent corrections
+
+* An updated list of open research questions
+
+The next research phase will focus primarily on payment flexibility, privacy, and on-chain data efficiency. Broader network testing through a private Signet is planned for a subsequent phase.
+
+These results demonstrate feasibility in the tested scenarios, not cryptographic security or production readiness. An independent cryptographic security assessment remains outstanding.
+
+Critical feedback, particularly regarding the security assumptions, protocol design, and implications for Bitcoin node validation, is very welcome.
+
+**Updated repository:**
+
+https://github.com/QDAI-bip/BTC-Quantum-and-AI-Attacks
+
+-------------------------
+

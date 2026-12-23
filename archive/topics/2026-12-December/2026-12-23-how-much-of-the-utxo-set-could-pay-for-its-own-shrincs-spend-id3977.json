@@ -1,0 +1,51 @@
+{
+  "id": 3977,
+  "title": "How much of the UTXO set could pay for its own SHRINCS spend?",
+  "fancy_title": "How much of the UTXO set could pay for its own SHRINCS spend?",
+  "slug": "how-much-of-the-utxo-set-could-pay-for-its-own-shrincs-spend",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-23T02:58:45.276Z",
+  "last_posted_at": "2026-12-23T02:58:45.345Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 43,
+  "participant_count": 1,
+  "word_count": 1250,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 2026,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2026,
+      "username": "Faycal",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/f/e19adc/{size}.png"
+    },
+    "last_poster": {
+      "id": 2026,
+      "username": "Faycal",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/f/e19adc/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 2026,
+        "username": "Faycal",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/f/e19adc/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

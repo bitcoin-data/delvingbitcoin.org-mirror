@@ -2159,12 +2159,6 @@ persistent counters without rollback are much harder than most people realize an
 
 -------------------------
 
-gmaxwell | 2026-12-22 02:22:57 UTC | #119
-
-(post deleted by author)
-
--------------------------
-
 Specter1 | 2026-12-22 02:36:20 UTC | #120
 
 [quote="gmaxwell, post:118, topic:3835"]
@@ -3578,6 +3572,668 @@ I wouldn't say this yet. Most of the conversation has been monopolised by a hand
 In the grand scheme of the proposal, we're only discussing a tiny discrepancy and we yet have to hear from the other Waystone authors. 
 
 I say we give it time
+
+-------------------------
+
+Specter1 | 2026-12-22 11:04:10 UTC | #197
+
+[quote="hugomofn, post:178, topic:3835"]
+3. **Waystone’s internal contradiction.** Waystone bans standalone `secp256k1`, yet explicitly allows standalone `P-521` (and I doubt many Waystone proponents would object if our lower-fee option used standalone `P-521` instead). `P-521` is still ECC: if ECC breaks classically or once quantum computing becomes practical, both fail the same way, while standalone `P-521` adds near-term risk from newly retrofitted, less battle-tested libraries. That means Waystone contradicts its own premise while still leaving wallets to warn users about public-key exposure, address reuse, and private descriptors anyway.
+
+[/quote]
+
+I don’t see the contradiction. The whole point of P-521 is to offer a relatively inexpensive alternative to SHRINCS without continuing to rely on secp256k1, given the uncertainty surrounding it.
+
+The other benefit is that if 256-bit curves become practically vulnerable first, P-521 could buy us valuable time to migrate towards post-quantum signatures without having to do so in a panic.
+
+Sure, if a new attack renders both curves practically vulnerable at the same time, that advantage disappears. But why should we assume that’s how things will play out?
+
+Nobody is claiming P-521 is a permanent solution.
+
+> **Consensus can’t really prevent standalone secp256k1 usage.** Even under Waystone, wallets with legacy hardware signers that only support secp256k1 could still end up pairing them with a dummy or hot P-521 key just to satisfy consensus rules, giving users the illusion of double-curve protection while adding protocol complexity and extra witness weight.
+
+Sure, a wallet could deliberately use a dummy P-521 key to maintain compatibility with older hardware. But how many reputable wallet developers would be willing to publicly defend such an implementation?
+
+There’s a considerable difference between deliberately bypassing a security requirement and offering standalone secp256k1 as a perfectly legitimate low-fee option to ordinary users.
+
+The goal isn’t to make it impossible for someone to rely solely on secp256k1. It’s to avoid encouraging its continued use at scale in the new output type.
+
+And if they’re going to pay the additional transaction fees associated with P-521 anyway, one of the main incentives for sticking with standalone secp256k1 is already gone.
+
+-------------------------
+
+Specter1 | 2026-12-22 11:16:29 UTC | #198
+
+[quote="hugomofn, post:193, topic:3835"]
+Updated our mockup, incorporating your idea.
+
+[/quote]
+
+I appreciate the updated mockup. I don’t know what share of the market Nunchuk represents, but getting this right across the entire ecosystem would require a coordinated effort between wallets and exchanges, along with educating millions of users, all within a relatively short timeframe that I’m not convinced we have.
+
+At the very least, standalone secp256k1 should be an explicit opt-in, with a clear warning that address reuse or public key disclosure could put your funds at risk in the event of a break, even with a SHRINCS fallback.
+
+You could make the same argument about P-521, of course. But the immediate concern that prompted this whole discussion is the security of 256-bit curves. I haven’t seen the same level of concern expressed about P-521.
+
+If we could get broad agreement among wallet developers to favour the other signature schemes by default and reserve standalone secp256k1 for advanced users who explicitly opt in, I wouldn’t be opposed to its inclusion. But how do we make sure that actually happens?
+
+Greg argues that the community will put pressure on wallets and exchanges to do the right thing. Fair enough, and this updated mockup is a good example of that working. But how much of the wallet and exchange market is actually represented in this discussion and what makes us confident that other wallets and exchanges, many of which aren’t even participating in these discussions, will be equally receptive?
+
+And why introduce something that requires the community to constantly police wallet implementations when we could avoid that particular problem altogether by leaving standalone secp256k1 out?
+
+Everyone’s paying attention right now. How many people will still be doing so six months or a year from now, especially if nothing happens.
+
+-------------------------
+
+kryptomacht | 2026-12-22 11:55:37 UTC | #199
+
+secp256k1 should stay the underlying backbone of Bitcoin, otherwise there are other cryptographic currencies people can migrate to. If wallet devs want to add SHRINCS or even p-521, ok fine, but there is no logical or factual reason the Bitcoin Core dev team should be pushing anything.
+
+Something that is really worrisome is that the Bitcoin Core devs are all one way or the either forcing this change and the worse part is that it feels very.....Stalin-isque Dictator like. Nobody even asked for this, but it's ripping the community apart because there is no evidence of the claim that Bitcoin's current cryptography has been weakened in anyway. For those who grew up in East Germany, this was remembered as the Stasi telling people what was good for them, what was not good for them and I just think this is not how Bitcoin Core should come off.
+
+Either bring the facts and evidence about secp256k1 or leave it alone. Everything else is getting owned except for Bitcoin, lets keep it that way please.
+
+-------------------------
+
+vukolic | 2026-12-22 12:26:00 UTC | #200
+
+This discussion does not seem to be converging. We should hence upgrade with two address types (one for Hashstone, the other for Waystone). 
+
+Nice side-effect is we would be able to track "who was more right" without forking the chain.
+
+-------------------------
+
+adam3us | 2026-12-22 12:35:31 UTC | #201
+
+if there is indicative information that few coins are affected, that's useful information to the market and to migration initiatives. markets like information and signals. IMO it's unproductive to think in terms of tactical signal hiding, on either view, just have best effort, opt-in signaling and trust the market. if 2015 fork war taught us anything, it should be that the market resolved it not politicking, not technology, not developers, not miners. and how else would or could it be resolved in a bearer free market money.
+
+[quote="shinobi, post:135, topic:3835"]
+the more people who can be known to unambiguously not be affected by a disabling of 256k1 the more emboldened to try such a fork people interested in doing that would be
+
+[/quote]
+
+i think the opposite, and I'm a trader. there's less financial incentive as people can with more conservative, wider range of more assumptions relax that the market can smoothly absorb smaller amounts of coins, preserve bearer unfreezability, avoid a contentious fight, and assume some economic rationality of the people stealing residual lost coins, or un-migrated coins.
+
+on the plus side there was indication in the last few weeks already that coins wrongly thought "lost" were pre-emptively migrated to p2wpkh or p2wsh hashed address formats, and so the trope that most early coins are lost is already being part dispelled even before there's a upgrade to migrate to.
+
+-------------------------
+
+
+AdamISZ | 2026-12-22 12:36:18 UTC | #202
+
+[quote="vukolic, post:200, topic:3835"]
+This discussion does not seem to be converging. We should hence upgrade with two address types (one for Hashstone, the other for Waystone).
+[/quote]
+
+Interestingly, I've proposed this option in private and I learned in this thread that @gmaxwell did also; in his case he said it was 'rejected'. I think it's quite revealing the asymmetry: those of us supporting this proposal have no problem with 2 address types (even if it's silly, arguably), whereas the other side reject it - at least that's what I understand.
+
+Worth thinking about why that is true and how a lot of rather twisty logic starts appearing when your goal is to steer people to one configuration, rather than allow options. As has been observed a ton, the reason "keep options open" over "steer" should win here is because of the extremely low state of information we are in with regard to the threat.
+
+-------------------------
+
+Nuh | 2026-12-22 12:51:10 UTC | #203
+
+Literally the main argument against Hashstone is that most people will use the cheap route (secp256k1 only), so they already know that the market is going to use Hashstone if anyone is going to migrate at all. Waystone proponents can't be satisfied with optionality, when their entire goal is to limit optionality.
+
+-------------------------
+
+Nuh | 2026-12-22 12:55:13 UTC | #204
+
+Yes and we will soon learn whether or not Bitcoin has a committee of gatekeepers that can veto users' freedom. Historically the argument against GSR or even OP_CAT was that there is not enough consensus for a soft fork... now that there is clear consensus on the need for a soft fork, and most of the people who want to make a soft fork want Hashstone instead of Waystone, if Hashstone didn't pass, it will clearly be an evidence that we fail to have GSR because the Waystone people are the true gatekeepers.
+
+Bitcoin having such a small minority gatekeepers is important information for the market as well.
+
+-------------------------
+
+Specter1 | 2026-12-22 13:06:28 UTC | #205
+
+[quote="AdamISZ, post:202, topic:3835"]
+Interestingly, I’ve proposed this option in private and I learned in this thread that @gmaxwell did also; in his case he said it was ‘rejected’. I think it’s quite revealing the asymmetry: those of us supporting this proposal have no problem with 2 address types (even if it’s silly, arguably), whereas the other side reject it - at least that’s what I understand.
+
+[/quote]
+
+I don’t think the asymmetry is particularly surprising. If your goal is to maximise individual choice, having two address types fully achieves that goal.
+
+If your goal is to reduce Bitcoin’s systemic reliance on secp256k1, introducing a second address type that explicitly allows continued reliance on it doesn’t necessarily achieve yours.
+
+Having two address types might tell us which one is more popular. It won’t necessarily tell us who was right about the risks.
+
+Isn't that the very disagreement we've been having all along?
+
+-------------------------
+
+jamesob | 2026-12-22 13:13:30 UTC | #206
+
+[quote="ajtowns, post:191, topic:3835"]
+(b) with a new address type, reusing the existing CHECKSIG opcodes and just keying off pubkey length or length+prefix for whether a large signature is permissable should work fine.
+[/quote]
+
+Yeah, I think you're right about this. As the proposal was evolving out of Hashcover, we just kind of "bolted on" the 521r opcode, but after some discussing I think we're close to converging on what you're saying here.
+
+[quote="ajtowns, post:191, topic:3835"]
+Also, would be easier if the default branch on the hashstone/bips repo was the current version of the proposal.
+[/quote]
+
+I'm going to at the very least try to reorganize the repo by EOD to have BIPs presented obviously as PRs within that repo, and likewise for the `bitcoin` fork. When things solidify, we'll merge to master on both and file PRs upstream.
+
+-------------------------
+
+ajtowns | 2026-12-22 13:19:55 UTC | #207
+
+You can just set github's "Default branch" for the repo to be the current revision without having to merge to master. Probably more workable than merging, in case you want to rebase without losing history.
+
+-------------------------
+
+plutoshine | 2026-12-22 14:04:54 UTC | #208
+
+I see that in good old Bitcoin fashion, emotions are flaring wild and the discussion is heating up!
+
+My reading of the recent crypto-drama is that there is something substantial behind the rumours that EC is not as strong as once believed. I will not be at all surprised if in a few months we have an announcement that EC has n^(1/3) security instead of the n^(1/2) we assumed until now.
+
+These priors make me prefer Waystone over Hashstone. However, I'm on board with Hashstone if the community leans towards it. I'd never use the sec256k1 branch of Hashstone, and my expectation is that if Hashstone gets chosen and activated, its support for sec256k1 will quickly be discouraged by the community. It will still be available, of course, but available the same way that P2PK is technically still available.
+
+In summary, Waystone vs Hashstone is too small a hill to die upon. And I reckon I'm not the only one who feels that way!
+
+-------------------------
+
+CorySwan | 2026-12-22 14:09:05 UTC | #209
+
+Both can be true.
+
+1. The less bitcoin exposed to a potential cryptographic break, the less financial incentive there may be to pursue a freeze.
+2. The fewer Bitcoiners personally affected by disabling standalone k1, the less economic opposition there may be to doing so.
+
+Under Hashstone, the amount of bitcoin secured by standalone k1 could decline dramatically even as the number of Bitcoiners regularly using it INCREASES.
+
+10 million Bitcoiners each keeping 100,000 sats in a spending wallet with standalone k1 and an independent SHRINCS spending path would collectively hold just 10,000 BTC.
+
+That’s less than 0.05% of Bitcoin supply, and 10 million Bitcoiners with a direct economic interest in preserving the ability to spend with k1.
+
+Another argument for Hashstone imo.
+
+-------------------------
+
+moonsettler | 2026-12-22 14:11:42 UTC | #210
+
+[quote="plutoshine, post:208, topic:3835"]
+I’d never use the sec256k1 branch of Hashstone, and my expectation is that if Hashstone gets chosen and activated
+[/quote]
+
+It's just script. You can do whatever in it with the building blocks (including broken insecure things), there are no premade leaf scripts afaik, I would be on the warpath if anyone tried that.
+
+-------------------------
+
+janb84 | 2026-12-22 14:41:59 UTC | #211
+
+We are operating in a low-information environment regarding how (and if) ECC is broken. As good shepherds of the protocol the responsible move is to prepare without over-committing. In this light, and not knowing exactly what we will need to change, I find this proposal the most flexible.
+
+
+If later in the process new information comes to light, we can adapt (for example by dropping secp256k1 from this proposal). The reverse is harder, once consensus has ruled a useful path out, putting it back in becomes a heavier lift.
+
+
+Given how little of a difference there is now between the two proposals, I suggest we start working on the more adaptable version (this proposal) and tighten it later if the evidence demands it. In a fast-moving environment, that is the lower-risk path.
+
+ACK on Hashstone.
+
+-------------------------
+
+Nuh | 2026-12-22 14:42:48 UTC | #212
+
+Exactly, which means that anyone who supports Waystone will forever reject any soft fork fixing Script, so no GSR, no Simplicity, no OP_CAT even, nothing ... people who support Waystone want an enumerable set of pre-approved spending conditions ... I won't be surprised if they try to disable BitVM too.
+
+-------------------------
+
+hugomofn | 2026-12-22 14:47:47 UTC | #213
+
+[quote="Specter1, post:197, topic:3835"]
+I don’t see the contradiction.
+
+[/quote]
+
+The contradiction is that Waystone bans standalone secp256k1 as too risky, while explicitly allowing standalone P-521 and giving it a vote of confidence. Yet by including SHRINCS, Waystone also admits P-521 will eventually fail.
+
+If you expect both curves to fail, banning one while blessing the other is inconsistent. Broadly speaking, Waystone bakes an implicit ranking of risks into consensus (assuming secp256k1 breaks first and standalone P-521 holds) without any solid evidence that the ranking is justified.
+
+[quote="Specter1, post:198, topic:3835"]
+You could make the same argument about P-521, of course. But the immediate concern that prompted this whole discussion is the security of 256-bit curves. I haven’t seen the same level of concern expressed about P-521.
+
+[/quote]
+
+Even if P-521's math and parameters are sound, there is real implementation risk. P-521 isn't used in Bitcoin today, so nodes, wallets, and hardware signers will have to ship brand-new code or retrofit third-party crypto libraries (which have a long history of subtle ECC bugs). None of it will be nearly as battle-tested as libsecp256k1.
+
+In theory, P-521 gives you a better security margin. *In practice*, we don't know which breaks first. I want to see the same level of scrutiny applied to P-521 as secp256k1.
+
+-------------------------
+
+xstoicunicornx | 2026-12-22 15:00:36 UTC | #214
+
+[quote="Specter1, post:205, topic:3835"]
+If your goal is to reduce Bitcoin’s systemic reliance on secp256k1, introducing a second address type that explicitly allows continued reliance on it doesn’t necessarily achieve yours.
+
+[/quote]
+
+How do figure this? Are you measuring "systemic reliance" just by the number of output types or by the actual volume of outputs? Measuring by the number output types seems a bit shallow as a metric. Measuring by volume of outputs, I'm not sure I agree. See my previous breakdown:
+
+[quote="xstoicunicornx, post:190, topic:3835"]
+There are 3 different groups that I can tell:
+
+1. lost coins
+2. those who want pq scheme (with or without k1)
+3. those who want only k1 (think pq is 100% a scam)
+
+Only 1 and 3 are going to be part of the vulnerable supply. Why would giving a k1 only path make group 3 any bigger? Any one in group 3 wouldn’t be interested in waystone nor hashstone.
+
+[/quote]
+
+I don't see how waystone would be superior to hashstone in terms of reducing "systemic reliance" on secp256k1 given the grouping above. In fact, I would even argue that there is a subgroup within group 2 which will be resistant to migrating if there is no secp256k1 only spending path, making hashstone superior to waystone in terms of reducing "systemic reliance" on secp256k1. Do you see this grouping differently?
+
+-------------------------
+
+MiguelMedeiros | 2026-12-22 16:44:22 UTC | #215
+
+Before going to two address types, would an opt-in Tripwire be worth considering?
+
+It would be Hashstone plus one option: a wallet could put a Tripwire on a k1 or P-521 leaf when it creates the output. It doesn't settle the standalone k1 debate, but it gives users who are worried about either curve one more tool, without forcing it on anyone.
+
+I wrote it up separately to avoid derailing this thread: 
+https://delvingbitcoin.org/t/3953
+
+I'd especially like to hear whether it's worth the extra consensus complexity.
+
+-------------------------
+
+MattCorallo | 2026-12-22 16:48:03 UTC | #216
+
+This is still quite confusing in calling it a "Quantum-safe wallet", at least for the multisig setup - for single-sig of course its conceivable that public keys are kept private (though I assume you intend to also do address-reuse detection and show loud warnings in cases where that has happened) but for multisig much less so. Do you intend to switch to static addresses for multisig non-SHRINCS or should the wording be updated somehow?
+
+-------------------------
+
+shinobi | 2026-12-22 17:04:59 UTC | #217
+
+I do want to point out here again, that it is possible to do multisig inside Tapscript like this:
+
+```
+OP_DUP OP_HASH160 <h1> OP_EQUALVERIFY OP_CHECKSIGOP_SWAP OP_DUP OP_HASH160 <h2> OP_EQUALVERIFY OP_CHECKSIGADDOP_SWAP OP_DUP OP_HASH160 <h3> OP_EQUALVERIFY OP_CHECKSIGADD...OP_SWAP OP_DUP OP_HASH160 <hn> OP_EQUALVERIFY OP_CHECKSIGADD<k> OP_NUMEQUAL
+```
+
+It's really crappy efficiency wise and you lose all the benefits of MuSig/FROST, but in a collaborative context where the owner is always a majority keyholder you can prevent public key leaks until signing time, and by requiring the service provider to sign first you can ensure that any potential key leakage due to public keys is always directionally towards the legitimate owner.
+
+You would however still have to deal with the issue of xpub registration for change verification. I think a scheme of merkelizing a set of addresses and registering the root could allow merkle proofs in a PSBT to pass the needed data to verify that, but then you are placing more of a burden on device vendors to implement such a change.
+
+-------------------------
+
+hugomofn | 2026-12-22 17:52:17 UTC | #218
+
+[quote="MattCorallo, post:216, topic:3835"]
+I assume you intend to also do address-reuse detection and show loud warnings in cases where that has happened
+
+[/quote]
+
+Yes, we're releasing a feature this week that strongly warns against address reuse and helps users safely migrate vulnerable coins to fresh addresses (with coin control and randomized broadcast). We actually planned this before the current upgrade debate. The Coldcard and Ledger incidents made it clear that address reuse hurts security, not just privacy, and I expect more wallets to actively guard against it going forward.
+
+[quote="MattCorallo, post:216, topic:3835"]
+Do you intend to switch to static addresses for multisig non-SHRINCS
+
+[/quote]
+
+No, we don't plan to switch multisig to static addresses. As @shinobi's comment illustrates, working around xpubs breaks standard HD derivation and pushes heavy new complexity onto hardware wallets (like merklized address sets and Merkle proofs in PSBTs) just to handle change verification.
+
+On the multisig point, I'd push back a bit on treating multisig as inherently less safe here:
+
+1. **Self-managed multisig** (one person holding all keys across multiple hardware signers) has the same xpub privacy as single-sig, while removing single-device failure and RNG risks.
+2. **Even in multi-party or collaborative multisig**, sharing xpubs privately inside a small, authenticated (E2EE) group is a very different threat model from permanently exposing pubkeys on-chain. We can keep improving operational security and descriptor file hygiene within the group (for example, running the coordinator on a dedicated device and keeping descriptor backups in encrypted, tamper-resistant storage to limit the attack surface) rather than treating every shared xpub as equivalent to public on-chain disclosure.
+
+That said, in the multisig flow we can make the trade-off more explicit: reminding users that Double and Single protection assume cosigners keep the wallet config private, and pointing anyone who doesn't want that assumption to Triple (Always SHRINCS).
+
+-------------------------
+
+morehouse | 2026-12-22 18:42:15 UTC | #219
+
+Concept ACK.
+
+Hashstone is the simpler and better design for the consensus layer.  Independent signature checks can be combined in script however users need without defining special hybrid key types in consensus.  And given how little we know about if or when secp256k1 will weaken, wallets should have the flexibility to change defaults or add new combinations as more information comes to light.
+
+I do think the OP oversells keeping public keys private.  There's obvious benefit to it, but xpubs get shared all the time, so wallet defaults shouldn't depend on it.  It would be great to have a clear recommendation that wallets reserve secp256k1-only leaves as an advanced, non-default option until we have a clearer picture of the cryptography landscape.
+
+-------------------------
+
+ChiliChilton | 2026-12-22 18:58:36 UTC | #220
+
+Yukon stateless signature size
+
+On stateless SHRINCS signature size, which has mostly dropped out of the Waystone/Hashstone debate:
+
+@gmaxwell noted above that "widespread use of stateless shrincs by conservative commercial players could result in $100 tx fees again." The Waystone post lists stateless SHRINCS (BIP 363) at 5,777 bytes. Since Dec 16, the Yukon shrincspl.us challenge (https://www.yukon.org/shrincspl-us) has had Lean-certified stateless hash-based entries at 2,754 bytes. The current leader is jackylee0424's fold of several solvers' work. That is about 3,023 bytes, roughly 756 vB, less per stateless signature. Before anyone treats that as available headroom, a few caveats from reading the code (https://github.com/Layr-Labs/shrincs.golf):
+
+1. **Security model.** The challenge certificate proves classical, single-user strong unforgeability in the random-oracle model. RULES.md says it does "not prove quantum or multi-user security, or security for a concrete hash implementation." BIP 363 targets NIST category 1 (128-bit classical, 64-bit quantum). Has anyone checked the quantum or multi-target security of the compressed-node, matched-sibling design behind the 2,754-byte entries?
+2. **Different contract.** The challenge uses a 16-byte public key that also carries part of the top sibling, while SHRINCS uses 48 bytes. The verification ceiling is about 0.82 compressions per signature byte, and the leader uses exactly the 2,259 compressions allowed. This is not a drop-in replacement for BIP 363.
+3. **Signing cost.** The leader's proved signing bound is about 63.1 billion model cycles, near the 2^36 termination limit. The submitter's own emulation reports a maximum around 10.8 billion. Smaller signatures may cost signer time, which matters for hardware wallets.
+4. **Where it helps.** If P-521 is the everyday spend and stateless SHRINCS is the fallback or recovery path, a smaller stateless signature mainly helps fallback sweeps and fee spikes. It doesn't change the everyday fee comparison with standalone k1. Stateful SHRINCS (548–4,615 bytes) stays smaller, with its known state-reuse risks.
+
+Questions for the BIP authors: is a smaller stateless encoding in scope for BIP 363, or deliberately out of scope for reviewability? And would a quantified stateless-size target change anyone's view of how often fallback spends are affordable?
+
+-------------------------
+
+ChiliChilton | 2026-12-22 18:59:11 UTC | #221
+
+Hashcover / Hashstone spec and code questions
+
+A few technical questions on the Hashcover/Hashstone drafts, from reading the BIPs and the Core branches:
+
+1. bip-checkshrincs still pins SHRINCS to 7bfbd44 and gives stateful signatures as 548–4,619 bytes, and the Core code uses FXMSS_INDEX_BITS = 64. BIP 363 changed that to 32 bits on Dec 15 (c2072ddc29), with a 4,615-byte maximum. Which version is Hashstone targeting, and will the vectors be regenerated?
+2. The 6,000-byte element limit applies to any tapscript that contains OP_CHECKSHRINCS\*, including unexecuted branches. The comment on bitcoin-hashcover/bitcoin#2 today reports that a dead OP_CHECKSHRINCS branch plus looped OP_HASH160/OP_RIPEMD160 over 6,000-byte elements validates about 9–10x slower than the BIP340 worst case, and still relays. Has anyone reproduced this? Would limiting the raised cap to signature operands, or charging hashing by input size, fix it?
+3. Stateful SHRINCS checks are charged a flat 75. The same comment measured depth-255 checks at about 2.1x BIP340. Should the charge scale with the indicator byte?
+4. Since #206 suggests moving SHRINCS to CHECKSIG with key-length or prefix dispatch, will the dedicated opcodes and the whole-script element rule be dropped? If so, how would large elements be scoped?
+5. Script-composed hybrids don't have the SHRINCS signature cover the ECC signature. Is malleability of the weaker signature considered acceptable here, unlike Waystone's explicit hybrids?
+
+-------------------------
+
+ChiliChilton | 2026-12-22 19:00:08 UTC | #222
+
+Standalone secp256k1 and mempool exposure
+
+`+1` to `@gmaxwell` on #145 — carrying `k1` inside P2MR doesn't prevent a future freeze of `k1`-only branches; it just moves the branch inside a `bc1z` tree.
+
+One extra gap in the OP's "automatic fallback" framing: if a user normally spends via a standalone `k1` leaf, non-reuse only hides the pubkey until broadcast. Once the tx hits the mempool, an attacker who can forge `k1` faster than confirmation time attacks *that* leaf directly, and the hidden P-521/SHRINCS fallback doesn't help unless you preemptively spend through it at higher fee/size. It would be clearer to frame standalone `k1` honestly as "cheap until `k1` is believed compromised, assuming an emergency migration to the fallback leaf before then," rather than automatic mempool protection. (Minor typo too: the OP says "SPHINCS" where it presumably means "SHRINCS.")
+
+-------------------------
+
+moonsettler | 2026-12-22 19:00:59 UTC | #223
+
+[quote="ChiliChilton, post:220, topic:3835"]
+is a smaller stateless encoding in scope for BIP 363, or deliberately out of scope for reviewability?
+[/quote]
+
+Wish more people asked questions like this!
+
+-------------------------
+
+jamesob | 2026-12-22 19:22:29 UTC | #224
+
+[quote="ChiliChilton, post:222, topic:3835"]
+Once the tx hits the mempool, an attacker who can forge `k1` faster than confirmation time attacks *that* leaf directly, and the hidden P-521/SHRINCS fallback doesn’t help unless you preemptively spend through it at higher fee/size.
+[/quote]
+
+This is only true if you are somehow broadcasting a k1-leaf spend at the exact time that some massively discontinuous break in k1 is weaponized for the first time.
+
+Realistically, I think we'd see some kind of indication of a more gradual weakening that would prompt users to start using their non-k1 leaves instead, keeping the k1s hidden or migrating to entirely new output structures.
+
+But it must be accepted that this risk is inherent in a use of k1 leaves alongside non-k1. But in my opinion, this is a vanishingly small risk and consequently a trade-off worth making possible to users.
+
+-------------------------
+
+KaixuanZ | 2026-12-22 19:42:06 UTC | #226
+
+If I understand correctly, the main difference between waystone and hashstone is allowing pure ECC spending or not. If users want ECC, they can simply keep using existing ECC addresses. Why should a new quantum-resistant address type allow pure ECC spending?
+
+More importantly, Hashstone seems to defer rather than solve the quantum risk. By keeping ECC spending paths valid, it shifts the migration burden and potential security crisis into the future, when quantum threats may be much harder to manage.
+
+We should address the risk proactively, not pass it on to future users.
+
+-------------------------
+
+CorySwan | 2026-12-22 19:59:46 UTC | #227
+
+I agree that we should address the risk proactively.
+
+One important clarification is that BOTH proposals allow pure ECC spending. P-521 is also an elliptic curve, and under Waystone users can secure their bitcoin exclusively with P-521 without ever establishing a post-quantum spending path.
+
+The principal disagreement is over whether to allow standalone secp256k1 spending within P2MR.
+
+Consider the example of a Bitcoiner who is perfectly comfortable continuing to use k1 today but would also like to establish an independent post-quantum spending path as a precaution.
+
+If he leaves his bitcoin in a standard single-sig Taproot address, his public key is exposed and he may find himself having to rely on k1 to migrate those coins at precisely the moment he’s lost confidence in k1.
+
+Under Hashstone, he could move those coins into P2MR, conceal his new public keys from the blockchain, and establish an independent SHRINCS spending path on day one, while continuing to enjoy the considerable benefits of k1.
+
+Provided he keeps his k1 public key private, he could subsequently spend those coins via SHRINCS without ever revealing that public key.
+
+Nunchuk has already published a very nice mockup illustrating how this could work in practice, incorporating an additional intermediate fallback (k1 + P-521) suggested by Greg Maxwell.
+
+"Much cheaper rescue: \~35% higher fees instead of \~10x with SHRINCS, which matters most if everyone rushes to move coins and fees spike."
+
+"Built into every address from day one, with nothing to set up later."
+
+https://x.com/nunchuk_io/status/2135289106540499150?s=20
+
+My concern is that making the abandonment of standalone secp256k1 a prerequisite for adopting P2MR could result in a considerable number of Bitcoiners postponing the very preparations we’d all like to see them make as early as possible.
+
+-------------------------
+
+Danblitz | 2026-12-22 20:08:17 UTC | #228
+
+[quote="CorySwan, post:227, topic:3835"]
+Consider the example of a Bitcoiner who is perfectly comfortable continuing to use k1 today but would also like to establish an independent post-quantum spending path as a precaution.
+
+[/quote]
+
+That's a tiny, tiny minority, we should compromise on the security for this minority "comfortability", if they want to quantum proof the can use ecc-256, and a segwit native address. Is ridiculos that we have this discussions, so much pampering for a loud complacent minority.
+
+We should have had better cryptography in btc years ago, but the same naysayer loud minority opposed, they opposed the tripwire which was a good idea as well. Everyone is moving off ecc-256, but no, some nostalgic bitcoiners know best.
+
+-------------------------
+
+CorySwan | 2026-12-22 20:21:26 UTC | #229
+
+[quote="Danblitz, post:228, topic:3835"]
+That’s a tiny, tiny minority, we should compromise on the security for this minority “comfortability”, if they want to quantum proof the can use ecc-256, and a segwit native address. Is ridiculos that we have this discussions, so much pampering for a loud complacent minority.
+
+We should have had better cryptography in btc years ago, but the same naysayer loud minority opposed, they opposed the tripwire which was a good idea as well. Everyone is moving off ecc-256, but no, some nostalgic bitcoiners know best.
+
+[/quote]
+
+There’s a fairly important distinction here.
+
+A native SegWit (P2WPKH) address allows a Bitcoiner to conceal his public key on-chain until he spends.  He still has to reveal that public key and rely on k1 to move his bitcoin.
+
+Under Hashstone, he could establish an independent SHRINCS spending path and subsequently spend his bitcoin without ever revealing his k1 public key.
+
+The Bitcoiner you labeled "complacent" in my example is willing to adopt post-quantum cryptography on the very first day it’s available.
+
+Incidentally, if this really is a “tiny, tiny minority,” that would considerably weaken one of the principal arguments against including standalone k1 in P2MR, namely that its adoption would be so widespread as to pose a systemic risk to Bitcoin.
+
+-------------------------
+
+gmaxwell | 2026-12-22 20:36:21 UTC | #230
+
+[quote="Specter1, post:205, topic:3835"]
+I don’t think the asymmetry is particularly surprising. If your goal is to maximise individual choice, having two address types fully achieves that goal.
+[/quote]
+
+Not surprising but it's been accused that hashstone is also intended to inhibit output type censorship, .. e.g. you can see advocacy in the waystone thread that one of the freezer proposals starts by blocking payments to 'insecure' output types as a way to force active users onto outputs they won't freeze (as the freezer fork will be DOA if it freezes too many active users as they'll necessarily oppose it, while non-frozen users might be indifferent).   The fact that many (most?) proponents of allowing a k1 branch would also support it being address-visible undermines the claim that their desire is for the k1 branch is based on blocking those efforts. 
+
+[Which is a pretty limited block, as the prospective freezers could just introduce an allowed address type that excludes the ability to have a k1 leaf at the time they'd go to impose their restrictions, though that would obviously have more friction against it]
+
+In any case, even since p2sh times I think it's been an explicit goal to provide output type indistinguishably. Taproot/p2mr also gives you a degree of spend time indistinguishably (as you can't see unused branches and one all cooperative ecc branch could look pretty consistent between users).  But output type indistinguishably is it's own virtue because it inhibits output censorship, which is by no means a new concern.  E.g. there was a bit of businesses refusing to send to p2sh because "we only send to personal wallets" and concluding multisig meant businesses.  Freezers now being a current example of someone who wants to engage in output censorship... but it's not a new thing.  Your script is generally no business of the sender and in the niche cases where the sender needs to see it (e.g. escrow) it can be shared (which limits the ability of hashing to provide fallback protection) or proved in zero knowledge. 
+
+Sadly cryptosystem diversity puts limits on indistinguishably, but I do hope the ecosystem settles on a pretty consistent usage pattern once the dust settles to reclaim some of it.
+
+To be clear I don't think that most waystone proponents oppose the k1 leaf because of freezing plans, some do but many clearly don't.  Eg. matt is completely clear about wanting to prevent dumb wallets from setting users up to fail,  Pieter wants to maximize people's ability to use bitcoin without worrying that k1's failure will imperil their usage or value of their coins by getting as many coins as possible not depending on k1 for security.  I think both of these are great goals, but they're not the place of the consensus rules.
+
+-------------------------
+
+xstoicunicornx | 2026-12-22 20:41:44 UTC | #231
+
+I don't think you understand correctly.
+
+[quote="KaixuanZ, post:226, topic:3835"]
+If users want ECC, they can simply keep using existing ECC addresses.
+
+[/quote]
+
+This is incorrect. Hashstone proponents don't want just secp256k1, they want secp256k1 spending path with additional pq spending paths. This way you can choose what path to use at spending time according to your own risk analysis. This is not something that existing addresses can do today.
+
+[quote="KaixuanZ, post:226, topic:3835"]
+More importantly, Hashstone seems to defer rather than solve the quantum risk. By keeping ECC spending paths valid, it shifts the migration burden and potential security crisis into the future, when quantum threats may be much harder to manage.
+
+[/quote]
+
+This is not correct either. As long as the secp256k1 spending path is kept confidential your output should still be safe even if secp256k1 breaks, and you can move it at any time using the pq spending paths.
+
+Also - ECC also refers to the new P521 curve as well so its better to be specific and say secp256k1 rather than just ECC.
+
+-------------------------
+
+Danblitz | 2026-12-22 21:00:21 UTC | #232
+
+[quote="CorySwan, post:229, topic:3835"]
+Incidentally, if this really is a “tiny, tiny minority,” that would considerably weaken one of the principal arguments against including standalone k1 in P2MR
+
+[/quote]
+
+Not at all, if is there, uninformed people, the 95% of people will think is secure, because why would the devs put something insecure forward, makes no sense no? Everyone is moving of 256, serious companies like Apple, yet btc must remain behind to accommodate nostalgic complacent people.
+
+-------------------------
+
+xstoicunicornx | 2026-12-22 21:06:11 UTC | #233
+
+[quote="Danblitz, post:232, topic:3835"]
+Not at all, if is there, uninformed people, the 95% of people will think is secure, because why would the devs put something insecure forward, makes no sense no?
+
+[/quote]
+
+If there are people that think 256k1 is secure and don't want pq curves then they will not move regardless of whether we activate waystone or hashstone. As I said previously:
+
+[quote="xstoicunicornx, post:214, topic:3835"]
+[quote="xstoicunicornx, post:190, topic:3835"]
+There are 3 different groups that I can tell:
+
+1. lost coins
+2. those who want pq scheme (with or without k1)
+3. those who want only k1 (think pq is 100% a scam)
+
+Only 1 and 3 are going to be part of the vulnerable supply. Why would giving a k1 only path make group 3 any bigger? Any one in group 3 wouldn’t be interested in waystone nor hashstone.
+
+[/quote]
+
+I don’t see how waystone would be superior to hashstone in terms of reducing “systemic reliance” on secp256k1 given the grouping above. In fact, I would even argue that there is a subgroup within group 2 which will be resistant to migrating if there is no secp256k1 only spending path, making hashstone superior to waystone in terms of reducing “systemic reliance” on secp256k1. Do you see this grouping differently?
+
+[/quote]
+
+-------------------------
+
+Danblitz | 2026-12-22 21:07:13 UTC | #234
+
+[quote="gmaxwell, post:230, topic:3835"]
+I think both of these are great goals, but they’re not the place of the consensus rules.
+
+[/quote]
+
+Yes it does if is insecure, that's why we are even having these threads here, it was the only thing that moved the complacent btc community to finally act.
+
+-------------------------
+
+xstoicunicornx | 2026-12-22 21:15:37 UTC | #235
+
+[quote="Danblitz, post:234, topic:3835"]
+Yes it does if is insecure, that’s why we are even having these threads here, it was the only thing that moved the complacent btc community to finally act.
+
+[/quote]
+
+Neither of the goals gmaxwell listed are goals that ensure security - they are usability nudge goals. Those goals do not have a place in concensus.
+
+Hashstone is in no way less secure than waystone.
+
+-------------------------
+
+KaixuanZ | 2026-12-22 21:21:40 UTC | #236
+
+thank you for the clarification, I may have one more question. If I use a hashstone address and setup two spending paths: ecc256 and another PQC. If I spend with ecc256 once, does that mean the ecc256 public key is exposed?
+
+That’s the case I am worried about. If spending once would expose my public key, then the new address becomes as vulnerable as current ecc256 address
+
+-------------------------
+
+Danblitz | 2026-12-22 21:28:33 UTC | #237
+
+[quote="xstoicunicornx, post:235, topic:3835"]
+they are usability nudge goals. Those goals do not have a place in concensus.
+
+[/quote]
+
+Usability is security, you are just making things out, if we were to have hashed addresses from the behind now we would even have issues with lost coins. Hashed addresses were a usability thing, because the public key was to long, and were argued against by narrow minded people.
+
+-------------------------
+
+xstoicunicornx | 2026-12-22 21:36:02 UTC | #238
+
+If you spend with 256k1 pubkey A once and you send it to an address that has a 256k1 spending path that also uses pubkey A, then yes that public key is exposed and that output may by vulnerable. However, as long as you don't send to the exact same address with all the exact same spending paths, an attacker will not be able to tell that the new address uses the exact same pubkey A until you spend the new address. So if an attacker broke your pubkey A after seeing the first spend, they could potentially steal your funds from mempool after seeing your second spend also uses pubkey A (though if there are attackers breaking 256k1 pubkeys you probably should not use your 256k1 spend path anyway).
+
+However, common practice is to not reuse pubkeys. If you follow common practice and send from secp256k1 pubkey A to secp256k1 pubkey B then you are not exposed at all.
+
+So at rest you should not be exposed either way. If you reuse pubkeys, and continue to use 256k1 spend path even after 256k1 has been broken, you are vulnerable to long range attack, but they won't know to attack you until you attempt to spend. If you don't reuse pubkeys, and continue to use 256k1 spend path even after 256k1 has been broken, then you are vulnerable to short range attack.
+
+ If I misspoke about any of this someone please correct me!
+
+-------------------------
+
+xstoicunicornx | 2026-12-22 21:45:49 UTC | #239
+
+[quote="Danblitz, post:237, topic:3835"]
+Hashed addresses were a usability thing, because the public key was to long, and were argued against by narrow minded people.
+
+[/quote]
+
+Sure I can understand how you would also label that as usability, but at the end of the day it also had an objective measure to justify it (less bytes). The goals that gmaxwell was highlighting from waystone proposal do not have an objective measure.
+
+-------------------------
+
+jamesob | 2026-12-23 02:08:13 UTC | #240
+
+We've posted a draft of the BIPs: 
+
+https://github.com/bitcoin-hashstone/bips/pull/4
+
+The long and the short of it is that we've converged on introducing a new leaf version (`0xc2`) along with a length-based overload of the CHECKSIG* suite to deal uniformly with secp256k1, P-521, and SHRINCS keys.
+
+This also confines an increase of the stack element size limit up to 6000 bytes to `c2` leaves (in order to accommodate SHRINCS signatures) without having to use some `OP_SUCCESS`-based limit increase within `c0` leaves.
+
+Due to that increased limit, we also had to benchmark for DoS via repeated hashing of 6000 byte elements, which we have considerations for in the BIP.
+
+---
+
+On the implementation side, we have Core-compatible PRs here:
+- Tracking: https://github.com/bitcoin-hashstone/bitcoin/pull/4
+- https://github.com/bitcoin-hashstone/bitcoin/pull/6
+- https://github.com/bitcoin-hashstone/bitcoin/pull/7
+
+The split is due to the overwhelming amount of fairly generic crypto code that comes along with this change; `(2/n)` is the bitcoin-specific logic.
+
+The libsecp521r1 subtree is subject to change depending on where the broader ecosystem lands, but should be easy to swap out.
+
+`rbitcoin` and `libbitcoin` both have sister implementations:
+- https://github.com/rbitcoin-org/rbitcoin/pull/2769
+- https://github.com/libbitcoin/libbitcoin-system/pull/2284
+
+---
+
+All of this is of course subject to ongoing review and testing.  @reardencode will be doing a mailing list post shortly.
+
+I'm going to be taking a few days off -- Merry Christmas and blessings to all!
+
+-------------------------
+
+erickcestari | 2026-12-23 03:15:23 UTC | #241
+
+[quote="ChiliChilton, post:221, topic:3835"]
+5. Script-composed hybrids don’t have the SHRINCS signature cover the ECC signature. Is malleability of the weaker signature considered acceptable here, unlike Waystone’s explicit hybrids?
+
+[/quote]
+
+With script-composed hybrids the stronger sig doesn't cover the weaker one, so after a break of the weaker scheme anyone can swap its sig and change the wtxid. Not a big deal since the txid doesn't change, but tapscript removed third-party malleability, so it'd be a step back.
+
+Could Hashstone add a hybrid pubkey type? That would be two pubkeys concatenated into one script element (e.g. k1 + SHRINCS, P-521 + SHRINCS, k1 + P-521), checked by a single CHECKSIG. The weaker sig signs the sighash as usual, and the stronger one signs sighash || H(weaker sig). Swapping the weaker sig would then mean breaking the stronger scheme too. It could be identified by length, or by a one-byte tag like in Waystone to avoid length collisions. No new opcode needed, and it would cover the explicit hybrids Waystone has.
+
+-------------------------
+
+0300dbdd1b | 2026-12-23 08:51:45 UTC | #242
+
+[quote="jamesob, post:240, topic:3835"]
+The long and the short of it is that we’ve converged on introducing a new leaf version (`0xc2`) along with a length-based overload of the CHECKSIG\* suite to deal uniformly with secp256k1, P-521, and SHRINCS keys.
+[/quote]
+
+I still prefer prefixes over key-length differentiation but it's not a dealbreaker for me. <br>
+Concept ACK on this latest design.
 
 -------------------------
 

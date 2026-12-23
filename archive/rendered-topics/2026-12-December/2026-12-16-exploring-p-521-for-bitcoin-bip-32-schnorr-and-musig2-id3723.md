@@ -999,16 +999,16 @@ Strong agree. Iâ€™m strongly in favor of keeping the y-parity bit for P-521. Iâ€
 
 -------------------------
 
-eigmax | 2026-12-21 15:44:30 UTC | #18
+eigmax | 2026-12-23 00:27:57 UTC | #18
 
 I looked at the multisignature side of this question: two-round MuSig2 on P-521 where the challenge is a 256-bit integer used without reduction.
 
-**Paper:** [A 256-Bit Challenge for Two-Round Schnorr Multisignatures on P-521](https://github.com/GOATNetwork/MuSig2-P521/blob/1f6646d34350d639adb760d3d5bc33862e4c11a9/docs/paper/MuSig2-P521.pdf)
+**Paper:** [A 256-Bit Challenge for Two-Round Schnorr Multisignatures on P-521](https://github.com/GOATNetwork/MuSig2-P521/blob/main/docs/paper/MuSig2-P521.pdf)
 
 **Why the existing MuSig2 proof doesn't carry over directly.** The MuSig2 paper by Nick, Ruffing and Seurin ([NRS](https://eprint.iacr.org/2020/1261)) proves security in two steps:
 
 - **Theorem 2** covers plain MuSig2, where every key gets a random weight.
-- **Theorem 3** covers MuSig2, the variant used by BIP 327 and libp521, where the second key gets weight 1. It does this by reduction to Theorem 2: rescale the aggregate key by some nonzero $t$ and the challenge by $t^{-1}$. The verification equation is unchanged, and the simulation relies on a uniform challenge in $\mathbb{F}_n$ still being uniform after multiplying by $t^{-1}$.
+- **Theorem 3** covers MuSig2\*, the variant used by BIP 327 and libp521, where the second key gets weight 1. It does this by reduction to Theorem 2: rescale the aggregate key by some nonzero $t$ and the challenge by $t^{-1}$. The verification equation is unchanged, and the simulation relies on a uniform challenge in $\mathbb{F}_n$ still being uniform after multiplying by $t^{-1}$.
 
 With a 256-bit challenge that last step fails. A uniform integer in $[0, 2^{256})$ multiplied by $t^{-1}$ is not uniform in $[0, 2^{256})$; it is spread over a different subset of $\mathbb{F}_n$. So Theorem 3 cannot be reused. The paper instead adapts the Theorem 2 argument to handle the weight-1 key directly, without ever rescaling the challenge. Single-signer Schnorr has no key aggregation and no such rescaling step, so this is consistent with the single-signer result above.
 
@@ -1040,6 +1040,15 @@ The main technical point: a fresh binding value triggers a nested challenge read
 - tweaks, adaptor signatures and repeated keys;
 - randomized batch verification;
 - adversaries working on raw bytes. The game is stated over typed group elements and scalars with no raw hash port, so the 132- vs 131-byte encoding is also outside it.
+
+**Lean.** The [Lean development](https://github.com/GOATNetwork/MuSig2-P521/blob/main/formal/lean/README.md) uses Lean 4 with no external libraries and only the standard axioms. It checks:
+
+- the correspondence between the typed simulator states and the abstract machine, with the step count of Lemma 7;
+- the inequality of Theorem 1, with the same $\Delta$, as a finite counting statement over an abstract group of order $n$ with $2^{528} \le 129n$. The adversary is deterministic, stays within the budgets, and supplies valid algebraic representations;
+- Corollary 1 for that instance;
+- the same inequality for a group of order $n$ equal to the order of secp521r1, after proving $n$ prime in Lean with Pocklington's criterion.
+
+Points are opaque names with a logarithm, so the curve arithmetic itself is not modelled. For the byte encoding, Lean proves only that typed hash inputs with the same encoding are equal; there is no byte-level adversary. Section 8 of the paper lists exactly what is covered.
 
 -------------------------
 

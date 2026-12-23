@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"gmaxwell\" data-post=\"67\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/g/fbc32d/48.png\" class=\"avatar\"> gmaxwell:</div>\n<blockquote>\n<p>As far as the advice-- it says its \u2018for everyday spends\u2019 \u2013 maybe it\u2019s not disclosed well enough but what business do we have worrying if someone loses $50 to some fantastic attack when the alternative would be losing it even more assuredly to fees?</p>\n</blockquote>\n</aside>\n<p>It\u2019s not just about the amount lost, it\u2019s also about confidence in Bitcoin.</p>\n<p>What makes you think people will limit themselves to $50? If they\u2019ve been using that wallet for years without any issues, what\u2019s stopping them from gradually keeping larger amounts in it?</p>\n<p>And even if it were only $50 per user, imagine millions of users losing their funds within a very short period of time, potentially without any meaningful advance warning.</p>\n<p>Do you really think the rest of the world would look at that and conclude that those users simply made a poor individual choice, rather than question the security of Bitcoin itself?</p>\n<p>How much is that freedom of choice worth if exercising it at scale ends up undermining confidence in the very system that makes it possible?</p>",
   "post_number": 70,
   "post_type": 1,
-  "posts_count": 196,
+  "posts_count": 241,
   "updated_at": "2026-12-21T22:26:50.706Z",
   "reply_count": 0,
   "reply_to_post_number": 67,
   "quote_count": 1,
   "incoming_link_count": 0,
-  "reads": 66,
-  "readers_count": 65,
-  "score": 28.2,
+  "reads": 86,
+  "readers_count": 85,
+  "score": 47.2,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -61,13 +61,18 @@
   "post_url": "/t/hashstone-hashcover-p-521/3835/70",
   "reactions": [
     {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    },
+    {
       "id": "heart",
       "type": "emoji",
       "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

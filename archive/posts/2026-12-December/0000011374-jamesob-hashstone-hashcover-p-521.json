@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"AlanSchaefer\" data-post=\"129\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/a/74df32/48.png\" class=\"avatar\"> AlanSchaefer:</div>\n<blockquote>\n<p>You are ignoring the explicitly declared governance objective of Hashstone: making future retirement of secp256k1 more difficult in order to discourage freezing forks.</p>\n</blockquote>\n</aside>\n<p>Nowhere has anyone expressed this as a goal of Hashstone.</p>\n<p>Our \u201cphilosophy\u201d section in OP above lists what the proposal is about:</p>\n<aside class=\"quote no-group\" data-username=\"jamesob\" data-post=\"1\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/jamesob/48/271_2.png\" class=\"avatar\"> jamesob:</div>\n<blockquote>\n<ol>\n<li>The right approach is the most minimal change that solves for a possible secp256k1 failure.</li>\n<li>secp256k1 could still be very useful even under weakened security.</li>\n<li>P2MR is a useful concept in its own right.</li>\n<li>Making use of a hash-based signature scheme or a larger ECC system should not require users to adopt new, unrelated assumptions or rules.</li>\n</ol>\n</blockquote>\n</aside>",
   "post_number": 152,
   "post_type": 1,
-  "posts_count": 196,
+  "posts_count": 241,
   "updated_at": "2026-12-22T05:36:01.229Z",
   "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 2,
   "incoming_link_count": 0,
-  "reads": 37,
-  "readers_count": 36,
-  "score": 102.4,
+  "reads": 62,
+  "readers_count": 61,
+  "score": 122.4,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 6
+      "count": 7
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 6
+      "count": 7
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 6,
+  "reaction_users_count": 7,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

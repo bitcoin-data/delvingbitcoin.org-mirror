@@ -7,15 +7,15 @@
   "cooked": "<p>Giving users and wallet devs optionality is generally a good thing IMO. I doubt holders of a substantial share of the bitcoin supply would knowingly accept a material risk of losing their funds just to save on fees.</p>\n<p>I therefore struggle to see how allowing standalone secp256k1 leaves would introduce material systemic risk unless market forces were fundamentally broken, in which case we\u2019d have bigger problems than signature schemes.</p>\n<p>ACK Hashstone.</p>",
   "post_number": 181,
   "post_type": 1,
-  "posts_count": 196,
+  "posts_count": 241,
   "updated_at": "2026-12-22T07:23:55.140Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 33,
-  "readers_count": 32,
-  "score": 131.6,
+  "reads": 68,
+  "readers_count": 67,
+  "score": 198.6,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 8
+      "count": 12
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 8
+      "count": 12
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 8,
+  "reaction_users_count": 12,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,
