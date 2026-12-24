@@ -58,3 +58,40 @@ Review of the verification code and the constants above all else, then of the we
 
 -------------------------
 
+cykros | 2026-12-23 13:41:24 UTC | #2
+
+I think there's merit to the idea of having spend paths that expire to face the possibility of broken cryptography, but I think the idea of having an external trigger is the wrong way to do this. I do have another proposal for addressing it in a way that leaves users in control of how they go about it, more granularly and reliably than any trigger based system could hope to though.
+
+That is, reverse timelocks on individual spend paths.
+
+I mostly envision this as something useful with relative timelocks, but it's conceivable that you could use fixed timelocks as well.
+
+The idea here would function from a user experience somewhat like some of the Liana inheritance schemes work. You'd have 2 or more spend paths. One or more (up to n-1) would be set to expire, either after a certain number of blocks or Unix time after the utxo is created, or after a specified fixed time/height. After that time/height is reached, the UTXO would remain spendable, but only through the path(s) that has/have no such lock. With relative locks, you could simply roll them forward to retain all spend paths as options, similar to how Liana inheritance wallets have you roll them forward to avoid inheritors gaining spend access.
+
+This would let users decide what their cadence is regarding how often they need to roll, which is particularly useful for those using offsite or distributed keys. As stated before, it doesn't rely on any external stimulus to trigger, so the worry about canaries living past the cryptography breaking is no longer an issue. It also means that if the break is minor, such that it is, for instance, prohibitively expensive, the user can decide on their response but still have an automatic path available.
+
+It does mean of course that if there is a fast attack discovered, there is no automatic move, and the user would be still stuck in the likely overwhelmed mempool, so it is not without its theoretical drawbacks from the tripwire approach. But looking realistically at the probabilities of how things would pan out, and what people are interested in tolerating in Bitcoin script, I think it provides much of the functionality being sought while also being a general enough primitive that it can be used in other ways as well that may be useful.
+
+The biggest concern I have on the Unix time component is that it could potentially be another complicating favor with our eventual move off the 2138 issue. If that were to turn out to be the case it would be worth considering doing away with the Unix time aspect -- though these times would be handy if one were to use it for something other than addressing cryptography breaks, such as setting up a wallet where a given spend path corresponds with an associate who is expected to no longer be authorized after a specific date.
+
+-------------------------
+
+AdamISZ | 2026-12-23 13:47:03 UTC | #3
+
+Did you see this?
+
+https://delvingbitcoin.org/t/qcap-a-bitcoin-native-quantum-canary-alert/2498
+
+I think it's a better approach not requiring a consensus decision? Albeit it has some tricky details. (See the first post and then how it evolved through various observations; I made a couple of new suggestions in recent posts).
+
+-------------------------
+
+polus-arcticus | 2026-12-23 14:43:42 UTC | #4
+
+Interesting approach, I'm quite fascinated in the reasoning around using the weaker r curve instead of the weaker k curve. and the statement 
+>The naive approach, publishing a point on a weaker curve like secp192r1, fails because a quantum computer solving it learns nothing about Bitcoin’s curve. As a result, there is no cryptographic link to a standard Bitcoin address.
+
+I'm confused over this necessisty, it seems to me the threat model is if a computer can do one, i could do them all, what is the purproe behind knowing a specific wallet is coming due, not all the wallets falling under a scheme?
+
+-------------------------
+

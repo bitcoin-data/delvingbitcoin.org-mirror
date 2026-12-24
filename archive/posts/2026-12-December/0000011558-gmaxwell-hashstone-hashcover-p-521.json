@@ -2,20 +2,20 @@
   "id": 11558,
   "name": "",
   "username": "gmaxwell",
-  "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+  "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png",
   "created_at": "2026-12-22T20:27:29.327Z",
   "cooked": "<aside class=\"quote no-group\" data-username=\"Specter1\" data-post=\"205\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/specter1/48/3098_2.png\" class=\"avatar\"> Specter1:</div>\n<blockquote>\n<p>I don\u2019t think the asymmetry is particularly surprising. If your goal is to maximise individual choice, having two address types fully achieves that goal.</p>\n</blockquote>\n</aside>\n<p>Not surprising but it\u2019s been accused that hashstone is also intended to inhibit output type censorship, .. e.g. you can see advocacy in the waystone thread that one of the freezer proposals starts by blocking payments to \u2018insecure\u2019 output types as a way to force active users onto outputs they won\u2019t freeze (as the freezer fork will be DOA if it freezes too many active users as they\u2019ll necessarily oppose it, while non-frozen users might be indifferent).   The fact that many (most?) proponents of allowing a k1 branch would also support it being address-visible undermines the claim that their desire is for the k1 branch is based on blocking those efforts.</p>\n<p>[Which is a pretty limited block, as the prospective freezers could just introduce an allowed address type that excludes the ability to have a k1 leaf at the time they\u2019d go to impose their restrictions, though that would obviously have more friction against it]</p>\n<p>In any case, even since p2sh times I think it\u2019s been an explicit goal to provide output type indistinguishably. Taproot/p2mr also gives you a degree of spend time indistinguishably (as you can\u2019t see unused branches and one all cooperative ecc branch could look pretty consistent between users).  But output type indistinguishably is it\u2019s own virtue because it inhibits output censorship, which is by no means a new concern.  E.g. there was a bit of businesses refusing to send to p2sh because \u201cwe only send to personal wallets\u201d and concluding multisig meant businesses.  Freezers now being a current example of someone who wants to engage in output censorship\u2026 but it\u2019s not a new thing.  Your script is generally no business of the sender and in the niche cases where the sender needs to see it (e.g. escrow) it can be shared (which limits the ability of hashing to provide fallback protection) or proved in zero knowledge.</p>\n<p>Sadly cryptosystem diversity puts limits on indistinguishably, but I do hope the ecosystem settles on a pretty consistent usage pattern once the dust settles to reclaim some of it.</p>\n<p>To be clear I don\u2019t think that most waystone proponents oppose the k1 leaf because of freezing plans, some do but many clearly don\u2019t.  Eg. matt is completely clear about wanting to prevent dumb wallets from setting users up to fail,  Pieter wants to maximize people\u2019s ability to use bitcoin without worrying that k1\u2019s failure will imperil their usage or value of their coins by getting as many coins as possible not depending on k1 for security.  I think both of these are great goals, but they\u2019re not the place of the consensus rules.</p>",
   "post_number": 230,
   "post_type": 1,
-  "posts_count": 241,
+  "posts_count": 242,
   "updated_at": "2026-12-22T20:36:21.692Z",
   "reply_count": 1,
   "reply_to_post_number": 205,
   "quote_count": 1,
-  "incoming_link_count": 223,
-  "reads": 52,
-  "readers_count": 51,
-  "score": 1230.2,
+  "incoming_link_count": 281,
+  "reads": 62,
+  "readers_count": 61,
+  "score": 1542.4,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 7
+      "count": 8
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 7
+      "count": 8
     },
     {
       "id": "-1",
@@ -72,7 +72,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 8,
+  "reaction_users_count": 9,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

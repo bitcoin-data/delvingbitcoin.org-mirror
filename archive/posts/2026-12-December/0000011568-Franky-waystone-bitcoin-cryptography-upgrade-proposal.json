@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"AntoineP\" data-post=\"151\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/antoinep/48/483_2.png\" class=\"avatar\"> AntoineP:</div>\n<blockquote>\n<p>No. This proposal is for Bitcoin users to impose restrictions on themselves, like they do with any other consensus rule. Nothing top down in that.</p>\n<p>Pretending it is is insulting and doing a disservice to the discourse on an important issue.</p>\n</blockquote>\n</aside>\n<p>I was not convinced by your earlier argument <a href=\"https://delvingbitcoin.org/t/the-need-for-an-expectation-of-ecc-disabling-in-new-output-types/3485/105\">here</a> that not building a set of migration options is like choosing a block size or ledger type (account vs utxo). Block weight and ledger type are scalar parameters. For these types of things, having a second value is logically incoherent. A block cannot be both 4MB and 32MB.</p>\n<p>However, valid signatures are a set of valid values in bitcoin. Multiple signature types already coexist in bitcoin. Adding another valid value (like a option with secp256k1 leafs) does not remove anything from the set.</p>\n<p>Block size is an unavoidable trade-off inherent to the bitcoin system. Forbidding P2MR outputs with a secp256k1-only leaf is not. Forbidding is a choice, not a system constraint.</p>\n<p>I do not believe it is fair to say that posters who make this distinction are being insulting or doing a disservice to the discourse.</p>",
   "post_number": 156,
   "post_type": 1,
-  "posts_count": 159,
+  "posts_count": 164,
   "updated_at": "2026-12-22T21:34:49.625Z",
   "reply_count": 0,
   "reply_to_post_number": 151,
   "quote_count": 1,
-  "incoming_link_count": 2,
-  "reads": 49,
-  "readers_count": 48,
-  "score": 34.8,
+  "incoming_link_count": 3,
+  "reads": 73,
+  "readers_count": 72,
+  "score": 74.6,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 3
     }
   ],
   "moderator": false,
@@ -63,11 +63,16 @@
     {
       "id": "+1",
       "type": "emoji",
+      "count": 2
+    },
+    {
+      "id": "heart",
+      "type": "emoji",
       "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

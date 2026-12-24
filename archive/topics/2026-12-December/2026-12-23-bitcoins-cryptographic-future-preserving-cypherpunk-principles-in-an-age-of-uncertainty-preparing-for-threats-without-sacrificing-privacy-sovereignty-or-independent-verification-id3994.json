@@ -1,0 +1,58 @@
+{
+  "id": 3994,
+  "title": "Bitcoin's Cryptographic Future: Preserving Cypherpunk Principles in an Age of Uncertainty Preparing for threats without sacrificing privacy, sovereignty or independent verification",
+  "fancy_title": "Bitcoin&rsquo;s Cryptographic Future: Preserving Cypherpunk Principles in an Age of Uncertainty Preparing for threats without sacrificing privacy, sovereignty or independent verification",
+  "slug": "bitcoins-cryptographic-future-preserving-cypherpunk-principles-in-an-age-of-uncertainty-preparing-for-threats-without-sacrificing-privacy-sovereignty-or-independent-verification",
+  "category_id": 5,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-23T18:25:06.902Z",
+  "last_posted_at": "2026-12-23T22:02:37.398Z",
+  "posts_count": 4,
+  "reply_count": 2,
+  "like_count": 1,
+  "views": 89,
+  "participant_count": 2,
+  "word_count": 3601,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 2325,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2325,
+      "username": "SatsScholar",
+      "name": "Sats",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/satsscholar/{size}/3293_2.png"
+    },
+    "last_poster": {
+      "id": 1989,
+      "username": "Danblitz",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/d/6bbea6/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 1989,
+        "username": "Danblitz",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/d/6bbea6/{size}.png",
+        "post_count": 2
+      },
+      {
+        "id": 2325,
+        "username": "SatsScholar",
+        "name": "Sats",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/satsscholar/{size}/3293_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

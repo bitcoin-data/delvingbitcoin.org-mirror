@@ -7,13 +7,13 @@
   "tags": [],
   "tags_descriptions": {},
   "created_at": "2026-12-14T05:40:28.871Z",
-  "last_posted_at": "2026-12-16T20:16:07.815Z",
-  "posts_count": 6,
-  "reply_count": 3,
+  "last_posted_at": "2026-12-23T13:58:15.933Z",
+  "posts_count": 7,
+  "reply_count": 4,
   "like_count": 5,
-  "views": 276,
+  "views": 324,
   "participant_count": 4,
-  "word_count": 605,
+  "word_count": 630,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -33,12 +33,19 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/mrkkk1999/{size}/3040_2.png"
     },
     "last_poster": {
-      "id": 2078,
-      "username": "Citrullin",
-      "name": "Philipp Blum",
-      "avatar_template": "/user_avatar/delvingbitcoin.org/citrullin/{size}/2963_2.png"
+      "id": 1959,
+      "username": "cykros",
+      "name": "Cykros",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/cykros/{size}/3045_2.png"
     },
     "participants": [
+      {
+        "id": 1959,
+        "username": "cykros",
+        "name": "Cykros",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/cykros/{size}/3045_2.png",
+        "post_count": 2
+      },
       {
         "id": 2078,
         "username": "Citrullin",
@@ -58,13 +65,6 @@
         "username": "sipa",
         "name": "Pieter Wuille",
         "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png",
-        "post_count": 1
-      },
-      {
-        "id": 1959,
-        "username": "cykros",
-        "name": "Cykros",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/cykros/{size}/3045_2.png",
         "post_count": 1
       }
     ]

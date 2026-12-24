@@ -129,3 +129,9 @@ https://github.com/QDAI-bip/BTC-Quantum-and-AI-Attacks
 
 -------------------------
 
+cykros | 2026-12-23 13:54:48 UTC | #8
+
+As an opt in mechanism i have far less concern. I do worry about anything relying on an external trigger. I lean much more to a preference for reverse time locks on specific spend paths (up to n-1 spend paths) that allow users to configure a time period the spend path is valid for, after which it is removed as an option. It seems more generally useful and leaves people able to address different sorts of breaks (and avoids the false-negative scenario, while also acknowledging that it cannot automatically recognize a positive scenario and thus does not try).
+
+-------------------------
+

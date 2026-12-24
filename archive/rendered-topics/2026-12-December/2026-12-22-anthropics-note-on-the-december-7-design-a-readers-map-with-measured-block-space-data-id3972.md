@@ -63,3 +63,39 @@ While this is not a prediction of fee market behavior, it illustrates how differ
 
 -------------------------
 
+LearnBitcoin.com | 2026-12-23 15:57:20 UTC | #3
+
+@joostjager thanks. Good to see a separate count land in the same place: ours is 12.05x (1,205% of the weight limit) from one block in ten across 2026, yours 12.2x from every block of one week.
+
+Your value ranking lines up with what we see when the traffic is split by kind. Of our 12x, plain payments need about 4.5x and sweeps take that to about 7.9x. The rest is Runes, inscriptions and other OP_RETURN traffic. And 53% of this year's transactions paid under 1 sat/vB, so a good share of today's count is there because space is nearly free.
+
+Is your ranking rule written down somewhere (how change and self-transfers are left out)? We'd like to run it over the year's sample and see whether 2% and 98% hold outside that week.
+
+Two outside reads of the note since we posted, for anyone using the map above:
+
+- [Jonas Nick](https://x.com/n1ckler/status/2135729759090803152): by his count it is the third machine-checked security proof of SHRINCS and the multi-user result is new. The test vectors could serve as a baseline for the BIP's. The issues it raises with the SHRINCS BIP were already known and not substantial. He adds that a machine-checked proof can still prove the wrong statement.
+- Symbolic Software published [a critical review](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/) of ten other notes in the same repository. None of the ten is note 11, but one is note 6 (FAEST), which note 11's FAEST chapters lean on.
+
+-------------------------
+
+joostjager | 2026-12-23 17:32:36 UTC | #4
+
+Thanks. One baseline note: my 12.2x is relative to the weight actually used that week (98.4% of the limit). Against the weight limit it is 12.0x, so our numbers are even closer than they look.
+
+The ranking rule, per transaction (OP_RETURN outputs never count as value):
+
+- **One spendable output:** value is 0 if there are two or more inputs (consolidation) or the tx carries an OP_RETURN (rune-chain style self-sends). A plain 1-in-1-out counts its full output value, since it may be a send-max payment.
+- **Two or more outputs:** any output whose scriptPubKey matches one of the inputs is change. Otherwise, if all inputs share one script type and exactly one output has that type, that output is change. Otherwise the largest output is treated as change (value = total minus largest).
+
+Then sort by value, descending, and add transactions until their re-weighed total exceeds the week's capacity. For stateless SHRINCS that stops at about 0.30 BTC: 2.3% of transactions, 98.6% of value. Using the cruder "total minus largest output" for every transaction gives 0.27 BTC, so the result isn't very sensitive to the change heuristic.
+
+One caveat if you rerun it: this ranks by value, not by value per vbyte, while miners rank by feerate. The transactions that survive average about 10 signatures each, so a value-density ranking would likely keep a different mix.
+
+-------------------------
+
+Faycal | 2026-12-24 02:52:56 UTC | #5
+
+The output-set side of the same picture is in [topic 3977](https://delvingbitcoin.org/t/how-much-of-the-utxo-set-could-pay-for-its-own-shrincs-spend/3977). Price one single-input spend from a SHRINCS output at the fee rates of 60 recent days and ask which outputs could pay it with at most 1% of their own balance on 54 of those days. For the 5,777-byte stateless signature that is 11.37% to 23.92% of today's outputs, and they hold 99.64% to 99.95% of the value. For a hypothetical 1,500-byte signature it is 23.92% to 28.68% of outputs. So @joostjager's 2% of transactions for 98% of the value transferred has a counterpart at rest: counted by outputs, most of the set cannot move itself; counted by bitcoin, almost all of it can. The ranges are bounds from the amount bands of one snapshot (block 978,959), and the program and its inputs are linked there.
+
+-------------------------
+

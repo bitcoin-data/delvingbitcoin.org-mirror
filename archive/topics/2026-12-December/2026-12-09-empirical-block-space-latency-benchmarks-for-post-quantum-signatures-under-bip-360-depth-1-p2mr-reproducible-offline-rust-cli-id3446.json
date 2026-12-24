@@ -13,13 +13,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-12-09T15:40:52.044Z",
-  "last_posted_at": "2026-12-17T17:22:15.765Z",
-  "posts_count": 28,
+  "last_posted_at": "2026-12-23T18:49:22.875Z",
+  "posts_count": 29,
   "reply_count": 20,
   "like_count": 11,
-  "views": 734,
+  "views": 842,
   "participant_count": 6,
-  "word_count": 7303,
+  "word_count": 7715,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -50,7 +50,7 @@
         "username": "bruce-104",
         "name": "Bruce",
         "avatar_template": "/user_avatar/delvingbitcoin.org/bruce-104/{size}/3081_2.png",
-        "post_count": 10
+        "post_count": 11
       },
       {
         "id": 1974,

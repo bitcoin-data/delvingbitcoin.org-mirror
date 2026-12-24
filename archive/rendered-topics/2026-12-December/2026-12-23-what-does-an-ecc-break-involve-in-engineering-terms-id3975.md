@@ -49,3 +49,38 @@ No non-public information was harmed in the writing of this post. Some AIs might
 
 -------------------------
 
+show1225 | 2026-12-23 15:13:52 UTC | #2
+
+Thank you for the summary.
+
+Given that the most ambitious QC players are targeting FTQC by 2029 and exponentially evolving AI could further reduce ECC security, I strongly believe we should settle on an initial quantum migration by next year.
+
+Neither Waystone nor Hashstone / Hashcover accomplish this: only the original proposal (pre-Waystone) by the core developers does.
+
+**FTQC Targets approaching or exceeding ECC-breaking spec:**
+
+* IONQ (slow clock): 8,000 logical qubits with logical error rates < 1.00E-12 by 2029.
+* Quera (slow clock): 1,000+ logical qubits with logical error rates < 1.00E-7 in 2028/2029.
+* IBM (fast clock): 2,000 qubits with 1 billion gates by 2033+.
+
+Based on current trajectories, none of these look plausible. However, AI assisted research might make these ambitious timelines come true!
+
+**How long will full migration take?**
+
+We need a full migration including addresses without public-key exposure (on-spend attack is possible with CRQC!). Will it take months?, years? We do not know. But we can certainly say the earlier the better.
+
+**We should not rely on public-key confidentiality as discussed [here](https://delvingbitcoin.org/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802/32)**
+
+That means a PQ address type should eventually invalidate ECC-only leaves.
+
+**A long-term solution can (should) be added later**
+
+Once we have a SHRINCS-only address type (including an address type with expected disablement of ECC-only leaves), we have a safe haven. The safe haven buys us time to develop a long-term & more efficient solution without having to factor in the full migration window. Without a safe haven, we would be forced to deploy another PQ solution under worst-case timeline (worst-case migration timeframe x worst-case CRQC demonstration timing) for full migration, which substantially compresses the preparation phase.
+
+**Conclusion**
+
+Given the possibility that a CRQC may break ECC by 2029 and exponential evolution of AI, we need to start an initial PQ migration in 2027. We do not want a second migration out of Waystone or Hashstone / Hashcover. We should make the next migration a PQ migration not merely migration away from secp256k1.
+If none of these ambitious FTQC plans materializes, we just happily enjoy ECC longer and spend more time refining a long-term PQ migration plan.
+
+-------------------------
+

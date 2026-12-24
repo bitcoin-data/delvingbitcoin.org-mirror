@@ -13,9 +13,9 @@
   "reply_to_post_number": 2,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 24,
-  "readers_count": 23,
-  "score": 4.8,
+  "reads": 31,
+  "readers_count": 30,
+  "score": 5.8,
   "yours": false,
   "topic_id": 3925,
   "topic_slug": "on-ai-llm-assisted-posts",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "The problem isn't LLMs as much as it is slop. \ud83e\udd58 is the internationally recognized (by me, when I am in a particular country) slop emoji.\n\nI don't really have a problem if someone LLM generated something they spent e.g. an hour or two on prompting, re-prompting for edits, etc, even if it would fail pangram.\n\nWhat sucks is when it's essentially just dump-to-llm and reply.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "The problem isn\u2019t LLMs as much as it is slop. :shallow_pan_of_food: is the internationally recognized (by me, when I am in a particular country) slop emoji. \nI don\u2019t really have a problem if someone LLM generated something they spent e.g. an hour or two on prompting, re-prompting for edits, etc, eve&hellip;",
   "truncated": true,
   "post_url": "/t/on-ai-llm-assisted-posts/3925/3",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

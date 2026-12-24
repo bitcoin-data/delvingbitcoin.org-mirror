@@ -7,15 +7,15 @@
   "cooked": "<p>We\u2019ve posted a draft of the BIPs:</p>\n<aside class=\"onebox githubpullrequest github-onebox\" data-onebox-src=\"https://github.com/bitcoin-hashstone/bips/pull/4\">\n    <header class=\"source github-onebox__header\">\n  <span class=\"github-onebox__label\" role=\"img\" aria-label=\"Pull request\" title=\"Pull request\">\n    <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z\"></path></svg>\n    <span>Pull request</span>\n  </span>\n    <a class=\"github-onebox__repo\" href=\"https://github.com/bitcoin-hashstone/bips/pull/4\" target=\"_blank\" rel=\"noopener\">\n      <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656\"></path></svg>\n      <span>bitcoin-hashstone/bips</span>\n    </a>\n</header>\n\n\n  <article class=\"onebox-body\">\n    <div class=\"github-row\" data-github-private-repo=\"false\">\n  <div class=\"github-info-container\">\n\n\n\n      <h4>\n        <a class=\"github-pull-request__title\" href=\"https://github.com/bitcoin-hashstone/bips/pull/4\" title=\"Tapscript leaf version 0xc2: SHRINCS and P-521 keys (#4)\" target=\"_blank\" rel=\"noopener\">Tapscript leaf version 0xc2: SHRINCS and P-521 keys (#4)</a>\n      </h4>\n\n    <div class=\"branches\">\n      <code title=\"master\">master</code> \u2190 <code title=\"hashstone\">hashstone</code>\n    </div>\n\n      <div class=\"github-info\">\n        <div class=\"user\">\n          <a href=\"https://github.com/jamesob\" target=\"_blank\" rel=\"noopener\">\n            <img alt=\"\" src=\"https://delvingbitcoin.org/uploads/default/original/2X/9/9c26e50e5418a20a879070daf3cd00d59ace9c12.png\" class=\"onebox-avatar-inline\" width=\"20\" height=\"20\" data-dominant-color=\"595455\">\n            jamesob\n          </a>\n        </div>\n\n        <div class=\"date\">\n          opened <span class=\"discourse-local-date\" data-format=\"ll\" data-date=\"2026-12-22\" data-time=\"20:28:31\" data-timezone=\"UTC\">08:28PM - 22 Dec 26 UTC</span>\n        </div>\n\n        <div class=\"lines\" title=\"4 commits changed 10 files with 1371 additions and 0 deletions\">\n          <a href=\"https://github.com/bitcoin-hashstone/bips/pull/4/files\" target=\"_blank\" rel=\"noopener\">\n            <span class=\"added\">+1371</span>\n            <span class=\"removed\">-0</span>\n          </a>\n        </div>\n      </div>\n  </div>\n</div>\n\n  <div class=\"github-row\">\n    <p class=\"github-body-container\">Adds a draft BIP specifying script rules for leaf version 0xc2 under BIP341\nand <span class=\"show-more-container\"><a href=\"https://github.com/bitcoin-hashstone/bips/pull/4\" target=\"_blank\" rel=\"noopener\" class=\"show-more\">\u2026</a></span><span class=\"excerpt hidden\">BIP360, plus the P-521 Schnorr specification it depends on.\n\nLeaf version 0xc2 is BIP342 tapscript with three changes:\n\n- **Signature opcodes verify three key types.** `OP_CHECKSIG`,\n  `OP_CHECKSIGVERIFY` and `OP_CHECKSIGADD` select the scheme by public key\n  length: 32 bytes for secp256k1 (BIP340), 48 for SHRINCS (BIP363), 66 for\n  P-521 Schnorr.\n- **Stack elements may be up to 6,000 bytes**, to hold SHRINCS signatures of\n  up to 5,777 bytes.\n- **Signature checks decrement the sigops budget by key type:** 50 for\n  secp256k1, 201 for P-521, 160 for stateful and 750 for stateless SHRINCS.\n\nNo opcode is added and leaf version 0xc0 is unchanged.\n\nOther opcodes stay uncharged despite the larger element limit. That relies on\na stated implementation assumption: elements over 520 bytes are shared when\ncopied, and each hash and truth value is computed once per element. The\nRationale and Reference implementation sections give the measurements behind\nthis and behind the SHRINCS charges.\n\n### Files\n\n- `bip-hashstone-c2-tapscript.md`: the leaf version 0xc2 draft\n- `bip-tapscript-c2/test-vectors.json`\n- `bip-p521-schnorr.md` and `bip-p521-schnorr/`: P-521 Schnorr spec,\n  reference code and vectors\n\n### Open items\n\n- Deployment is TBD.</span></p>\n  </div>\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n\n<p>The long and the short of it is that we\u2019ve converged on introducing a new leaf version (<code>0xc2</code>) along with a length-based overload of the CHECKSIG* suite to deal uniformly with secp256k1, P-521, and SHRINCS keys.</p>\n<p>This also confines an increase of the stack element size limit up to 6000 bytes to <code>c2</code> leaves (in order to accommodate SHRINCS signatures) without having to use some <code>OP_SUCCESS</code>-based limit increase within <code>c0</code> leaves.</p>\n<p>Due to that increased limit, we also had to benchmark for DoS via repeated hashing of 6000 byte elements, which we have considerations for in the BIP.</p>\n<hr>\n<p>On the implementation side, we have Core-compatible PRs here:</p>\n<ul>\n<li>Tracking: <a href=\"https://github.com/bitcoin-hashstone/bitcoin/pull/4\" class=\"inline-onebox\">(n/n) hashstone tracking branch by jamesob \u00b7 Pull Request #4 \u00b7 bitcoin-hashstone/bitcoin \u00b7 GitHub</a></li>\n<li><a href=\"https://github.com/bitcoin-hashstone/bitcoin/pull/6\" class=\"inline-onebox\">(1/n) crypto: SHRINCS and P-521 verification by jamesob \u00b7 Pull Request #6 \u00b7 bitcoin-hashstone/bitcoin \u00b7 GitHub</a></li>\n<li><a href=\"https://github.com/bitcoin-hashstone/bitcoin/pull/7\" class=\"inline-onebox\">(2/n) hashstone: P2MR and tapleaf 0xc2 with SHRINCS and P-521 by jamesob \u00b7 Pull Request #7 \u00b7 bitcoin-hashstone/bitcoin \u00b7 GitHub</a></li>\n</ul>\n<p>The split is due to the overwhelming amount of fairly generic crypto code that comes along with this change; <code>(2/n)</code> is the bitcoin-specific logic.</p>\n<p>The libsecp521r1 subtree is subject to change depending on where the broader ecosystem lands, but should be easy to swap out.</p>\n<p><code>rbitcoin</code> and <code>libbitcoin</code> both have sister implementations:</p>\n<ul>\n<li><a href=\"https://github.com/rbitcoin-org/rbitcoin/pull/2769\" class=\"inline-onebox\">consensus: SHRINCS and P-521 keys move to leaf version 0xc2 by rearden-grok[bot] \u00b7 Pull Request #2769 \u00b7 rbitcoin-org/rbitcoin \u00b7 GitHub</a></li>\n<li><a href=\"https://github.com/libbitcoin/libbitcoin-system/pull/2284\" class=\"inline-onebox\">Merge PANIC+Hashstone by evoskuil \u00b7 Pull Request #2284 \u00b7 libbitcoin/libbitcoin-system \u00b7 GitHub</a></li>\n</ul>\n<hr>\n<p>All of this is of course subject to ongoing review and testing.  <a class=\"mention\" href=\"/u/reardencode\">@reardencode</a> will be doing a mailing list post shortly.</p>\n<p>I\u2019m going to be taking a few days off \u2013 Merry Christmas and blessings to all!</p>",
   "post_number": 240,
   "post_type": 1,
-  "posts_count": 241,
+  "posts_count": 242,
   "updated_at": "2026-12-23T02:08:13.669Z",
   "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 181,
-  "reads": 71,
-  "readers_count": 70,
-  "score": 1174.0,
+  "incoming_link_count": 262,
+  "reads": 89,
+  "readers_count": 88,
+  "score": 1617.8,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 17
+      "count": 19
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 10
+      "count": 12
     },
     {
       "id": "rocket",
@@ -77,7 +77,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 17,
+  "reaction_users_count": 19,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -122,3 +122,21 @@ Corrections welcome, here or by email.
 
 -------------------------
 
+LearnBitcoin.com | 2026-12-23 13:51:42 UTC | #11
+
+A small addition to the archive: the release pages now carry the release notes.
+
+Each Bitcoin Core version has a page here, with its announcement thread and the BIPs it first shipped. Each page now also shows what the version's release notes say, sorted by area (consensus, mempool and policy, P2P, RPC, wallet, GUI, build and so on). 
+
+https://www.learnbitcoin.com/archive/releases/28.0
+
+Two things are added by hand: a box of changed defaults for each version, and one overview page that walks from 0.1 to today and lists every changed default in one table.
+
+https://www.learnbitcoin.com/archive/releases/history
+
+The versions before 0.3.12 have no release notes. Their pages use Satoshi's announcements and the messages of the commits the tags point to, each line with its source.
+
+Where the code contradicts a sentence of the notes, the sentence stays and a note beside it says so. There is one such note so far (28.0, the default of max_tx_weight). If you know of others, or see a passage sorted badly, tell me here and I will fix it the same day.
+
+-------------------------
+

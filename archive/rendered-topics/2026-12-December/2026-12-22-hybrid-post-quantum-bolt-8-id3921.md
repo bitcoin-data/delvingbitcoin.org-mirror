@@ -225,3 +225,25 @@ I find it a little surprising that there is no mention of PQLN in any of your po
 
 -------------------------
 
+kaloudis | 2026-12-24 04:31:29 UTC | #3
+
+Hey Laolu, greatly appreciate all your write-ups on Delving and prototypes.
+
+We implemented `pq-bolt-noise` and `pq-sphinx` in Rust and verified byte-for-byte against your `testdata/vectors.json` for ML-KEM-768+P521packed (all 4 acts plus the 500/1000-message key rotations) as well as all three `pq-sphinx` suites (ML-KEM-768, DHKEM-secp256k1+ML-KEM-768, and DHKEM-P521+ML-KEM-768).
+
+X1X1psk0+mlkem works cleanly in practice: mutual PQ auth in Act 4, 32-byte `transport_id` URIs, and deferred responder authentication until the first transport header decrypts all coexist smoothly with classical BOLT 8 on the same port.
+
+A few concrete interop points from implementing all three layers together:
+
+1. **Unifying P-521 encoding**: ML-KEM-768+P521packed, your channel draft, and bip-p521-schnorr (`0xc2`) all use 66-byte P521packed, whereas DHKEM-P521+ML-KEM-768 still uses 67-byte SEC 1 compressed and puts the DHKEM half first instead of ML-KEM first. Moving DHKEM-P521+ML-KEM-768 to P521packed (with matching half ordering) would let implementations share one P-521 codec across L1 script, channels, BOLT 8, and BOLT 4.
+
+2. **Version byte in Act 1 AD (Open Question #3)**: +1 to hashing the 1-byte version prefix into Act 1's transcript/AD so it matches `pq-sphinx` binding `version` into every hop's onion HMAC.
+
+3. **Draft version bytes & TLV assignments (ADR-004 key separation)**: Keeping separate static keys for BOLT 8 transport, BOLT 4 onion, and gossip is clean, and deterministic seed derivation via SHAKE-256 makes mobile restore straightforward without separate key backups. If you have preferred placeholder values for the non-zero handshake/onion version bytes and `node_announcement` / `update_add_htlc` odd TLVs, happy to align on those early.
+
+4. **Channels**: For channels we are negotiating a 2-tier P2MR (`0xc2`) ladder, preferring secp256k1 + P-521 fast / triple-bagged secp256k1 + P-521 + SHRINCS emergency, with a fallback to your 2-leaf P-521 / P-521 + SHRINCS tree for interop. Part of me thinks there will be demand for single-leaf 'triple-bagged' channels, for those who don't want an ECC-only fast leaf exposed if ECC breaks. I appreciate all efforts to minimize fingerprinting, but I think some flexibility should be considered given the uncertainty and speculation.
+
+Would love to run a live cross-implementation handshake, PQ Sphinx, and channel interop test against your Go prototypes once you have a test peer up, whether it be on [SHRINCSnet](https://shrincsnet.com/) or another test network that emerges.
+
+-------------------------
+

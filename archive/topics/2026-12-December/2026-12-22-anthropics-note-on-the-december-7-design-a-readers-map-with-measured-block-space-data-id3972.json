@@ -7,13 +7,13 @@
   "tags": [],
   "tags_descriptions": {},
   "created_at": "2026-12-22T23:55:17.013Z",
-  "last_posted_at": "2026-12-23T07:48:09.596Z",
-  "posts_count": 2,
-  "reply_count": 0,
+  "last_posted_at": "2026-12-24T02:52:56.794Z",
+  "posts_count": 5,
+  "reply_count": 1,
   "like_count": 0,
-  "views": 137,
-  "participant_count": 2,
-  "word_count": 942,
+  "views": 272,
+  "participant_count": 3,
+  "word_count": 1623,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -33,10 +33,10 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/learnbitcoin.com/{size}/2480_2.png"
     },
     "last_poster": {
-      "id": 662,
-      "username": "joostjager",
-      "name": "Joost",
-      "avatar_template": "/letter_avatar_proxy/v4/letter/j/779978/{size}.png"
+      "id": 2026,
+      "username": "Faycal",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/f/e19adc/{size}.png"
     },
     "participants": [
       {
@@ -44,13 +44,20 @@
         "username": "joostjager",
         "name": "Joost",
         "avatar_template": "/letter_avatar_proxy/v4/letter/j/779978/{size}.png",
-        "post_count": 1
+        "post_count": 2
       },
       {
         "id": 1532,
         "username": "LearnBitcoin.com",
         "name": "",
         "avatar_template": "/user_avatar/delvingbitcoin.org/learnbitcoin.com/{size}/2480_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 2026,
+        "username": "Faycal",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/f/e19adc/{size}.png",
         "post_count": 1
       }
     ]

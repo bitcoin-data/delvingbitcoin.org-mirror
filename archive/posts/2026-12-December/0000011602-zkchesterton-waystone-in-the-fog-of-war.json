@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"7d5x9\" data-post=\"1\" data-topic=\"3980\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/7d5x9/48/1052_2.png\" class=\"avatar\"> 7d5x9:</div>\n<blockquote>\n<p>The specific question network participants should ask themselves is: if secp256k1 had a significant degradation in its security and it was backed up by verifiable evidence, would you still feel comfortable adding it to this new output type?</p>\n</blockquote>\n</aside>\n<p>Forgot to respond to this, yes there is a level of verifiable degradation where I and afaict nearly everyone else in hashstone would cross the aisle.</p>",
   "post_number": 4,
   "post_type": 1,
-  "posts_count": 5,
+  "posts_count": 36,
   "updated_at": "2026-12-23T09:36:00.251Z",
-  "reply_count": 1,
+  "reply_count": 3,
   "reply_to_post_number": null,
   "quote_count": 1,
-  "incoming_link_count": 0,
-  "reads": 18,
-  "readers_count": 17,
-  "score": 3.2,
+  "incoming_link_count": 2,
+  "reads": 108,
+  "readers_count": 107,
+  "score": 76.6,
   "yours": false,
   "topic_id": 3980,
   "topic_slug": "waystone-in-the-fog-of-war",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"7d5x9, post:1, topic:3980\"]\nThe specific question network participants should ask themselves is: if secp256k1 had a significant degradation in its security and it was backed up by verifiable evidence, would you still feel comfortable adding it to this new output type?\n\n[/quote]\n\nForgot to respond to this, yes there is a level of verifiable degradation where I and afaict nearly everyone else in hashstone would cross the aisle.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,20 @@
   "excerpt": "Forgot to respond to this, yes there is a level of verifiable degradation where I and afaict nearly everyone else in hashstone would cross the aisle.",
   "truncated": true,
   "post_url": "/t/waystone-in-the-fog-of-war/3980/4",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    },
+    {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

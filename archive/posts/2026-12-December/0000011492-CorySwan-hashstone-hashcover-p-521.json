@@ -7,15 +7,15 @@
   "cooked": "<p>Both can be true.</p>\n<ol>\n<li>The less bitcoin exposed to a potential cryptographic break, the less financial incentive there may be to pursue a freeze.</li>\n<li>The fewer Bitcoiners personally affected by disabling standalone k1, the less economic opposition there may be to doing so.</li>\n</ol>\n<p>Under Hashstone, the amount of bitcoin secured by standalone k1 could decline dramatically even as the number of Bitcoiners regularly using it INCREASES.</p>\n<p>10 million Bitcoiners each keeping 100,000 sats in a spending wallet with standalone k1 and an independent SHRINCS spending path would collectively hold just 10,000 BTC.</p>\n<p>That\u2019s less than 0.05% of Bitcoin supply, and 10 million Bitcoiners with a direct economic interest in preserving the ability to spend with k1.</p>\n<p>Another argument for Hashstone imo.</p>",
   "post_number": 209,
   "post_type": 1,
-  "posts_count": 241,
+  "posts_count": 242,
   "updated_at": "2026-12-22T14:09:05.646Z",
   "reply_count": 0,
   "reply_to_post_number": 201,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 63,
-  "readers_count": 62,
-  "score": 17.6,
+  "reads": 71,
+  "readers_count": 70,
+  "score": 34.2,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "Both can be true.\n\n1. The less bitcoin exposed to a potential cryptographic break, the less financial incentive there may be to pursue a freeze.\n2. The fewer Bitcoiners personally affected by disabling standalone k1, the less economic opposition there may be to doing so.\n\nUnder Hashstone, the amount of bitcoin secured by standalone k1 could decline dramatically even as the number of Bitcoiners regularly using it INCREASES.\n\n10 million Bitcoiners each keeping 100,000 sats in a spending wallet with standalone k1 and an independent SHRINCS spending path would collectively hold just 10,000 BTC.\n\nThat\u2019s less than 0.05% of Bitcoin supply, and 10 million Bitcoiners with a direct economic interest in preserving the ability to spend with k1.\n\nAnother argument for Hashstone imo.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "Both can be true. \n\nThe less bitcoin exposed to a potential cryptographic break, the less financial incentive there may be to pursue a freeze.\nThe fewer Bitcoiners personally affected by disabling standalone k1, the less economic opposition there may be to doing so.\n\nUnder Hashstone, the amount of b&hellip;",
   "truncated": true,
   "post_url": "/t/hashstone-hashcover-p-521/3835/209",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

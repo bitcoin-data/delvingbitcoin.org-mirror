@@ -12,10 +12,10 @@
   "reply_count": 1,
   "reply_to_post_number": 30,
   "quote_count": 0,
-  "incoming_link_count": 2,
+  "incoming_link_count": 3,
   "reads": 21,
   "readers_count": 20,
-  "score": 19.2,
+  "score": 39.2,
   "yours": false,
   "topic_id": 3802,
   "topic_slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "One possible extension would be to include off-chain public key exposure.\n\nIf I understand the current implementation correctly, you're storing fingerprints of Bitcoin addresses. What about storing domain-separated hashes of the public keys themselves instead? This would prevent someone who only knows an address from determining whether its public key has been reported as exposed.\n\nThe registry could then also accept submissions from services that receive xpubs, such as Trezor's Blockbook backend, in the form of tagged hashes of those xpubs.\n\nWallets could check their public keys and xpubs against the registry locally to detect known exposure beyond the blockchain.\n\nValidating submissions and preventing spam would be additional challenges, but initially accepting contributions from established wallet infrastructure providers might be a reasonable starting point.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "One possible extension would be to include off-chain public key exposure. \nIf I understand the current implementation correctly, you\u2019re storing fingerprints of Bitcoin addresses. What about storing domain-separated hashes of the public keys themselves instead? This would prevent someone who only kno&hellip;",
   "truncated": true,
   "post_url": "/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802/31",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

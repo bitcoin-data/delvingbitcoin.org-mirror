@@ -68,3 +68,21 @@ Reference Thread: https://delvingbitcoin.org/t/shrincs-324-byte-stateful-post-qu
 
 -------------------------
 
+liamjackson | 2026-12-23 13:19:21 UTC | #2
+
+Going from 14.7s to 4.7s on the same device is a big jump, and the cache speedup figures for stateful XMSS are wild. I don't have a dev board to benchmark, but I'm curious how much of that NEON work carries over to other ARM chips. I came across [Trezor Safe 3 Solar Gold Review: Crypto Hardware Wallet with Secure Element](https://ratethepick.com/product/trezor-safe-3-crypto-hardware-wallet-solar-gold) while digging into wallet specs lately.
+
+-------------------------
+
+FoundationKen | 2026-12-23 20:28:45 UTC | #3
+
+Hi Liam,
+
+I think all the optimizations will carry over to another ARM-based device with NEON instructions.  For different ARM instructions sets, the assembly code would differ, but it should be trivial to have your AI port the assembly from one family to another.
+
+We'll open source the final version, but if anyone is interested, I can share the WIP files too.
+
+Ken
+
+-------------------------
+

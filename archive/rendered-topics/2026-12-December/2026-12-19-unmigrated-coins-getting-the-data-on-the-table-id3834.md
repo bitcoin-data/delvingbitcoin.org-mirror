@@ -497,7 +497,7 @@ Our 981,048 census runs with its own curve check on, so I'll post its breakdown 
 
 -------------------------
 
-jonathanbulkeley | 2026-12-23 10:00:56 UTC | #29
+jonathanbulkeley | 2026-12-23 11:39:54 UTC | #29
 
 **December 21-22 Census Summary**
 
@@ -515,9 +515,9 @@ The details follow in that order, with the census checks and the updated table o
 
 **Coin age at 981,048**
 
-Coin age here is the snapshot height minus the height of the block that created the output, with a year taken as 52,560 blocks. The bands are under 52,560 blocks, 52,560 to 262,799, 262,800 to 525,599, and 525,600 or more. This is the definition and the bands ChainQuery (@LearnBitcoin.com) gave in post 27 for the coin-age column it will add from its December 27 snapshot, and it differs from their exposure-age measure, which counts from the block that first revealed the key. Each band is split into outputs exposed by their form (P2PK, P2TR, bare multisig) and outputs exposed by a spend revealing the key or script:
+Coin age here is the snapshot height minus the height of the block that created the output, with a year taken as 52,560 blocks. The bands are under 52,560 blocks, 52,560 to 262,799, 262,800 to 525,599, and 525,600 or more. This is the definition and the bands ChainQuery (@LearnBitcoin.com) gave in post 27 for the coin-age column it will add from its December 27 snapshot, and it differs from their exposure-age measure, which counts from the block that first revealed the key. Each band is split into outputs exposed by their form (P2PK, P2TR, bare multisig) and outputs exposed because their key or script appears elsewhere on chain, whether through a spend or in another output:
 
-| Coin age | Exposed by form | Exposed by a spend | Total | Share |
+| Coin age | Exposed by form | Exposed by a revealed key or script | Total | Share |
 |----|----|----|----|----|
 | Under 1 year | 113,288 | 2,031,574 | 2,144,862 | 38.2% |
 | 1 to 5 years | 54,710 | 1,071,236 | 1,125,946 | 20.0% |
@@ -540,7 +540,7 @@ The unspent outputs at each snapshot are grouped by the height that created them
 | 10 years or more | 2,056,592 | 2,024,170 | −32,423 |
 | Created since Nov 8 | — | 977,559 | +977,559 |
 
-Across the cohorts created before November 8, exposed value was 2.53M BTC lower on December 21, while outputs created since then held 0.98M BTC of exposed value. These are net changes, not a tracing of individual coins. A spent output disappears, and an older output can become exposed when another spend reveals its key or script.
+Across the cohorts created before November 8, exposed value was 2.53M BTC lower on December 21, while outputs created since then held 0.98M BTC of exposed value. These are net changes, not a tracing of individual coins. A spent output disappears, and an older output can become exposed when its key or script is revealed by another spend or appears in another output.
 
 Of the 3.91M BTC in outputs created since November 8 and still unspent, 25% is classified as exposed:
 
@@ -552,7 +552,7 @@ Of the 3.91M BTC in outputs created since November 8 and still unspent, 25% is c
 | P2SH | 119,872 | 375,779 | 32% |
 | P2TR | 48,389 | 48,389 | 100% |
 
-About 75% of this value is not classified as exposed under the census rules. The exposed quarter consists of P2TR outputs, exposed by form, and outputs whose key or script was revealed by a spend, whether before or after the coins arrived. The 65% for P2PKH and about a third for P2WSH and P2SH are consistent with continued address and script reuse in new outputs. They do not prove it, because the census is key-level, so a key revealed by a spend of another output type also counts. P2TR's 100% is structural.
+About 75% of this value is not classified as exposed under the census rules. The exposed quarter consists of P2TR outputs, exposed by form, and outputs whose key or script appears elsewhere on chain, through a spend or another output, whether before or after the coins arrived. The 65% for P2PKH and about a third for P2WSH and P2SH are consistent with continued address and script reuse in new outputs. They do not prove it, because the census is key-level, so a key revealed by another output type, by a spend or simply by appearing in an output script, also counts. P2TR's 100% is structural.
 
 **How concentrated it is, and how much sits at published exchange addresses**
 
@@ -607,14 +607,14 @@ The first step was an independent reproduction of duncan0k's 975,019 result. A f
 | Bare multisig | 68 | 60 | −8 |
 | Total | 7,164,754 | 5,617,017 | −1,547,737 |
 
-The 20,500 BTC net fall in P2PK is numerically close to the 20,250 and 20,000 BTC early-miner movements CryptoQuant and ChainQuery reported, which is a useful cross-check rather than a tracing of the same coins. ChainQuery's address-level count 162 blocks earlier is 6,401 BTC (0.1%) above this census, with a different method. Split by form and by spend, the census figures at 981,048 are 1,862,370 and 3,754,647 BTC, against Glassnode's 1.86M structural (P2PK and Taproot) and 3.73M from address reuse for December 21. The categories are close but not identical, since the census's by-form figure also includes 60 BTC of bare multisig.
+The 20,500 BTC net fall in P2PK is numerically close to the 20,250 and 20,000 BTC early-miner movements CryptoQuant and ChainQuery reported, which is a useful cross-check rather than a tracing of the same coins. ChainQuery's address-level count 162 blocks earlier is 6,401 BTC (0.1%) above this census, with a different method. Split by form and by revealed key or script, the census figures at 981,048 are 1,862,370 and 3,754,647 BTC, against Glassnode's 1.86M structural (P2PK and Taproot) and 3.73M from address reuse for December 21. The categories are close but not identical, since the census's by-form figure also includes 60 BTC of bare multisig.
 
 **Exposed supply, all sources**
 
 | Source | Snapshot | Exposed BTC | Method |
 |----|----|----|----|
 | duncan0k census | block 975,019 (Nov 8) | 7,164,754 | Key-level, links every form of a key |
-| arXiv 2612.26891 (published Dec 16) | Nov 30 | 7.24M | Key-level, BIP 362 rules; matches duncan0k per type at 975,019 |
+| arXiv 2612.26891 (published Dec 16) | Nov 30 | 7.24M | Key-level, BIP 362 draft 0.8.1 with one exception the paper names; matches duncan0k per type at 975,019 |
 | ChainQuery | Dec 6 | 7,185,508 | Address-level: an address registry joined to a UTXO walk; compressed P2PK linked to its legacy address, no other linking across forms; bare multisig recorded but left out of the BTC total (their correction, post 27) |
 | Glassnode, CryptoQuant | Dec 3 → Dec 13 | ≈7.27M → ≈6.35M | Headline estimates; methods not fully published; may not be independent |
 | arXiv 2612.26891 | Dec 13 | 6.36M | Same method as its Nov 30 count |
@@ -630,7 +630,7 @@ The 20,500 BTC net fall in P2PK is numerically close to the 20,250 and 20,000 BT
 * **How long keys have been public** (ChainQuery, December 20). 46.5% of exposed BTC sits behind keys public for five years or more, and 143,767 BTC became exposed within the last 30 days. This is exposure age, not coin age.
 * **Dormant is not lost.** CryptoQuant reported 20,250 BTC moved from 405 early block rewards between December 3 and 10. ChainQuery's own read of the coinbase outputs finds 20,000 BTC from 400 rewards between December 3 and 9.
 * **Exposure off the Bitcoin chain.** 123,091 BTC on 111,152 addresses at block 980,869 (December 20) sits behind P2PKH and P2WPKH keys that have signed on another chain but never on Bitcoin. Source: @shridlock (post 25), from his list (Delving 3255), which ChainQuery's report also uses. It is a lower bound, since only Bitcoin Cash, Litecoin, Dogecoin, Dash and Zcash are read.
-* **Edge cases in counting.** The curve check at 981,048 agrees with ChainQuery's: P2TR keys not on the curve come to 74 outputs and 0.0844 BTC in both, and bare multisig with no valid key to 19,379 outputs and 0.081 BTC in this census (19,384 in theirs). This census finds 472 P2PK outputs (0.0017 BTC) with invalid keys where ChainQuery lists 32, which looks like a difference in what each counts as P2PK. Together these edge-case outputs hold about 0.17 BTC. A further known classification difference is bare multisig. This census includes about 60 BTC in outputs with a valid key in a multisig slot, while ChainQuery excludes bare multisig from its BTC total (post 27).
+* **Edge cases in counting.** The curve check at 981,048 agrees with ChainQuery's: P2TR keys not on the curve come to 74 outputs and 0.0844 BTC in both, and bare multisig with no valid key to 19,379 outputs and 0.081 BTC in this census (19,384 in theirs). This census finds 472 P2PK outputs (0.0017 BTC) with invalid keys where ChainQuery lists 32, duncan0k traced 394 of the 472 to one 2013 transaction (657aecaf…) whose P2PK-shaped outputs carry 25,600 bytes of embedded data; the census classifies by shape and counts them. Together these edge-case outputs hold about 0.17 BTC. A further known classification difference is bare multisig. This census includes about 60 BTC in outputs with a valid key in a multisig slot, while ChainQuery excludes bare multisig from its BTC total (post 27).
 * **Dormant holdings and warnings.** Unchanged from the opening post (Bitcoin Magazine, CryptoQuant, Chainalysis and arXiv 2612.23015).
 
 **Still missing.** Distinct holders behind dormant coins, exposure through xpubs and similar off-chain leaks, coins held up by insolvency, lost cosigners or inheritance, and elliptic-curve-only spending paths inside new output types, which may not be visible until a spend reveals them (raised by @panicfarm in post 22). Age-band data from Coinbase and the other exchanges is missing too. Any ideas for sourcing any of the above would be very helpful.
@@ -658,7 +658,7 @@ Bands were run as inclusive ranges 0–52,559, 52,560–262,799, 262,800–525,5
 
 ---
 
-## Part 2 — for the reviewer: how each number was produced, and the checks
+## How each number was produced, and the checks
 
 **Environment.** GCP VM `btc-census`. Bitcoin Core v32.1.0 (official tarball, SHA256SUMS verified), full archival sync from genesis, `blocksxor=0`. duncan0k/btc-exposure-index at commit 85be9f3: btc-indexer 59 tests pass (1 ignored), self-test "All 128 test vectors verified", utxo-census 23 tests pass.
 
@@ -689,7 +689,7 @@ Bands were run as inclusive ranges 0–52,559, 52,560–262,799, 262,800–525,5
 * Cohorts are fixed creation-height ranges: ≥928,489; 718,249–928,488; 455,449–718,248; ≤455,448 (the 981,048 bands translated to heights). At 975,019 they are ages 0–46,530; 46,531–256,770; 256,771–519,570; ≥519,571, run with the age-patched original tool (built-in height 975,019).
 * Check: the four 975,019 cohorts sum to 7,164,754.11893473 BTC, equal to duncan0k's total.
 * "Created since Nov 8" = ages 0–6,028 at 981,048 (creation heights 975,020–981,048), run against the 981,048 tables.
-* Interpretation limits: (1) each change is net, since an older unexposed coin can become exposed when a spend from its address or key reveals it; (2) the census does not identify holders, so "who moved" comes only from CryptoQuant's labels; (3) for the hashed types, a coin created after November 8 and unspent at 981,048 is exposed only because a spend from the same address or key, before or after the coin arrived, revealed the key; the census cannot say which came first. For P2TR it is exposure by form.
+* Interpretation limits: (1) each change is net, since an older unexposed coin can become exposed when its key or script is revealed by a spend or appears in another output; (2) the census does not identify holders, so "who moved" comes only from CryptoQuant's labels; (3) for the hashed types, a coin created after November 8 and unspent at 981,048 is exposed because its key or script appears elsewhere on chain, by a spend from the same address or key or in another output script, before or after the coin arrived; the census cannot say which. For P2TR it is exposure by form.
 
 **Claims in the post that are interpretation, not measurement.**
 
@@ -699,6 +699,92 @@ Bands were run as inclusive ranges 0–52,559, 52,560–262,799, 262,800–525,5
 * "consistent with continued address and script reuse": exposure of new P2PKH, P2SH and P2WSH outputs fits reuse, but a key revealed through another output type also counts.
 * "1.10M BTC attributed to Satoshi": Glassnode's attribution, not ours; we did not check which P2PK outputs it covers.
 * "A fair read" in the brief: opinion. The census shows scripts, not controllers, and cannot show whether keys are lost or owners will act.
+
+---
+
+*Edited after duncan0k's review (post 30): "exposed by a spend" corrected to "exposed by a revealed key or script", since the census tables also take keys from output scripts; the P2PK edge case and the arXiv row's draft version clarified.*
+
+-------------------------
+
+duncan0k | 2026-12-23 11:29:40 UTC | #30
+
+@jonathanbulkeley Sorry, I should have answered on Monday. Thanks for running 981,048 and the age split yourself. An independent run is worth more than another one from me.
+
+I read both patches against 85be9f3 and didn't find any counting errors. All four places in lib.rs tied to the height are updated, and your reasoning on the age bands holds. In a band run, count_matches_header comes out false only because it compares the filtered count with the whole snapshot. I haven't run 981,048. On the numbers, I only checked that your tables agree where they overlap, within rounding.
+
+Agreed on the P2PK gap. Most of the difference between 472 and ChainQuery's 32 is one transaction from 2013, [657aecaf…](https://mempool.space/tx/657aecafe66d729d2e2f6f325fcc4acb8501d8f02512d1f5042a36dd1bbd21d1). 394 of its outputs look like P2PK but carry 25,600 bytes of somebody's data, with a length and a checksum in front. The census goes by shape and counts them all.
+
+One caveat on "exposed by a spend" and limit (3): the tables also take keys from output scripts, so a P2PKH coin can count because its key sits in a P2PK output, with no spend.
+
+In the arXiv row, "BIP 362 rules" means draft 0.8.1, with one exception the paper names. The draft changed on December 23.
+
+-------------------------
+
+jonathanbulkeley | 2026-12-23 11:43:07 UTC | #31
+
+[quote="duncan0k, post:30, topic:3834"]
+One caveat on “exposed by a spend” and limit (3): the tables also take keys from output scripts, so a P2PKH coin can count because its key sits in a P2PK output, with no spend.
+
+In the arXiv row, “BIP 362 rules” means draft 0.8.1, with one exception the paper names. The draft changed on December 23.
+
+[/quote]
+
+@duncan0k Thanks for checking, and good catch on "exposed by a spend". The tables also take keys from output scripts, so it's now "exposed by a revealed key or script". The whole post is updated, with your 657aecaf trace and the draft 0.8.1 note. The numbers are unchanged. :smiley:
+
+-------------------------
+
+jonathanbulkeley | 2026-12-23 16:18:57 UTC | #32
+
+**A follow up to Post #29**
+
+**Concentration and early targets, what has been published and what the census adds**
+
+The post #29 gathered the headline exposure counts. This follow-up gathers what has been published on the next question, which is how concentrated the exposed coins are and which of them an early attacker would go after, and then sets out the parts the census at block 981,048 adds. Figures from other sources are as reported by them and not re-checked here.
+
+**The new finding is that the exposed supply splits into two very different populations. About 90% of the value in large scripts (1,000 BTC or more within their coin-age band) is in coins under five years old, while about 90% of the exposed value in coins ten years or older sits in scripts holding under 100 BTC.** The large young balances are concentrated in a few hundred scripts, while reaching 99.5% of the oldest cohort's exposed value takes roughly 100,000 scripts, most of that value being P2PK. They are different migration problems.
+
+**Published work on concentration and targets**
+
+| Source | Snapshot | Unit | Findings |
+|----|----|----|----|
+| [Chaincode Labs, Bitcoin and Quantum Computing](https://chaincode.com/bitcoin-post-quantum.pdf) (May 2025) | Project Eleven data, Jan 2025 (6,262,905 BTC exposed) | Qualitative | Address reuse by exchanges and institutions has concentrated vulnerable coins in a small number of addresses, high-value targets likely to be prioritised by attackers ([summary on Delving](https://delvingbitcoin.org/t/bitcoin-and-quantum-computing/1730)) |
+| [Project Eleven, 2026 report](https://report.projecteleven.com/section-2/elliptic-curve-digital-signatures), from its [Bitcoin Risq List](https://bitcoin-risq-list.projecteleven.com/) | Block 936,882 (Feb 2026) | Address | 6.9M BTC across 13.9M addresses; address reuse 4,994,044 BTC (72.3%) |
+| Project Eleven Bitcoin Risq List, live snapshot as displayed by [bitcoin-supply.com](https://bitcoin-supply.com/quantum) (retrieved Dec 23) | Block 981,050 | Address | 5,611,118 BTC exposed: P2PK 1,694,542, P2TR 168,215, bare multisig 391, revealed by a spend 3,747,969 |
+| Coinbase Independent Advisory Board on Quantum Computing and Blockchain, as [reported by The Block](https://www.theblock.co/post/404685/coinbase-quantum-report-flags-exchange-cold-wallets-among-millions-of-bitcoin-exposed-by-address-reuse) (June 2026) | Not stated in the coverage | Category | About 7M exposed, about 5M of it tied to reused keys, including active exchange cold wallets |
+| [Quantum Horizon](https://arxiv.org/abs/2606.14484) (arXiv 2606.14484) | Reconciles 2025–26 analyses | Category | Of about 6M exposed, about 2.3M dormant and "irreducibly at risk"; the rest migratable |
+| [Wicked, Bitcoin Magazine, The Quantum Issue](https://bitcoinmagazine.com/print/the-quantum-issue-bitcoin-quantum-exposure-at-block-950000) (Oct 7) | Block 950,000 | "Group", not defined in the piece, so not comparable with scripts | 6,900,573 BTC raw across 16.05M groups. With known entities removed and Satoshi coins kept, never-spent and inactive groups of at least 1 BTC hold 2,277,978 BTC (73,658 groups), at least 10 BTC 2,187,481 (39,897), at least 100 BTC 351,654 (675). Active groups of at least 1 BTC hold 3,331,639 (46,163). Largest active exposures look like exchanges, brokers and custodial multisig |
+| [bitcoin-supply.com, quantum research](https://bitcoin-supply.com/research/quantum) | Research page; date not stated, 7.17M exposed, so before the December drop | Address, plus one per addressless P2PK or multisig output | 71 addresses hold 19.9% of exposed BTC, 188 hold 30%, 711 hold 40%, 2,116 hold 50%, 4,668 hold 60%, across 16,766,558 in all. Largest output 130,010 BTC. Top addresses look like custodians and exchanges |
+| [bitcoin-supply.com live tracker](https://bitcoin-supply.com/quantum) | Block 981,317 (Dec 23) | Output, with a key-level ledger | 5,489,761 BTC exposed: P2PK 1,694,119, P2TR 168,858, bare multisig 60, P2PKH/P2WPKH key revealed by a spend or at another address of the same key 2,703,254, P2SH/P2WSH script revealed 923,471. Lists the top exposed addresses by balance. Its attack-capture tool assumes a rational attacker breaks the largest exposed keys first; 318 keys capture 1,646,928 BTC (30% of exposed), smallest output worth breaking 647.9 BTC. These are outputs of the site's assumed largest-first attack model, not estimates of the actual cost or feasibility of breaking those keys |
+| CoinShares, as [summarised by Cointribune](https://www.cointribune.com/en/quantum-risk-8-to-35-of-bitcoin-exposed/) | Not stated | P2PK holdings | About 10,200 BTC of P2PK is the share that could noticeably disrupt the market if stolen (CoinShares' own framing; original not checked) |
+| CryptoQuant, as [reported by The Block](https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839) | Dec 13 | Exchange labels | Exposed supply fell 919,000 BTC from Dec 3 to Dec 13, largely from Binance and Upbit transfers; 1.39M exposed BTC still at exchanges on Dec 13 (opening post) |
+| [Glassnode quantum dashboard](https://quantum.glassnode.com/) | Dec 21 | Exchange labels | 1.62M exposed BTC labelled as held at exchanges |
+| [Glassnode quantum dashboard](https://quantum.glassnode.com/) | Dec 22 | P2PK attribution | 1.10M BTC in P2PK outputs attributed to Satoshi |
+
+Component figures and totals are as published and may differ from their sums by 1 BTC, since each is rounded from exact satoshi values.
+
+**What the census adds**
+
+The census groups exposed value by distinct scriptPubKey, with the tools and patches in the opening post. This is broadly comparable to bitcoin-supply.com's address-based grouping, although the treatment of addressless outputs and script forms may differ.
+
+First, the totals agree closely. Project Eleven's Risq List, as displayed by bitcoin-supply.com at block 981,050, counts 5,611,118 BTC exposed, within 5,899 BTC (0.1%) of this census's 5,617,017 two blocks earlier, by a different method, and bitcoin-supply.com's P2PK figure matches this census's to the nearest BTC. bitcoin-supply.com's total at block 981,317 is about 127,000 BTC lower. Almost all of the difference lies in the spend-revealed categories, which are about 128,000 BTC lower, while its by-form total is slightly higher. This is consistent with substantial migration over the intervening 269 blocks, but differences in method may also contribute. Thirteen of this census's 25 largest scripts also have an entry of the same type and the same balance, to the nearest BTC, in bitcoin-supply.com's top-100 list at block 981,317. That is a useful consistency check, although matching balances alone do not prove they are the same scripts.
+
+1. **Concentration after the December drop.** At block 981,048, 44 scripts of at least 10,000 BTC hold 27.5% of exposed value, the 428 of at least 1,000 BTC hold 43.2%, and the 1,000 largest hold 49.3%, out of 16.68M exposed scripts. Before the drop, bitcoin-supply.com reported that about 2,116 addresses were needed to reach 50% of exposed value. The units and snapshots differ, so this is not a like-for-like comparison, but it shows that substantial concentration remains after the drop. bitcoin-supply.com's live tracker, which ranks by output and counts keys, shows a similar picture at block 981,317, with 318 keys capturing 30% of exposed value. Its split by form at that block (1,863,036 BTC) is within 666 BTC of this census's figure 269 blocks earlier (1,862,370).
+2. **Concentration split by coin age**, which none of the sources above publishes. Size thresholds are applied within each band, so the rows overlap.
+
+| Coin age | Scripts of 1,000+ BTC | BTC in them | Share of the band's exposed BTC in scripts under 100 BTC |
+|----|----|----|----|
+| Under 1 year | 289 | 1,528,269 | 12.5% |
+| 1 to 5 years | 77 | 641,059 | 23.2% |
+| 5 to 10 years | 37 | 126,132 | 39.2% |
+| 10 years or more | 35 | 100,774 | 89.8% |
+
+**Of the value in scripts holding at least 1,000 BTC within their coin-age band, about 90% (90.5%) is in coins under five years old, while about 90% (89.8%) of the exposed value in the oldest band sits in scripts holding under 100 BTC.** In the oldest band, about 100,000 scripts, mostly P2PK by value, are needed to reach 99.5% of its 2.02M BTC. Only one script of 10,000 BTC or more sits in that band.
+
+3. **A match against exchanges' own published addresses** rather than third-party labels. The lists Binance, OKX and Bitfinex publish cover at least 418,400 exposed BTC, none of it in coins ten years or older (details in the opening post).
+
+Taken together, the published work and this census show that exposed value is highly concentrated in large addresses or scripts. The new finding here is the coin-age dimension. Large scripts are overwhelmingly weighted towards younger coins, while the oldest cohort is far more dispersed and mostly P2PK by value. These are different migration problems. The large young balances may offer a more tractable migration opportunity if they are controlled by custodians or other entities able to coordinate movement. The census does not identify their owners or establish whether they are operational. The older residue is more dispersed and may be harder to coordinate. Scripts are not holders, and the figures do not establish how many independent keys or controllers are involved, or how quickly a quantum attacker could compromise them.
+
+Ranked lists of the largest exposed addresses are already public on bitcoin-supply.com. This census does not attach custodian labels to individual scripts beyond the exchanges' own published lists, since a ranked list carrying exposure, coin age and labels together would read as a target list.
 
 -------------------------
 

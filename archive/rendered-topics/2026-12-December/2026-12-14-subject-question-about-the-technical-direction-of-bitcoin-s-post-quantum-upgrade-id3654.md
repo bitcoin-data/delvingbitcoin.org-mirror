@@ -61,3 +61,14 @@ Good one. When was the last hard fork? Exactly.
 
 -------------------------
 
+cykros | 2026-12-23 14:11:18 UTC | #7
+
+[quote="Citrullin, post:6, topic:3654"]
+Good one. When was the last hard fork? Exactly.
+
+[/quote]
+
+October 31 (ECX). Prior to that, mid-August (XBT).
+
+-------------------------
+

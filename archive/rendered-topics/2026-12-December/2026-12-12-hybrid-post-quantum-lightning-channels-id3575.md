@@ -868,3 +868,202 @@ transaction.
 
 -------------------------
 
+roasbeef | 2026-12-23 22:17:24 UTC | #4
+
+This is a follow up post to analyze a PQ channel design that Claude/Anthropic
+proposed in [Crypto Note
+11](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000011-bitcoin-upgrade/09-channel.md)
+as part of their broader [crypto note
+repo](https://github.com/anthropics/crypto-notes/tree/main) that dropped
+yesterday.
+
+Their design is very similar to what I've proposed after all, in fact it
+explicitly points to this post which is pretty cool. In this post I'll present
+an overview of the various forks they took in the design (none too diff from
+the earlier posts).
+
+The TL;DR is that:
+  * Rather than PQ-hybrid everywhere, they only use ECC leaves for co-op close
+    and splices. The designs in this thread use ECC and also a hybrid (P-521 +
+    SHRINCS) for every path, and we send both versions with each update.
+
+  * The HTLC signatures proposed above use a single SHRINCS key for all the
+    HTLCs in a commitment, stateful only, with one leaf signing each
+    HTLC. Instead, their HTLC signatures use a fresh one-time key per
+    HTLC, which is derived from a special commitment template hash. This trick
+    saves ~96 bytes per HTLC on chain, and 48 bytes over the wire.
+
+  * For the per-HTLC keys, they use a fixed constant for the stateless root,
+    which can save a few hundred thousand hashes during key generation (per
+    HTLC key). I sorta prefer to keep the stateless part just as a fall back.
+
+
+# Pure PQ vs Hybrid
+
+The first divergence is the way our designs generate the script leaves for all
+scripts. My design goes with a route where we have an ECC path (most likely to
+be used), but then _also_ a distinct leaf that's ECC hybrid. They only have PQ
+leaves on the commitment and HTLC outputs (ECC is just an optional co-op
+close/splice leaf on the funding output). Dropping the hybrid leaf makes things
+smaller on chain _if_ you _need_ to use the PQ route. From the PoV of hedging
+against the future, I still prefer the hybrid leaf personally.
+
+To compare the two, we can look at the way they construct their HTLC scripts: 
+
+```mermaid
+flowchart TD
+    t0["crypto-notes: offered HTLC output"] --> t1["timeout<br/>E' + K + expiry"]
+    t0 --> t2["success<br/>K' + p"]
+    t0 --> t3["penalty<br/>K' + s"]
+```
+
+vs mine:
+
+```mermaid
+flowchart TD
+    o0["ours: offered HTLC output"] --> e["ECC half"]
+    o0 --> h["hybrid half"]
+    e --> e1["timeout<br/>P-521 local + P-521 remote"]
+    e --> e2["success<br/>P-521 remote + p"]
+    e --> e3["revoke<br/>P-521 revocation key"]
+    h --> h1["timeout<br/>P-521 + per-commitment SHRINCS key, both nodes"]
+    h --> h2["success<br/>P-521 remote + pq_payment_key + p"]
+    h --> h3["revoke<br/>P-521 revocation key + SHA256(per_commitment_secret) + pq_revocation_key"]
+```
+
+The other tradeoff we make is that we send _both_ sets of signatures off-chain.
+In fact it's actually 3 sigs, as the design uses distinct musig2 nonces for
+each branch.
+
+So the question here is: do we like the extra ECC seatbelt the hybrid path
+offers, or should we ditch it, and instead make both leaves "pure"?
+
+# HTLC Key Derivation
+
+The second major divergence is the way that HTLC keys are generated. In my
+follow up post, I outlined a design where in `commitment_signed` the
+signer sends a special SHRINCS key which is generated per commitment. Only
+the stateful path is intended to be used. We
+then generate a series of leaves in the tree, one per HTLC, up to the max that
+a commitment can fit. This signature ends up being 644 bytes (depth 7 tree).
+
+Crypto Note 11 instead takes a page from this design, but moves to purely
+one-time keys to save around a hundred bytes per signature on chain. So instead
+of sending a single key, it sends N keys, that are each a stateful SHRINCS key,
+but depth 1 instead of 7. This saves extra inclusion proof sibling bytes for
+each signature.
+
+Another difference is the way we derive the keys, bound to each commitment.
+In both cases a node that restores an old commitment can re-derive the exact
+same keys from the commitment itself and secret data. Ours doesn't hash the
+funding outpoint though, so during a pending splice the two commitments (same
+number, same contents) get the same key, and a leaf signs twice. Their template
+binds everything, so it doesn't have this issue.
+
+Their derivation looks like this (per HTLC):
+
+```mermaid
+flowchart LR
+    T["template t<br/>commitment + scripts + HTLC txs<br/>blanks for every E' and what's computed from it<br/>+ the rules for filling them"] --> H["SHA256(t)"]
+    sk["peer's long-term secret sk"] --> P["PRF(sk, SHA256(t), i)"]
+    H --> P
+    i["i = HTLC's place in t"] --> P
+    P --> E["E'_i<br/>2-leaf tree, uses leaf 0"]
+    E --> F["fill the blanks,<br/>compute txids"]
+    F --> S["E'_i signs HTLC tx i<br/>SINGLE|ANYONECANPAY"]
+```
+
+While the design above looks like this (per commitment):
+
+```mermaid
+flowchart LR
+    seed["channel seed"] --> D["derive"]
+    n["commitment number"] --> D
+    c["hash of: both balances, and per HTLC<br/>id, direction, amount, payment hash, expiry"] --> D
+    D --> K["pq_htlc_key<br/>one tree, leaf per HTLC output, depth 7"]
+    K --> S["leaf i signs HTLC tx i"]
+```
+
+Here's how the sizes of both approaches differ:
+
+| | crypto-notes | ours |
+|---|---:|---:|
+| One SHRINCS HTLC signature | 548 B (depth 1) | 644 B (depth 7) |
+| Key sent with it | 48 B per HTLC | 48 B per commitment |
+| HTLCs per `commitment_signed` | about 100 | 70 |
+
+
+Part of the diff here is the P-521 signatures that our hybrid route carries
+along.
+
+Overall I think the per-HTLC keys might actually be worth it. They bind all
+the context using a template that blanks out the HTLC scripts to avoid a
+circular dep.
+
+# Forcing Stateful Signing
+
+A SHRINCS key is 48 bytes: `pk_seed || sl_root || sf_root`. `sl_root` is the
+root of the stateless tree, which is a mega merkle tree called a hypertree.
+Generating this tree can take 10s of ms depending on the implementation. Their
+design makes two insights:
+
+  * If we never actually sign with the stateless root (for HTLCs), we can make
+    it blank.
+
+  * You can also use Bitcoin Script to force this designation as I noted on [X](https://x.com/roasbeef/status/2132280905117172085?a=ohr5RGuOOvYExxIGYO4&s=20). 
+
+The SHRINCS BIP supports the first idea as you can just make it all zeroes, and
+the stateful sig never verifies that root (it just hashes it into the
+message digest).
+
+Re the second, not sure we should enforce it at that level per se. I view the
+stateless sig still as the expensive fall back option, that's nice to have in
+case you're in a pinch. You basically can't go wrong using it, though you'll
+pay quite a lot of fees compared to the stateful sigs instead.
+
+# Commitment Sig Structure
+
+The final area both designs diverge is the way we structure the commitment
+signatures.
+
+They construct their commitment sigs from the following tapscript tree:
+
+```mermaid
+flowchart TD
+    F["crypto-notes: funding output"] --> A["Alice's commitment<br/>U_Bob pre-signs, K_Alice signs at broadcast"]
+    F --> B["Bob's commitment<br/>U_Alice pre-signs, K_Bob signs at broadcast"]
+    F --> C["co-op close / splice<br/>K_Alice + K_Bob, any size"]
+```
+
+`U` here is a balanced tree _per party_ of 2^20 leaves (XMSS). `K` is then
+another smaller SHRINCS key that's only of size 2^8 re stateful leaves. So all
+3 potential spending paths have their own leaf: Alice force close, Bob force
+close, coop close and/or splice.
+
+The one in the earlier post looks like this instead:
+
+```mermaid
+flowchart TD
+    F["ours: funding output"] --> E["funding_ecc<br/>P_agg"]
+    F --> H["funding_hybrid<br/>P_agg + pq_funding_A + pq_funding_B"]
+    H -.-> T["each pq_funding_key tree:<br/>leaf n signs the peer's commitment n,<br/>reserved leaves sign closes and your own broadcast"]
+```
+
+Their design leaves out the ECC musig2 branch for the commitment itself (ECC
+is only an optional co-op close/splice leaf). We keep it in as it's the
+cheapest closing option still. In the respective SHRINCS keys for
+both sides, we reserve N leaves in the tree used for coop close and our own
+force close. We can
+make this tree unbalanced to save some bytes on exit.
+
+# Aspects Worth Adopting
+
+I think we should adopt their per HTLC key derivation, as it makes force closes
+that need to go to the second level cheaper.
+
+We should decide on if we want to use the `OP_SIZE` trick to restrict to
+stateful only, and also if we ditch the stateless option for HTLC keys all
+together.
+
+-------------------------
+

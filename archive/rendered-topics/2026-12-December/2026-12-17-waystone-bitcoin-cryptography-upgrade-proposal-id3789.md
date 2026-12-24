@@ -2323,12 +2323,6 @@ https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrad
 
 -------------------------
 
-erickcestari | 2026-12-23 00:09:58 UTC | #159
-
-(post deleted by author)
-
--------------------------
-
 erickcestari | 2026-12-23 00:09:54 UTC | #160
 
 AFAIK, it's analysing the original proposal, not the Waystone proposal.
@@ -2392,6 +2386,125 @@ I think the default course of action at the protocol level should be to let peop
 [/quote]
 
 I don't think anybody on either side of this debate disagree with that.
+
+-------------------------
+
+zkchesterton | 2026-12-23 15:35:55 UTC | #164
+
+I’m currently in the Hashstone camp and I would be perfectly happy if this is what we get, I can only imagine the vast majority of folks over here would as well.
+
+I suspect the folks on the Waystone side would be the ones to convince on this but I’m curious to see the response to this.
+
+-------------------------
+
+chris | 2026-12-23 15:52:59 UTC | #165
+
+I think this novel D++ proposal could be a good middleground that makes everybody happy.
+
+-------------------------
+
+conicalflask | 2026-12-23 16:52:03 UTC | #166
+
+As another person who prefers Hashstone, as I stated in my original comment here and on the Hashstone proposal, I'll happily restate (with others coming to the same conclusion) that I'm all for advisory BIPs to encourage wallet implementations to default to the spend paths Waystone wants to encourage (and provide users who aren't clear with a 'BIP-whatever' compliance label for wallets which target mitigating specific threats).
+
+-------------------------
+
+benthecarman | 2026-12-24 00:08:01 UTC | #167
+
+This doesn't logically make sense though, they can restrict themselves with hashstone. They decide what scripts to use for their bitcoin. This is purely for restricting it on other bitcoin users.
+
+I know you and everyone else understands this but the framing on restricting oneself is a non argument because you can always put arbitrary rules on yourself without consensus changes.
+
+-------------------------
+
+ajtowns | 2026-12-24 03:22:40 UTC | #168
+
+[quote="AntoineP, post:163, topic:3789"]
+[quote="ajtowns, post:146, topic:3789"]
+I think that when there are different groups with reasonable differences of opinion, they should be able to follow those opinions while continuing to use Bitcoin.
+[/quote]
+
+That.. Sounds good in abstract but obviously depends on the source of disagreement? For instance if some people want looser constraints on the size of blocks, and other prefer the more restrictive ones, that may not be possible.
+[/quote]
+
+I think it's much more reasonable to have opinions on how you manage your own funds than how other people manage their funds (particularly because how you manage your own funds generally doesn't introduce those sorts of conflicts where someone has to lose).
+
+[quote="AntoineP, post:163, topic:3789"]
+[quote="ajtowns, post:146, topic:3789"]
+2. Conversely, if there is a large amount of disagreement, then overriding that disagreement is precisely “imposing their preferences”.
+[/quote]
+
+Depends on each side’s “elasticity”. This may very well lead to a split.
+[/quote]
+
+Splitting to a new chain, simple abandonment of bitcoin (to fiat or some other chain), or ongoing hostility are all pretty reasonable choices for a group who feels their opinions have been unreasonably overridden. Doing an effective split is the hardest of those, so probably the least likely, though still quite possible.
+
+[quote="AntoineP, post:163, topic:3789"]
+[quote="ajtowns, post:146, topic:3789"]
+Whether you find that helpful or not doesn’t change what’s happening, though.
+[/quote]
+
+I was just calling out your tribal rhetoric, because i hope we both agree that (3) is preferable to (2) 
+[/quote]
+
+Convincing a large group of people that they're mistaken is pretty hard, and if there's a very short deadline for when that has to be done, may be impossible. So while in general I prefer debating things (and probably err too far on that side of things) to find the best win-win scenario possible, I'm not convinced that's a good idea here. 
+
+That wasn't intended as rhetoric, tribal or otherwise, fwiw; just a statement of what it means to attempt to activate any "consensus" change while it remains controversial. (I put "consensus" in quotes there because controversial changes to block validation rules create a conflict between "social consensus" over the rules, which is missing, vs "node consensus" over which is the current tip, which is likely to remain apparent via economic pressures).
+
+I'd put the flowchart as something like:
+
+```mermaid
+flowchart TD
+    subgraph proposal
+    P[Propose something] -->
+     E{Community evaluates}
+    E -->|Significant disagreement| R{Revaluate}
+    R -->|Refine proposal| P
+    end
+    R -->|Abandon| F1[Abandon proposal]
+    E -->|Everyone* agrees| A[Activate] --> F[[Profit!]]
+    R -->|Override disagreement| CA[Attempt to activate anyway]
+    CA --> CA1[Proposal fails to activate]
+    CA --> CA2[Split]
+    CA --> CA3[People abandon Bitcoin]
+    CA --> CA4[People hold a grudge]
+    CA --> F
+```
+
+(Making stronger arguments to convince people that they shouldn't actually have disagreed is under "refine proposal" here)
+
+At the moment, I think there a significant reasonable disagreements presented with the Waystone proposal as it stands, so I think it should continue to be refined -- though at least personally I'm also open to being convinced that (some of) the remaining disagreements aren't actually that reasonable.
+
+[quote="AntoineP, post:163, topic:3789"]
+Flexibility isn’t a goal in isolation. A proposal needs to be evaluated against the tradeoffs involved in providing that flexibility. I think we really need to argue about goals here, proposals are downstream of that.
+
+[quote="ajtowns, post:146, topic:3789"]
+I think the default course of action at the protocol level should be to let people do whatever they want with their own funds, though, particularly when the code to achieve that seems simpler and more flexible.
+[/quote]
+
+I don’t think anybody on either side of this debate disagree with that.
+[/quote]
+
+The goals I endorsed earlier were:
+
+* consensus validation logic should be as simple as possible
+* friendliness to tinkerers, wallet devs
+* if there are reasonable disagreements as to how things should work, where possible, they should be decided by competition in the marketplace, not by a dominant group elevating their preferred policy to “consensus”
+* `or(secp256k1, shrincs)` for the option to continue using secp256k1 in the short term while adding the ability to dump coins on a premature “disable-secp” forkcoin if it shows up
+* k-of-n secp256k1 + 1-of-1 SHRINCS hybrid multisig schemes and similar
+* on-chain metric for amount of coins that have migrated to stronger-than-secp256k1-security
+
+The "reasonable disagreements"/"marketplace" point is just another way of saying that we shouldn't take the "attempt to activate anyway" path when it's avoidable.
+
+Since writing that post, I would now add something along the lines of checking how convenient it is to design sensible/efficient hybrid schemes in wallets as part of the "friendliness to tinkerers" point ([ref](https://x.com/stevenroose3/status/2135402889313182089), [ref](https://x.com/stevenroose3/status/2135414126536982899)), so I've added "wallet devs" there.
+
+I've reordered that list by what I think is most important/reasonable to least. My impression is that the "on-chain metric" goal is being treated as non-negotiable by some of the Waystone group, when to me it seems the goal that should be most easily discarded if it comes into conflict with how people want to protect their own funds -- to me that reads as some people disagreeing with "the default course of action should be to let people do whatever they want with their own funds". Perhaps there is a strong argument why a definitive migration metric is necessary and should override that default concern, as well as the various specific approaches it blocks, but I haven't seen one.
+
+-------------------------
+
+gmaxwell | 2026-12-24 06:04:53 UTC | #169
+
+How do the authors and significant proponents of this proposal distinguish users wanting to free their coins from the potential economic encumbrance of other user's having "weak" scripts from the BIP-110 advocates wanting to have an encoded-jpeg free or at least minimized chain because they believe these third party activities which otherwise don't concern them could imperil the value of their coins?
 
 -------------------------
 

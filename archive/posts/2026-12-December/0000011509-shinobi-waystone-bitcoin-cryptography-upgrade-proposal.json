@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"AntoineP\" data-post=\"144\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/antoinep/48/483_2.png\" class=\"avatar\"> AntoineP:</div>\n<blockquote>\n<p>This paints authors as trying to impose specific preferences to Bitcoin users top-down,</p>\n</blockquote>\n</aside>\n<p>You literally are. That is exactly what this proposal is.</p>\n<p>Now let me be clear, no one rationally engaging in this discussion is claiming you guys are just \u201cimposing this on Bitcoin\u201d as if you can flip a switch and impose it on the network without network actors\u2019 consent and decision to run rules that enforce it, but the proposal itself is objectively a prescriptive set of security mechanisms designed intentionally to specifically enable your preferences (security risks, responses to those risks, etc.) over other preferences at the consensus level.</p>",
   "post_number": 150,
   "post_type": 1,
-  "posts_count": 159,
+  "posts_count": 164,
   "updated_at": "2026-12-22T16:42:20.439Z",
   "reply_count": 1,
   "reply_to_post_number": 144,
   "quote_count": 1,
   "incoming_link_count": 2,
-  "reads": 76,
-  "readers_count": 75,
-  "score": 25.2,
+  "reads": 83,
+  "readers_count": 82,
+  "score": 61.6,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"AntoineP, post:144, topic:3789\"]\nThis paints authors as trying to impose specific preferences to Bitcoin users top-down,\n\n[/quote]\n\nYou literally are. That is exactly what this proposal is. \n\nNow let me be clear, no one rationally engaging in this discussion is claiming you guys are just \"imposing this on Bitcoin\" as if you can flip a switch and impose it on the network without network actors' consent and decision to run rules that enforce it, but the proposal itself is objectively a prescriptive set of security mechanisms designed intentionally to specifically enable your preferences (security risks, responses to those risks, etc.) over other preferences at the consensus level.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "You literally are. That is exactly what this proposal is. \nNow let me be clear, no one rationally engaging in this discussion is claiming you guys are just \u201cimposing this on Bitcoin\u201d as if you can flip a switch and impose it on the network without network actors\u2019 consent and decision to run rules t&hellip;",
   "truncated": true,
   "post_url": "/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/150",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 2
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

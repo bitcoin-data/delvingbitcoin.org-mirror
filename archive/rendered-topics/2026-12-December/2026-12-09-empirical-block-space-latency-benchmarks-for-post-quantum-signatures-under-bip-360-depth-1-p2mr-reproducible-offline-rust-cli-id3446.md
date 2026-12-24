@@ -587,3 +587,37 @@ Bruce
 
 -------------------------
 
+bruce-104 | 2026-12-23 18:49:22 UTC | #29
+
+Hi both,
+
+I’ve now run a follow-up on a Raspberry Pi 5 (8 GB, ARM64), using the earlier native SHRINCS verifier with Bitcoin Core’s ARM SHA-256 hardware backend integrated. I also measured native BIP340 using libsecp256k1 0.5.0 and several OpenSSL 3.5.10 signature schemes on the same Pi.
+
+The figures below are warm verification measurements on synthetic positive fixtures, not script execution or block validation.
+
+| Verifier | Signature size | Single-worker verification |
+|----|---:|---:|
+| BIP340, key already parsed | 64 B | 139.62 µs |
+| SHRINCS, earlier stateful fixture group | 548 B | 21.21 µs |
+| SHRINCS, earlier stateful fixture group | 693 B | 21.00 µs |
+| SHRINCS, earlier stateless | 5,777 B | 117.62 µs |
+| ML-DSA-44 | 2,420 B | 214 µs |
+| ML-DSA-65 | 3,309 B | 327 µs |
+| SLH-DSA-SHA2-128s | 7,856 B | 502 µs |
+| Draft P-521 Schnorr, generic OpenSSL EC arithmetic | 132 B | 1,758.16 µs |
+
+Four workers completed 200,000 BIP340 verifications in 7.024 s (28,473/s) and 200,200 stateless SHRINCS verifications in 5.926 s (33,781/s). Both scaled close to 4×. The Pi reported no throttling.
+
+The ARM verifier is derived from my [v.1.1 release](https://github.com/bruce-104/shrincs-p2mr-benchmark/releases/tag/v.1.1) and the [compact-stack patches](https://github.com/bruce-104/shrincs-p2mr-benchmark/tree/2a6f39d9a0644d3ece9ad37c73883a58d55e15f7/compact-stack). All 22 earlier stateless and 69 earlier stateful positive fixtures verified with this build. The [current SHRINCS reference](https://github.com/SHRINCS/shrincs-bip/commit/f1af5a76edaec3dc7330bad2a237c08b0f78fc1b) still accepts all 22 of those earlier stateless fixtures, but the revised stateful format requires an update to the native verifier. I regenerated the current official signature vectors and checked their fingerprint. The timings above are therefore for the earlier pinned implementation rather than a claim of current-draft conformance.
+
+The interesting point for me is how substantial hardware SHA acceleration is on a low-power ARM device. The previous paired portable run was approximately 373 µs for stateless verification on the Pi, compared with about 118 µs after integrating the hardware backend. These results relate to the specific implementations and inputs, not a general claim that one signature scheme is faster than another.
+
+The next useful comparison is the same test against an updated native verifier conforming to the current draft.
+
+Thanks,
+Bruce
+
+***AI Disclosure:** I used AI to help prepare the change and run the checks. Description in my own words.*
+
+-------------------------
+

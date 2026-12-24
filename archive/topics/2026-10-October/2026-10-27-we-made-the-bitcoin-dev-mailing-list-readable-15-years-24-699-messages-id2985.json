@@ -18,13 +18,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-10-27T13:19:49.603Z",
-  "last_posted_at": "2026-12-21T18:40:41.561Z",
-  "posts_count": 10,
+  "last_posted_at": "2026-12-23T13:51:42.084Z",
+  "posts_count": 11,
   "reply_count": 4,
   "like_count": 11,
-  "views": 637,
+  "views": 666,
   "participant_count": 4,
-  "word_count": 1695,
+  "word_count": 1887,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -55,7 +55,7 @@
         "username": "LearnBitcoin.com",
         "name": "",
         "avatar_template": "/user_avatar/delvingbitcoin.org/learnbitcoin.com/{size}/2480_2.png",
-        "post_count": 7
+        "post_count": 8
       },
       {
         "id": 232,

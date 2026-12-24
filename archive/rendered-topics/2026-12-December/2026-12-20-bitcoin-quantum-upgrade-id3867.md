@@ -164,3 +164,47 @@ The quantum points matter, because adding qubits is not simple, is not linear as
 
 -------------------------
 
+cykros | 2026-12-23 13:51:55 UTC | #9
+
+[quote="Michael18, post:1, topic:3867"]
+The primary motivation for a new output type is to reduce systemic reliance on 256-bit ECC.
+
+[/quote]
+
+You can reduce systemic reliance by removing it as a single point of failure without removing it entirely. Removing the cryptography system that has not been shown in any way to be broken and which has secured trillions of dollars in transactional and savings value over 18 years to replace it solely with novel cryptographic schemes on mere rumor seems reckless.
+
+The inclusion of it as an additional factor does alleviate this, however, the fact remains that there has yet been not a shred of evidence that anything is broken. Thus, creating a new scheme that only includes significantly larger signatures can only be expected to be met with a lot less adoption than many seem to be hoping for, and also leaves users having to choose between giving up their existing cost structure and functionality, or having a single point of failure. And that is a decision there is no good reason to force on anyone.
+
+Hard nack on anything new address type that doesn't maintain secp256k1 as a standalone signing path in lieu of any evidence of a break. Users can make their own decisions about their wallet; we're not the banking system doing things to protect people from themselves.
+
+That said, users who wish to have p2mr addresses that do not include the k1 spend path should be free to do so as well. Which is exactly where hashstone leaves us.
+
+The one place I can find agreement a bit is that P-521 on its own does feel problematic in its novelty. I personally wouldn't touch it myself. I'm not quite prepared to tell anyone else they can't though. They can use a private key of "4", so if they'd like to put their money on the line for testing it for the future they're more than welcome to do so.
+
+-------------------------
+
+Michael18 | 2026-12-23 14:23:26 UTC | #10
+
+Thanks for the response.
+
+I’ve updated my view and I’m now in favor of the Hashstone proposal.
+
+Between the two main approaches, I prefer keeping standalone secp256k1 available rather than allowing pure P-521 while banning pure secp256k1. I explained this in my previous posts: I am more concerned about pure P-521 becoming a new single-curve default than about keeping secp256k1 as an option.
+
+I agree with the broader point that we should not force users off a scheme that has secured a very large amount of value for many years without concrete evidence of a break. Leaving the choice to users and wallets, while allowing stronger combinations for those who want them, seems like the more consistent approach. Hashstone does exactly that.
+
+-------------------------
+
+Danblitz | 2026-12-23 17:23:44 UTC | #11
+
+[quote="Michael18, post:10, topic:3867"]
+I agree with the broader point that we should not force users off a scheme that has secured a very large amount of value for many years without concrete evidence of a break. Leaving the choice to users and wallets, while allowing stronger combinations for those who want them, seems like the more consistent approach. Hashstone does exactly that.
+
+[/quote]
+
+Shipping an unsecure primitive in some countries would put you in jail for gross negligence, most people would assume the new output is secure, otherwise why bother having it.
+
+What matters is how secure is secp256k1, do you think NSA and all those companies are just trying to scam bitcoiners? That is all an act? We have companies like Apple taking it serious from whom btc is just a joke. Everyone is taking it very serious except bitcoiners.
+
+-------------------------
+

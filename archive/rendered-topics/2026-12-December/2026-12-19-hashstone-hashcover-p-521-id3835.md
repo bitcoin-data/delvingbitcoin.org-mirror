@@ -3080,7 +3080,7 @@ That is incoherent. Are you just spitting LLM slop?
 
 -------------------------
 
-zkchesterton | 2026-12-22 06:05:27 UTC | #162
+zkchesterton | 2026-12-23 23:42:55 UTC | #162
 
 I've thought and talked a lot about this proposal since it was announced, and the conclusion that I have come to is that Hashstone is actually the more conservative proposal over Waystone because it takes fewer assumptions as to whether, to what degree, and under what timelines these hypothetical breaks may occur.
 
@@ -3096,7 +3096,7 @@ Since both camps agree in the possibility that SHRINCS may become strictly neces
 
 I can't explain this logically, the only guess I have is that it comes down to Hashstone having a philosophy that is more intellectually humble, which is a real boon in an environment where intellectual pride is increasingly becoming an attack vector in all kinds of ways.
 
-Bottom line is Hashstone's philosophy seems to "prepare for the worst, hope for the best", with the understanding that there are very real and concrete costs associated with NOT hoping for the best, and Waystone's philosophy seems to be "prepare for the worst, sort of".
+Bottom line is Hashstone's philosophy seems to be "prepare for the worst, hope for the best", with the understanding that there are very real and concrete costs associated with NOT hoping for the best, and Waystone's philosophy seems to be "prepare for the worst, sort of".
 
 Ack Hashstone.
 
@@ -4234,6 +4234,16 @@ The long and the short of it is that we’ve converged on introducing a new leaf
 
 I still prefer prefixes over key-length differentiation but it's not a dealbreaker for me. <br>
 Concept ACK on this latest design.
+
+-------------------------
+
+bruno | 2026-12-23 12:19:56 UTC | #243
+
++1 to the hybrid pubkey type suggested above.
+
+To be precise about impact: script-composed ECC+SHRINCS hybrids do not reintroduce txid malleability, so pre-signed commitment/HTLC chains referencing txids remain safe. What they reintroduce, conditional on the ECC scheme breaking, is third-party *witness* malleability: anyone can swap the ECC signature and produce a new wtxid for the same commitment transaction.
+
+Since the 0xc2 draft already dispatches CHECKSIG* by key type (by length today, or by prefix if that changes), an explicit hybrid key type (k1+SHRINCS, P-521+SHRINCS) where the stronger signature covers `sighash || H(weaker_sig)` seems incremental. If the authors consider wtxid malleability acceptable here, could the draft state that explicitly in the rationale, so wallet and Lightning devs can plan around it?
 
 -------------------------
 
