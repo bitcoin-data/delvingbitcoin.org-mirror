@@ -7,15 +7,15 @@
   "cooked": "<p>Don\u2019t be a meat proxy.</p>",
   "post_number": 26,
   "post_type": 1,
-  "posts_count": 36,
+  "posts_count": 50,
   "updated_at": "2026-12-23T21:05:00.532Z",
   "reply_count": 0,
   "reply_to_post_number": 25,
   "quote_count": 0,
   "incoming_link_count": 2,
-  "reads": 49,
-  "readers_count": 48,
-  "score": 19.8,
+  "reads": 68,
+  "readers_count": 67,
+  "score": 23.6,
   "yours": false,
   "topic_id": 3980,
   "topic_slug": "waystone-in-the-fog-of-war",
@@ -64,11 +64,11 @@
     {
       "id": "-1",
       "type": "emoji",
-      "count": 1
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

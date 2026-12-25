@@ -460,12 +460,6 @@ What don't you write yourself, load-bearing is such a claudism giveaway. For 521
 
 -------------------------
 
-zkchesterton | 2026-12-23 20:43:25 UTC | #24
-
-(post deleted by author)
-
--------------------------
-
 zkchesterton | 2026-12-23 20:44:18 UTC | #25
 
 
@@ -905,6 +899,233 @@ Up until now, I have avoided posting on Delving during the latest conversations 
 [/quote]
 
 We have all been desperate for this debate to start actually being had at a serious and careful level where we actually try to understand each other's arguments, which is why I'm so relieved that this new thread exists, thanks again to the **[7d5x9](https://delvingbitcoin.org/u/7d5x9)** for getting us started.
+
+-------------------------
+
+AntoineP | 2026-12-24 11:11:20 UTC | #37
+
+[quote="AdamISZ, post:5, topic:3980"]
+So it’s not only that we don’t know what the attack is (that is the main point, including the (remote) possibility it’s all an elaborate falsehood and there is no attack) but also we have new algorithms never used before in this 17 year running system (as Adam Back used to put it "it’s like doing maintenance on an airplane while it’s still in the air). I do believe conservative advocates for having the “no dependence on new algos” fallback.
+[/quote]
+
+As another commenter said, i don't think that, narrowly interpreted, it is a valid an argument against Waystone, or even our earlier proposal, since both offered an option with "no dependence on new algos".
+
+But a broader interpretation of that argument points to what i consider the strongest criticism of Waystone. Since this thread is for discussing goals, i think it would be worthwile to lay it down plainly.
+
+In earnest, i think a push back against addressing the P-521 risk with the hybrid option would be the following.
+
+> Waystone authors propose addressing a potential weakening of secp256k1 as a systemic risk. The goal is to migrate economic activity away from secp256k1, potentially in the near term. SHRINCS is not a near term solution for the vast majority of users. Their proposed output type offers both a standalone secp521r1 and a secp521r1+secp256k1 hybrid option. In all likelihood, the standalone secp521r1 option will be the one adopted by the vast majority of the economy. Therefore it's unfair to present the hybrid as mitigating the secp521r1 risk for some isolated users: its risk would be systemic, like secp256k1's today.
+
+Our [earlier proposal](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338) addressed this with the narrow disabling (enshrined in consensus via Tripwire): coins were expected to mirror their P-521 spending paths with equivalent SHRINCS paths. If a few years down the road P-521 turned out to create a systemic risk, the 521 leaf version could be disabled. That mechanism is far from infallible, but it's the best one we know to address this risk without getting into confiscation territory (which brings its own set of systemic risks anyways).
+
+Unfortunately, we had to [drop](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789) that part of our proposal in what became Waystone, which made this criticism much more salient. The introduced cryptographic assumption now requires action from each individual user to remove, and the migration of the economy becomes a bet between the security of secp256k1 versus that of secp521r1.
+
+In fact, i believe arguing for dropping the standalone P-521 option at the same time we dropped the Tripwire would have been a much more compelling criticism than the various strawman arguments about paternalism we've seen. This would, provided the economy does migrate, swap the systemic assumption from secp256k1 to secp521r1+secp256k1, at some migration and bandwidth cost over doing solely secp521r1. I think it's a reasonable tradeoff to argue for, especially from someone skeptical of a secp256k1 break, or skeptical of the security of secp521r1.
+
+That being said, we need to keep in mind that there are no good options here. We have good reasons to believe the security of secp256k1 may already be severely weakened, or may be very soon. Rushing the economy to migrate to secp521r1 without definitive proof is far from ideal, but we cannot count on an attacker to kindly provide us with that proof while leaving us enough time to deploy a soft fork and have the vast majority of users migrate before confidence in the system collapses.
+
+One may argue we should stay on secp256k1, but i think @real-or-random made a compelling case against this in [his post](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588). Others may argue we should instead migrate to secp256k1+secp521r1, as discussed above. But ultimately, we need to pick *something*. Any option is a gamble, which is forced on us by external factors.
+
+I believe the worst outcome would be for Bitcoin to become systemically vulnerable to a break of *either* curve, whether through a persistently incomplete migration of economic activity or through a migration output type that encourages the creation of pseudo-migrated outputs vulnerable to either break. We would fail to address the existing systemic risk, and introduce a new one on top.
+
+-------------------------
+
+Specter1 | 2026-12-24 12:17:25 UTC | #38
+
+[quote="AntoineP, post:37, topic:3980"]
+Others may argue we should instead migrate to secp256k1+secp521r1, as discussed above. But ultimately, we need to pick *something*. Any option is a gamble, which is forced on us by external factors.
+
+[/quote]
+
+What I struggle to see is how much additional protection we actually gain from requiring secp256k1 alongside P-521, unless we consider it reasonably likely that P-521 could become vulnerable before secp256k1, whether due to the curve itself or its implementation.
+
+If we're concerned about a breakthrough that affects both curves regardless of their size, the hybrid wouldn't help us much in that scenario either. But so far, I haven’t seen any evidence suggesting that curves larger than 256 bits face the same immediate threat. I’m all for being paranoid when it comes to Bitcoin security, but even paranoia should have some basis in evidence.
+
+I was initially quite supportive of the tripwire, but one thing that has always bothered me is that we have no guarantee that anyone capable of triggering it would actually do so before funds start being stolen.
+
+I would expect the first actors capable of compromising both curves to have considerable resources at their disposal, potentially a frontier AI lab or a nation state. Hopefully, that would leave us some time to migrate through the SHRINCS path, although there's obviously no guarantee of that either.
+
+What I have in mind is essentially a "manual" Tripwire, limited to P2MR. Wouldn't it make sense to have a soft fork proposal to disable ECC spending paths in P2MR fully specified, reviewed and broadly agreed upon in advance, with activation only considered once we have conclusive evidence of a practical break?
+
+Assuming most of the groundwork has already been done, how quickly could such an emergency soft fork realistically be deployed and activated? Are we talking days, weeks or months? The idea would be to minimise the window between the first public disclosure of a practical break and the disabling of the affected ECC spending paths, hopefully before malicious actors have the opportunity to exploit it.
+
+That would of course require wallets to provide equivalent SHRINCS spending paths from day one.
+
+Given how long it's already taking us to agree on this migration, I'd rather have that discussion now than when we're actually facing an emergency.
+
+-------------------------
+
+darioAnongba | 2026-12-24 12:39:22 UTC | #39
+
+Thanks for writing this out @7d5x9 ! helps a lot.
+
+I want to bring an angle that hasn't really been discussed yet (not directly) as I think it could help see things from a new perspective: game theory and capital economics, rather than pure cryptography.
+
+In an earlier thread, @sipa made a point that IMO is at the core of the debate: "*The matter is not what things people can do, but what they will*." He meant it in the context of address reuse and pubkey exposure, which is a fair point. But if you apply that exact same idea to migration incentives under a "fog of war" it gives real strength to Hashstone over Waystone.
+
+The premise is that rational actors do not immediately abandon existing infrastructure the moment a theoretically superior technology appears. Existing tools, hardware, and workflows are specialized, nonconvertible capital goods. Throwing them away is only economically rational when the expected benefit of the new system outweighs both the ongoing utility of the current system and the full capital cost of migrating (sorry for bringing Mises here as I know not everyone adheres to austrian economics). And this is assuming r1 is superior to k1, which a lot of people don't even agree with.
+
+In Bitcoin, 17 years of hardware wallets, HSMs, Lightning infra, cold-storage workflows, and audited libraries are nonconvertible capital built around k1. This is also why the segwit HASH160 vs SHA256 comparison doesn't hold, moving to SHA256 had near-zero capital replacement cost as the entire ecosystem already ran SHA256.
+
+In an environment without proof that k1 is broken, different actors will rationally assign different probabilities to the threat. For a huge share of the ecosystem, the expected benefit of abandoning k1 over unverified warnings does not justify the switching cost.
+
+That is the behavioral reality. Designing around what users *will* do means recognizing as a fact that a massive chunk of the network will not ditch k1 without proof. Trying to force that by banning it at consensus treats their rational calculation as flawed, which is the very definition of paternalism (so saying Waystone is non-paternalistic was incorrect).
+
+Under imperfect information, the "incentive aligned" move is to add p521 and SHRINCS for everyone who prices the risk high enough to switch today, while keeping standalone k1 in P2MR so everyone else has a hidden fallback ready if proof ever arrives and they were wrong. As long as it is rational to stay on k1, you can't force remove it.
+
+-------------------------
+
+zkchesterton | 2026-12-24 14:29:26 UTC | #40
+
+[quote="Specter1, post:38, topic:3980"]
+What I struggle to see is how much additional protection we actually gain from requiring secp256k1 alongside P-521
+
+[/quote]
+
+AFAICT nothing if you accept the assumptions that I am ascribing to Waystone camp. I don’t know how else to explain why this was even added other than an attempt to dangle 256k in front of the unwashed masses and hope they don’t notice that it might as well not be there? Personally if we had some confirmation that 521r was safe and 256k was not I would be advocating for Waystone with the 256k branch removed entirely.
+
+[quote="Specter1, post:38, topic:3980"]
+I was initially quite supportive of the tripwire, but one thing that has always bothered me is that we have no guarantee that anyone capable of triggering it would actually do so before funds start being stolen.
+
+I would expect the first actors capable of compromising both curves to have considerable resources at their disposal, potentially a frontier AI lab or a nation state. Hopefully, that would leave us some time to migrate through the SHRINCS path, although there’s obviously no guarantee of that either
+
+[/quote]
+
+If you look at what @sipa et al have been saying recently they are being explicit that the tripwire was intended to never actually go off, in other words not actually be used as an actual low-latency defense mechanism. Instead they are saying that the intention was to incentivize (or coerce depending on your POV) people to actually generate the SHRINCS side. There are currently a bunch of proposals being thrown around for how to achieve an actual low-latency defensive tripwire-like thing that works in an opt-in manner with either scheme as proposed today, and it sounds like your “manual tripwire” is roughly in this ballpark.
+
+[quote="Specter1, post:38, topic:3980"]
+Assuming most of the groundwork has already been done, how quickly could such an emergency soft fork realistically be deployed and activated? Are we talking days, weeks or months? The idea would be to minimise the window between the first public disclosure of a practical break and the disabling of the affected ECC spending paths, hopefully before malicious actors have the opportunity to exploit it.
+
+[/quote]
+
+This entire issue is addressed by actually accepting the brute fact that Hashstoners are beating the drum on: namely that we must get as deadly serious about address reuse for all EC pubs right now, just as we are already in total agreement that we have to do with the stateful side of SHRINCS.
+
+Once you accept this, two things follow:
+
+1. it is COLOSSALLY irresponsible to recommend to users that 521r reuse is safe before we know to what extent and under what timelines that is actually true, and is in fact so OBVIOUSLY illogical to do so while simultaneously promoting a SHRINCS path that it is signaling to the world that we aren’t capable of basic first principles thinking. I already am getting DMs from relatively untechnical people who began as totally agnostic on this debate who are now worried that bitcoin core devs are capable of such obvious cognitive dissonance.
+
+2. the entire argument for arbitrarily drawing the line between 256k and 521r without a concrete knowledge of the degradation in security COLLAPSES, because if you assume all blocks are full of txs to and from new address (which we both hope for), then removing the possibility for 256k sigs (enforcing bigger sigs) in the interim (of unknown duration) between activation and when 256k hypothetically becomes concretely unsafe SIGNIFICANTLY INCREASES THE MIN TIME IT WILL TAKE TO MIGRATE TO THE NEW ADDRESS TYPE.
+
+It’s the holidays and I want to give guys like @AntoineP the benefit of the doubt here, but IF guys like him continue to so obviously just ignore these points and selectively respond only to points they think they have better arguments against, then I’m asking all of the fence-sitters and people in Waystone I see inching in that direction to PAY ATTENTION to this behavior, and to ask yourself if this is the kind of behavior that you would want to see in someone you delegate trust to during this unprecedented time of uncertainty and paranoia.
+
+-------------------------
+
+btchodler | 2026-12-24 14:44:59 UTC | #41
+
+This is not how I understood the tripwire. From the earliest threads mentioning tripwire, it was already clear that the tripwire is there to make a future ECC disabling non-confiscatory. The idea was that the tripwire didn't have to get triggered but its presence would allow a softfork disabling ECC if it was deemed necessary. So there was indeed an idea for a low-latency disabling.
+
+-------------------------
+
+ajtowns | 2026-12-24 14:50:24 UTC | #42
+
+[quote="AntoineP, post:35, topic:3980"]
+This is why i find baffling responses like “but i personally just want to keep using secp256k1”. Yes, that’s the point! We are all individually incentivized to do so, while having an interest in everyone else not doing so.
+[/quote]
+
+Huh? The incentive for personally not using secp256k1 is that your funds aren't vulnerable to theft if it's broken. Having the price of BTC stay high if all your BTC is stolen isn't a winning situation.
+
+The disincentive is that switching to p2mr/P-521 (with a hidden shrincs path) is about a 50% increase in tx size/fees. But switching to p2mr/secp256k1 (with a hidden shrincs path) is still about a 25% increase in tx size/fees (so 17% cheaper vs P-521). That's not a very compelling saving, particularly when a significant number of txs are still paying >1 sat/vb while the block min fees are frequently sitting at 0.2sat/vb. (p2mr/P-521+secp256k1 hybrid would be an additional 22% on to of P-521)
+
+I don't think it's likely that many would transition to a p2mr/secp256k1-only path (with no hidden shrincs option) vs staying with p2wpkh or p2tr, given that both requires significant wallet upgrades, costs more, and likely provides no actual benefit. For those who do pay the wallet upgrade cost and include the hidden shrincs path, I'd expect use of P-521 or P-521/secp256k1 hybrid paths would be vastly more common, even if secp256k1-only is an option.
+
+-------------------------
+
+zkchesterton | 2026-12-24 14:51:32 UTC | #43
+
+https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/139
+
+https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/3
+
+just a few examples I could find quickly
+
+-------------------------
+
+btchodler | 2026-12-24 14:56:14 UTC | #44
+
+\>It isn’t expected to trigger; the disabling should be done by the future ecosystem when they judge the threat to be too severe.
+
+Well that's my point. ECC was supposed to be disabled by a softfork if it is deemed too risky/close to broken.
+
+-------------------------
+
+zkchesterton | 2026-12-24 14:57:51 UTC | #45
+
+In that case I’m not sure what you’re disagreeing with how I described it unless you meant to reply to @Specter1
+
+-------------------------
+
+btchodler | 2026-12-24 15:11:21 UTC | #46
+
+Fine. Your paragraph read as if waystone devs never intended to have ECC disabled and the claim that they view P-521 reuse as safe added to that. I agree that the removal of the tripwire makes things seem somewhat inconsistent.
+
+-------------------------
+
+AntoineP | 2026-12-24 16:39:45 UTC | #47
+
+[quote="ajtowns, post:42, topic:3980"]
+Huh? The incentive for personally not using secp256k1 is that your funds aren’t vulnerable to theft if it’s broken.
+[/quote]
+
+As i say in the post, this is not about having no incentive to move at all, this is about having an incentive to delay your own migration past the point where confidence in the network would be lost if the vast majority of users hasn't moved yet.
+
+As for the snarky comment about the price: nobody here is concerned about "fixing the price". Indeed the short term price may reflect the long term loss of confidence in the currency, but it's merely a symptom, whereas we should concern ourselves here with the cause.
+
+-------------------------
+
+shinobi | 2026-12-24 22:28:57 UTC | #48
+
+[quote="Phlebas, post:34, topic:3980"]
+But I don’t want people to have to send a tx and hope an AI won’t crack the key while the tx is in flight. Some low-fee txs can go weeks without confirming.
+
+If Bitcoin in the end has to rely on a key being safe to reveal for ten minutes when it could be cracked in two weeks or a month, I’m out. It should take trillions of years.
+
+[/quote]
+
+What on Earth are you talking about? If a key is crackable in 10 minutes, people would stop using those spending paths. That is literally the entire point of having optionality at spending time...
+
+-------------------------
+
+shinobi | 2026-12-24 22:35:01 UTC | #49
+
+[quote="AntoineP, post:35, topic:3980"]
+I personally believe the stronger reason for not including a standalone secp256k1 option is the risk of a sham migration. Adopting the new output type with a secp256k1-only spending path would be the path of least resistance, while actually addressing the systemic risk would require migrating again to the same output type, this time without that spending path. Each individual user would be incentivized to delay that second migration, potentially well past the point at which Bitcoin’s continued reliance on secp256k1 could trigger a spiraling loss of confidence in the system.
+
+[/quote]
+
+This is either a fundamental misunderstanding of, or mischaracterization of, the entire Hashstone model. The entire point of having all spending paths hidden until spend time and doing the work to migrate wallets away from using public keys for balance querying *is so that you **do not** have to migrate on-chain immediately upon some scheme breaking*.
+
+Your coins are safe, at rest, until *you reveal a particular spending path*. Users can just stop using those spending paths (HWWs could even implement an option flag to stop signing for certain paths), and migrate leisurely at their own pace. Generate a new set of addresses and remove the broken scheme, receive all new funds into them. Slowly rotate existing UTXOs change into your new addresses as you spend them. 
+
+This is literally ***the entire point*** of the Hashstone model. Doing away with the dynamic of schemes breaking necessitating a mass network wide on-chain migration to new output types.
+
+-------------------------
+
+Danblitz | 2026-12-24 23:01:10 UTC | #50
+
+[quote="shinobi, post:48, topic:3980"]
+What on Earth are you talking about? If a key is crackable in 10 minutes, people would stop using those spending paths. That is literally the entire point of having optionality at spending time…
+
+[/quote]
+
+do you think an attacker will be that stupid to show his hand for a small wallet, he will wait until a big wallet makes one transaction, and sweep binance wallet for example. Btc will crash. Do I have to explain this to you, no wonder your arguments are nonsensical.
+
+-------------------------
+
+Phlebas | 2026-12-25 08:20:24 UTC | #51
+
+[quote="shinobi, post:48, topic:3980"]
+
+What on Earth are you talking about? If a key is crackable in 10 minutes, people would stop using those spending paths. That is literally the entire point of having optionality at spending time…
+
+[/quote]
+
+Of course they will stop using those spending paths, but by then Bitcoin will have lost all my trust. We will never agree on that, but that is the difference for me.
+
+It’s the same point Greg made in the other [thread](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/229).
+
+Hashstone proponents seem to be OK with 
+**“some small coins might get stolen, and I’m OK with that.”** 
+I am not, even if they are your coins and even if it would not affect the price.
 
 -------------------------
 

@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"AdamISZ\" data-post=\"8\" data-topic=\"3980\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/adamisz/48/418_2.png\" class=\"avatar\"> AdamISZ:</div>\n<blockquote>\n<p>I\u2019d agree that one\u2019s quite \u201cout there\u201d. But consider the issue of key management, too: extra client side code, extra state to maintain. That\u2019s why the \u201cprivate key of 3\u201d suggestion by some people was not just a joke. There are more things that <em>I</em> can screw-up using an extra signing algo.</p>\n</blockquote>\n</aside>\n<p>To expand on that: grug brain version: \u201cmore code more bad\u201d.</p>\n<p>You could make some long list of risks that come from a scenario of \u201chere\u2019s a chunk of code that does A and here\u2019s a chunk of code that does B and they\u2019re supposed to be perfectly separate but I put them all together in my software and they affect each other in ways I didn\u2019t expect\u201d. Side channels, shared libraries, I don\u2019t know, make your own list <img src=\"https://delvingbitcoin.org/images/emoji/twitter/laughing.png?v=16\" title=\":laughing:\" class=\"emoji\" alt=\":laughing:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>",
   "post_number": 10,
   "post_type": 1,
-  "posts_count": 36,
+  "posts_count": 50,
   "updated_at": "2026-12-23T13:30:09.314Z",
   "reply_count": 0,
   "reply_to_post_number": 8,
   "quote_count": 1,
   "incoming_link_count": 1,
-  "reads": 90,
-  "readers_count": 89,
-  "score": 53.0,
+  "reads": 109,
+  "readers_count": 108,
+  "score": 71.8,
   "yours": false,
   "topic_id": 3980,
   "topic_slug": "waystone-in-the-fog-of-war",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

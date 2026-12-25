@@ -7,15 +7,15 @@
   "cooked": "<p>Well but the risk is not only forgery, it is also bricking your coins. Pretty whacky one, but just for a moment: unforgeability is a computational property, but correctness (the formal term for can you make the proof if you have a valid \u201cthing\u201d, here, private key) is \u201cunconditional\u201d: there\u2019s no subcondition, mathematically, where it can fail. But <em>implementations</em> are not pure mathematics, and they can fail.</p>\n<p>New algos is more \u201cnew code\u201d, then, in that framing.</p>\n<p>I\u2019d agree that one\u2019s quite \u201cout there\u201d. But consider the issue of key management, too: extra client side code, extra state to maintain. That\u2019s why the \u201cprivate key of 3\u201d suggestion by some people was not just a joke. There are more things that <em>I</em> can screw-up using an extra signing algo.</p>",
   "post_number": 8,
   "post_type": 1,
-  "posts_count": 36,
+  "posts_count": 50,
   "updated_at": "2026-12-23T13:22:47.696Z",
   "reply_count": 2,
   "reply_to_post_number": 6,
   "quote_count": 0,
-  "incoming_link_count": 1,
-  "reads": 93,
-  "readers_count": 92,
-  "score": 48.6,
+  "incoming_link_count": 2,
+  "reads": 108,
+  "readers_count": 107,
+  "score": 86.6,
   "yours": false,
   "topic_id": 3980,
   "topic_slug": "waystone-in-the-fog-of-war",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 3
     }
   ],
   "moderator": false,
@@ -69,11 +69,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -13,9 +13,9 @@
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 4,
-  "readers_count": 3,
-  "score": 0.8,
+  "reads": 6,
+  "readers_count": 5,
+  "score": 16.0,
   "yours": false,
   "topic_id": 3446,
   "topic_slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "Hi both,\n\nI\u2019ve now run a follow-up on a Raspberry Pi 5 (8 GB, ARM64), using the earlier native SHRINCS verifier with Bitcoin Core\u2019s ARM SHA-256 hardware backend integrated. I also measured native BIP340 using libsecp256k1 0.5.0 and several OpenSSL 3.5.10 signature schemes on the same Pi.\n\nThe figures below are warm verification measurements on synthetic positive fixtures, not script execution or block validation.\n\n| Verifier | Signature size | Single-worker verification |\n|----|---:|---:|\n| BIP340, key already parsed | 64 B | 139.62 \u00b5s |\n| SHRINCS, earlier stateful fixture group | 548 B | 21.21 \u00b5s |\n| SHRINCS, earlier stateful fixture group | 693 B | 21.00 \u00b5s |\n| SHRINCS, earlier stateless | 5,777 B | 117.62 \u00b5s |\n| ML-DSA-44 | 2,420 B | 214 \u00b5s |\n| ML-DSA-65 | 3,309 B | 327 \u00b5s |\n| SLH-DSA-SHA2-128s | 7,856 B | 502 \u00b5s |\n| Draft P-521 Schnorr, generic OpenSSL EC arithmetic | 132 B | 1,758.16 \u00b5s |\n\nFour workers completed 200,000 BIP340 verifications in 7.024 s (28,473/s) and 200,200 stateless SHRINCS verifications in 5.926 s (33,781/s). Both scaled close to 4\u00d7. The Pi reported no throttling.\n\nThe ARM verifier is derived from my [v.1.1 release](https://github.com/bruce-104/shrincs-p2mr-benchmark/releases/tag/v.1.1) and the [compact-stack patches](https://github.com/bruce-104/shrincs-p2mr-benchmark/tree/2a6f39d9a0644d3ece9ad37c73883a58d55e15f7/compact-stack). All 22 earlier stateless and 69 earlier stateful positive fixtures verified with this build. The [current SHRINCS reference](https://github.com/SHRINCS/shrincs-bip/commit/f1af5a76edaec3dc7330bad2a237c08b0f78fc1b) still accepts all 22 of those earlier stateless fixtures, but the revised stateful format requires an update to the native verifier. I regenerated the current official signature vectors and checked their fingerprint. The timings above are therefore for the earlier pinned implementation rather than a claim of current-draft conformance.\n\nThe interesting point for me is how substantial hardware SHA acceleration is on a low-power ARM device. The previous paired portable run was approximately 373 \u00b5s for stateless verification on the Pi, compared with about 118 \u00b5s after integrating the hardware backend. These results relate to the specific implementations and inputs, not a general claim that one signature scheme is faster than another.\n\nThe next useful comparison is the same test against an updated native verifier conforming to the current draft.\n\nThanks,\nBruce\n\n***AI Disclosure:** I used AI to help prepare the change and run the checks. Description in my own words.*",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "Hi both, \nI\u2019ve now run a follow-up on a Raspberry Pi 5 (8 GB, ARM64), using the earlier native SHRINCS verifier with Bitcoin Core\u2019s ARM SHA-256 hardware backend integrated. I also measured native BIP340 using libsecp256k1 0.5.0 and several OpenSSL 3.5.10 signature schemes on the same Pi. \nThe figure&hellip;",
   "truncated": true,
   "post_url": "/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446/29",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

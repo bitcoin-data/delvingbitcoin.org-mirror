@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"Phlebas\" data-post=\"13\" data-topic=\"3980\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/p/5fc32e/48.png\" class=\"avatar\"> Phlebas:</div>\n<blockquote>\n<p>If we\u2019re going to make public keys and xpubs private, we should probably rename them first. <img src=\"https://delvingbitcoin.org/images/emoji/twitter/slight_smile.png?v=16\" title=\":slight_smile:\" class=\"emoji\" alt=\":slight_smile:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>\n</blockquote>\n</aside>\n<p>This argument has been done to death , so I\u2019ll keep it short:</p>\n<p><a href=\"https://github.com/bitcoin/bips/blob/79c931ea252c154f3afee2e2ca2c174f329e97cc/bip-0032.mediawiki#implications\" rel=\"noopener nofollow ugc\">xpubs are, and have always been, sensitive information.</a> They are also simply not possible in most PQ schemes, and unless our plan is to cross our fingers and hope, we will need to reduce our dependence on them regardless. The only scenario in which sharing them provides any <strong>real</strong> benefit is multi-party multisig. They are <em>not</em> required for watch-only wallets in general, including complex descriptors.</p>\n<p>Public keys are public because they are required to verify signatures, or encrypt data. Bitcoin does not generally involve asymmetric encryption. They do not need to be public if there is not yet a signature to verify. There is <strong>real</strong> advantage to not revealing them until that time in certain contexts (at least until we have a scheme with a proven lower security bound), and Bitcoin is one of them. Addresses are, both by design <strong>and in practice</strong> (despite recent, repeated claims) single-use. ~90% of all addresses ever funded were sent from exactly once.</p>",
   "post_number": 21,
   "post_type": 1,
-  "posts_count": 36,
+  "posts_count": 50,
   "updated_at": "2026-12-23T19:39:31.772Z",
   "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 1,
-  "incoming_link_count": 2,
-  "reads": 63,
-  "readers_count": 62,
-  "score": 72.4,
+  "incoming_link_count": 3,
+  "reads": 82,
+  "readers_count": 81,
+  "score": 96.4,
   "yours": false,
   "topic_id": 3980,
   "topic_slug": "waystone-in-the-fog-of-war",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 3
+      "count": 4
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 3
+      "count": 4
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 3,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

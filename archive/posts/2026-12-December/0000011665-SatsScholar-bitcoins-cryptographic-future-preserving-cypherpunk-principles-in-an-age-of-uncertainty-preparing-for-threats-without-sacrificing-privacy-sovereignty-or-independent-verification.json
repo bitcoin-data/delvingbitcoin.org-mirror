@@ -13,9 +13,9 @@
   "reply_to_post_number": 2,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 12,
-  "readers_count": 11,
-  "score": 7.4,
+  "reads": 17,
+  "readers_count": 16,
+  "score": 7.8,
   "yours": false,
   "topic_id": 3994,
   "topic_slug": "bitcoins-cryptographic-future-preserving-cypherpunk-principles-in-an-age-of-uncertainty-preparing-for-threats-without-sacrificing-privacy-sovereignty-or-independent-verification",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "I think you may be interpreting my use of burden of proof differently than I intended. I'm using \"burden of proof\" in its epistemological sense, not as a claim of personal entitlement. Nobody owes me anything, that's for sure. The burden of proof refers to the evidentiary justification for a claim. In this context, I'm questioning whether the available evidence sufficiently justifies changes to consensus. Do they or don't they? Basically, fear should not lower that evidentiary standard. Or should it? I'm not suggesting that anyone owes me a personal an explanation, nor that AI labs are obligated to disclose their findings to me or anyone else. I'm suggesting that we should have sufficient technical justification for changes to Bitcoin's consensus rules. At least, ideally. \n\nI actually agree with your concern about users gravitating toward the cheapest option and relying on the judgment of developers. That's a legitimate consideration. But perhaps we differ in how we evaluate the available evidence and what conclusions we can draw from it.  As for \"reading between the lines\", should we? Are we forced to? Should reading between the lines be sufficient justification for consensus changes? Maybe, maybe not? I don't dismiss the possibility of reduced security, but I also don't consider it an established fact. So how do we navigate this uncertainty, including the potential risks introduced by our response to it?\n\nYou mentioned that you personally believe secp256k1 has been reduced to 85-bit security or less, based on reading between the lines. I'm genuinely curious as to what specifically leads you to that conclusion, and why you believe existing computational resources would make such an attack practical.\n\nAnd thanks!",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "I think you may be interpreting my use of burden of proof differently than I intended. I\u2019m using \u201cburden of proof\u201d in its epistemological sense, not as a claim of personal entitlement. Nobody owes me anything, that\u2019s for sure. The burden of proof refers to the evidentiary justification for a claim. &hellip;",
   "truncated": true,
   "post_url": "/t/bitcoins-cryptographic-future-preserving-cypherpunk-principles-in-an-age-of-uncertainty-preparing-for-threats-without-sacrificing-privacy-sovereignty-or-independent-verification/3994/3",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -1067,3 +1067,19 @@ together.
 
 -------------------------
 
+GeorgeTsagk | 2026-12-24 12:45:19 UTC | #5
+
+Great work on this, having the spec, the sizes and the models side by side makes the trade-offs easy to reason about.
+
+#### Some thoughts on where the pure curve is worth keeping:
+
+The funding output is the long exposed part of the channel as it sits long-term onchain. This needs SHRINCS / Hybrid more than any other part of the LN channel lifecycle.
+
+HTLC outputs are quite the opposite. They only reach the chain temporarily, in most cases fully resolved within hours. Amounts are usually smaller, plus their keys stay hidden until the sweep is actually broadcast. So for HTLCs it makes sense to keep a pure EC leaf as the economical path and also keep a SHRINCS leaf as a fallback.
+
+#### Killing the pure EC path
+
+Since we most likely won't get a tripwire, picking between the two can be a node level setting. If an ECC break becomes known, operators flip their config and the node only publishes SHRINCS  HTLC sweeps from that point on. The exposed window that remains is an attacker who can break a key while the sweep sits in the mempool, at a time when the break isn't publicly known yet and people haven't changed their config. It is very unlikely that someone who has totally broken ECC is going to go for channel close HTLCs before anything else, which makes this vulnerable window even more questionable.
+
+-------------------------
+

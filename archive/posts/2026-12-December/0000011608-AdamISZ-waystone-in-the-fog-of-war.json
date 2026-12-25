@@ -7,15 +7,15 @@
   "cooked": "<p>What <a class=\"mention\" href=\"/u/zkchesterton\">@zkchesterton</a> said.</p>\n<p>Also, one thing that got lost in the argument that was mentioned early on: empirical evidence does not trump a published attack, and it does not trump, even, a heavily rumored attack, but dismissing it entirely is dubious. Here is the empirical evidence: libsecp256k1 has worked successfully against probably the realistically largest bounty in the history of cryptosystems (monetarily, anyway). Irrelevant for a new attack? Sure, no doubt, but new code which has not survived such attacks has to at least be treated with caution. This is very different from a corporate setting - there are no take-backs. You get it wrong first time, it\u2019s kind of sort of over.</p>\n<p>So it\u2019s not only that we don\u2019t know what the attack is (that is the main point, including the (remote) possibility it\u2019s all an elaborate falsehood and there is no attack) but also we have new algorithms never used before in this 17 year running system (as Adam Back used to put it \"it\u2019s like doing maintenance on an airplane while it\u2019s still in the air). I do believe conservative advocates for having the \u201cno dependence on new algos\u201d fallback.</p>\n<p>None of the above is \u201cscientific\u201d, but it\u2019s not a scientific argument. It\u2019s a heuristics one. It\u2019s not only about your assessment of probabilities, it\u2019s also about your assessment of other people\u2019s assessment (you can try to place that a bit lower but you shouldn\u2019t ignore it, because we need consensus).</p>",
   "post_number": 5,
   "post_type": 1,
-  "posts_count": 36,
+  "posts_count": 50,
   "updated_at": "2026-12-23T10:51:43.041Z",
-  "reply_count": 1,
+  "reply_count": 2,
   "reply_to_post_number": 4,
   "quote_count": 0,
-  "incoming_link_count": 3,
-  "reads": 109,
-  "readers_count": 108,
-  "score": 176.8,
+  "incoming_link_count": 5,
+  "reads": 123,
+  "readers_count": 122,
+  "score": 209.6,
   "yours": false,
   "topic_id": 3980,
   "topic_slug": "waystone-in-the-fog-of-war",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 9
+      "count": 10
     }
   ],
   "moderator": false,
@@ -69,11 +69,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 9
+      "count": 10
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 9,
+  "reaction_users_count": 10,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

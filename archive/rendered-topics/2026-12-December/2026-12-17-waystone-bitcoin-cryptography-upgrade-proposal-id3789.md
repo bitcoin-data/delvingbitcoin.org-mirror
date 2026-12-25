@@ -2508,3 +2508,1223 @@ How do the authors and significant proponents of this proposal distinguish users
 
 -------------------------
 
+sipa | 2026-12-24 15:45:14 UTC | #170
+
+This is low, even for you.
+
+There is no equivalence between proposing a new output type that people can use, and proposing to censor previously valid transactions.
+
+-------------------------
+
+MattCorallo | 2026-12-24 15:54:53 UTC | #171
+
+[quote="gmaxwell, post:169, topic:3789"]
+How do the authors and significant proponents of this proposal distinguish users wanting to free their coins from the potential economic encumbrance of other user’s having “weak” scripts from the BIP-110
+
+[/quote]
+
+[quote="sipa, post:170, topic:3789, full:true"]
+This is low, even for you.
+
+There is no equivalence between proposing a new output type that people can use, and proposing to censor previously valid transactions.
+
+[/quote]
+
+I’d go further and say this is a really lazy attempt at manipulation through natural human tribalism. Obviously it’s not even remotely comparable, and I’m really disappointed to see this kind of thing on delving let alone from someone who I would have expected to want to maintain a reputation for good discourse.
+
+-------------------------
+
+shinobi | 2026-12-24 16:49:39 UTC | #172
+
+[quote="sipa, post:170, topic:3789, full:true"]
+This is low, even for you.
+
+There is no equivalence between proposing a new output type that people can use, and proposing to censor previously valid transactions.
+
+[/quote]
+
+[quote="MattCorallo, post:171, topic:3789"]
+I’d go further and say this is a really lazy attempt at manipulation through natural human tribalism. Obviously it’s not even remotely comparable, and I’m really disappointed to see this kind of thing on delving let alone from someone who I would have expected to want to maintain a reputation for good discourse.
+
+[/quote]
+
+No, it's a very snarky rhetorical demonstration of the line being crossed by arguing that a motivation of this proposal is "what other people do with their own coins can affect the value of my coins."
+
+The technical mechanisms at contention, and the prescribed actions required by the proponents are very different, but the abstract motivation and problems are the exact same.
+
+People want to (or in the case of the Ordinals nonsense actually did) do something that they want to do with *their own money*. A number of other people took issue with what those people were doing *with their own money*. The reason they took issue with what those people were doing with their money was *the perception that what those people did with their own money could have systemic consequences that would impact the value of their own money*. Their concerns might have been more absurd, they might have had no where near the same grounding in reason that your concerns do, but they were nonetheless concerns rooted in *people's own sovereign actions with their own property creating an externality that the concerned users were fearful would negatively impact the value of THEIR money*.
+
+To ignore and deny that abstract similarity in these two situations is absurd. I want to clarify that even as someone who disagrees vehemently with both of you, I do not think in any way this comparison implies that your position or reasons for holding it are driven by the type of irrationality that BIP-110 people were.
+
+I see and understand the rationale, I understand the logic, it is not baseless. But I think it is absolutely unacceptable to use as motivation for informing the shape or nature of a consensus change. There is a **very** large difference from issues that cause a problem for individual users, and one that genuinely impacts the global integrity of the system as a whole. A user poorly securing their coins, even a lot of them, is not a systemic risk to Bitcoin as a whole. SHA256 breaking, and destroying the integrity of POW, of the entire blockchain history, of even being able to verify the integrity of past transaction records, *that* is a systemic risk to system integrity.
+
+I understand why you both reacted the way you did to @gmaxwell, but setting aside your inferred insinuation of character judgement (which I again explicitly reject as his intent, and I reject as a message I will not co-sign), these two situations are almost exactly equivalent in terms of motivating logic and the abstract shape of the situation.
+
+That is fundamentally an unacceptable development philosophy to me.
+
+-------------------------
+
+Specter1 | 2026-12-24 16:52:02 UTC | #173
+
+[quote="gmaxwell, post:169, topic:3789, full:true"]
+How do the authors and significant proponents of this proposal distinguish users wanting to free their coins from the potential economic encumbrance of other user’s having “weak” scripts from the BIP-110 advocates wanting to have an encoded-jpeg free or at least minimized chain because they believe these third party activities which otherwise don’t concern them could imperil the value of their coins?
+
+[/quote]
+
+I think there’s a pretty significant difference between millions of people inscribing JPEGs on the blockchain (which, in reality, only a tiny minority of Bitcoin users do) and millions of people relying on a potentially compromised cryptographic elliptic curve, many of whom don’t even know what a public key is.
+
+Even if we agree that both can have negative externalities at scale, are we seriously suggesting that the potential consequences for Bitcoin are remotely comparable?
+
+-------------------------
+
+Specter1 | 2026-12-24 16:58:05 UTC | #174
+
+[quote="shinobi, post:172, topic:3789"]
+No, it’s a very snarky rhetorical demonstration of the line being crossed by arguing that a motivation of this proposal is “what other people do with their own coins can affect the value of my coins.”
+
+[/quote]
+
+I understand the abstract similarity you're pointing out. Where I fundamentally disagree is with your definition of systemic risk.
+
+If millions of BTC were stolen over a relatively short period of time, the blockchain could continue producing perfectly valid blocks, every node could remain in consensus and every transaction could comply with the protocol rules.
+
+Would you consider Bitcoin to be perfectly healthy in that scenario?
+
+Bitcoin can survive technically while failing economically. Why should a systemic risk to Bitcoin as a monetary system be any less relevant than a systemic risk to Bitcoin as a protocol?
+
+-------------------------
+
+zkchesterton | 2026-12-24 16:58:47 UTC | #175
+
+I'm just copy/pasting this across both Hashstone & Waystone threads because I am getting tired of wasting mental effort in typing the same thing over and over only for it to be completely ignored by the Waystone camp who choose to instead engage with arguments that are much easier to argue against and/or to escape into pedantry and fallaciousness. 
+
+It's not just that the Waystone proposal is ill-conceived, paternalistic, and intellectually prideful about the degree to which we can accurately predict the future in a time in which that is literally an attack vector, as @gmaxwell  and many others have been demonstrating. 
+
+It's that there is a **glaringly obvious logical contradiction** in what it is prescribing that is not only **massively irresponsible** from a user risk perspective relative to Hashstone, the obviousness of this basic logical error is starting to **seriously signal that bitcoin should not be taken seriously** as a protocol. 
+
+Over the past few days I have had several relatively untechnical people who have held a significant amount bitcoin for a very long time reach out to me for advice because **the cognitive dissonance they see from the core devs regarding this issue is making them seriously question the long term viability of the project as a whole.** 
+
+
+This contradiction is of course: 
+
+**A recommendation that 521r address reuse / xpubs can be assumed to be safe**.
+
+AND  
+
+**An advocacy for a SHRINCS branch that explicitly assumes the possibility that anyone who acted on the previous recommendation is now at severe risk until they migrate.** 
+
+I don't know if the incredible avoidance of this obvious error is motivated by a reluctance to bite the bullet on the task of moving into a world where address reuse for all EC pubs becomes the same level of security non-starter as it is **already assumed to be for stateful SHRINCS**, or whether it is simply that their egos aren't letting them admit something that completely collapses the argument for removing 256k standalone, and at this point I don't care. 
+
+
+It can be and IS the case that:
+
+**"Recommending 521r (and 256k) address reuse / xpubs unsafe until proven otherwise is the maximally responsible position."**
+
+AND 
+
+**"Including 521r (and 256k) standalone branches makes sense with the information we have today."**
+
+ARE BOTH TRUE.
+
+
+The cost of not abandoning this cognitive dissonance by removing the possibility of standalone 256k (or 521r) some unknown amount of time in advance of when it is known to be necessary will be placing some multiple greater amount of pressure on blockspace in the world where blocks are completely full of txs to and from the new address type (which is a world we are both in fact rooting for). 
+
+The result of this unfortunate state of affairs, of course, would be significantly increasing the minimum amount of time for "full" migration which of course means that there are entirely plausible worlds in which this is **the difference between some large number of users making it onto the ark before the rain starts or not.** 
+
+Whether we end up with Hashstone or Waystone, I and nearly all the other people I have talked to in the Hashstone camp are committed to biting the bullet and doing everything we can to educate, advocate, and implement for the ecosystem to move into the world where EC pub reuse is in the same risk category as it is for stateful SHRINCS until concrete evidence dictates otherwise, and I find it confusing and depressing that this is something that there seems to currently be a fundamental disagreement with the Waystone camp on.
+
+-------------------------
+
+darioAnongba | 2026-12-24 17:00:10 UTC | #176
+
+Even though I agree with you here in the general sense. I agree with  @sipa and @MattCorallo that the BIP110 comparison is not fair. Ordinals people were issuing valid transactions within the bounds of the current consensus rules, whereas here the discussion is about defining new rules that will bound user actions for the foreseeable future.
+
+-------------------------
+
+josh | 2026-12-24 17:00:26 UTC | #177
+
+[quote="gmaxwell, post:169, topic:3789, full:true"]
+How do the authors and significant proponents of this proposal distinguish users wanting to free their coins from the potential economic encumbrance of other user’s having “weak” scripts from the BIP-110 advocates wanting to have an encoded-jpeg free or at least minimized chain because they believe these third party activities which otherwise don’t concern them could imperil the value of their coins?
+[/quote]
+
+I didn't immediately read this as a snide remark. It is a rhetorical question worth answering.
+
+The analogy questions the existence of "spooky-action-at-a-distance." Specifically, under what circumstances are my coins secured by the actions of others?
+
+It's a mistake to dismiss the parallel between Waystone and BIP-110 out of hand. Both argue that we must defend against some form of "spooky-action-at-distance," but the Waystone threat model is substantially more concrete.
+
+If all but 1 BTC is stolen tomorrow through a cryptographic break, it is a near certainty that the remaining 1 BTC will be worthless. To the extent the Bitcoin experiment continues, it can continue with a fresh new chain just as easily as with one that continues the old one. Therefore, from the perspective of the holder who properly secured the 1 BTC, "spooky-action-at-a-distance" exists.
+
+On the other hand, if an overwhelming majority of coins are secured prior to the cryptographic break, then the long-term value of the secured coins will remain (pending some short-term volatility). Thus, there exists some critical share that determines the success of a migration.
+
+The Waystone argument is that the odds of reaching this critical share of unconditionally secured coins is lower if there exists a standalone secp256k1 spending path with a SHRINCs fallback. The Hashstone argument is that the odds are higher.
+
+Who is right? That is a legitimate question, which is worthy of debate. Unlike BIP110, "spooky-action-at-a-distance" is a legitimate consideration.
+
+-------------------------
+
+Specter1 | 2026-12-24 17:02:37 UTC | #178
+
+[quote="zkchesterton, post:175, topic:3789"]
+I’m just copy/pasting this across both Hashstone & Waystone threads because I am getting tired of wasting mental effort in typing the same thing over and over only for it to be completely ignored by the Waystone camp who choose to instead engage with arguments that are much easier to argue against and/or to escape into pedantry and fallaciousness.
+
+[/quote]
+
+I don't think anyone is ignoring your arguments. We simply have a different view of where to draw the line. At this point, I think the disagreement is largely philosophical.
+
+Hashstone proponents seem willing to accept a greater degree of systemic risk in exchange for unrestricted individual freedom of choice, whereas Waystone proponents want to preserve as much individual freedom as possible without compromising the security of the ecosystem as a whole.
+
+Understanding your arguments doesn't mean we have to agree with them.
+
+-------------------------
+
+shinobi | 2026-12-24 17:06:30 UTC | #179
+
+[quote="Specter1, post:174, topic:3789"]
+If millions of BTC were stolen over a relatively short period of time, the blockchain could continue producing perfectly valid blocks, every node could remain in consensus and every transaction could comply with the protocol rules.
+
+Would you consider Bitcoin to be perfectly healthy in that scenario?
+
+[/quote]
+
+Yes, Bitcoin specifically, and this cryptocurrency ecosystem in general, have suffered billion dollar hack sand compromises one after the other for the entire I have been in this space. 120,000 bitcoin were stolen over a decade ago in the Bitfinex hack. Bitcoin survived.
+
+Large scale and massive hacks of bitcoin *are literally a normal operating occurrence and have been throughout its entire existence.* That does not concern me at all. We have had massive hacks, entropy and supply chain issues, all of it happen before. And it will happen again too.
+
+-------------------------
+
+MattCorallo | 2026-12-24 17:05:11 UTC | #180
+
+[quote="shinobi, post:172, topic:3789"]
+No, it’s a very snarky rhetorical demonstration of the line being crossed by arguing that a motivation of this proposal is “what other people do with their own coins can affect the value of my coins.”
+
+[/quote]
+
+No, its obviously not. There are obviously some cases where "what other people do their their own coins can affect the value of my coins", for example Bitcoin does not have recursive covenants today because the things people do with such features on Ethereum have objectively destroyed any semblance of decentralization in their block template construction. That is a massive social cost where a key security assumption of a system like Bitcoin would be damaged. I don't mean to imply that this is quite the same scenario, I understand you feel this case is not comparable to that, but there do *exist* technical decisions we could make in new features which could have an impact on the system as a whole.
+
+My point was that the lazy rhetorical trick of "your argument that inclusion of 256k1 *in a new output type* might negatively impact the system is the same as this other argument that *banning existing transactions and freezing coins* is justified by a risk proponents are claiming negatively impacts the system" is a blatant false-equivalence. By highlighting the absurdity of BIP 110 and trying to tie it to our proposal because both point to the existence of potential risks to the Bitcoin system Greg was *obviously* trying to claim our overall proposal was somehow comparable to a design *which directly freezes coins*. That is absurd and you know it as well as everyone reading does.
+
+-------------------------
+
+shinobi | 2026-12-24 17:05:27 UTC | #181
+
+[quote="darioAnongba, post:176, topic:3789, full:true"]
+Even though I agree with you here in the general sense. I agree with @sipa and @MattCorallo that the BIP110 comparison is not fair. Ordinals people were issuing valid transactions within the bounds of the current consensus rules, whereas here the discussion is about defining new rules that will bound user actions for the foreseeable future.
+
+[/quote]
+
+Well I'm sorry, but making self-contradictory arguments and then demanding we ignore the self-contradictory nature of them is not fair either.
+
+-------------------------
+
+Specter1 | 2026-12-24 17:07:35 UTC | #182
+
+[quote="shinobi, post:179, topic:3789"]
+Yes, Bitcoin specifically, and this cryptocurrency ecosystem in general, have suffered billion dollar hack and compromise after the other for the entire I have been in this space. 120,000 bitcoin were stolen over a decade ago in the Bitfinex hack. Bitcoin survived.
+
+[/quote]
+
+When Bitfinex lost 120k BTC, people questioned the security of Bitfinex. If millions of BTC were stolen following a break of secp256k1, people would question the security of Bitcoin itself.
+
+None of the examples you've mentioned come anywhere close to the systemic risk of millions of users losing their funds in rapid succession, especially given the size and maturity of the Bitcoin market today.
+
+How many Bitcoin users felt the need to move their coins to a different address type following the Bitfinex hack?
+
+How many do you think would feel the need to do so following a confirmed break of secp256k1?
+
+At what point does a series of individual security failures become a systemic one in your view?
+
+-------------------------
+
+shinobi | 2026-12-24 17:08:26 UTC | #183
+
+[quote="MattCorallo, post:180, topic:3789"]
+for example Bitcoin does not have recursive covenants today because the things people do with such features on Ethereum have objectively destroyed any semblance of decentralization in their block template construction.
+
+[/quote]
+
+Yes, because that impacts ***a global security assumption*** of the system, i.e. the entire game theory assumptions underlying the core system property of censorship resistance. 
+
+Some idiots getting their coins stolen and the price dumping because morons react to it, is not even the same universe, let alone the same category of risk.
+
+-------------------------
+
+shinobi | 2026-12-24 17:10:19 UTC | #184
+
+[quote="Specter1, post:182, topic:3789"]
+When Bitfinex lost 120k BTC, people questioned the security of Bitfinex. If millions of BTC were stolen following a break of secp256k1, people would question the security of Bitcoin itself.
+
+[/quote]
+
+And guess what, people questioned the viability of Bitcoin self custody entirely in the wake of the Coldcard entropy bug and the Ledger supply chain issues. 
+
+Bitcoin is still here.
+
+-------------------------
+
+zkchesterton | 2026-12-24 17:10:33 UTC | #185
+
+[quote="Specter1, post:178, topic:3789"]
+Hashstone proponents seem willing to accept a greater degree of systemic risk in exchange for unrestricted individual freedom of choice
+
+[/quote]
+
+No I am saying the precise opposite. I’m not making any kinds of philosophical arguments about how paternalism is a risk, I’m making very concrete arguments about how what Waystone is prescribing is far more likely for people to lose coins.
+
+-------------------------
+
+adam3us | 2026-12-24 17:14:10 UTC | #186
+
+[quote="shinobi, post:172, topic:3789"]
+*perception that what those people did with their own money could have systemic consequences that would impact the value of their own money*
+
+[/quote]
+
+I think the point is it's spam, and stupid; so it irritates people, easy to weaponize arguments over. What the 110 people fail to accept is that you can't really do anything to prevent spam - other than what bitcoin already does! - plus the 110 proposal itself was defective in multiple objectionable ways, in addition to not achieving anything towards its anti-spam objective. 
+
+On how deprecating algorithms can work in bitcoin, deprecating reduced security cryptography algorithms in ciphersuite-like protocols is an established principle dating back decades: with a useful standardized graduation from NIST SP800-131A: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131Ar2.pdf  acceptable, deprecated, legacy, disallowed. Now that may not translate 100% into bitcoin, but it's interesting to use this part 
+
+![Screenshot 2026-12-24 at 18.11.50|690x144](upload://wFSNV2QmKnO9e3qxMfpWn89lOYq.png)
+
+Their definitions are quite usable, and they have specific guidelines and ratings for algorithms, curves, key-sizes.  Useful for people to read, I find it informative of the informal best-practices, and practically useful information which is well balanced and constructed.
+
+-------------------------
+
+MattCorallo | 2026-12-24 17:14:37 UTC | #187
+
+[quote="shinobi, post:183, topic:3789"]
+Yes, because that impacts ***a global security assumption*** of the system, i.e. the entire game theory assumptions underlying the core system property of censorship resistance.
+
+Some idiots getting their coins stolen and the price dumping because morons react to it, is not even the same universe, let alone the same category of risk.
+
+[/quote]
+
+Yea, I understand you disagree with me on the level of risk, I am not arguing that here. I’m happy you appear to agree with me that it’s absurd to compare our proposal to a fork that freezes coins :).
+
+-------------------------
+
+Specter1 | 2026-12-24 17:17:02 UTC | #188
+
+[quote="shinobi, post:183, topic:3789"]
+Yes, because that impacts ***a global security assumption*** of the system, i.e. the entire game theory assumptions underlying the core system property of censorship resistance.
+
+[/quote]
+
+Why would a threat to censorship resistance constitute a systemic risk to Bitcoin, while a threat to the security of millions of users funds wouldn't?
+
+I think you're drawing the line based on what *you* consider fundamental to Bitcoin. I don't think that view is nearly as universal as you seem to suggest.
+
+If secp256k1 were to break, millions of users could lose their funds despite having followed every recommended security practice at the time.
+
+Dismissing those users as idiots and reducing the consequences to a price dump is precisely where I think we fundamentally disagree.
+
+What happens if that loss of confidence drives away businesses, merchants, institutions and developers who have spent years building infrastructure around Bitcoin?
+
+We could end up with a perfectly functioning blockchain and a fraction of the adoption and infrastructure we've spent nearly two decades building. At that point, what differentiates Bitcoin from the thousands of other cryptocurrencies that produce valid blocks but are barely used anywhere?
+
+A widespread and potentially irreversible loss of confidence in Bitcoin ability to secure people savings is a systemic risk in my view, regardless of whether the network continues to produce valid blocks.
+
+That's precisely the risk Waystone is trying to minimise.
+
+-------------------------
+
+shinobi | 2026-12-24 17:15:53 UTC | #189
+
+Like I said, the abstract logic is the similarity, not the degree of derangement in the proposed solution or the perceived problem.
+
+-------------------------
+
+shinobi | 2026-12-24 17:18:54 UTC | #190
+
+[quote="adam3us, post:186, topic:3789"]
+On how deprecating algorithms can work in bitcoin, deprecating reduced security cryptography algorithms in ciphersuite-like protocols is an established principle dating back decades: with a useful standardized graduation from NIST SP800-131A:
+
+[/quote]
+
+I fundamentally disagree that primitives like signature algorithms should ever be deprecated at the protocol level. I think that should be something scoped to the application/wallet level, and with a proper P2MR and wallet infrastructure to go with it, deprecation can be a purely individual action done at the wallet level when receiving change or new payments, and function in a decentralized and easier to move way with default at rest security. It removes a massive amount of complexity in social coordination that introduces many vehicles for politicizing development, and being incredibly disruptive to the network during required migrations between different output types.
+
+-------------------------
+
+Specter1 | 2026-12-24 17:25:17 UTC | #191
+
+[quote="shinobi, post:190, topic:3789"]
+I fundamentally disagree that primitives like signature algorithms should ever be deprecated at the protocol level. I think that should be something scoped to the application/wallet level, and with a proper P2MR and wallet infrastructure to go with it, deprecation can be a purely individual action done at the wallet level when receiving change or new payments, and function in a decentralized and easier to move way with default at rest security. It removes a massive amount of complexity in social coordination that introduces many vehicles for politicizing development, and being incredibly disruptive to the network during required migrations between different output types.
+
+[/quote]
+
+How confident are you that wallet developers will actually implement this properly? And what makes you think they're better suited to handling this than the protocol itself?
+
+I understand that wallets can act independently and at their own pace. But what happens when the circumstances require most of the ecosystem to act within a very short timeframe?
+
+Have you spoken to the developers of the major Bitcoin wallets? Do they share your view that this responsibility should fall entirely on them?
+
+I think we're making a lot of assumptions about what wallet developers are willing and able to do, particularly in an emergency.
+
+-------------------------
+
+zkchesterton | 2026-12-24 17:31:38 UTC | #192
+
+[quote="zkchesterton, post:175, topic:3789"]
+It’s that there is a **glaringly obvious logical contradiction** in what it is prescribing that is not only **massively irresponsible** from a user risk perspective relative to Hashstone, the obviousness of this basic logical error is starting to **seriously signal that bitcoin should not be taken seriously** as a protocol.
+
+[/quote]
+
+This endless philosophical debate about “paternalism” has I think by this time proven to be unfruitful.
+
+It is far more important to understand that what Waystone is prescribing is concretely far riskier both in terms of people actually losing coins due to user error and in terms of people not making it onto the ark in time if SHTF
+
+-------------------------
+
+shinobi | 2026-12-24 17:35:06 UTC | #193
+
+[quote="Specter1, post:191, topic:3789"]
+How confident are you that wallet developers will actually implement this properly? And what makes you think they’re better suited to handling this than the protocol itself?
+
+[/quote]
+
+Very. Because myself and \~all the other Hashstone proponents will tear the heads off of any team that doesn't. It will be my personal mission to drive out of business any hardware or software team that attempts to ship something that will push users into defaults like secp256k1 alone without ensuring the users know what they are opting into, and that the wallet is capable of ensuring (at least with basic on-chain wallets) that public keys are handled safely.
+
+The entire rational of this model, is with a SHRINCS back up, there is no need to migrate like we have now. Everything at rest is safe, it can be spent with SHRINCS, and users can migrate to new wallet policies removing or introducing new spending conditions without each instance of a break or new addition *requiring* massive migrations of the entire ecosystem that will disrupt the network at a scale that makes it essentially useless for normal operations.
+
+-------------------------
+
+Specter1 | 2026-12-24 17:34:33 UTC | #194
+
+[quote="zkchesterton, post:192, topic:3789"]
+It is far more important to understand that what Waystone is prescribing is concretely far riskier both in terms of people actually losing coins due to user error and in terms of people not making it onto the ark in time if SHTF
+
+[/quote]
+
+You've repeatedly stated that Waystone would result in significantly more people losing their coins than Hashstone.
+
+Have you actually quantified the difference in migration time between the two proposals, taking into account that the initial migration transactions still spend from existing output types?
+
+And how are you weighing that potential time savings against the risk of millions of users continuing to rely on standalone secp256k1 for years after migrating?
+
+I'd genuinely be interested in seeing the numbers behind such a strong claim.
+
+-------------------------
+
+zkchesterton | 2026-12-24 17:35:01 UTC | #195
+
+[quote="Specter1, post:191, topic:3789"]
+How confident are you that wallet developers will actually implement this properly? And what makes you think they’re better suited to handling this than the protocol itself?
+
+[/quote]
+
+I really don’t understand these kinds of questions when it is already understood to be a complete nonstarter to have wallet implementations for this address without these considerations bc of stateful SHRINCS
+
+-------------------------
+
+Specter1 | 2026-12-24 17:38:32 UTC | #196
+
+[quote="shinobi, post:193, topic:3789"]
+Very. Because myself and \~all the other Hashstone proponents will tear the heads off of any team that doesn’t. It will be my personal mission to drive out of business any hardware or software team that attempts to ship something that will push users into defaults like secp256k1 alone without ensuring the users know what they are opting into, and that the wallet is capable of ensuring (at least with basic on-chain wallets) that public keys are handled safely.
+
+[/quote]
+
+That assumes the millions of users who might opt for standalone secp256k1 understand the importance of avoiding address reuse, keeping their xpubs private and taking all the other necessary precautions, or that their wallets reliably handle all of this for them.
+
+We might have as little as a year to get this right. And with all the goodwill in the world, you can't police every wallet developer and hardware manufacturer indefinitely.
+
+What I struggle to understand is why we would go out of our way to include standalone secp256k1 in a new output type, only to then spend years policing how wallets offer it to their users?
+
+If we're confident enough in wallet developers to leave these decisions to them, why would you need to make it your personal mission to drive some of them out of business?
+
+And if we're not, doesn't that lend some credibility to the very concerns Waystone is trying to address?
+
+-------------------------
+
+Specter1 | 2026-12-24 17:42:22 UTC | #197
+
+[quote="zkchesterton, post:195, topic:3789"]
+I really don’t understand these kinds of questions when it is already understood to be a complete nonstarter to have wallet implementations for this address without these considerations bc of stateful SHRINCS
+
+[/quote]
+
+Stateful SHRINCS is optional. A wallet can choose to rely entirely on stateless SHRINCS and avoid the risks associated with state management.
+
+Or it could simply choose not to implement SHRINCS at all if a significant portion of its users are happy to continue using standalone secp256k1.
+
+Given that SHRINCS is largely intended as a last resort and isn't particularly practical for everyday use, what incentive would wallet developers have to prioritise its implementation, testing and ongoing maintenance if the protocol doesn't require it?
+
+How confident are we that a feature most users may never actually use will receive the level of scrutiny it deserves before we need it?
+
+-------------------------
+
+adam3us | 2026-12-24 17:43:22 UTC | #198
+
+i think @shinobi just thinks it would be an independent good if wallets would get smarter at avoiding address reuse, and architectures improved to not rely on index servers that know or can generate with chaincode, xpub the public keys via public key derivation. to start with, public key derivation doesn't work with shrincs.
+
+most people should be using 521r1.
+
+-------------------------
+
+shinobi | 2026-12-24 17:44:37 UTC | #199
+
+[quote="Specter1, post:196, topic:3789"]
+That assumes the millions of users who might opt for standalone secp256k1 understand the importance of avoiding address reuse, keeping their xpubs private and taking all the other necessary precautions, or that their wallets reliably handle all of this for them.
+
+[/quote]
+
+And wallets will deal with that. 
+
+This kind of criticism is as absurd as "Well a user might just post their mnemonic seed online if they don't know they shouldn't do that!"
+
+If these are the types of issues you are trying to solve at the consensus layer, then the entire development thought process is fundamentally broken to me. Users will learn how to use a new thing, or they shouldn't be using it. 
+
+[quote="Specter1, post:196, topic:3789"]
+What I struggle to understand is why we would go out of our way to include standalone secp256k1 in a new output type, only to then spend years policing how wallets offer it to their users?
+
+[/quote]
+
+Because we literally do not know anything. 
+
+[quote="Specter1, post:196, topic:3789"]
+If we’re confident enough in wallet developers to leave these decisions to them, why would you need to make it your personal mission to drive some of them out of business?
+
+[/quote]
+
+You are confident that wallet developers don't reuse nonces. That they generate entropy properly. That they properly physically secure your seed. That they generate addresses correctly. *You implicitly trust your wallet/device/etc. with almost every sensitive operation that could blow your money up if the slightest thing is done wrong.* 
+
+If you are not auditing literally every line of code yourself, every piece of hardware, you are trusting wallet developers not to fuck it up. What are you even saying at this point? That wallet developers aren't trustworthy or competent enough to secure user funds? That people shouldn't self-custody bitcoin at all, because the wallet developers could fuck things up and lose their money? 
+
+Okay, then Bitcoin is dead. What are we even arguing about then?
+
+-------------------------
+
+Specter1 | 2026-12-24 17:45:11 UTC | #200
+
+[quote="adam3us, post:198, topic:3789"]
+i think @shinobi just thinks it would be an independent good if wallets would get smarter at avoiding address reuse, and architectures improved to not rely on index servers that know or can generate with chaincode, xpub the public keys via public key derivation. to start with, public key derivation doesn’t work with shrincs.
+
+[/quote]
+
+I completely agree that these improvements would be beneficial regardless of which proposal is adopted.
+
+But do we realistically have enough time to get wallets across the entire ecosystem to adopt these practices within what could be a very short window?
+
+And perhaps more importantly, who actually has enough influence to put that kind of pressure on wallet developers worldwide?
+
+I’m not convinced that calling out poorly designed wallets on X is a sufficient safeguard given what’s potentially at stake.
+
+-------------------------
+
+zkchesterton | 2026-12-24 17:47:55 UTC | #201
+
+[quote="Specter1, post:194, topic:3789"]
+You’ve repeatedly stated that Waystone would result in significantly more people losing their coins than Hashstone.
+
+[/quote]
+
+AFAIK I have never said “significantly more people” , that is far too strong a claim.
+
+[quote="Specter1, post:194, topic:3789"]
+Have you actually quantified the difference in migration time between the two proposals, taking into account that the initial migration transactions still spend from existing output types?
+
+[/quote]
+
+I have in fact, it depends heavily on assumptions for estimating behavior but it comes to between 60% - 120% longer based on the numbers I came up. After Christmas I am planning a standalone post on the exact thing with a calculator for people to pick their own assumptions and see the results.
+
+[quote="Specter1, post:194, topic:3789"]
+And how are you weighing that potential time savings against the risk of millions of users continuing to rely on standalone secp256k1 for years after migrating?
+
+[/quote]
+
+If we are assuming you mean 256k with the new address type then this goes back to what I’ve been saying this whole time which is that short of an attack that comes out of now where and goes straight into mempool sniping, this risk is prevented by applying  the same standards for address reuse we use for SHRINCS to 256k and 521r
+
+-------------------------
+
+Specter1 | 2026-12-24 17:48:51 UTC | #202
+
+[quote="shinobi, post:199, topic:3789"]
+You are confident that wallet developers don’t reuse nonces. That they generate entropy properly. That they properly physically secure your seed. That they generate addresses correctly. *You implicitly trust your wallet/device/etc. with almost every sensitive operation that could blow your money up if the slightest thing is done wrong.*
+
+[/quote]
+
+The difference is that if a wallet reuses nonces or generates weak entropy, there's no ambiguity about who's responsible. The wallet developer made a mistake and will likely lose all credibility.
+
+Now imagine a wallet developer offering standalone secp256k1 in P2MR and, a year later, users start losing their funds.
+
+Wouldn't their first line of defence be that the Bitcoin protocol and community explicitly chose to include it in a brand-new output type despite being fully aware of the concerns surrounding its security?
+
+I understand that consensus rules don't constitute a security endorsement. But how many ordinary Bitcoin users do you think will make that distinction?
+
+-------------------------
+
+shinobi | 2026-12-24 17:49:21 UTC | #203
+
+[quote="Specter1, post:202, topic:3789"]
+The difference is that if a wallet reuses nonces or generates weak entropy, there’s no ambiguity about who’s responsible. The wallet developer made a mistake and will likely lose all credibility.
+
+[/quote]
+
+That boils down to a feelz based argument.
+
+-------------------------
+
+adam3us | 2026-12-24 17:50:24 UTC | #204
+
+Deprecated does not imply disabled, or unavailable.
+
+from SP800-131A linked above, page before the screenshot above post:
+
+"Deprecated means that the algorithm and key length may be used, but the user
+must accept some security risk. The term is used when discussing the key lengths
+or algorithms that may be used to apply cryptographic protection."
+
+tripwire or soft-fork disabling in contexts or scripts which opt-into that is a programming mechanism discussion, and separable concern. You could get the same functionality have an opcode to test deprecated status.
+
+Hypothetically would a discrete log of secp192k1 NUMS point convince people that it's time to move secp256k1 to legacy (stronger than deprecated under SP800-131A taxonomy).
+
+-------------------------
+
+Specter1 | 2026-12-24 17:54:46 UTC | #205
+
+[quote="shinobi, post:203, topic:3789"]
+That boils down to a feelz based argument.
+
+[/quote]
+
+Feelz based? 
+
+Are you seriously suggesting that Coldcard's reputation hasn't suffered following the RNG incident? How many people blamed the Bitcoin protocol for what happened?
+
+-------------------------
+
+
+tidwell | 2026-12-24 17:51:32 UTC | #206
+
+Merry Christmas, y'all!
+
+I know it's short notice, but my Christmas wish list for 2027 includes a soft fork that lets me triple-bag my cold storage. While a perfect implementation with maximum flexibility would be ideal, getting nothing is objectively worse than getting something that meets the needs of 90%+ of users and use cases.
+
+Guys, please be kind to my boy Greg up there. He's pretty busy right now finishing up the last few toys, packing his sleigh, and double-checking his list. Judging the last time I saw his beard, I think he's taken on a second job.
+
+Love you all.
+
+-------------------------
+
+oryhp | 2026-12-24 17:58:40 UTC | #207
+
+It's obviously true that both Waystone and BIP-110 groups worry about system level consequences from a specific mass usage pattern. But the way you distinguish the groups is not by *what* they worry about, but by *how* they want to address it. Worrying about how others usage affects you can't be what makes a proposal unacceptable by itself, the worry could even be justified. What (I think) matters is what kind of rule the group wants to push forward. Technically every soft fork narrows what's valid, but some do it in a way that gives users new options and others take existing options away. Waystone adds several options in a new output type and leaves k1-only option out *of that new type*, whereas BIP-110 wants to ban an existing usage pattern. The former doesn't take away any of today's usage patterns. I also believe there's a big difference between the signature type and the event type. The BIP-110 wanted to ban certain *events* from the system, Waystone is not about what you can do with your money, it's how you can authorize what you want to do with it. Yes, authorization can also be a user choice, but I do think these two types are quite different in nature.
+
+-------------------------
+
+Danblitz | 2026-12-24 18:11:10 UTC | #208
+
+[quote="shinobi, post:179, topic:3789"]
+Yes, Bitcoin specifically, and this cryptocurrency ecosystem in general, have suffered billion dollar hack sand compromises one after the other for the entire I have been in this space. 120,000 bitcoin were stolen over a decade ago in the Bitfinex hack. Bitcoin survived.
+
+Large scale and massive hacks of bitcoin *are literally a normal operating occurrence and have been throughout its entire existence.* That does not concern me at all. We have had massive hacks, entropy and supply chain issues, all of it happen before. And it will happen again too.
+
+[/quote]
+
+[quote="shinobi, post:184, topic:3789"]
+And guess what, people questioned the viability of Bitcoin self custody entirely in the wake of the Coldcard entropy bug and the Ledger supply chain issues.
+
+Bitcoin is still here.
+
+[/quote]
+
+
+
+You are ridiculous, don't conflate hacks of exchanges with hacks on btc itself, one of the "selling points" on btc is that the protocol was never hacked, is always a third party. 
+
+Bitcoin is here barely, btc adoption stalled, confidence in it is down, in many circles is a joke and seen an insecure. How stupid and complacent can you be to now see this? Btc is not doing well at all, held back by stupid naysayers.
+
+-------------------------
+
+shinobi | 2026-12-24 18:07:58 UTC | #209
+
+[quote="Specter1, post:205, topic:3789"]
+Feelz based?
+
+Are you seriously suggesting that Coldcard’s reputation hasn’t suffered following the RNG incident? How many people blamed the Bitcoin protocol for what happened?
+
+[/quote]
+
+No, your argument that "users would blame wallet devs for this, but blame Bitcoin itself for that" is completely feelz based.
+
+-------------------------
+
+xstoicunicornx | 2026-12-24 19:33:42 UTC | #210
+
+[quote="Specter1, post:196, topic:3789"]
+That assumes the millions of users who might opt for standalone secp256k1 understand the importance of avoiding address reuse, keeping their xpubs private and taking all the other necessary precautions, or that their wallets reliably handle all of this for them.
+
+[/quote]
+
+Any user that opts for standalone secp256k1 under hashstone would have never migrated under waystone. Its not logical to say that hashstone will cause more standalone secp256k1 usage than waystone.
+
+[quote="Specter1, post:196, topic:3789"]
+We might have as little as a year to get this right. And with all the goodwill in the world, you can’t police every wallet developer and hardware manufacturer indefinitely.
+
+[/quote]
+
+I understand this is a dire scenario but attempting to police at the consensus level is still strictly a worse option. It extremely trivial to audit whether a wallet actually implemented alternate spending paths using AI today and its disingenuous to act like this is the huge slog that it used to be even 1 year ago. Literally any normal person can trivially audit the wallet software they are using, you don't even need any special skills or knowledge.
+
+[quote="Specter1, post:196, topic:3789"]
+What I struggle to understand is why we would go out of our way to include standalone secp256k1 in a new output type, only to then spend years policing how wallets offer it to their users?
+
+[/quote]
+
+1. In case secp256k1 doesn't break for some number of years still (or never breaks)
+2. In case costs large sum of money to break each individual secp256k1 key, making it viable to secure small value funds
+3. Hasten migration, so that those who have migrated aren't required to use larger sigs (if they feel comfortable with that) opening up blockspace
+4. In case secp256k1 is secretly the strong curve
+
+[quote="Specter1, post:196, topic:3789"]
+If we’re confident enough in wallet developers to leave these decisions to them, why would you need to make it your personal mission to drive some of them out of business?
+
+[/quote]
+
+Because 99% of wallet devs will act in good faith, and the 1% should be destroyed. Do you think 99% does not constitute confidence?
+
+[quote="Specter1, post:196, topic:3789"]
+And if we’re not, doesn’t that lend some credibility to the very concerns Waystone is trying to address?
+
+[/quote]
+
+I think waystone's concerns are very credible. I haven't seen anyone in this thread argue otherwise. That doesn't mean that consensus is the proper place to "police" that concern.
+
+-------------------------
+
+xstoicunicornx | 2026-12-24 19:48:51 UTC | #211
+
+[quote="sipa, post:170, topic:3789"]
+There is no equivalence between proposing a new output type that people can use, and proposing to censor previously valid transactions.
+
+[/quote]
+
+I actually generally agree that this is a bad comparison, but there is clearly a motivational equivalence of being the arbiter of what constitutes an undesirable output.
+
+[quote="MattCorallo, post:171, topic:3789"]
+I’d go further and say this is a really lazy attempt at manipulation through natural human tribalism. Obviously it’s not even remotely comparable, and I’m really disappointed to see this kind of thing on delving let alone from someone who I would have expected to want to maintain a reputation for good discourse.
+
+[/quote]
+
+Yeah I do agree it feels like bait (which we all are falling for), but to say it's not remotely comparable highlights a bit of lack of self awareness. Both BIP-110 and waystone are trying to proscribe at the consensus level how to prevent users from making undesirable outputs.
+
+-------------------------
+
+Danblitz | 2026-12-24 20:12:25 UTC | #212
+
+[quote="xstoicunicornx, post:210, topic:3789"]
+1. In case secp256k1 doesn’t break for some number of years still (or never breaks)
+2. In case costs large sum of money to break each individual secp256k1 key, making it viable to secure small value funds
+3. Hasten migration, so that those who have migrated aren’t required to use larger sigs (if they feel comfortable with that) opening up blockspace
+4. In case secp256k1 is secretly the strong curve
+
+[/quote]
+
+1. That's a weak case, is already broken, the question is how much it can hold, by some account 6 months to one year, and when it break it will be a systemic blow that it might just kill btc.
+
+2. Could be that it costs nothing with a precomputation table.
+
+3. This is the sole benefit, all this stalling and talk to accommodate a small, complacent minority?
+
+4. You can use it in waystone in a hybrid then.
+
+   Don't you see how little is to gain and you have to stretch the assumptions, that it may hold for years, that it will be costly, just to make a poor argument of a small benefit of faster migration? Which you don't even know for sure, those users might migrate anyway.
+
+   Hashstone makes so little sense, that I think there's so nefarious thing going on behind the scenes.
+
+-------------------------
+
+xstoicunicornx | 2026-12-24 20:18:14 UTC | #213
+
+[quote="Danblitz, post:212, topic:3789"]
+1. That’s a weak case, is already broken, and when it break it will be a system blow that it might just kill btc.
+
+[/quote]
+
+Outright misrepresentation, no one knows with certainty it is already broken
+
+[quote="Danblitz, post:212, topic:3789"]
+2. Speculation, could be that it costs nothing with a precomputation table.
+
+[/quote]
+
+Agree, but this is equally speculative.
+
+[quote="Danblitz, post:212, topic:3789"]
+3. This is the sole benefit, all this stalling and talk to accommodate a small, complacent minority?
+
+[/quote]
+
+Huh? Being bottlenecked by limited blockspace that is rate limiting migration is complacent?
+
+[quote="Danblitz, post:212, topic:3789"]
+4. You can use it in waystone in a hybrid then.
+
+[/quote]
+
+Or I could use it standalone, which seems like the better option.
+
+[quote="Danblitz, post:212, topic:3789"]
+4. Don’t you see how little is to gain and you have to stretch the assumptions, that it may hold for years, that it will be costly, just to make a poor argument of a small benefit of faster migration?
+
+[/quote]
+
+Sure, having secp256k1 is not a dealbreaker for me. I am just providing the reasons for why I would like to have it as an option. There are a lot of assumptions being made on waystone side as well, most of the rationales for both proposals rest on assumptions. What I have not seen yet is a credible argument that including secp256k1 makes for a significantly more insecure pq future.
+
+[quote="Danblitz, post:212, topic:3789"]
+4. Which you don’t even know for sure, those users might migrate anyway.
+
+[/quote]
+
+Well even less likely to migrate under waystone, no?
+
+[quote="Danblitz, post:212, topic:3789"]
+4. Hashstone makes so little sense, that I think there’s so nefarious thing going on behind the scenes.
+
+[/quote]
+
+Unless you want me to accuse you of "whoever smelt it dealt it" I would advise you to refrain from accusing others of being bad actors. I have no doubt that everyone in this thread is acting in good faith, we all just want what is best for bitcoin. If we want to have a good discussion it is vital that we keep this in mind.
+
+-------------------------
+
+Danblitz | 2026-12-24 20:43:00 UTC | #214
+
+[quote="xstoicunicornx, post:213, topic:3789"]
+Outright misrepresentation, no one knows with certainty it is already broken
+
+[/quote]
+
+NSA knows, antropic knows, big tech knows, and they are racing to replace, to finish their migration roadmap in 2027. There's is smoke without fire, right?
+
+[quote="xstoicunicornx, post:213, topic:3789"]
+Agree, but this is equally speculative.
+
+[/quote]
+
+Yeah, we are in speculation land, and the rule of thumb, with so much at stake, assume the worst, not the best how hashstone people do.
+
+[quote="xstoicunicornx, post:213, topic:3789"]
+Huh? Being bottlenecked by limited blockspace that is rate limiting migration is complacent?
+
+[/quote]
+
+Blocks are empty these days, would be nice to have full blocks for a time, will be some breathing room for the miners who are loosing money, fees are so low that don't even matter. Again a non-argument, put forward.
+
+[quote="xstoicunicornx, post:213, topic:3789"]
+Or I could use it standalone, which seems like the better option.
+
+[/quote]
+
+Why is a better option? Is the risky / unsafe option, is the worst option, what we have been talking about, why are we having this threads, isn't because AI found a weakness in it that promted the NSA and AI labs to give that dire warning?
+
+[quote="xstoicunicornx, post:213, topic:3789"]
+Well even less likely to migrate under waystone, no?
+
+[/quote]
+
+Doubt it, if 512, will pass the time scrutiny, and wallets migrate, why wouldn't they, especially if 256 starts getting cracked. That's their issue, don't trust 512. They don't trust it because of feeltz and vibes.
+
+-------------------------
+
+oryhp | 2026-12-24 20:43:06 UTC | #215
+
+[quote="xstoicunicornx, post:211, topic:3789"]
+being the arbiter of what constitutes an undesirable output.
+
+[/quote]
+
+[quote="xstoicunicornx, post:211, topic:3789"]
+Both BIP-110 and waystone are trying to proscribe at the consensus level how to prevent users from making undesirable outputs.
+
+[/quote]
+
+I think the two become similar when you abstract things away to the point that they lose information about the layer the proposal is trying to touch. BIP-110 wants to control what people use Bitcoin *for* (what events/actions are allowed on the network), Waystone does not try to do that afaict, what it attempts to change is add a new "sign in" scheme package at the authentication/authorization layer (how events/actions are authenticated and authorized on the network). I don't see this as being the same as telling people what they can do inside the system with their coins or what data they can/can't store. When we add a 2FA login to a website to make user authentication (and later authorization) actions more secure, it doesn't change what people can do once they're inside the system, similarly, I don't see Waystone making a big difference in what a user can or cannot do in terms of practical actions on the network. The practical difference is mostly in a slightly higher fee and even that change would often be overshadowed by the fact that there is an unusually low or high activity on the network at the time we want to transact. Maybe I'm wrong, but I think oversimplification is no less wrong.
+
+Anyway, Merry Christmas everyone:)
+
+-------------------------
+
+gmaxwell | 2026-12-24 21:43:12 UTC | #216
+
+[quote="shinobi, post:172, topic:3789"]
+it’s a very snarky rhetorical demonstration
+[/quote]
+
+But it's not snarky or particularly rhetorical. I answered the BIP110 proponents exactly as I answered waystone (and freezers): Other people's usage is generally not any of your business, and conjecture about hypothetical systematic effects doesn't change that.
+
+I made those arguments then, in public-- and I don't recall any waystone author arguing even in private that I was out on a limb.
+
+[quote="MattCorallo, post:171, topic:3789"]
+natural human tribalism
+[/quote]
+
+If someone opposed bip110 because of who it came from instead of what it did and how it interacted with and reflected on the principles of Bitcoin then they were making a mistake.  I don't believe people generally rejected it for "tribal" reasons, however.
+
+In this case, I find myself supporting the proposals of people I hardly know and don't particularly care for over the proposal of people I love and respect simply because I believe that it's not the right move, for both principled and practical reasons-- ones that happen to be closely related to why I opposed BIP110.
+
+I withheld my public criticism until I saw that many others shared it ... and even initially offered it as criticism against hashcover when its authors weren't going in a direction I thought was not right either, I had expected the waystone authors actually would be proposing something much closer to what I was suggesting...
+
+[quote="sipa, post:170, topic:3789"]
+This is low, even for you.
+[/quote]
+
+that is surprisingly personal and not conducive to sensible discussion and decision making.  I get that tempers get hot and I would agree that this argument is a challenge and that you've got a lot going on, but I offer it in total sincerity and I consider it a grave weakness of your position but the underlying principle is why I disagree in the first place.
+
+[quote="sipa, post:170, topic:3789"]
+and proposing to censor previously valid transactions
+[/quote]
+
+So would you have found BIP-110 acceptable if it introduced a new output type that users had to use to be safe against total ECC breaks and break-hype leveraging freezers, but to use it they had to accept a big blocksize reduction (either by packing a reduction along with it, or jacking up the weight of the new transactions so they effectively reduce the block size when used) and other constraints on "embedded data" (e.g. no op-return, no script, etc.) to get it?
+
+I think packing what is effectively a must-use fix (to avoid losing funds in forks  if nothing else!) with it significantly undermines the position that it's optional or only something new.  If your proposal had a choice of user visible output types to avoid tying the restriction to the protection, then I wouldn't have this complaint.
+
+[quote="Specter1, post:173, topic:3789"]
+millions of people relying on a potentially compromised cryptographic elliptic curve, many of whom don’t even know what a public key is. Even if we agree that both can have negative externalities at scale, are we seriously suggesting that the potential consequences for Bitcoin are remotely comparable?
+[/quote]
+
+If these millions of people are so disconnected that they can't get security advice how are they going to use the new output type at all and why would they? I think you're threading a very fine needle in that they are aware enough about security to use the output type and not use a 'wallet' that steals their funds but you must induce them to use a configuration that you consider "secure enough" by excluding options from the consensus rules that some people want.  
+
+We've had hacks for a million-scale bitcoin before, when people had advice and options that would have prevented it the public reliably doesn't blame Bitcoin for this (except for stopped clocked cynics and critics that blame bitcoin no matter what! :) ) -- if they did Bitcoin wouldn't matter today!
+
+The argument line you've advanced favors the 110 advocates, I think-- their argument was that even if very few people selfishly use data embedding it wreaks the system for everyone by driving up fees, archive node disk storage/bandwidth, and could result it it becoming *illegal* for many to run a node.  The position here requires millions of people to do something against their own interest in ignorance, and for an arguably more speculative systemic effect: fees being driven sky high is a concrete cost at least, and tripping up strict liability data possession issues is also a pretty concrete cost if a somewhat fanciful concern, compared to harming bitcoins 'reputation' because people chose to store their funds in a way that was identified as less secure.
+
+Is the dollar in ill-repute because I left $500 in my wallet and it was apparently abducted by aliens at Devil's Tower National Monument? (...at least I couldn't find it!) People lose dollars all the time in a myriad ways. They had the option to store their funds in a less secure way, and chose to do so because they prefer whatever advantage the choice provided and sometimes they suffer the consequence.
+
+-------------------------
+
+Danblitz | 2026-12-24 21:48:44 UTC | #217
+
+[quote="gmaxwell, post:216, topic:3789"]
+If these millions of people are so disconnected that they can’t get security advice how are they going to use the new output type at all and why would they?
+
+[/quote]
+
+I didn't knew either what a public key is, but I knew about segwit, and taproot, I can easily change the address type in my wallet, I have no idea what both of them do, I just know segwit is better than taproot, no idea why though, and don't care to find out.
+
+They will know the Merkle one is the secure/quantum one, because the devs are not fucking insane to put forward an insecure option, except that their are, some of them at least. In some countries for stuff like this, you go to jail for gross negligence.
+
+[quote="gmaxwell, post:216, topic:3789"]
+We’ve had hacks for a million-scale bitcoin before, when people had advice and options that would have prevented it the public reliably doesn’t blame Bitcoin for this
+
+[/quote]
+
+In this case it will be BTC protocol's fault, which never happened before. A slippery slope, today is an insecure primite as in lib256, tomorrow is a backdoor, that's how people will see it.
+
+-------------------------
+
+Specter1 | 2026-12-24 21:58:25 UTC | #218
+
+[quote="gmaxwell, post:216, topic:3789"]
+If these millions of people are so disconnected that they can’t get security advice how are they going to use the new output type at all and why would they?
+
+[/quote]
+
+How many Bitcoin users do you think understand the technical differences between P2PKH, P2WPKH and P2TR?
+
+Wallets will update, the Bitcoin community will be talking about the migration and, over the course of months or years, word will eventually reach people who don't follow any of the discussions we're having here.
+
+Being aware that Bitcoin is undergoing a security upgrade and understanding what a public key is, how it can be exposed and what precautions you need to take to keep it private and consistently maintaining those precautions over the years are two very different things.
+
+I think we sometimes forget how unrepresentative those of us participating in these discussions are of the average Bitcoin user.
+
+> The position here requires millions of people to do something against their own interest in ignorance, and for an arguably more speculative systemic effect
+
+That's precisely what I'm concerned about.
+
+Imagine downloading a reputable wallet, selecting the new address type you've been told to migrate to and being offered a lower-fee option. We've already seen Nunchuk highlight the fee savings associated with standalone secp256k1 in their mockup.
+
+If SHRINCS usage puts additional pressure on blockspace, fees could rise disproportionately during periods of congestion, making that option even more attractive.
+
+How many users will reasonably assume that if both the Bitcoin protocol and their wallet explicitly support that option as part of a security upgrade, it's sufficiently safe for them to use?
+
+You may well be right that very few people would end up making that choice and that the risk would never become systemic. But given what’s at stake, why introduce an additional risk whose scale we have no reliable way of predicting, particularly when we could revisit the inclusion of standalone secp256k1 once we have more information?
+
+> Is the dollar in ill-repute because I left $500 in my wallet and it was apparently abducted by aliens at Devil’s Tower National Monument?
+
+The dollar doesn't depend on the security of your physical wallet for its monetary properties. Bitcoin, however, fundamentally relies on cryptography to establish and enforce ownership.
+
+If millions of BTC were stolen because one of the most widely used cryptographic primitives in Bitcoin had failed, do you really think the public would draw the same distinction between Bitcoin and the means used to secure it?
+
+I think you're underestimating how much of Bitcoin's value ultimately rests on people's confidence in its ability to secure their property.
+
+-------------------------
+
+Danblitz | 2026-12-24 22:06:09 UTC | #219
+
+Good comment, why is so hard to put some sense in the head of hashstone crowd, is like their are deaf to reason, makes me think there is some kind of conspiracy going on. The logic is to sound for them to not see it, and all their arguments tries to do a pathetic ballet of ignoring basics like security.
+
+Fine you don't trust 512, use it in a hybrid with 256 where both have to be broken, makes no damn sense, fees are low, blocks are empty, there's is really no  argument. That's what I will use.
+
+-------------------------
+
+Franky | 2026-12-25 00:47:57 UTC | #220
+
+[quote="Specter1, post:218, topic:3789"]
+If millions of BTC were stolen because one of the most widely used cryptographic primitives in Bitcoin had failed, do you really think the public would draw the same distinction between Bitcoin and the means used to secure it?
+
+I think you’re underestimating how much of Bitcoin’s value ultimately rests on people’s confidence in its ability to secure their property.
+
+[/quote]
+
+It's been known since Satoshi days that the cryptographic primitive signatures in Bitcoin are based on could one day break: https://bitcointalk.org/index.php?topic=202.msg2133#msg2133 , and the proposed defense was for users to opt-in to an upgrade.
+
+There will be users who don't opt-in for whatever reason (e.g. the coins are lost). It is inevitable that some bitcoin will remain in old transaction types and be stolen. Some segments of the public (not including myself) may blame bitcoin for this, but it's also not what we are discussing here.
+
+Instead, what we're arguing about is that bitcoin's reputation will be hurt because some users or parts of the ecosystem may upgrade *incorrectly*. For example, the possibility for a standalone secp256k1 leaf could exist, but it could be marked deprecated in the Waystone spec (see @adam3us post on acceptable vs deprecated vs legacy vs diallowed here: https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/186 for more information on what I mean by deprecated). The deprecation in this case is social and documentary, not consensus-enforced.
+
+I do not believe it would be reasonable blame *bitcoin* because some users or parts of the ecosystem chose to continue to use a deprecated path for their own reasons. (It is common accross cryptosystems generally that paths that are deprecated in the spec continue to be used.)
+
+-------------------------
+
+xstoicunicornx | 2026-12-24 22:34:43 UTC | #221
+
+[quote="Danblitz, post:214, topic:3789"]
+NSA knows, antropic knows, big tech knows, and they are racing to replace, to finish their migration roadmap in 2027. There’s is smoke without fire, right?
+
+[/quote]
+
+They could be racing to replace simply because there is a sizable but not complete break, and we don't know when it could break completely. That is the conservative action for them to take is retire as soon as possible.
+
+[quote="Danblitz, post:214, topic:3789"]
+assume the worst, not the best how hashstone people do
+
+[/quote]
+
+"in case" is not assuming, which is the exact phrase I used. Hashstone is not any less equipped to handle the worst than waystone, it just leaves avenue open for the best as well.
+
+[quote="Danblitz, post:214, topic:3789"]
+Blocks are empty these days, would be nice to have full blocks for a time, will be some breathing room for the miners who are loosing money, fees are so low that don’t even matter. Again a non-argument, put forward.
+
+[/quote]
+
+Are you really envisioning empty blocks once a pq softfork is out? Do you really believe that today's currernt mempool environment will accurately reflect a pq migration?
+
+[quote="Danblitz, post:214, topic:3789"]
+Why is a better option? Is the risky / unsafe option, is the worst option, what we have been talking about, why are we having this threads, isn’t because AI found a weakness in it that promted the NSA and AI labs to give that dire warning?
+
+[/quote]
+
+Because it takes less block space. Anthropic literally cried wolf the few weeks before NSA advisory about a separate crypto break to pump their stock price. NSA doesn't have a clean track record either. I agree they should be taken seriously and at their word, and hashstone accomplishes that just as well as waystone.
+
+[quote="Danblitz, post:214, topic:3789"]
+Doubt it, if 512, will pass the time scrutiny, and wallets migrate, why wouldn’t they, especially if 256 starts getting cracked. That’s their issue, don’t trust 512. They don’t trust it because of feeltz and vibes.
+
+[/quote]
+
+You misunderstood my point, which was that blockspace will be more scarce under waystone which will throttle migration. I'm not saying this is important enough to argue for hashstone, just objectively that blockspace will be more scarce with waystone.
+
+-------------------------
+
+xstoicunicornx | 2026-12-24 22:42:23 UTC | #222
+
+Again, I agree that at the technical level it is a poor comparison. The entire situation is different.
+
+But at the technical level "life is like a box of chocolates" is also a poor comparison and yet it still conveys the spirit of life having variety and surprises.
+
+Merry Christmas to you as well :)
+
+-------------------------
+
+Danblitz | 2026-12-24 22:50:02 UTC | #223
+
+[quote="xstoicunicornx, post:221, topic:3789"]
+Are you really envisioning empty blocks once a pq softfork is out? Do you really believe that today’s currernt mempool environment will accurately reflect a pq migration?
+
+[/quote]
+
+That will be a nice problem to have, empty blocks are a simptom of low interest and demand, even if there will be higher blocks will be for a short time. Will blocks rewards going down, we need hight fees for the network security, not huge fees, just maybe a little higher. For full PQ we will need a block raise, so the point is moot. 
+
+No point answering the point, you didn't put forward any argument, just claims, and speculation, I can make those as well, but mine come from a sense of extra caution, while yours from extra optimism. I think I'm just right, because if I'm proven right, the risk are catrostrofal, many people might lose their savings, while if you are proven right, it can be fixed with a soft fork to add standalone lib256.
+
+-------------------------
+
+xstoicunicornx | 2026-12-24 22:51:58 UTC | #224
+
+[quote="Danblitz, post:223, topic:3789"]
+That will be a nice problem to have, empty blocks are a simptom of low interest and demand, even if there will be higher blocks will be for a short time.
+
+[/quote]
+
+Agree that would be a nice problem. I don't think it will be for short time either as we are permanently lowering the throughput of the blockchain (at least until potential block size increase).
+
+[quote="Danblitz, post:223, topic:3789"]
+I think I’m just right, because if I’m proven right, the risk are catrostrofal, many people might lose their savings
+
+[/quote]
+
+What specifically is the catastrophic risk that hashstone poses over waystone?
+
+-------------------------
+
+Danblitz | 2026-12-24 22:52:56 UTC | #225
+
+[quote="xstoicunicornx, post:224, topic:3789"]
+What specifically is the catastrophic risk that hashstone poses over waystone?
+
+[/quote]
+
+That many will use, 256 thinking is secure with the new "quantum", address type, someone breaks lib 256, and there is some precomputation table that makes the attack cheap, and many many coins are stolen, faith in bitcoin is lost.
+
+-------------------------
+
+xstoicunicornx | 2026-12-24 23:02:46 UTC | #226
+
+[quote="Danblitz, post:225, topic:3789"]
+That many will use, 256 thinking is secure with the new “quantum”, address type, someone breaks lib 256, and there is some precomputation table that makes the attack cheap, and many many coins are stolen, faith in bitcoin is lost.
+
+[/quote]
+
+The only people who would use hashstone with exclusively secp256k1 spend paths would never have migrated under waystone anyway, because they clearly aren't concerned about secp256k1 break. If anything, hashstone gives these reckless users at least one more way to hide behind a hash which increases the security of the bitcoin system.
+
+A precomputation table that makes the attack cheap does not change the number of outputs locked exclusively by secp256k1.
+
+-------------------------
+
+Franky | 2026-12-24 23:55:20 UTC | #227
+
+[quote="darioAnongba, post:176, topic:3789, full:true"]
+Even though I agree with you here in the general sense. I agree with @sipa and @MattCorallo that the BIP110 comparison is not fair. Ordinals people were issuing valid transactions within the bounds of the current consensus rules, whereas here the discussion is about defining new rules that will bound user actions for the foreseeable future.
+
+[/quote]
+
+Unlike the Cat proposal ( https://github.com/ostromcode/The-Cat ) which intended to freeze previously valid UTXOs, I believe the BIP110 proponents would argue that BIP 110 was also about "defining new rules that will bound user actions for the foreseeable future."
+
+BIP110 stated:
+
+> **UTXO Grandfathering**
+>
+> **Inputs spending UTXOs that were created before the activation height are exempt from all of the new rules. ⁠**This grandfathering ensures that no existing coins can be frozen or rendered unspendable by this softfork: any UTXO confirmed before activation can always be spent exactly as it could before, throughout the entire deployment. The new rules apply only to UTXOs created at or after the activation height. Once the softfork expires, UTXOs of all heights are once again unrestricted.
+
+The BIP110 proponents wanted to temporarily bound user actions, not affect previously valid transactions that were made within the then-current consensus rules.
+
+If we get really in the technical weeds, BIP110 could have affected some fairly obscure edge cases like pre-signed but unbroadcast and/or unconfirmed transactions that spend via a tapleaf with certain complex features (although previously valid Ordinals transactions were NOT affected).
+
+Even so, implementation flaws in BIP-110 aside, both groups put forth proposals aimed at "defining new rules that will bound user actions for the foreseeable future."
+
+[quote="MattCorallo, post:180, topic:3789"]
+Greg was *obviously* trying to claim our overall proposal was somehow comparable to a design *which directly freezes coins*. That is absurd and you know it as well as everyone reading does.
+
+[/quote]
+
+This is not at all obvious.
+
+Most knowledgeable people reading would not think Greg was comparing Waystone to a proposal that directly freezes coins. He did not compare Waystone to The Cat. Aside from relatively obscure edge cases described above that were apparently collateral damage, not the direct target (which was Ordinals/data abuse), BIP110 was not obviously a design that directly feezed coins.
+
+Therefore, this only sounds absurd when the BIP110's design is mischaracterized as "*banning existing transactions and freezing coins"*, like The Cat's design did.
+
+As a note, I never supported BIP-110.
+
+-------------------------
+
+Danblitz | 2026-12-25 00:00:58 UTC | #228
+
+[quote="xstoicunicornx, post:226, topic:3789"]
+The only people who would use hashstone with exclusively secp256k1 spend paths would never have migrated under waystone anyway,
+
+[/quote]
+
+That's bullshit, most people won't even knew what standalone secp256k1 is, they will pick the cheapest option, assume the devs are not insane an put an insure broken option
+
+-------------------------
+
+gmaxwell | 2026-12-25 00:45:37 UTC | #229
+
+[quote="Danblitz, post:228, topic:3789"]
+they will pick the cheapest option, assume the devs are not insane an put an insure broken option
+[/quote]
+
+And then also store their life savings in a lightning powered wallet and then use lose it all when they don't meet the liveliness requirements or when there is a another 0-day in the lightning software and it couldn't be protected by being airgapped or offline because of the liveliness requirements?
+
+I am *not* crapping on lightning, -- but it exchanges the more strongly 'cryptographic' security of an ordinary wallet for something which depends on economic and vigilance based security and is more exposed to reorgs, information leaks, software complexity, mandatory hot-wallet risk, and more fringe concerns like getting 'dirty coins' or criminally charged for being a MTB or launderer, etc.  In exchange it lowers fees considerably.  I think it's a good trade-off, but one people sometimes take foolishly.
+
+Would you proposed that waystone also block cltv/csv/timelocks because their use 'exposes' third parties to other people losing their funds including in spectacular system attacks on it? I hope not!
+
+There are many arguably risky things people do in Bitcoin for various reasons...  hot wallets generally, lightning, mobile wallets, brain wallets, physical tokens with no backup (except perhaps a thieving mfgr!), picking products based on which developer is most contrarian and throws the most insults,  ... etc.   It's just inherent.
+
+In terms of the 'spooky action' being more credible for this than something like bip110's threats,  both also were thwarted by the mootness of their proposals. Blocking one way of embedding data won't prevent another, similarly, not having k1 here doesn't prevent people from massive losses for k1 elsewhere (and may even increase it in total terms), doesn't prevent losses through an uncountable number of different wallet pitfalls.  But what *does* reduce  those things and their impact is clear public communication, review, advice, etc.
+
+And if I was forced to make a sizable bet if we'd first see a major state trying to shut down nodes on some illicit data arguments or a k1 attack so cheap and profound that out of nowhere all the coins with k1 leafs go poof too ... I'd bet on the former!  But in both cases those are just battles that have to be fought as they happen *regardless* of what the new consensus rules are, because the new consensus rules could not credibly be enough of a marginal benefit over the alternative--  particularly in the case of the concern here because this concern is not "a few people will do something bad" it's "so many people will do something that hurts them that it turns into a problem for everyone else". Advocacy and education only need to prevent that outcome, not use entirely (good because some use is obviously reasonable!)
+
+I think that's a very cynical take that people can't handle it and under that view I dunno why someone would think bitcoin was a good idea at all!  Bitcoin provides a multitude of freedoms but those come with a cost of screwing things up.
+
+If a k1 leaf is available I'm absolutely going to use it on my low value txouts.  I use core and don't share my scriptpubkeys with anyone. ... but even if I didn't conceal them and if the lower value outputs were lost in some surprise attack, it would be a reasonable risk to take vs tx fees.  This is much the same as people might choose to use a lightning wallet for lower values. Joe blow can understand cash in his pocket is less secure than cash locked in a safe. This can be effectively communicated and we already have to due to lightning, webwallets, etc.
+
+-------------------------
+
+arik | 2026-12-25 00:50:27 UTC | #230
+
+Is this scenario significantly different from people declaring bitcoin broken over a lot of people using secp sigs from existing p2sh or p2tr outputs?
+
+-------------------------
+
+Franky | 2026-12-25 07:42:32 UTC | #231
+
+[quote="Danblitz, post:228, topic:3789"]
+That’s bullshit, most people won’t even knew what standalone secp256k1 is, they will pick the cheapest option, assume the devs are not insane an put an insure broken option
+
+[/quote]
+
+Bitcoin users have often been willing to pay extra for security(, even when the spending extra turned out to be misguided.) 
+
+For example, many Bitcoin users were willing to pay for hardware wallets instead of utilizing free options. The users paid for the promise of security. Of course, in the case of Coldcard and tampered-with Ledger devices, this was a false promise.
+
+Even for crypto users not trying to hodl their life savings in cold storage, Kraken found "79% of crypto exchange users would rather pay slightly higher fees on a platform they trust than save money on one they don't, challenging the assumption that users always chase the lowest fees." (source: https://www.kraken.com/learn/how-to-choose-a-crypto-exchange-survey ).
+
+In a simple scheme where the cheaper cryptographic options are less secure and the more expensive cryptographic options are more secure, I believe almost all users could understand this concept:
+
+**"Your transaction fee is a security fee. Bigger curve, bigger signature, bigger fee. You're paying for the math in every transaction."**
+
+Bitcoin users are people chose to be their own bank. These users are people who WANT to take responsibility for their own security. I think we can give that level of faith to understand a concept this basic. 
+
+What *would be* insane is if developers added more expensive options, assured the users those were the most secure, and it turned out the 'secure' options had Coldcard-level vulnerabilities baked in. Fortunately, that's not what we're discussing.
+
+Of course, keep in mind, a wallet can always just continue to offer P2TR as the "cheapest" option even if it also offers P2MR addresses, and disallowing users to use a standalone secp256k1 branch in combination with other branches in P2MR will not prevent the scneario. Therefore, even if we disallow standalone secp256k1 in P2MR address, a wallet dev could still put an insecure option and label it "Lowest Fees (Recommended)."
+
+-------------------------
+
+adam3us | 2026-12-25 08:53:23 UTC | #232
+
+[quote="Specter1, post:200, topic:3789"]
+do we realistically have enough time to get wallets across the entire ecosystem to adopt these practices within what could be a very short window
+
+[/quote]
+
+even with the best intent, it's not really possible to cover generic use cases and robustly avoid address reuse.
+
+consider: 
+
+1. you send Alice one-use address B
+2. Alice sends you 1btc to address B, you spend it.
+3. Alice sends another 1btc to address B. now you're exposed.
+
+Or variant:
+
+1. you send Alice address B
+2. Alice sends you 1btc to address B, you spend it.
+3. you spend it, but misjudge fees and it stalls.
+4. you spend it again with higher fees. now you're exposed.
+
+-------------------------
+
+Franky | 2026-12-25 09:49:29 UTC | #233
+
+[quote="adam3us, post:232, topic:3789"]
+Or variant:
+
+1. you send Alice address B
+2. Alice sends you 1btc to address B, you spend it.
+3. you spend it, but misjudge fees and it stalls.
+4. you spend it again with higher fees. now you’re exposed.
+
+[/quote]
+
+I think this doesn't reflect the relevant point of exposure.
+
+You aren't any more exposed in step 4 when you spend again than when you revealed public key in step 2. Starting with step 2, there's a race condition between you and an attacker until your tx is in a block and deep enough it won't be reorged out.
+
+Step 3 (misjudging the fees) prolongs the race.
+
+Step 4 spending it again with higher fees would help your race condition by getting you into a block faster, and it doesn't make you any more exposed than you already were in step 2. In fact, it improves the situation.
+
+Public key reveal is technically a point of exposure in your first scenario as well. Receiving again to the address is a separate, second exposure due to "address reuse" (receiving again to the address after a successful spend) which does not occur in the variant.
+
+-------------------------
+

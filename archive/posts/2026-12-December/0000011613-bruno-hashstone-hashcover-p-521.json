@@ -7,15 +7,15 @@
   "cooked": "<p>+1 to the hybrid pubkey type suggested above.</p>\n<p>To be precise about impact: script-composed ECC+SHRINCS hybrids do not reintroduce txid malleability, so pre-signed commitment/HTLC chains referencing txids remain safe. What they reintroduce, conditional on the ECC scheme breaking, is third-party <em>witness</em> malleability: anyone can swap the ECC signature and produce a new wtxid for the same commitment transaction.</p>\n<p>Since the 0xc2 draft already dispatches CHECKSIG* by key type (by length today, or by prefix if that changes), an explicit hybrid key type (k1+SHRINCS, P-521+SHRINCS) where the stronger signature covers <code>sighash || H(weaker_sig)</code> seems incremental. If the authors consider wtxid malleability acceptable here, could the draft state that explicitly in the rationale, so wallet and Lightning devs can plan around it?</p>",
   "post_number": 243,
   "post_type": 1,
-  "posts_count": 242,
+  "posts_count": 248,
   "updated_at": "2026-12-23T12:19:56.186Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 2,
-  "reads": 56,
-  "readers_count": 55,
-  "score": 81.2,
+  "incoming_link_count": 4,
+  "reads": 71,
+  "readers_count": 70,
+  "score": 109.2,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 4
+      "count": 5
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 4
+      "count": 5
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 4,
+  "reaction_users_count": 5,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

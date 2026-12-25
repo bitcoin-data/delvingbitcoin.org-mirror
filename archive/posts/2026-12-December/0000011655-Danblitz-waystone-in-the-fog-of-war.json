@@ -7,15 +7,15 @@
   "cooked": "<p>Doubt it, hardly see any reason here, mostly fanaticism, it may as well be under 80, or get there in 6 months with how good AI is getting.</p>",
   "post_number": 19,
   "post_type": 1,
-  "posts_count": 36,
+  "posts_count": 50,
   "updated_at": "2026-12-23T19:20:56.645Z",
   "reply_count": 1,
   "reply_to_post_number": 18,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 65,
-  "readers_count": 64,
-  "score": 22.8,
+  "reads": 84,
+  "readers_count": 83,
+  "score": 41.8,
   "yours": false,
   "topic_id": 3980,
   "topic_slug": "waystone-in-the-fog-of-war",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "Doubt it, hardly see any reason here, mostly fanaticism, it may as well be under 80, or get there in 6 months with how good AI is getting.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "Doubt it, hardly see any reason here, mostly fanaticism, it may as well be under 80, or get there in 6 months with how good AI is getting.",
   "truncated": true,
   "post_url": "/t/waystone-in-the-fog-of-war/3980/19",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

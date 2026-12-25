@@ -181,3 +181,19 @@ You are totally right about credential rotation. Standard proactive resharing re
 
 -------------------------
 
+arbedout | 2026-12-24 15:38:14 UTC | #7
+
+Update: I've had a clanker import the original Sigbash boolean AST logic into a web UI in order to explore what sort of KLL coalition signature combinations can be expressed. 
+
+The UI is available here: https://www.sigbash.com/coalitions/ 
+
+![2026-12-24-091130_648x537_scrot|603x500](upload://zslFevEhO97taw7h4LWFmgGSe2g.png)
+
+As a steelman I tried to implement just a tinker toy set of coalition signatures without SHRINCS; after all, a coalition is just 'a set of signers'. In practice, I think trying to implement on Segwit, Taproot with MiniTapScript, and even Taproot+MuSig2 runs into two issues: combinatorial explosion (massive descriptors, script trees, many MuSig2 ceremonies, etc.) and near-total privacy loss. 
+
+The combinatorial explosion issue is still a problem in the construction I've proposed, but at least it happens off-chain :slight_smile: Finding ways to limit the blowup is my focus for the next few weeks.
+
+I suspect that this same boolean construction can be accomplished with a generalized threshold scheme (not quite FROST but something close - maybe @nkohen's proposed Arctic2?), as if you can nest threshold signatures then you can express most boolean logic (1-of-n is an OR, n-of-n is an AND, and the remaining operators should just be syntactic sugar).
+
+-------------------------
+

@@ -84,3 +84,21 @@ If none of these ambitious FTQC plans materializes, we just happily enjoy ECC lo
 
 -------------------------
 
+noego | 2026-12-24 21:39:35 UTC | #3
+
+I'm still not convinced 256bit prime-field ECC has been broken or that AI companies found a better attack than pollard's rho.
+
+In the NYT article by Dustin Volz, he mentions that someone told him "only a weaker version of E.C.C" was affected, many take this to mean p256, But I take this to mean curves already known to be weaker, like Pairing-Friendly curves used in Layer 2 Ethereum. That would explain why Ethereum Developers got special attention and why the Cryptography Incident Review Group is full of Ethereum advisers. and why the NSA in their guidance specifically mentions pairing-friendly curves, it stands out because unlike DSA, and deprecated Diffie-Hellman groups and p256, it's the only crypto type the NSA has never explicitly recommended using.
+
+Interestingly Kaiyi Zhangs Hexagonmath paper titled "A deterministic polynomial-time algorithm for discrete logarithms in binary fields" was the only paper that was withdraw for security concerns. Binary field curves are known to weaker than prime field curves. maybe the key word "binary fields" set off alarms.
+
+My theory is that Anthropic did find substantial improvements in the asymptotic runtime of attacks on ECC, but the only the cryptosystems actually affected right now (as in an attack is feasible) are crypto like BN254 or some Binary curves, and the call for urgency was due to concerns about hill climbing and harvest-now-decrypt-later, and not that anyone including nation states have the resources to attack p256 or secp256k1 in the present.
+
+-------------------------
+
+Danblitz | 2026-12-24 21:53:40 UTC | #4
+
+Would be good to be like that, but what Antropic did with lattice switcheroo was clearly a smoke screen, so they are capable of deception and rumors. What we know for a fact is that "briefed" companies and banks are yanking ecc all together, eg. certificates, ssh, etc.
+
+-------------------------
+

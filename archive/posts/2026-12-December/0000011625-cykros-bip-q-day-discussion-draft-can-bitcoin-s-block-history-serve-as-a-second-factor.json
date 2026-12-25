@@ -7,15 +7,15 @@
   "cooked": "<p>As an opt in mechanism i have far less concern. I do worry about anything relying on an external trigger. I lean much more to a preference for reverse time locks on specific spend paths (up to n-1 spend paths) that allow users to configure a time period the spend path is valid for, after which it is removed as an option. It seems more generally useful and leaves people able to address different sorts of breaks (and avoids the false-negative scenario, while also acknowledging that it cannot automatically recognize a positive scenario and thus does not try).</p>",
   "post_number": 8,
   "post_type": 1,
-  "posts_count": 8,
+  "posts_count": 11,
   "updated_at": "2026-12-23T13:54:48.033Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": 6,
   "quote_count": 0,
-  "incoming_link_count": 0,
-  "reads": 5,
-  "readers_count": 4,
-  "score": 1.0,
+  "incoming_link_count": 1,
+  "reads": 9,
+  "readers_count": 8,
+  "score": 26.8,
   "yours": false,
   "topic_id": 3758,
   "topic_slug": "bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "As an opt in mechanism i have far less concern. I do worry about anything relying on an external trigger. I lean much more to a preference for reverse time locks on specific spend paths (up to n-1 spend paths) that allow users to configure a time period the spend path is valid for, after which it is removed as an option. It seems more generally useful and leaves people able to address different sorts of breaks (and avoids the false-negative scenario, while also acknowledging that it cannot automatically recognize a positive scenario and thus does not try).",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "As an opt in mechanism i have far less concern. I do worry about anything relying on an external trigger. I lean much more to a preference for reverse time locks on specific spend paths (up to n-1 spend paths) that allow users to configure a time period the spend path is valid for, after which it is&hellip;",
   "truncated": true,
   "post_url": "/t/bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor/3758/8",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

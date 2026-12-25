@@ -55,3 +55,101 @@ Note that this structure also allows for related constructions, like "sibling pa
 
 -------------------------
 
+jonathanbulkeley | 2026-12-24 12:44:51 UTC | #3
+
+[quote="JeremyRubin, post:1, topic:3995"]
+#### The Mechanism: A Canary UTXO Instead of Global Signature State
+
+Rather than introducing special consensus state to track whether a NUMS signature has ever been broadcast, a Tripwire can be modeled directly on the UTXO set:
+
+[/quote]
+
+Thanks for writing this up. Tying the tripwire to a UTXO rather than to new signature state is a clean way to make it opt-in.
+
+One case an opt-in check can't reach is coins that already exist, since it protects only outputs created with it. A census at block 981,048 puts about 5.6M BTC in outputs that are already exposed, either by their form or by a revealed key or script (Delving topic 3834). ES8 ([pq-settlement](https://github.com/jonathanbulkeley/pq-settlement)) addresses that side of the split. It is designed to govern spends of existing, in-scope elliptic-curve outputs from a trigger height T, without the owner having opted in, so the two approaches look complementary rather than competing. ES8 also relies on SHRINCS, though in a different role. There the SHRINCS signature comes from a separate carrier input that holds the evidence, not from a fallback branch of the same output.
+
+@ajtowns's point that a canary only works as prevention applies to any trigger that waits for a demonstrated break. An attacker can take other coins before the canary is swept, and those spends come before T. ES8 also allows T to be a fixed height, and its open questions include a trigger set by signalled vote, which could activate before any demonstrated break. Because ES8's trigger is chain-wide rather than per script, it can use a coarser ordering rule than SCRAM needs. A transaction is after the trigger when its block height h ≥ T, whatever its position relative to the canary spend.
+
+Your post also shows a gap in ES8. It sets T from "the first header that carries the canary" without saying which event sets that flag. If the event is the spend of a bounty outpoint held in an output type ES8 governs, and the offset d is 0, the sweep would itself be a post-trigger spend needing ES8's evidence, so the canary could never fire. Either d ≥ 1, a named exemption for the canary outpoint, or a bounty held outside the outputs ES8 governs is needed, and the choice is now on ES8's open list (§15).
+
+-------------------------
+
+JeremyRubin | 2026-12-24 15:17:04 UTC | #4
+
+[quote="ajtowns, post:2, topic:3995"]
+* putting the utxo reference in an OP_RETURN avoids the 4x utxo increase, and (unlike the annex approach) allows sharing references across inputs. keeping roughly the same cost per utxo reference implies a 36-byte txid+vout encoding (though some additional padding would be needed to avoid any increase at all)
+[/quote]
+
+I'm not strongly convinced that the scram design makes sense v.s. the complexity.
+
+Generally, I would *expect* one trigger to be sufficient, not 16.
+
+If you expect there to be up to 16, then people may have all unique triggers, requiring masking to show whose is whose, there isn't much savings from sharing.
+
+Using an output uses more valuable space than using witness space. If we're going down the route of PQ signatures, we should be extra careful not to waste block capacity. The "accounting trick" doesn't matter much since OP_UTXOEXISTSVERIFY can just charge extra units like CHECKSIG (be sure to cost them based on the # of encoded entries up front, before doing any lookups to avoid DoS. There could be scripts that couldn't possibly pay for their utxo lookup and be valid).
+
+
+In theory an annex approach can share across annexes, especially if you're doing SIGHASH_ALL and already know which leafs you're spending with, could allow pointing at someone else's script in the txn. If you're sharing a single scram output, you're already probably SIGHASH_ALL. We could also in theory make CHECKSIG not hash the (entire) annex, leaving some fields flexible when they are "repackable".
+
+You could adapt the SCRAM encoding as well and just require that _one_ annex has a scram section which has the literal COutpoints in it, and the rest of the inputs have hashes. Though again, I'm not convinced the addtl complexity is better given the expected case of 1 UTXOEXISTS per input.
+
+[quote="ajtowns, post:2, topic:3995"]
+* (in general, canaries like this only seem suitable as a preventative measure to me: if you spend the canary after your security primitive is already broken, it’s too late)
+[/quote]
+
+I suspect you'd see 4 classes of trip users might pick:
+
+1) Weak Instance || Strong Instance
+2) Benevolent Party || Strong Instance || Weak Instance
+3) Benevolent Party || Strong Instance
+4) Strong Instance
+
+You would always want to accept a Strong instance. You might agree or disagree on the value of Weak Instance or Benevolent Party (e.g., this could be a multisig of your favorite devs).
+
+Along with 1 other decision:
+
+Global Instance | Private Instance
+
+[quote="ajtowns, post:2, topic:3995"]
+
+* structural references requires two references to the utxos: one a (hashed) commitment in the script, and the other the (plain) structural reference
+
+[/quote]
+
+In the Annex design, you just require the plain reference in the script and an in annex byte offset, which enables the cheap structural scan.
+ 
+
+
+
+
+------------------
+
+
+
+:robot: bonus analysis:
+
+Even assuming perfect sharing of a single canary across all inputs, and assuming a 4-byte serialized annex, I get the following marginal costs:
+
+| Additional weight | SCRAM | OP_EXISTS annex |
+|----|----|----|
+| Fixed output overhead, including outpoint | 216 WU | 0 |
+| Per input | 37 WU | 42 WU |
+| 1 input | 253 WU | 42 WU |
+| 4 inputs | 364 WU | 168 WU |
+| 16 inputs | 808 WU | 672 WU |
+| 44 inputs | 1,844 WU | 1,848 WU |
+
+SCRAM: `216 + 37n` WU
+
+Annex: `42n` WU
+
+So even in the best case for sharing, you'd need 44 inputs to break even.
+
+-------------------------
+
+moonsettler | 2026-12-25 05:30:57 UTC | #5
+
+Not opposed to the idea, but in my humble opinion, Targeted Unvault Flow (with clawback to PQ vault) > Tripwire. Will expand on it later, but should be obvious why for present company. It just doesn't rely on weird assumptions about what the attacker does and does not do. He either reveals his intent and commits to it on-chain, or can't steal.
+
+-------------------------
+

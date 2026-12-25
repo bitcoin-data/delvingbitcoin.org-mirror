@@ -7,13 +7,13 @@
   "tags": [],
   "tags_descriptions": {},
   "created_at": "2026-12-23T05:10:45.892Z",
-  "last_posted_at": "2026-12-24T10:47:58.136Z",
-  "posts_count": 36,
-  "reply_count": 27,
-  "like_count": 97,
-  "views": 2379,
-  "participant_count": 15,
-  "word_count": 15802,
+  "last_posted_at": "2026-12-25T08:20:24.034Z",
+  "posts_count": 50,
+  "reply_count": 41,
+  "like_count": 133,
+  "views": 2988,
+  "participant_count": 19,
+  "word_count": 19278,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -33,10 +33,10 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/7d5x9/{size}/1052_2.png"
     },
     "last_poster": {
-      "id": 1979,
-      "username": "zkchesterton",
+      "id": 1842,
+      "username": "Phlebas",
       "name": null,
-      "avatar_template": "/user_avatar/delvingbitcoin.org/zkchesterton/{size}/2833_2.png"
+      "avatar_template": "/letter_avatar_proxy/v4/letter/p/5fc32e/{size}.png"
     },
     "participants": [
       {
@@ -44,28 +44,42 @@
         "username": "zkchesterton",
         "name": null,
         "avatar_template": "/user_avatar/delvingbitcoin.org/zkchesterton/{size}/2833_2.png",
-        "post_count": 10
-      },
-      {
-        "id": 1842,
-        "username": "Phlebas",
-        "name": null,
-        "avatar_template": "/letter_avatar_proxy/v4/letter/p/5fc32e/{size}.png",
-        "post_count": 4
+        "post_count": 12
       },
       {
         "id": 1153,
         "username": "shinobi",
         "name": "Shinobi",
         "avatar_template": "/user_avatar/delvingbitcoin.org/shinobi/{size}/1994_2.png",
-        "post_count": 4
+        "post_count": 6
+      },
+      {
+        "id": 1842,
+        "username": "Phlebas",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/p/5fc32e/{size}.png",
+        "post_count": 5
       },
       {
         "id": 1989,
         "username": "Danblitz",
         "name": null,
         "avatar_template": "/letter_avatar_proxy/v4/letter/d/6bbea6/{size}.png",
-        "post_count": 4
+        "post_count": 5
+      },
+      {
+        "id": 12,
+        "username": "AntoineP",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 2065,
+        "username": "btchodler",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/b/e9a140/{size}.png",
+        "post_count": 3
       },
       {
         "id": 343,
@@ -82,10 +96,10 @@
         "post_count": 2
       },
       {
-        "id": 1920,
-        "username": "dplusplus1024",
-        "name": "D++",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/dplusplus1024/{size}/3039_2.png",
+        "id": 1960,
+        "username": "darioAnongba",
+        "name": "Dario Nakamoto",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/darioanongba/{size}/2811_2.png",
         "post_count": 1
       },
       {
@@ -96,10 +110,10 @@
         "post_count": 1
       },
       {
-        "id": 12,
-        "username": "AntoineP",
-        "name": "Antoine Poinsot",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/antoinep/{size}/483_2.png",
+        "id": 3,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png",
         "post_count": 1
       },
       {
@@ -142,6 +156,20 @@
         "username": "pzafonte",
         "name": null,
         "avatar_template": "/letter_avatar_proxy/v4/letter/p/b5ac83/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1920,
+        "username": "dplusplus1024",
+        "name": "D++",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/dplusplus1024/{size}/3039_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1926,
+        "username": "Specter1",
+        "name": null,
+        "avatar_template": "/user_avatar/delvingbitcoin.org/specter1/{size}/3098_2.png",
         "post_count": 1
       }
     ]

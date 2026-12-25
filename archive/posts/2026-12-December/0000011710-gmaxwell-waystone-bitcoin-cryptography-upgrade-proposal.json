@@ -7,15 +7,15 @@
   "cooked": "<p>How do the authors and significant proponents of this proposal distinguish users wanting to free their coins from the potential economic encumbrance of other user\u2019s having \u201cweak\u201d scripts from the BIP-110 advocates wanting to have an encoded-jpeg free or at least minimized chain because they believe these third party activities which otherwise don\u2019t concern them could imperil the value of their coins?</p>",
   "post_number": 169,
   "post_type": 1,
-  "posts_count": 164,
+  "posts_count": 228,
   "updated_at": "2026-12-24T06:04:53.635Z",
-  "reply_count": 0,
+  "reply_count": 4,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 2,
-  "reads": 25,
-  "readers_count": 24,
-  "score": 75.0,
+  "incoming_link_count": 194,
+  "reads": 88,
+  "readers_count": 87,
+  "score": 1187.6,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 4
+      "count": 12
     }
   ],
   "moderator": false,
@@ -63,7 +63,17 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 6
+    },
+    {
+      "id": "-1",
+      "type": "emoji",
+      "count": 3
+    },
+    {
+      "id": "laughing",
+      "type": "emoji",
+      "count": 3
     },
     {
       "id": "heart",
@@ -71,7 +81,7 @@
       "count": 1
     },
     {
-      "id": "laughing",
+      "id": "rocket",
       "type": "emoji",
       "count": 1
     },
@@ -82,7 +92,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 4,
+  "reaction_users_count": 15,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

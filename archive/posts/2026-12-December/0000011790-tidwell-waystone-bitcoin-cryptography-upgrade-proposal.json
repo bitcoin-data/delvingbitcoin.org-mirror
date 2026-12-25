@@ -1,0 +1,91 @@
+{
+  "id": 11790,
+  "name": "Tidwell",
+  "username": "tidwell",
+  "avatar_template": "/letter_avatar_proxy/v4/letter/t/ec9cab/{size}.png",
+  "created_at": "2026-12-24T17:51:32.870Z",
+  "cooked": "<p>Merry Christmas, y\u2019all!</p>\n<p>I know it\u2019s short notice, but my Christmas wish list for 2027 includes a soft fork that lets me triple-bag my cold storage. While a perfect implementation with maximum flexibility would be ideal, getting nothing is objectively worse than getting something that meets the needs of 90%+ of users and use cases.</p>\n<p>Guys, please be kind to my boy Greg up there. He\u2019s pretty busy right now finishing up the last few toys, packing his sleigh, and double-checking his list. Judging the last time I saw his beard, I think he\u2019s taken on a second job.</p>\n<p>Love you all.</p>",
+  "post_number": 206,
+  "post_type": 1,
+  "posts_count": 228,
+  "updated_at": "2026-12-24T17:51:32.870Z",
+  "reply_count": 0,
+  "reply_to_post_number": null,
+  "quote_count": 0,
+  "incoming_link_count": 21,
+  "reads": 61,
+  "readers_count": 60,
+  "score": 222.2,
+  "yours": false,
+  "topic_id": 3789,
+  "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+  "topic_title": "Waystone: Bitcoin cryptography upgrade proposal",
+  "topic_html_title": "Waystone: Bitcoin cryptography upgrade proposal",
+  "category_id": 7,
+  "display_username": "Tidwell",
+  "primary_group_name": null,
+  "flair_name": null,
+  "flair_url": null,
+  "flair_bg_color": null,
+  "flair_color": null,
+  "flair_group_id": null,
+  "badges_granted": [],
+  "version": 1,
+  "can_edit": false,
+  "can_delete": false,
+  "can_recover": false,
+  "can_see_hidden_post": false,
+  "can_wiki": false,
+  "user_title": null,
+  "bookmarked": false,
+  "raw": "Merry Christmas, y'all!\n\nI know it's short notice, but my Christmas wish list for 2027 includes a soft fork that lets me triple-bag my cold storage. While a perfect implementation with maximum flexibility would be ideal, getting nothing is objectively worse than getting something that meets the needs of 90%+ of users and use cases.\n\nGuys, please be kind to my boy Greg up there. He's pretty busy right now finishing up the last few toys, packing his sleigh, and double-checking his list. Judging the last time I saw his beard, I think he's taken on a second job.\n\nLove you all.",
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 7
+    }
+  ],
+  "moderator": false,
+  "admin": false,
+  "staff": false,
+  "user_id": 783,
+  "hidden": false,
+  "trust_level": 1,
+  "deleted_at": null,
+  "user_deleted": false,
+  "edit_reason": null,
+  "can_view_edit_history": true,
+  "wiki": false,
+  "excerpt": "Merry Christmas, y\u2019all! \nI know it\u2019s short notice, but my Christmas wish list for 2027 includes a soft fork that lets me triple-bag my cold storage. While a perfect implementation with maximum flexibility would be ideal, getting nothing is objectively worse than getting something that meets the need&hellip;",
+  "truncated": true,
+  "post_url": "/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/206",
+  "reactions": [
+    {
+      "id": "heart",
+      "type": "emoji",
+      "count": 3
+    },
+    {
+      "id": "laughing",
+      "type": "emoji",
+      "count": 2
+    },
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    },
+    {
+      "id": "tada",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
+  "current_user_reaction": null,
+  "reaction_users_count": 7,
+  "current_user_used_main_reaction": false,
+  "can_accept_answer": false,
+  "can_unaccept_answer": false,
+  "accepted_answer": false,
+  "topic_accepted_answer": null
+}

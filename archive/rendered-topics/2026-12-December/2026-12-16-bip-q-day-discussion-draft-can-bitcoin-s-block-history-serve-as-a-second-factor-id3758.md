@@ -135,3 +135,35 @@ As an opt in mechanism i have far less concern. I do worry about anything relyin
 
 -------------------------
 
+Q-Day | 2026-12-25 09:17:26 UTC | #9
+
+Thanks for your feedback.
+
+An important aspect of our proposal is precisely that it does not rely on any external trigger. Neither a quantum attack nor any other cryptographic breakthrough needs to be detected or established. The additional protection is in place from the moment the user opts in and relies entirely on Bitcoin's own blockchain and block heights.
+
+Interestingly, our proposal also relies on predefined time windows, although for a slightly different purpose. Rather than letting a spend path expire, we close the registration window for the additional authorization before that authorization is revealed.
+
+I think our approaches are actually quite close in principle. Both use predefined temporal conditions enforced by Bitcoin itself, without requiring the network to recognize that its cryptography has been compromised.
+
+I therefore see reverse timelocks as a potentially complementary approach rather than a conflicting one.
+
+-------------------------
+
+Q-Day | 2026-12-25 09:18:01 UTC | #10
+
+To be honest, I'm also currently looking for a better name for the proposal. I've been considering **DualProof** or **BlindLink**. If you have any suggestions, I'd be happy to hear
+
+-------------------------
+
+Q-Day | 2026-12-25 09:22:36 UTC | #11
+
+We have also found Sundial, which appears to have arrived at a similar fundamental insight independently: Using the blockchain itself as a defense factor.
+
+However, Sundial takes the concept a step further by dispensing with signatures altogether in its protected spend path. We consider this a somewhat bold design choice particularly in light of potential blockchain reorganization attacks, but promising non the less, especially saving block space.
+
+Our approach, however, is more conservative: we retain the conventional signature and introduce an independent authorization requirement on top of it.
+
+Rather than replacing Bitcoin's existing cryptographic security, we aim to complement it.
+
+-------------------------
+

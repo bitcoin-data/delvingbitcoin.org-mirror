@@ -13,13 +13,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-12-16T19:13:57.654Z",
-  "last_posted_at": "2026-12-17T19:01:16.810Z",
-  "posts_count": 6,
+  "last_posted_at": "2026-12-24T15:38:14.305Z",
+  "posts_count": 7,
   "reply_count": 2,
   "like_count": 7,
-  "views": 395,
+  "views": 495,
   "participant_count": 3,
-  "word_count": 2749,
+  "word_count": 2957,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -39,10 +39,10 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/arbedout/{size}/2489_2.png"
     },
     "last_poster": {
-      "id": 1759,
-      "username": "nazirk",
-      "name": null,
-      "avatar_template": "/letter_avatar_proxy/v4/letter/n/ba8739/{size}.png"
+      "id": 1540,
+      "username": "arbedout",
+      "name": "arbedout",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/arbedout/{size}/2489_2.png"
     },
     "participants": [
       {
@@ -50,7 +50,7 @@
         "username": "arbedout",
         "name": "arbedout",
         "avatar_template": "/user_avatar/delvingbitcoin.org/arbedout/{size}/2489_2.png",
-        "post_count": 3
+        "post_count": 4
       },
       {
         "id": 1759,

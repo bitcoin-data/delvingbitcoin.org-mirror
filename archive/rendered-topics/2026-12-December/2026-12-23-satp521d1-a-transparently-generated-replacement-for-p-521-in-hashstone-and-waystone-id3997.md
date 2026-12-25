@@ -59,12 +59,6 @@ This matches the published seed in [SEC 2, Section 2.6.1](https://www.secg.org/s
 
 -------------------------
 
-rysk | 2026-12-24 02:34:29 UTC | #3
-
-(post deleted by author)
-
--------------------------
-
 rysk | 2026-12-24 02:34:57 UTC | #4
 
 This still leaves unanswered questions, according to the link you posted

@@ -4247,3 +4247,116 @@ Since the 0xc2 draft already dispatches CHECKSIG* by key type (by length today, 
 
 -------------------------
 
+ToddB | 2026-12-24 13:08:20 UTC | #244
+
+I am wondering whether there might be some middle ground between Hashstone and Waystone on standalone secp256k1.
+
+What if a standalone secp256k1 key could be used to spend from a P2MR address at most one time? Multiple UTXOs could be spent in the same transaction, but any subsequent standalone use of that k1 key would be invalid. This would continue to allow smaller, more economical k1 signatures for most ordinary transactions while mitigating the risks associated with on-chain public key reuse.
+
+The obvious downside would be requiring additional state to keep track of previously used k1 public keys. However, I wonder if this could be done efficiently with a probabilistic data structure such as a Bloom filter, with a small false-positive rate and zero false negatives.
+
+The probabilistic nature of eligibility could actually be a feature. One of the concerns with allowing standalone k1 signatures is that the upgraded signature paths (P-521, SHRINCS, hybrids, etc.) would rarely be used and wallet developers (software and hardware) might not consistently implement them. However, if the standalone k1 path is likely but *not guaranteed* to be available, this creates a strong incentive for wallets to implement alternative spending paths. Occasional false positives would also result in regular use and testing of upgraded signatures while preserving the fee and block-space advantages of standalone k1 for the vast majority of ordinary transactions.
+
+There are at least two approaches that might be worth considering. The first would be a scalable Bloom filter that aims to keep the false-positive rate below some threshold. The second would be a fixed-size filter that is allowed to gradually saturate over decades, effectively phasing out standalone k1 signatures as usage increases. In this respect, Hashstone could gradually transition toward Waystone as the filter saturates.
+
+I also wonder whether requiring upgraded signatures for every P2MR spend from day one might inadvertently hinder network security by discouraging adoption. If the only options are more expensive signature types, some people simply won't upgrade. However, if they can migrate now while continuing to use economical k1 signatures in most circumstances, more people may be willing to establish upgraded spending paths, including post-quantum fallbacks, well before they become necessary.
+
+Single-use standalone k1 signatures may introduce complications for pre-signed transactions such as those used in Lightning. There would also be no protection against public keys disclosed off-chain or against sufficiently fast attacks on unconfirmed transactions. Such an approach might also be compatible with a Tripwire mechanism disabling standalone k1 spending.
+
+Has anything along these lines been considered previously? Does anyone think this is a promising direction worth exploring, or are there fundamental objections that would rule it out?
+
+-------------------------
+
+paz | 2026-12-24 14:12:56 UTC | #245
+
+Leaving politics aside, allowing standalone secp256k1 in P2MR makes sense from a pure security standpoint.
+
+Right now, the biggest win for security is moving coins out of addresses that expose public keys on-chain (like Taproot) and into P2MR, where the keys are hidden and a post-quantum backup is ready. 
+
+If we ban standalone k1 in P2MR, upgrading becomes harder and more expensive, especially before P-521 and SHRINCS wallet support is ready. Because of that extra friction, many users and custodians will simply wait. That leaves their public keys exposed on-chain for much longer.
+
+Allowing standalone k1 lets people upgrade in two easy steps: hide their public keys in P2MR now, and switch to new signing algorithms later. Making it easier to move to P2MR is a much more practical way to reduce risk than forcing everyone to switch everything at once.
+
+-------------------------
+
+pinheadmz | 2026-12-24 16:30:05 UTC | #246
+
+Asking for clarity: If Anthropic / OpenAI disclosed their finding, would it impact the proposal here (either side)? Specifically if it was the $\sqrt[3]{n}$ algorithm, with proof. Would Hashstone drop the bare 256k1 support? Would Waystone add it back?
+
+-------------------------
+
+zkchesterton | 2026-12-24 17:00:00 UTC | #247
+
+I'm just copy/pasting this across both Hashstone & Waystone threads because I am getting tired of wasting mental effort in typing the same thing over and over only for it to be completely ignored by the Waystone camp who choose to instead engage with arguments that are much easier to argue against and/or to escape into pedantry and fallaciousness.
+
+It's not just that the Waystone proposal is ill-conceived, paternalistic, and intellectually prideful about the degree to which we can accurately predict the future in a time in which that is literally an attack vector, as @gmaxwell  and many others have been demonstrating.
+
+It's that there is a **glaringly obvious logical contradiction** in what it is prescribing that is not only **massively irresponsible** from a user risk perspective relative to Hashstone, the obviousness of this basic logical error is starting to **seriously signal that bitcoin should not be taken seriously** as a protocol.
+
+Over the past few days I have had several relatively untechnical people who have held a significant amount bitcoin for a very long time reach out to me for advice because **the cognitive dissonance they see from the core devs regarding this issue is making them seriously question the long term viability of the project as a whole.**
+
+This contradiction is of course:
+
+**A recommendation that 521r address reuse / xpubs can be assumed to be safe**.
+
+AND
+
+**An advocacy for a SHRINCS branch that explicitly assumes the possibility that anyone who acted on the previous recommendation is now at severe risk until they migrate.**
+
+I don't know if the incredible avoidance of this obvious error is motivated by a reluctance to bite the bullet on the task of moving into a world where address reuse for all EC pubs becomes the same level of security non-starter as it is **already assumed to be for stateful SHRINCS**, or whether it is simply that their egos aren't letting them admit something that completely collapses the argument for removing 256k standalone, and at this point I don't care.
+
+It can be and IS the case that:
+
+**"Recommending 521r (and 256k) address reuse / xpubs unsafe until proven otherwise is the maximally responsible position."**
+
+AND
+
+**"Including 521r (and 256k) standalone branches makes sense with the information we have today."**
+
+ARE BOTH TRUE.
+
+The cost of not abandoning this cognitive dissonance by removing the possibility of standalone 256k (or 521r) some unknown amount of time in advance of when it is known to be necessary will be placing some multiple greater amount of pressure on blockspace in the world where blocks are completely full of txs to and from the new address type (which is a world we are both in fact rooting for).
+
+The result of this unfortunate state of affairs, of course, would be significantly increasing the minimum amount of time for "full" migration which of course means that there are entirely plausible worlds in which this is **the difference between some large number of users making it onto the ark before the rain starts or not.**
+
+Whether we end up with Hashstone or Waystone, I and nearly all the other people I have talked to in the Hashstone camp are committed to biting the bullet and doing everything we can to educate, advocate, and implement for the ecosystem to move into the world where EC pub reuse is in the same risk category as it is for stateful SHRINCS until concrete evidence dictates otherwise, and I find it confusing and depressing that this is something that there seems to currently be a fundamental disagreement with the Waystone camp on.
+
+-------------------------
+
+Danblitz | 2026-12-24 18:18:55 UTC | #248
+
+[quote="paz, post:245, topic:3835"]
+If we ban standalone k1 in P2MR, upgrading becomes harder and more expensive, especially before P-521 and SHRINCS wallet support is ready.
+
+[/quote]
+
+Why is that, with AI is easy to make code for these.
+
+-------------------------
+
+gmaxwell | 2026-12-24 20:34:39 UTC | #249
+
+[quote="pinheadmz, post:246, topic:3835"]
+: If Anthropic / OpenAI disclosed their finding, would it impact the proposal here (either side)? Specifically if it was the $\sqrt[3]{n}$ algorithm, with proof.
+[/quote]
+
+Your question is under-specified. We use concrete cryptography-- a set of specific fixed finite parameters. Asymptotic results are irrelevant except in so far as they suggest something about future concrete costs.  An asymptotically interesting attack is no threat to users with if it has galactic constants.
+
+To underscore this, I can prove the answer to your question as posed is negative.   https://cr.yp.to/nonuniform/nonuniform-20130914.pdf  -- it was first published in 2013, and didn't stop anyone from using k1 in spite of being a cbrt algorithm. 
+
+The author notes why: 
+
+> The construction of the machine would involve 2^170 operations, an infeasible amount of computation.
+>
+> The machine would include a table of size 2^86, an infeasible amount of storage.
+>
+> The attack has latency 2^86, an infeasible amount of time to wait.
+
+https://projectbullrun.org/statements/20261214-cuberoot.html
+
+If it turns out that the concrete costs of the attack make it unfeasible and these costs remain durable to further analysis it would be a serious mistake to restrict the cryptosystem use in fee sensitive applications, equivalent to a significant blocksize reduction but with *added* node operating costs and ecosystem disruption. Funds lost to fees are real while funds lost to infeasible attacks are not.
+
+Not all usage is fee sensitive I can imagine that some will be using stateless shrincs + r1 + k1 because "why not" all the time. Good for them, but that is not all usage particularly in a world where that bloated usage can exist.  It will be very good to get what funds we can off of being dependent on just a single kind of cryptography, but that doesn't mean the same is economically viable at all times/market-conditions and for all output values, usecase types/wallets.
+
+-------------------------
+

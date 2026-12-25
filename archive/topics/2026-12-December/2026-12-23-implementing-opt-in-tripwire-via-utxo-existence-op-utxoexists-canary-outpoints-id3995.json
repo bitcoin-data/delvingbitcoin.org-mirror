@@ -7,13 +7,13 @@
   "tags": [],
   "tags_descriptions": {},
   "created_at": "2026-12-23T20:19:10.337Z",
-  "last_posted_at": "2026-12-24T07:34:39.517Z",
-  "posts_count": 2,
-  "reply_count": 0,
-  "like_count": 0,
-  "views": 142,
-  "participant_count": 2,
-  "word_count": 1132,
+  "last_posted_at": "2026-12-25T05:30:35.274Z",
+  "posts_count": 5,
+  "reply_count": 1,
+  "like_count": 1,
+  "views": 261,
+  "participant_count": 4,
+  "word_count": 2182,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -33,12 +33,19 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png"
     },
     "last_poster": {
-      "id": 3,
-      "username": "ajtowns",
-      "name": "Anthony Towns",
-      "avatar_template": "/user_avatar/delvingbitcoin.org/ajtowns/{size}/417_2.png"
+      "id": 48,
+      "username": "moonsettler",
+      "name": "moonsettler",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
     },
     "participants": [
+      {
+        "id": 224,
+        "username": "JeremyRubin",
+        "name": "Jeremy Rubin",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png",
+        "post_count": 2
+      },
       {
         "id": 3,
         "username": "ajtowns",
@@ -47,10 +54,17 @@
         "post_count": 1
       },
       {
-        "id": 224,
-        "username": "JeremyRubin",
-        "name": "Jeremy Rubin",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png",
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1889,
+        "username": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jonathanbulkeley/{size}/3078_2.png",
         "post_count": 1
       }
     ]

@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"zkchesterton\" data-post=\"22\" data-topic=\"3980\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/zkchesterton/48/2833_2.png\" class=\"avatar\"> zkchesterton:</div>\n<blockquote>\n<p>load-bearing</p>\n</blockquote>\n</aside>\n<p>What don\u2019t you write yourself, load-bearing is such a claudism giveaway. For 521 is not true because AI didn\u2019t weakened it and is exponentially harder to since it has more bits.</p>",
   "post_number": 23,
   "post_type": 1,
-  "posts_count": 36,
+  "posts_count": 50,
   "updated_at": "2026-12-23T19:50:52.671Z",
-  "reply_count": 2,
+  "reply_count": 1,
   "reply_to_post_number": 22,
   "quote_count": 1,
-  "incoming_link_count": 4,
-  "reads": 53,
-  "readers_count": 52,
-  "score": 55.6,
+  "incoming_link_count": 5,
+  "reads": 73,
+  "readers_count": 72,
+  "score": 59.6,
   "yours": false,
   "topic_id": 3980,
   "topic_slug": "waystone-in-the-fog-of-war",
@@ -61,18 +61,18 @@
   "post_url": "/t/waystone-in-the-fog-of-war/3980/23",
   "reactions": [
     {
-      "id": "+1",
+      "id": "-1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     },
     {
-      "id": "-1",
+      "id": "+1",
       "type": "emoji",
       "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

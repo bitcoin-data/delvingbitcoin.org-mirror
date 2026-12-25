@@ -99,3 +99,17 @@ The output-set side of the same picture is in [topic 3977](https://delvingbitcoi
 
 -------------------------
 
+LearnBitcoin.com | 2026-12-24 15:04:00 UTC | #6
+
+@joostjager @Faycal thanks both. Three counts now, and they agree on the shape.
+
+- Space: every transaction on the 5,777-byte signature needs about 12x today's limit (12.05x on our year's sample, 12.0x on Joost's week, same baseline).
+- Value in motion: about 2% of transactions carry 98% of the value moved (Joost).
+- Value at rest: 11% to 24% of outputs could pay for their own spend, and they hold over 99.6% of the bitcoin (Faycal, topic 3977).
+
+So measured in bitcoin, nearly everything fits and can move. Measured in transactions and outputs, most of it can't. Which of the two a design should serve is the argument the other threads are having. The numbers at least say how far apart the two are.
+
+We won't be rerunning the value ranking over the year's sample for now. Joost's caveat is the one to keep: the cut is by value and miners choose by feerate, so what would actually survive is a different mix.
+
+-------------------------
+
