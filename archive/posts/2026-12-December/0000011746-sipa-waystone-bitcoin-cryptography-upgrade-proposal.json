@@ -7,15 +7,15 @@
   "cooked": "<p>This is low, even for you.</p>\n<p>There is no equivalence between proposing a new output type that people can use, and proposing to censor previously valid transactions.</p>",
   "post_number": 170,
   "post_type": 1,
-  "posts_count": 228,
+  "posts_count": 246,
   "updated_at": "2026-12-24T15:45:14.763Z",
   "reply_count": 4,
   "reply_to_post_number": 169,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 81,
-  "readers_count": 80,
-  "score": 191.2,
+  "reads": 94,
+  "readers_count": 93,
+  "score": 223.8,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 10
+      "count": 12
     }
   ],
   "moderator": false,
@@ -69,11 +69,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 10
+      "count": 12
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 10,
+  "reaction_users_count": 12,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

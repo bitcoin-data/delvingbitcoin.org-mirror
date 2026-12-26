@@ -13,9 +13,9 @@
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 2,
-  "reads": 41,
-  "readers_count": 40,
-  "score": 18.2,
+  "reads": 49,
+  "readers_count": 48,
+  "score": 19.4,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "I'm just copy/pasting this across both Hashstone & Waystone threads because I am getting tired of wasting mental effort in typing the same thing over and over only for it to be completely ignored by the Waystone camp who choose to instead engage with arguments that are much easier to argue against and/or to escape into pedantry and fallaciousness.\n\nIt's not just that the Waystone proposal is ill-conceived, paternalistic, and intellectually prideful about the degree to which we can accurately predict the future in a time in which that is literally an attack vector, as @gmaxwell  and many others have been demonstrating.\n\nIt's that there is a **glaringly obvious logical contradiction** in what it is prescribing that is not only **massively irresponsible** from a user risk perspective relative to Hashstone, the obviousness of this basic logical error is starting to **seriously signal that bitcoin should not be taken seriously** as a protocol.\n\nOver the past few days I have had several relatively untechnical people who have held a significant amount bitcoin for a very long time reach out to me for advice because **the cognitive dissonance they see from the core devs regarding this issue is making them seriously question the long term viability of the project as a whole.**\n\nThis contradiction is of course:\n\n**A recommendation that 521r address reuse / xpubs can be assumed to be safe**.\n\nAND\n\n**An advocacy for a SHRINCS branch that explicitly assumes the possibility that anyone who acted on the previous recommendation is now at severe risk until they migrate.**\n\nI don't know if the incredible avoidance of this obvious error is motivated by a reluctance to bite the bullet on the task of moving into a world where address reuse for all EC pubs becomes the same level of security non-starter as it is **already assumed to be for stateful SHRINCS**, or whether it is simply that their egos aren't letting them admit something that completely collapses the argument for removing 256k standalone, and at this point I don't care.\n\nIt can be and IS the case that:\n\n**\"Recommending 521r (and 256k) address reuse / xpubs unsafe until proven otherwise is the maximally responsible position.\"**\n\nAND\n\n**\"Including 521r (and 256k) standalone branches makes sense with the information we have today.\"**\n\nARE BOTH TRUE.\n\nThe cost of not abandoning this cognitive dissonance by removing the possibility of standalone 256k (or 521r) some unknown amount of time in advance of when it is known to be necessary will be placing some multiple greater amount of pressure on blockspace in the world where blocks are completely full of txs to and from the new address type (which is a world we are both in fact rooting for).\n\nThe result of this unfortunate state of affairs, of course, would be significantly increasing the minimum amount of time for \"full\" migration which of course means that there are entirely plausible worlds in which this is **the difference between some large number of users making it onto the ark before the rain starts or not.**\n\nWhether we end up with Hashstone or Waystone, I and nearly all the other people I have talked to in the Hashstone camp are committed to biting the bullet and doing everything we can to educate, advocate, and implement for the ecosystem to move into the world where EC pub reuse is in the same risk category as it is for stateful SHRINCS until concrete evidence dictates otherwise, and I find it confusing and depressing that this is something that there seems to currently be a fundamental disagreement with the Waystone camp on.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -56,13 +61,18 @@
   "post_url": "/t/hashstone-hashcover-p-521/3835/247",
   "reactions": [
     {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    },
+    {
       "id": "-1",
       "type": "emoji",
       "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

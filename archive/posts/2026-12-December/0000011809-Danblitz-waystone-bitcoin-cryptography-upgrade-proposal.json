@@ -7,15 +7,15 @@
   "cooked": "<p>Good comment, why is so hard to put some sense in the head of hashstone crowd, is like their are deaf to reason, makes me think there is some kind of conspiracy going on. The logic is to sound for them to not see it, and all their arguments tries to do a pathetic ballet of ignoring basics like security.</p>\n<p>Fine you don\u2019t trust 512, use it in a hybrid with 256 where both have to be broken, makes no damn sense, fees are low, blocks are empty, there\u2019s is really no  argument. That\u2019s what I will use.</p>",
   "post_number": 219,
   "post_type": 1,
-  "posts_count": 228,
+  "posts_count": 246,
   "updated_at": "2026-12-24T22:06:09.708Z",
   "reply_count": 0,
   "reply_to_post_number": 218,
   "quote_count": 0,
-  "incoming_link_count": 3,
-  "reads": 44,
-  "readers_count": 43,
-  "score": 23.6,
+  "incoming_link_count": 4,
+  "reads": 63,
+  "readers_count": 62,
+  "score": 47.6,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "Good comment, why is so hard to put some sense in the head of hashstone crowd, is like their are deaf to reason, makes me think there is some kind of conspiracy going on. The logic is to sound for them to not see it, and all their arguments tries to do a pathetic ballet of ignoring basics like security.\n\nFine you don't trust 512, use it in a hybrid with 256 where both have to be broken, makes no damn sense, fees are low, blocks are empty, there's is really no  argument. That's what I will use.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "Good comment, why is so hard to put some sense in the head of hashstone crowd, is like their are deaf to reason, makes me think there is some kind of conspiracy going on. The logic is to sound for them to not see it, and all their arguments tries to do a pathetic ballet of ignoring basics like secur&hellip;",
   "truncated": true,
   "post_url": "/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/219",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group quote-modified\" data-username=\"shinobi\" data-post=\"179\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/shinobi/48/1994_2.png\" class=\"avatar\"> shinobi:</div>\n<blockquote>\n<p>Yes, Bitcoin specifically, and this cryptocurrency ecosystem in general, have suffered billion dollar hack and compromise after the other for the entire I have been in this space. 120,000 bitcoin were stolen over a decade ago in the Bitfinex hack. Bitcoin survived.</p>\n</blockquote>\n</aside>\n<p>When Bitfinex lost 120k BTC, people questioned the security of Bitfinex. If millions of BTC were stolen following a break of secp256k1, people would question the security of Bitcoin itself.</p>\n<p>None of the examples you\u2019ve mentioned come anywhere close to the systemic risk of millions of users losing their funds in rapid succession, especially given the size and maturity of the Bitcoin market today.</p>\n<p>How many Bitcoin users felt the need to move their coins to a different address type following the Bitfinex hack?</p>\n<p>How many do you think would feel the need to do so following a confirmed break of secp256k1?</p>\n<p>At what point does a series of individual security failures become a systemic one in your view?</p>",
   "post_number": 182,
   "post_type": 1,
-  "posts_count": 228,
+  "posts_count": 246,
   "updated_at": "2026-12-24T17:07:35.112Z",
   "reply_count": 1,
   "reply_to_post_number": 179,
   "quote_count": 1,
-  "incoming_link_count": 0,
-  "reads": 67,
-  "readers_count": 66,
-  "score": 48.4,
+  "incoming_link_count": 1,
+  "reads": 81,
+  "readers_count": 80,
+  "score": 71.2,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

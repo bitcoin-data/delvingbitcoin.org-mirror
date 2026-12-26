@@ -167,3 +167,9 @@ Rather than replacing Bitcoin's existing cryptographic security, we aim to compl
 
 -------------------------
 
+mda | 2026-12-25 12:25:20 UTC | #12
+
+I would suggest to call it [2-step transaction](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/218).
+
+-------------------------
+

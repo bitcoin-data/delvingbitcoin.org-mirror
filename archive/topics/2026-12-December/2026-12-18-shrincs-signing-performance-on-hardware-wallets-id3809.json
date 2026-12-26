@@ -18,13 +18,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-12-18T19:15:45.512Z",
-  "last_posted_at": "2026-12-23T20:28:14.575Z",
-  "posts_count": 3,
+  "last_posted_at": "2026-12-25T19:33:29.321Z",
+  "posts_count": 4,
   "reply_count": 1,
-  "like_count": 3,
-  "views": 225,
-  "participant_count": 2,
-  "word_count": 563,
+  "like_count": 4,
+  "views": 289,
+  "participant_count": 3,
+  "word_count": 749,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -44,10 +44,10 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/foundationken/{size}/3190_2.png"
     },
     "last_poster": {
-      "id": 2242,
-      "username": "FoundationKen",
-      "name": "Ken Carpenter",
-      "avatar_template": "/user_avatar/delvingbitcoin.org/foundationken/{size}/3190_2.png"
+      "id": 1206,
+      "username": "joaozinhom",
+      "name": "joaozinho.m",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/joaozinhom/{size}/2043_2.png"
     },
     "participants": [
       {
@@ -56,6 +56,13 @@
         "name": "Ken Carpenter",
         "avatar_template": "/user_avatar/delvingbitcoin.org/foundationken/{size}/3190_2.png",
         "post_count": 2
+      },
+      {
+        "id": 1206,
+        "username": "joaozinhom",
+        "name": "joaozinho.m",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/joaozinhom/{size}/2043_2.png",
+        "post_count": 1
       },
       {
         "id": 1782,

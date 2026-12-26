@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"shinobi\" data-post=\"172\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/shinobi/48/1994_2.png\" class=\"avatar\"> shinobi:</div>\n<blockquote>\n<p><em>perception that what those people did with their own money could have systemic consequences that would impact the value of their own money</em></p>\n</blockquote>\n</aside>\n<p>I think the point is it\u2019s spam, and stupid; so it irritates people, easy to weaponize arguments over. What the 110 people fail to accept is that you can\u2019t really do anything to prevent spam - other than what bitcoin already does! - plus the 110 proposal itself was defective in multiple objectionable ways, in addition to not achieving anything towards its anti-spam objective.</p>\n<p>On how deprecating algorithms can work in bitcoin, deprecating reduced security cryptography algorithms in ciphersuite-like protocols is an established principle dating back decades: with a useful standardized graduation from NIST SP800-131A: <a href=\"https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131Ar2.pdf\" rel=\"noopener nofollow ugc\">https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131Ar2.pdf</a>  acceptable, deprecated, legacy, disallowed. Now that may not translate 100% into bitcoin, but it\u2019s interesting to use this part</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://delvingbitcoin.org/uploads/default/original/2X/e/e5019df46e04ab5925611cf6a75a7d61e4badf12.png\" data-download-href=\"https://delvingbitcoin.org/uploads/default/e5019df46e04ab5925611cf6a75a7d61e4badf12\" title=\"Screenshot 2026-12-24 at 18.11.50\"><img src=\"https://delvingbitcoin.org/uploads/default/optimized/2X/e/e5019df46e04ab5925611cf6a75a7d61e4badf12_2_690x144.png\" alt=\"Screenshot 2026-12-24 at 18.11.50\" data-base62-sha1=\"wFSNV2QmKnO9e3qxMfpWn89lOYq\" width=\"690\" height=\"144\" srcset=\"https://delvingbitcoin.org/uploads/default/optimized/2X/e/e5019df46e04ab5925611cf6a75a7d61e4badf12_2_690x144.png, https://delvingbitcoin.org/uploads/default/optimized/2X/e/e5019df46e04ab5925611cf6a75a7d61e4badf12_2_1035x216.png 1.5x, https://delvingbitcoin.org/uploads/default/original/2X/e/e5019df46e04ab5925611cf6a75a7d61e4badf12.png 2x\" data-dominant-color=\"DDDDDD\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot 2026-12-24 at 18.11.50</span><span class=\"informations\">1238\u00d7260 39.2 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>Their definitions are quite usable, and they have specific guidelines and ratings for algorithms, curves, key-sizes.  Useful for people to read, I find it informative of the informal best-practices, and practically useful information which is well balanced and constructed.</p>",
   "post_number": 186,
   "post_type": 1,
-  "posts_count": 228,
+  "posts_count": 246,
   "updated_at": "2026-12-24T17:14:10.049Z",
-  "reply_count": 1,
+  "reply_count": 2,
   "reply_to_post_number": 172,
   "quote_count": 1,
   "incoming_link_count": 0,
-  "reads": 61,
-  "readers_count": 60,
-  "score": 77.2,
+  "reads": 76,
+  "readers_count": 75,
+  "score": 115.2,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 4
+      "count": 6
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 4
+      "count": 6
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 4,
+  "reaction_users_count": 6,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

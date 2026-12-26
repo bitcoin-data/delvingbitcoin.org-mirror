@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"Danblitz\" data-post=\"228\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/d/6bbea6/48.png\" class=\"avatar\"> Danblitz:</div>\n<blockquote>\n<p>they will pick the cheapest option, assume the devs are not insane an put an insure broken option</p>\n</blockquote>\n</aside>\n<p>And then also store their life savings in a lightning powered wallet and then use lose it all when they don\u2019t meet the liveliness requirements or when there is a another 0-day in the lightning software and it couldn\u2019t be protected by being airgapped or offline because of the liveliness requirements?</p>\n<p>I am <em>not</em> crapping on lightning, \u2013 but it exchanges the more strongly \u2018cryptographic\u2019 security of an ordinary wallet for something which depends on economic and vigilance based security and is more exposed to reorgs, information leaks, software complexity, mandatory hot-wallet risk, and more fringe concerns like getting \u2018dirty coins\u2019 or criminally charged for being a MTB or launderer, etc.  In exchange it lowers fees considerably.  I think it\u2019s a good trade-off, but one people sometimes take foolishly.</p>\n<p>Would you proposed that waystone also block cltv/csv/timelocks because their use \u2018exposes\u2019 third parties to other people losing their funds including in spectacular system attacks on it? I hope not!</p>\n<p>There are many arguably risky things people do in Bitcoin for various reasons\u2026  hot wallets generally, lightning, mobile wallets, brain wallets, physical tokens with no backup (except perhaps a thieving mfgr!), picking products based on which developer is most contrarian and throws the most insults,  \u2026 etc.   It\u2019s just inherent.</p>\n<p>In terms of the \u2018spooky action\u2019 being more credible for this than something like bip110\u2019s threats,  both also were thwarted by the mootness of their proposals. Blocking one way of embedding data won\u2019t prevent another, similarly, not having k1 here doesn\u2019t prevent people from massive losses for k1 elsewhere (and may even increase it in total terms), doesn\u2019t prevent losses through an uncountable number of different wallet pitfalls.  But what <em>does</em> reduce  those things and their impact is clear public communication, review, advice, etc.</p>\n<p>And if I was forced to make a sizable bet if we\u2019d first see a major state trying to shut down nodes on some illicit data arguments or a k1 attack so cheap and profound that out of nowhere all the coins with k1 leafs go poof too \u2026 I\u2019d bet on the former!  But in both cases those are just battles that have to be fought as they happen <em>regardless</em> of what the new consensus rules are, because the new consensus rules could not credibly be enough of a marginal benefit over the alternative--  particularly in the case of the concern here because this concern is not \u201ca few people will do something bad\u201d it\u2019s \u201cso many people will do something that hurts them that it turns into a problem for everyone else\u201d. Advocacy and education only need to prevent that outcome, not use entirely (good because some use is obviously reasonable!)</p>\n<p>I think that\u2019s a very cynical take that people can\u2019t handle it and under that view I dunno why someone would think bitcoin was a good idea at all!  Bitcoin provides a multitude of freedoms but those come with a cost of screwing things up.</p>\n<p>If a k1 leaf is available I\u2019m absolutely going to use it on my low value txouts.  I use core and don\u2019t share my scriptpubkeys with anyone. \u2026 but even if I didn\u2019t conceal them and if the lower value outputs were lost in some surprise attack, it would be a reasonable risk to take vs tx fees.  This is much the same as people might choose to use a lightning wallet for lower values. Joe blow can understand cash in his pocket is less secure than cash locked in a safe. This can be effectively communicated and we already have to due to lightning, webwallets, etc.</p>",
   "post_number": 229,
   "post_type": 1,
-  "posts_count": 228,
+  "posts_count": 246,
   "updated_at": "2026-12-25T00:45:37.853Z",
-  "reply_count": 0,
+  "reply_count": 3,
   "reply_to_post_number": 228,
   "quote_count": 1,
-  "incoming_link_count": 2,
-  "reads": 34,
-  "readers_count": 33,
-  "score": 91.6,
+  "incoming_link_count": 6,
+  "reads": 64,
+  "readers_count": 63,
+  "score": 177.6,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 5
+      "count": 9
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 5
+      "count": 9
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 5,
+  "reaction_users_count": 9,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

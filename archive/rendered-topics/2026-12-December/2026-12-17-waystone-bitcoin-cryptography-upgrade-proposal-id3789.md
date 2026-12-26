@@ -3342,7 +3342,7 @@ Anyway, Merry Christmas everyone:)
 
 -------------------------
 
-gmaxwell | 2026-12-24 21:43:12 UTC | #216
+gmaxwell | 2026-12-25 11:35:52 UTC | #216
 
 [quote="shinobi, post:172, topic:3789"]
 it’s a very snarky rhetorical demonstration
@@ -3360,7 +3360,7 @@ If someone opposed bip110 because of who it came from instead of what it did and
 
 In this case, I find myself supporting the proposals of people I hardly know and don't particularly care for over the proposal of people I love and respect simply because I believe that it's not the right move, for both principled and practical reasons-- ones that happen to be closely related to why I opposed BIP110.
 
-I withheld my public criticism until I saw that many others shared it ... and even initially offered it as criticism against hashcover when its authors weren't going in a direction I thought was not right either, I had expected the waystone authors actually would be proposing something much closer to what I was suggesting...
+I withheld my public criticism until I saw that many others shared it ... and even initially offered it as criticism against hashcover when its authors weren't going in a direction I thought was right either, I had expected the waystone authors actually would be proposing something much closer to what I was suggesting...
 
 [quote="sipa, post:170, topic:3789"]
 This is low, even for you.
@@ -3725,6 +3725,479 @@ Step 3 (misjudging the fees) prolongs the race.
 Step 4 spending it again with higher fees would help your race condition by getting you into a block faster, and it doesn't make you any more exposed than you already were in step 2. In fact, it improves the situation.
 
 Public key reveal is technically a point of exposure in your first scenario as well. Receiving again to the address is a separate, second exposure due to "address reuse" (receiving again to the address after a successful spend) which does not occur in the variant.
+
+-------------------------
+
+conicalflask | 2026-12-25 11:12:53 UTC | #234
+
+[quote="adam3us, post:232, topic:3789"]
+1. you send Alice one-use address B
+2. Alice sends you 1btc to address B, you spend it.
+3. Alice sends another 1btc to address B. now you’re exposed.
+
+[/quote]
+
+For all Alice knows, she's just burned that second 1 BTC. This case is not the recipient's problem, it's the sender's. They have no way of proving the recipient still has (sole) control over that address, and as such are giving away free Bitcoin in the hopes the recipient will be honest (and that they honestly haven't discarded the keys, and the keys haven't been stolen since the last spend).
+
+-------------------------
+
+hugomofn | 2026-12-25 14:50:05 UTC | #235
+
+[quote="Specter1, post:218, topic:3789"]
+Imagine downloading a reputable wallet, selecting the new address type you’ve been told to migrate to and being offered a lower-fee option. We’ve already seen Nunchuk highlight the fee savings associated with standalone secp256k1 in their mockup.
+
+[/quote]
+
+[quote="gmaxwell, post:229, topic:3789"]
+And then also store their life savings in a lightning powered wallet and then use lose it all when they don’t meet the liveliness requirements or when there is a another 0-day in the lightning software and it couldn’t be protected by being airgapped or offline because of the liveliness requirements?
+
+I am *not* crapping on lightning, – but it exchanges the more strongly ‘cryptographic’ security of an ordinary wallet for something which depends on economic and vigilance based security and is more exposed to reorgs, information leaks, software complexity, mandatory hot-wallet risk, and more fringe concerns like getting ‘dirty coins’ or criminally charged for being a MTB or launderer, etc. In exchange it lowers fees considerably. I think it’s a good trade-off, but one people sometimes take foolishly.
+
+Would you proposed that waystone also block cltv/csv/timelocks because their use ‘exposes’ third parties to other people losing their funds including in spectacular system attacks on it? I hope not!
+
+[/quote]
+
+Thank you @gmaxwell for brilliantly debunking the idea that highlighting lower fees is misleading when talking about less secure, yet widely useful, Bitcoin usage patterns, or that people don't understand the trade-off between fees and security. People make that choice every day when choosing between fiat rails (most efficient, highest chance of censorship), Lightning or Ark wallets, and on-chain Bitcoin.
+
+In fact, **paying higher fees for stronger security guarantees (whether L1 over L2, multisig over single-sig, or larger hybrid scripts) should be the baseline understanding of anyone who willingly participates in Bitcoin, especially as we transition into the fee era**. It's built into the very foundation of the system.
+
+Second, as I mentioned elsewhere, the initial Nunchuk mockup was just that: an early mockup. We already posted a second iteration that names the potential P2MR wallet choices (assuming Hashstone is adopted) **Single, Double, and Triple Protection**, and made the (secp256k1 + P-521) hybrid the RECOMMENDED choice. That has the double advantage of being both simple for the average user to understand AND technically accurate (a concrete example of the public review and iteration @gmaxwell just pointed to). This is not to say that framing "standalone secp256k1 with a SHRINCS fallback" around lower fees is the wrong framing either, as no one bats an eye when Lightning or Ark wallets advertise themselves as low-fee, instant payment wallets.
+
+(For the record, this is also the second time @Specter1 has cited our early mockup out of context to make his point, omitting the original full post and the updated version we already shared.)
+
+-------------------------
+
+mda | 2026-12-25 11:57:26 UTC | #236
+
+If there is consensus then sending TO secp256k1 could be blocked in protocol. However sending FROM secp256k1 should not be restricted whatever the risks.
+
+-------------------------
+
+hugomofn | 2026-12-25 12:01:38 UTC | #237
+
+I have a few questions for the Waystone authors:
+
+1. Have you done any research into **the viability of curves outside NIST-recommended ones**, and what the game theory and incentive alignment behind a non-mainstream curve (like secp256k1) look like?
+2. More broadly, **is staying isolated from mainstream cryptographic systems a key property of Bitcoin worth preserving?**
+3. If it is, **are there any plans to add additional non-NIST curves as alternatives to secp521r1 (P-521) in the future?**
+
+The reason I ask comes down to the same idea behind Bitcoin's Proof-of-Work: making attack hardware *non-repurposable* strengthens the security of the network. With SHA-256, a 51% attacker has to commit capital and custom hardware solely to Bitcoin, rather than renting or borrowing capacity from existing systems (this was one of the core insights behind Eric Budish's 2018 paper *"The Economic Limits of Bitcoin and the Blockchain"*, which I [discussed at length here](https://hugonguyen.medium.com/a-review-of-budishs-51-attack-theories-what-is-the-fair-price-of-an-old-asic-59a7dcf9ff94)). That property is clearly weaker for digital signatures, since general ECC math and general-purpose compute can transfer across prime-field curves.
+
+Where isolation from mainstream systems still matters is curve-specific precomputation and fixed-function hardware, such as custom ASICs built at scale. Because secp256k1 sits outside mainstream NIST stacks, specialized hardware built to target it cannot be amortized across broader internet or enterprise systems. By contrast, **secp521r1 is a standardized NIST curve, so specialized attack infrastructure built for it could be reused against other systems outside Bitcoin, making the investment more lucrative for a potential attacker on a cost-benefit basis.**
+
+This also has direct implications for the near-term threat timeline. Unless a break is cheap enough to run on existing general-purpose hardware, the need to design, fund, and deploy non-repurposable custom silicon at scale makes practical attacks on secp256k1 within a short 1 to 2 year window (as several Waystone proponents have alluded to) extremely unlikely.
+
+Even if Bitcoin adopts secp521r1, this seems like a strong reason to evaluate non-NIST alternatives and to keep secp256k1 in the mix, rather than moving exclusively onto a standardized NIST curve.
+
+-------------------------
+
+Specter1 | 2026-12-25 14:36:48 UTC | #240
+
+[quote="hugomofn, post:235, topic:3789"]
+(For the record, this is also the second time @Specter1 has cited our early mockup out of context to make his point, omitting the original full post and the updated version we already shared.)
+
+[/quote]
+
+![Capture d'écran 2026-12-25 152624|254x500](upload://aXhj1G4Atu7sB536p1bp9ihR3Qp.png)
+
+To be clear, I never said standalone secp256k1 was your recommended option, or that mentioning lower fees was misleading. But unless I'm mistaken, your updated mockup still says "About 25% lower fee" under Single Protection, and that's what I was referring to. Lower fees make an option more attractive, especially when the network is congested.
+
+Knowing that higher fees can get you better security is one thing. Knowing exactly when a SHRINCS fallback can protect your funds is a lot harder. Do you really think the average user picking Single Protection understands why sharing their xpub with a third-party service or reusing an address could undermine that protection?
+
+The "for everyday spends" label is good, and it may keep amounts small if people pay attention to it. But if 2 million people each put $100 in there, the systemic risk comes from the number of users affected and the loss of confidence that follows, much more than from the amount itself. They'll remember that the protocol and the wallets didn't take the risk seriously enough or see it coming. Why would anyone trust them after that?
+
+You could add warnings when someone exports their xpub or reuses an address, but that's kind of my problem with it. Why accept a design that only holds up if wallets have to police their users and constantly warn them about everything they might do wrong? People end up ignoring warnings, and it only takes one mistake to lose the protection.
+
+For me, a secp256k1 branch would only be acceptable if it's buried in the advanced settings and doesn't show up at all when creating a wallet. Someone who goes looking for it probably knows what they're doing. Someone creating their first wallet shouldn't even see it as an option, let alone one with a lower fee next to it.
+
+It's encouraging to see Nunchuk take part in these discussions and respond to feedback. My concern has always been whether the rest of the ecosystem will do the same.
+
+-------------------------
+
+xstoicunicornx | 2026-12-25 15:55:57 UTC | #241
+
+[quote="Danblitz, post:228, topic:3789"]
+That’s bullshit, most people won’t even knew what standalone secp256k1 is, they will pick the cheapest option, assume the devs are not insane an put an insure broken option
+
+[/quote]
+
+Sending to a standalone secp256k1 address will cost exactly the same as sending to one that has pq spending paths, no? A user that doesn't know what secp256k1 is will definitely not know how much it will cost to spend from an address they haven't even sent funds to yet.
+
+I acknowledge that it is possible for a wallet to implement an output that is not pq secure and then outright lie and say it is, and this is a short coming of hashstone proposal when compared to waystone. Is there precedent of reputable wallet devs outright lying about the functionality of their wallets?
+
+[quote="Specter1, post:240, topic:3789"]
+But unless I’m mistaken, your updated mockup still says “About 25% lower fee” under Single Protection, and that’s what I was referring to. Lower fees make an option more attractive, especially when the network is congested.
+
+[/quote]
+
+Agree we should remove any encouragement for a user who doesn't know what secp256k1 is to use output with single protection secp256k1 option.
+
+[quote="Specter1, post:240, topic:3789"]
+For me, a secp256k1 branch would only be acceptable if it’s buried in the advanced settings and doesn’t show up at all when creating a wallet. Someone who goes looking for it probably knows what they’re doing. Someone creating their first wallet shouldn’t even see it as an option, let alone one with a lower fee next to it.
+
+[/quote]
+
+Agree again. It should be a hidden/collapsed third option or something.
+
+Overall mock up looks great Nunchuck!
+
+-------------------------
+
+Danblitz | 2026-12-25 16:04:31 UTC | #242
+
+
+[quote="xstoicunicornx, post:241, topic:3789"]
+Overall mock up looks great Nunchuck!
+
+[/quote]
+
+That doesn't look great at all, you blowing smoke. This is so frustrating, from that I would not even understand, "protection" is protection, I'm protected or not? I wouldn't know, why stop at triple why not 4th, 5th, 10th. Even at 10th I might not be protected because apparently you need layers of protection.
+
+-------------------------
+
+hugomofn | 2026-12-25 17:44:23 UTC | #243
+
+[quote="Specter1, post:240, topic:3789"]
+Lower fees make an option more attractive, especially when the network is congested.
+
+Knowing that higher fees can get you better security is one thing. Knowing exactly when a SHRINCS fallback can protect your funds is a lot harder. Do you really think the average user picking Single Protection understands why sharing their xpub with a third-party service or reusing an address could undermine that protection?
+
+[/quote]
+
+The problem with this line of thinking is that it starts by imagining user behavior that rarely exists in practice. This is a common blind spot when reasoning about users in the abstract rather than dealing with them every day.
+
+First, **the vast, vast majority of users go with wallet defaults.** Why do you think very few Bitcoiners use P2PK or P2TR addresses today? Because most modern Bitcoin wallets do not pick P2PK or P2TR as the default address type.
+
+Second, think about how someone with meaningful savings in Bitcoin (say, $100k to $1M and above) actually behaves. Do they say, "Oh, this non-recommended wallet option looks attractive because I'll pay $0.30 instead of $0.40 per transaction, let's go with that"? Or do they start with the recommended defaults as a baseline and look for an extra margin of safety: cold storage, multisig, and inheritance planning to make sure their hard-earned savings reach their children? **If your answer is that large holders like to pinch pennies, you don't understand real-world user psychology.**
+
+Third, **users who prioritize minimizing fees above all else tend to be small holders (or L2 users) whose UTXOs are a few hundred to a few thousand dollars at most.** If cracking a pubkey carries a non-trivial compute cost, an attacker with state-sponsored hardware is not going to bother going after small-value UTXOs.
+
+Fourth, why assume a fee label is all the user sees when selecting a non-recommended option? Wallets regularly surface contextual warnings explaining trade-offs. For example, in Nunchuk, if a user switches their wallet type from the default Native SegWit to Taproot, we show two warnings upfront: that some exchanges and services may not support Taproot withdrawals, and that not all hardware signing devices support Taproot, so they should verify compatibility first. **There is no reason to assume Nunchuk, or other wallets, wouldn't give users clear context before letting them choose a non-recommended wallet choice.**
+
+And yes, we ARE giving users strong warnings when they reuse addresses. As I've said elsewhere, the ecosystem as a whole contributed to poor address-reuse habits because for 17 years the standard explanation was always "it's bad for privacy." Plenty of users, exchanges included, simply don't care enough about privacy to change behavior. That was the wrong mental model. And it CAN be fixed, as evident by the 1.6 million BTC that moved in December alone once people realized address reuse is a security flaw, not just a privacy one.
+
+[quote="Specter1, post:240, topic:3789"]
+But if 2 million people each put $100 in there, the systemic risk comes from the number of users affected and the loss of confidence that follows, much more than from the amount itself.
+
+[/quote]
+
+Completely ungrounded in reality.
+
+[quote="Specter1, post:240, topic:3789"]
+Why accept a design that only holds up if wallets have to police their users and constantly warn them about everything they might do wrong? People end up ignoring warnings, and it only takes one mistake to lose the protection.
+
+[/quote]
+
+You should be asking the opposite question: **why should consensus pre-make choices for users without knowing their holding size, circumstances, or risk profile?**
+
+**Why is it a protocol-level crisis if some users make poor choices and lose money when safer options already exist?** Why not let the market discipline bad choices, by users and wallets alike, instead of pre-emptively banning options at the consensus layer?
+
+And **why are we thinking so short-term that the *possibility* of a temporary price drop from poor user choices drives protocol design?** Even if the price drops, **what actually matters is whether bitcoin in circulation can gradually migrate to stronger addresses over the long term once those options exist, regardless of how volatile short-term price is?** The answer is unequivocally yes. Protocol devs should not concern themselves with short-term market price or coins changing hands. Protocol devs should give users options in the face of uncertainty, as things stand today. No more, no less.
+
+[quote="Specter1, post:240, topic:3789"]
+For me, a secp256k1 branch would only be acceptable if it’s buried in the advanced settings and doesn’t show up at all when creating a wallet.
+
+[/quote]
+
+That might be a reasonable UX pattern, or it might not. Either way, that is a wallet design decision, not a consensus problem. We need to let go of the helicopter mindset and high time-preference thinking.
+
+[quote="Specter1, post:240, topic:3789"]
+It’s encouraging to see Nunchuk take part in these discussions and respond to feedback. My concern has always been whether the rest of the ecosystem will do the same.
+
+[/quote]
+
+Thanks. And I hope protocol devs take wallet and user input as direct market feedback, rather than reasoning in the abstract.
+
+-------------------------
+
+harding | 2026-12-25 22:32:03 UTC | #244
+
+[quote="gmaxwell, post:229, topic:3789"]
+I think that’s a very cynical take that people can’t handle it and under that view I dunno why someone would think bitcoin was a good idea at all! Bitcoin provides a multitude of freedoms but those come with a cost of screwing things up.
+
+[/quote]
+
+I thought Pieter's argument that we should should limit user choice to
+improve public confidence (when those things conflict) is very similar to your old argument\[1\] that we
+should prefer public confidence over increased user privacy (when those things
+conflict).
+
+\[1\] "For use in Bitcoin, it probably makes sense to have a system that
+has computational privacy where (if the crypto is broken) you lose your
+privacy, but unconditional soundness where you know for absolute
+certainty that the coins cannot be inflated by the system. \[...\] For a system you want people to adopt, you have to answer FUD. Even if you could possibly have unending inflation in the system, hidden away, that would be a pretty good FUD point and I think it would be important for bitcoin to fix it."
+
+https://btctranscripts.com/greg-maxwell/2017-04-28-gmaxwell-confidential-transactions
+
+-------------------------
+
+gmaxwell | 2026-12-25 23:22:18 UTC | #245
+
+I understand what you're seeing but I don't think I agree:
+
+The CT example gives you unbounded undetectable inflation in the face of speculative attacks.
+
+The waystone position is against detectable theft from users who *chose* to have less security in the face of speculative attacks in exchange for lower fees.  I don't see how to draw more then the most limited connections because inflation is a theft from everyone (because total existing coins is an invisible denominator in the amount of everyone's holdings), while coin theft is theft from the person who got robbed. 
+
+Inflation bug in CT:  Your bitcoin is diluted even if you don't care about CT.  I think this is clear in what I wrote "Even if you could possibly have unending inflation in the system" -- it's not a risk compartmentalized to the people who choose that tradeoff.
+
+Weak cryptosystem generally:  Users of the weak thing potentially robbed, other users are fine.
+
+It's compounded when you consider the marginal effect.  CT: Right now you can absolutely add up the total supply 'getutxosetinfo', CT breaks that-- so there is a whole category of concern opened by it.  Waystone: Large amounts of bitcoin are exposed to a total K1 break no matter what is done here, so the loss in functionality comes without the benefit of eliminating a concern only at most somewhat modulating the degree (and the amount of modulation is debatable, e.g. how much you believe keeping the branch hidden is possible, considering the fact that the vast majority of bitcoin doesn't have its scriptpubkey exposed even today).
+
+And while the older outputs didn't have a choice to use weaker crypto and didn't get a differential benefit to do so and couldn't confine their exposure, any users of the new feature would have that option.  The exposure is a limitation in bitcoin in the past but it isn't where it's optional.
+
+And on my personal consistency, I *implemented* CT, I didn't just design it.  I did so not out of some academic exercise but because I wanted and expected it to be used!   And it has been used-- e.g. in blockstream's Liquid by users who chose to adopt that security model!   And it even went wrong (due to errors post my involvement!) and had inflation (a risk that was predictable and predicted!), which caused problems for the subset of people using it ... and did not result in a loss of confidence in Bitcoin.
+
+In that case it's part of a distributed-custodial system, sure, but I don't think that anyone quick to criticize cares about the distinction. The same functionality conceptually could have been implemented in script if it were sufficiently powerful. If the harm when it doesn't go well is limited to the people who chose that tradeoff, then it generally doesn't have a profound or lasting effect on confidence--- and we see it time and time again with endless hacks on wallets, software, systems, etc. If distinctions aren't being made then Bitcoin also gets blemished for faults in other cryptocurrencies anyway, another example that the potential improvement in confidence is small to non-existent.
+
+I also just don't see how this argument doesn't immediately extend to entirely locking down script and only allowing simple payments, eliminating lightning (up-thread someone says no one uses it anyways!), etc. or any other potentially widely used thing that creates a differential exposure to loss.  In recent years I've seen advocacy for that, predicated on 'ethereum is for smart contracts, bitcoin is not ethereum and doesn't have smart contracts' which is just historically confused (bitcoin had script on day 1) as well as really at odds with the ethos I signed up for.
+
+-------------------------
+
+gmaxwell | 2026-12-25 23:53:12 UTC | #246
+
+[quote="hugomofn, post:237, topic:3789"]
+1. Have you done any research into **the viability of curves outside NIST-recommended ones**, and what the game theory and incentive alignment behind a non-mainstream curve (like secp256k1) look like?
+[/quote]
+
+Obviously not a waystone author, but the obvious addition would be Microsoft's 2014 w-521-mers, because I believe it could be added to a good P521 implementation with a few lines of code and an additional G precomp table and it was chosen with a now-popular rigid approach. w-521-mers appears to have been recently reinvented by a poster here (though I dunno how independent, esp given that AI is a plagiarism machine...)
+
+
+[quote="hugomofn, post:237, topic:3789"]
+By contrast, **secp521r1 is a standardized NIST curve, so specialized attack infrastructure built for it could be reused against other systems outside Bitcoin, making the investment more lucrative for a potential attacker on a cost-benefit basis.**
+[/quote]
+
+There is historical precedent for this argument,  integer DH can be attacked by precomputation per group and unlike ecc all the integer DH implementations were group-generic, and most systems even included the group definition in the public key. So when the attacks first happened you could immediately be secure again by choosing your own group for the cost of searching for a 'safe' prime.  In theory any kind of precomputation accelerated attack on ECC would also almost certainly be group specific.
+
+Sadly I think Bitcoin's use will be by far the most valuable target, so instead what you could do is protect *other* attacks from benefiting from an attack financed by attacking Bitcoin by not using the NIST curve. But OTOH the lack of a NIST option has sometimes frustrated adoption e.g. with orgs that had policy mandating they use only approved cryptosystems.  And any alternative (including w-521-mers) would be less well reviewed than P521.  (and I think there is a risk that as-of-yet-non-public attacks may be differentially weaker or stronger with some curves vs others-- and we have the fact that parties that know about the attacks have recommended P521...)
+
+To get the benefit you want in bitcoin I think you'd need to have MANY curves in use (as in thousands or more).  But I think that's less realistic. A public key could encode the 'b' value easily enough, but an implementation must know its order which cannot be computed quickly, and a fast implementation needs a generator precomputation table for each curve, and it would also result in dilution of security review across more curves, etc.  If particular implementations stuck to one curve and not another then it would also be distinguishers that hurt privacy, worse if there are many options. 
+
+If not for the validator cost concerns I'd say it would be a conservative choice to be B-value agile, and privacy could be addressed by choosing randomly per key.   But ... it's hard to not respond with "if you're that worried about ecc best to not depend on it!"  Development resources there might be better spent making stateful shrincs safe to use for more people and hybriding it with just one big curve.
+
+-------------------------
+
+Specter1 | 2026-12-26 00:40:23 UTC | #247
+
+[quote="hugomofn, post:243, topic:3789"]
+The problem with this line of thinking is that it starts by imagining user behavior that rarely exists in practice. This is a common blind spot when reasoning about users in the abstract rather than dealing with them every day.
+
+[/quote]
+
+Fair enough, you're certainly in a better position than I am to observe how your users actually behave.
+
+> First, the vast, vast majority of users go with wallet defaults. Why do you think very few Bitcoiners use P2PK or P2TR addresses today? Because most modern Bitcoin wallets do not pick P2PK or P2TR as the default address type.
+
+I agree, and I've actually made that very same argument regarding Taproot adoption elsewhere in this discussion.
+
+But there's a difference between a wallet defaulting to Native SegWit without asking the user to choose an address type and presenting three different security configurations during wallet creation, one of which is recommended and another explicitly advertised as being 25% cheaper.
+
+> If your answer is that large holders like to pinch pennies, you don’t understand real-world user psychology.
+
+I don't think someone holding $1M in cold storage is going to compromise their security to save $0.10 either. I'd expect many of them to opt for SHRINCS or a hybrid involving SHRINCS. We agree on that.
+
+> Third, users who prioritize minimizing fees above all else tend to be small holders (or L2 users) whose UTXOs are a few hundred to a few thousand dollars at most.
+
+Which brings me back to my previous point. Suppose two million users each have $50 in such a wallet. If they were to lose their funds within a relatively short period of time, my concern would be far more about the number of people affected and the resulting loss of confidence than the dollar amount involved.
+
+> If cracking a pubkey carries a non-trivial compute cost, an attacker with state-sponsored hardware is not going to bother going after small-value UTXOs.
+
+That's a reasonable assumption if the marginal cost remains sufficiently high and the attacker is primarily motivated by financial gain. But given the uncertainty surrounding precomputation, as Greg himself discussed elsewhere in this thread, how confident can we be that small-value UTXOs would remain economically unattractive targets?
+
+> Fourth, why assume a fee label is all the user sees when selecting a non-recommended option?
+
+I don't. My point is that if widespread use of SHRINCS puts additional pressure on blockspace, fees could increase disproportionately. For someone holding a relatively small amount of Bitcoin, those savings could become considerably more meaningful than the $0.10 in your example.
+
+> Why not let the market discipline bad choices, by users and wallets alike, instead of pre-emptively banning options at the consensus layer?
+
+The very reason we're discussing this upgrade with such urgency is the uncertainty surrounding secp256k1. Yet we're considering carrying it over into the new output type as the cheapest standalone signing option.
+
+And if millions of users make the same mistake, whether through insufficient information or poor wallet design, what makes you think the market will only discipline those users?
+
+A widespread loss of confidence in Bitcoin would affect everyone, including those who took every possible precaution.
+
+> That might be a reasonable UX pattern, or it might not. Either way, that is a wallet design decision, not a consensus problem. We need to let go of the helicopter mindset and high time-preference thinking.
+
+I appreciate the fact that Nunchuk is taking these concerns seriously and has already updated its mockup following community feedback.
+
+But how confident are you that other wallet developers share your assessment of the risks and intend to implement similar safeguards? Have you had these discussions with them?
+
+If, as you say, the vast majority of users simply follow wallet defaults, we're effectively placing an enormous amount of responsibility in the hands of a relatively small number of wallet developers.
+
+Why are we more comfortable leaving that decision to each wallet individually than establishing a minimum security standard for the new output type collectively?
+
+My concern has nothing to do with a temporary drop in Bitcoin's price. Even if the individual amounts lost were relatively small, the sheer number of people affected could have lasting consequences for public confidence in Bitcoin.
+
+That's where I see the potential systemic risk.
+
+And I'm not sure how worrying about the consequences of these decisions ten or twenty years down the road qualifies as high time-preference thinking.
+
+-------------------------
+
+hugomofn | 2026-12-26 02:29:40 UTC | #248
+
+[quote="gmaxwell, post:246, topic:3789"]
+Sadly I think Bitcoin’s use will be by far the most valuable target, so instead what you could do is protect *other* attacks from benefiting from an attack financed by attacking Bitcoin by not using the NIST curve.
+
+[/quote]
+
+Thanks @gmaxwell. I agree that over a long enough time horizon, the value secured by Bitcoin will likely outweigh the value of most other ECC usages. In the short to medium term ("medium" here could mean decades) however, I'm not sure if that is true, especially once you account for non-financial strategic value. NIST curves are used across military, government, and large multinational systems, which gives adversarial states ample motives on their own. Consider an actor like North Korea, who frequently targets US military and commercial infrastructure AND relies heavily on Bitcoin theft as a source of external revenue. For such an adversary, specialized secp521r1 attack infrastructure could be built primarily for military or commercial targets, with Bitcoin theft acting as a lucrative bonus that helps subsidize the effort.
+
+> But OTOH the lack of a NIST option has sometimes frustrated adoption e.g. with orgs that had policy mandating they use only approved cryptosystems.
+
+Yes, I definitely see that upside, especially for broader HSM and hardware wallet support. Still, there's no free lunch. Moving to a NIST curve means giving up the isolation secp256k1 currently provides from mainstream systems, and I'm not sure enough people have weighed that trade-off.
+
+> And any alternative (including w-521-mers) would be less well reviewed than P521. (and I think there is a risk that as-of-yet-non-public attacks may be differentially weaker or stronger with some curves vs others-- and we have the fact that parties that know about the attacks have recommended P521…)
+
+Agreed.
+
+> To get the benefit you want in bitcoin I think you’d need to have MANY curves in use (as in thousands or more). But I think that’s less realistic. A public key could encode the ‘b’ value easily enough, but an implementation must know its order which cannot be computed quickly, and a fast implementation needs a generator precomputation table for each curve, and it would also result in dilution of security review across more curves, etc. If particular implementations stuck to one curve and not another then it would also be distinguishers that hurt privacy, worse if there are many options.
+
+I think having just a couple of curve choices (say, one good NIST option and one good non-NIST option) is a sensible middle ground. It avoids putting all eggs in the NIST basket without incurring the overhead costs of supporting many curves.
+
+> If not for the validator cost concerns I’d say it would be a conservative choice to be B-value agile, and privacy could be addressed by choosing randomly per key. But … it’s hard to not respond with “if you’re that worried about ecc best to not depend on it!” Development resources there might be better spent making stateful shrincs safe to use for more people and hybriding it with just one big curve.
+
+Having prototyped what a SHRINCS wallet looks like, I'm somewhat bearish on its use as a daily-driver wallet due to tx size, UX friction, and the loss of many features users rely on with stateless HD derivation. That said, if ECC does break in the long run, that's a trade-off we'll have to contend with.
+
+-------------------------
+
+hugomofn | 2026-12-26 07:53:58 UTC | #249
+
+[quote="Specter1, post:247, topic:3789"]
+But there’s a difference between a wallet defaulting to Native SegWit without asking the user to choose an address type and presenting three different security configurations during wallet creation, one of which is recommended and another explicitly advertised as being 25% cheaper.
+
+[/quote]
+
+There's very little difference. **Taproot wallets have been around for 5 years now and are frequently marketed as better than SegWit for various reasons (including *lower fees* and better privacy), yet very few people use them.** 
+
+Less than 1% of BTC sits in Taproot today, and much of that is tied up in bridges, staking, and Ordinals rather than regular self-custody.
+
+Again, I think you keep vastly overestimating how many people go for non-default wallet options, and the ones who do for lower fees usually aren't economically worthwhile targets anyway.
+
+[quote="Specter1, post:247, topic:3789"]
+I don’t think someone holding $1M in cold storage is going to compromise their security to save $0.10 either. I’d expect many of them to opt for SHRINCS or a hybrid involving SHRINCS. We agree on that.
+
+[/quote]
+
+Great, so we agree Nunchuk's potential P2MR mockup isn't a problem for large Bitcoin holders. They are heavily incentivized to pay for the more secure options, or at the very least won't go against wallet defaults. **This is progress, because now we can focus the debate on small holders instead of talking about users in the abstract and painting them as one uniform group.**
+
+[quote="Specter1, post:247, topic:3789"]
+Which brings me back to my previous point. Suppose two million users each have $50 in such a wallet. If they were to lose their funds within a relatively short period of time, my concern would be far more about the number of people affected and the resulting loss of confidence than the dollar amount involved.
+
+[/quote]
+
+Unfortunately, your scenario is unrealistic to start with. 2 million users with $50 worth of bitcoin aren't going to crowd on-chain, especially in the high-fee environment you're worried about. You only have to observe on-chain data and how people historically behave to see how unrealistic this is.
+
+Here is what actually happens in the real world:
+
+1. **Most "$50 bitcoin owners" don't live on-chain.** They buy on Coinbase or Cash App and leave it there, or they use a custodial Lightning wallet. Their coins sit in big UTXOs run by exchanges and LN operators. Those services will move to safer addresses when needed. Most tiny UTXOs on-chain today are just leftover change or dust, not millions of people self-custodying $50.
+
+2. **The people who actually pick Single Protection are a much smaller group.** Most self-custody value sits in cold storage, where people will use Double or Triple Protection. Single Protection is for active spenders who keep a little money in a hot wallet while their real savings sit in cold storage, or for self-custodial Lightning and Ark users moving funds in and out of L2. These wallets use fresh addresses by default, keep balances small, and move coins often.
+
+3. **Banning the k1 branch in P2MR actually backfires on this group.** If you remove standalone secp256k1, fee-sensitive users and services won't suddenly pay more for P-521. They will just stay on Native SegWit or Taproot (with zero SHRINCS fallback), or stay with a custodian. Keeping k1 in P2MR at least brings them onto an output type that has a fallback.
+
+[quote="Specter1, post:247, topic:3789"]
+That’s a reasonable assumption if the marginal cost remains sufficiently high and the attacker is primarily motivated by financial gain. But given the uncertainty surrounding precomputation, as Greg himself discussed elsewhere in this thread, how confident can we be that small-value UTXOs would remain economically unattractive targets?
+
+[/quote]
+
+I'm extremely confident that **even if a QC exists (still a very big if, if ever), the attacker will not go after small-value UTXOs.** If cracking a pubkey carries any non-trivial marginal cost, even a non-financially motivated attacker goes after high-value targets. It costs the same per pubkey whether it secures $50 or $1M, and cracking a few notable high-value UTXOs causes way more market panic anyway.
+
+And if some curve-wide precomputation ever drives the marginal cost per pubkey near zero, then every exposed legacy secp256k1 output already on-chain (P2PK, P2TR, reused addresses) gets swept at the same time regardless. Blocking a k1 leaf in P2MR wouldn't stop that.
+
+[quote="Specter1, post:247, topic:3789"]
+My point is that if widespread use of SHRINCS puts additional pressure on blockspace, fees could increase disproportionately.
+
+[/quote]
+
+Again, completely unrealistic.
+
+IIUC, even many Waystone proponents don't expect SHRINCS to be used on a daily basis (why else include P-521?). It's only there for the absolute worst case. We are nowhere NEAR the absolute worst case right now.
+
+Realistically, once something like Waystone/Hashstone activates, we'll probably see a small uptick in blockspace demand, maybe 20% to 30% at the most, as people adopt hybrid (secp256k1 + P-521) signatures. Only a tiny fraction will use Triple Protection (mandating all 3 signature types for every spend), and those who do will tend to be extremely long-term holders who rarely move coins, making SHRINCS's on-chain impact negligible.
+
+**I don't see SHRINCS having much of an on-chain footprint unless P-521 and general ECC get completely broken.** Until then, SHRINCS will primarily be an optional fallback that's rarely used.
+
+[quote="Specter1, post:247, topic:3789"]
+The very reason we’re discussing this upgrade with such urgency is the uncertainty surrounding secp256k1. Yet we’re considering carrying it over into the new output type as the cheapest standalone signing option.
+
+[/quote]
+
+There is no urgency. There is only a manufactured sense of urgency.
+
+I'm not going to take what AI labs say at face value when they have every incentive to drum up hype. **One of the primary factors that will make practical attacks on secp256k1 difficult, as I've mentioned in my other comments, is the potential need to build and deploy large-scale custom ASICs to crack secp256k1 pubkeys**, EVEN IF k1's security is reduced to two-thirds of what it is (which is still only an unverifiable rumor).
+
+[quote="Specter1, post:247, topic:3789"]
+And if millions of users make the same mistake, whether through insufficient information or poor wallet design, what makes you think the market will only discipline those users?
+
+A widespread loss of confidence in Bitcoin would affect everyone, including those who took every possible precaution.
+
+[/quote]
+
+A complete nothingburger.
+
+I honestly don't understand this line of thinking.
+
+Let's say I grant you the possibility of some users losing bitcoin because a magic computer cracks a bunch of secp256k1 pubkeys at once (highly unrealistic). So what if SOME people lose confidence in Bitcoin?
+
+If people panic and sell bitcoin, let them sell.
+
+As long as safer, more secure wallet options already exist in the market, once there's news of a real attack, the bitcoin in circulation WILL migrate to safer addresses, one way or another (we saw this in December: large waves of  migration to fresh addresses BEFORE any concrete attack was even demonstrated). **Short-term price volatility does NOT matter. Confidence lost CAN be regained. What's with the doomsday pessimism? I honestly don't get it.**
+
+If I'm allowed one analogy: the way Waystone proponents frame their arguments, it's as if they treat Bitcoin like a fragile child. One potential mistake and it'll go bust.
+
+What doesn't kill you makes you stronger. As hard as I try, I can't imagine a future where NO ONE believes in Bitcoin anymore, even if secp256k1 completely failed tomorrow. **As long as there remains a core group of Bitcoiners who believe in the value of freedom money separated from the state, they will buy and use Bitcoin at all costs. Confidence WILL be regained, even if Bitcoin stumbles along the way.**
+
+Bitcoin is not so weak that it needs to be coddled.
+
+[quote="Specter1, post:247, topic:3789"]
+If, as you say, the vast majority of users simply follow wallet defaults, we’re effectively placing an enormous amount of responsibility in the hands of a relatively small number of wallet developers.
+
+Why are we more comfortable leaving that decision to each wallet individually than establishing a minimum security standard for the new output type collectively?
+
+[/quote]
+
+Because wallet devs compete in an open market and users can leave bad defaults, whereas consensus has no opt-out. **Protocol devs neither possess the right to determine what the right level of risk is for each individual Bitcoiner, nor the evidence to show that a blanket ban is warranted.** In practice, **Waystone's "minimum security standard" explicitly excludes a safer option for those who still want to rely on secp256k1 while ALSO having a QC fallback.**
+
+[quote="Specter1, post:247, topic:3789"]
+My concern has nothing to do with a temporary drop in Bitcoin’s price. Even if the individual amounts lost were relatively small, the sheer number of people affected could have lasting consequences for public confidence in Bitcoin.
+
+That’s where I see the potential systemic risk.
+
+And I’m not sure how worrying about the consequences of these decisions ten or twenty years down the road qualifies as high time-preference thinking.
+
+[/quote]
+
+But it IS high time-preference thinking. Rushing a permanent consensus ban out of fear of a temporary loss of confidence is optimizing for the next cycle or two, not for a 50- to 100-year protocol.
+
+-------------------------
+
+mda | 2026-12-26 05:56:04 UTC | #250
+
+Though what would stop someone to send from a stateful SHRINCS to a fresh stateful SHRINCS and from there to another fresh stateful SHRINCS. Transaction size of stateful SHRINCS seems to be relatively tame.
+
+-------------------------
+
+Phlebas | 2026-12-26 09:58:25 UTC | #251
+
+[quote="gmaxwell, post:63, topic:3789"]
+...then a $100 output probably has nothing to fear from it-- but it could have a lot to fear from tx fees...
+[/quote]
+
+
+[quote="hugomofn, post:243, topic:3789"]
+Third, **users who prioritize minimizing fees above all else tend to be small holders (or L2 users) whose UTXOs are a few hundred to a few thousand dollars at most.**
+[/quote]
+
+I see a lot of arguments here based on small UTXOs. Aren’t we fooling users if we give them the impression that keeping $100 on chain is a good idea, whatever curve we choose?
+Shouldn’t we express the minimum sensible UTXO size as a percentage of Bitcoin’s supply anyway?
+
+I remember $100 fees for simple one input, one output transfers. If a P2MR spend costs $100 using secp256k1, the same spend at the same fee rate costs about $119 using P521.
+
+If Bitcoin L1 succeeds as a global settlement layer, why are we counting on quiet fee periods like we have now? Those users will never be able to get their money out whatever curve.
+
+The whole world buying coffee on Bitcoin L1? That’s a block-space problem with either curve.
 
 -------------------------
 

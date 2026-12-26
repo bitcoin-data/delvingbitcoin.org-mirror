@@ -72,3 +72,16 @@ October 31 (ECX). Prior to that, mid-August (XBT).
 
 -------------------------
 
+Citrullin | 2026-12-26 10:09:11 UTC | #8
+
+[quote="cykros, post:7, topic:3654"]
+October 31 (ECX). Prior to that, mid-August (XBT).
+[/quote]
+
+Do we really need to talk about this, or do you also get it by now? 
+Any way. Eh, yeah, it's not going to happen. That's fun.
+Either way, we already moved on to zk systems any way.
+So, whatever, fix that, we do some cross-attestation and we are good.
+
+-------------------------
+

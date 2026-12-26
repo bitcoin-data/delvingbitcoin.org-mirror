@@ -102,3 +102,26 @@ Would be good to be like that, but what Antropic did with lattice switcheroo was
 
 -------------------------
 
+conicalflask | 2026-12-25 12:17:50 UTC | #5
+
+[quote="Danblitz, post:4, topic:3975"]
+What we know for a fact is that “briefed” companies and banks are yanking ecc all together, eg. certificates, ssh, etc.
+
+[/quote]
+
+Can you provide examples? Browsers will be rejecting 256 bit ECC for certificate *authorities*. Not ECC, or even 256 bit ECC on leaf certs. OpenSSH is changing its default EC key length to 384 bits, not moving away from ECC. The recommendations haven't *actually* changed, and all of the implementational changes I've seen are quite minor and low cost (for the entities making the decisions; perhaps not for everyone who has to update).
+
+-------------------------
+
+rgrant | 2026-12-25 16:23:18 UTC | #6
+
+noego wrote:
+
+> My theory \[...\]
+
+I am willing to pitch in my 40 sats (USD $0.02) to say that as of late-December 2026, this matches my read of the tea leaves as well.
+
+We should make a consensus change in this moment, and agree to deliver an engineering fix that makes the next crisis a matter of wallet selection rather than arguing consensus.
+
+-------------------------
+

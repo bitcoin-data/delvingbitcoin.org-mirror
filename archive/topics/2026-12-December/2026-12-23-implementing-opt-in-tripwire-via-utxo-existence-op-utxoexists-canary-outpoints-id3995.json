@@ -7,13 +7,13 @@
   "tags": [],
   "tags_descriptions": {},
   "created_at": "2026-12-23T20:19:10.337Z",
-  "last_posted_at": "2026-12-25T05:30:35.274Z",
-  "posts_count": 5,
-  "reply_count": 1,
-  "like_count": 1,
-  "views": 261,
-  "participant_count": 4,
-  "word_count": 2182,
+  "last_posted_at": "2026-12-26T07:40:45.854Z",
+  "posts_count": 8,
+  "reply_count": 3,
+  "like_count": 3,
+  "views": 352,
+  "participant_count": 7,
+  "word_count": 2556,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -33,10 +33,10 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png"
     },
     "last_poster": {
-      "id": 48,
-      "username": "moonsettler",
-      "name": "moonsettler",
-      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+      "id": 1151,
+      "username": "0300dbdd1b",
+      "name": "LesLie",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/0300dbdd1b/{size}/748_2.png"
     },
     "participants": [
       {
@@ -47,6 +47,20 @@
         "post_count": 2
       },
       {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 98,
+        "username": "josh",
+        "name": "",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/josh/{size}/95_2.png",
+        "post_count": 1
+      },
+      {
         "id": 3,
         "username": "ajtowns",
         "name": "Anthony Towns",
@@ -54,10 +68,17 @@
         "post_count": 1
       },
       {
-        "id": 48,
-        "username": "moonsettler",
-        "name": "moonsettler",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "id": 393,
+        "username": "shesek",
+        "name": "",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/s/d6d6ee/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 1151,
+        "username": "0300dbdd1b",
+        "name": "LesLie",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/0300dbdd1b/{size}/748_2.png",
         "post_count": 1
       },
       {

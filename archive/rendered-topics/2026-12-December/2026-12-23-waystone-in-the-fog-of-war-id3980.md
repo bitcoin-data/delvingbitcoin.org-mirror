@@ -1129,3 +1129,38 @@ I am not, even if they are your coins and even if it would not affect the price.
 
 -------------------------
 
+shinobi | 2026-12-25 13:51:30 UTC | #52
+
+[quote="Phlebas, post:51, topic:3980"]
+Hashstone proponents seem to be OK with **“some small coins might get stolen, and I’m OK with that.”** I am not, even if they are your coins and even if it would not affect the price.
+
+[/quote]
+
+Here's the neat thing: what happens to my coins is none of your business.
+
+-------------------------
+
+Danblitz | 2026-12-25 14:24:52 UTC | #53
+
+[quote="shinobi, post:52, topic:3980"]
+Here’s the neat thing: what happens to my coins is none of your business.
+
+[/quote]
+
+It does, because I might buy your stolen/hacked coins, and I don't want that. Btc loses fungibility without security.
+
+-------------------------
+
+Specter1 | 2026-12-25 14:50:02 UTC | #54
+
+[quote="shinobi, post:49, topic:3980"]
+This is literally ***the entire point*** of the Hashstone model. Doing away with the dynamic of schemes breaking necessitating a mass network wide on-chain migration to new output types.
+
+[/quote]
+
+Your model can work for a careful user with a good wallet. But for it to protect the network, software wallets, hardware wallets, exchanges, block explorers and every service that asks for an xpub today would all have to change how they work, and users would have to drop habits they've had for years. Who's going to make that happen? Unless someone is policing bad practices across the whole ecosystem, a lot of users will think their coins are safe at rest when they aren't.
+
+I'm willing to believe you, but then show that it can work now. Can you get the other wallets on board? It would be good to see the major ones say publicly what they think about this and whether they'd actually make these changes. For now, most of this discussion is happening on Delving, and the wallets that would have to do the work have barely been heard.
+
+-------------------------
+

@@ -788,3 +788,21 @@ Ranked lists of the largest exposed addresses are already public on bitcoin-supp
 
 -------------------------
 
+Ali.Mizani | 2026-12-26 08:39:48 UTC | #33
+
+[quote="jonathanbulkeley, post:9, topic:3834"]
+A private commitment made before any break is useful whichever branch Bitcoin takes
+[/quote]
+
+Agreed, and your coin-age split in #32 shows where the real difficulty is. In the oldest band it takes about 100,000 scripts to reach 99.5% of the exposed value, most of it P2PK, and those keys are already on the chain.
+
+That's also the hardest case for [BQP](https://delvingbitcoin.org/t/bitcoin-quantum-parachute-bqp-a-dormant-emergency-plan-for-the-quantum-transition/3958). For early P2PK coins the paper finds no known path at all, since no ownership proof exists for them today, and many of them may never be registered. Exposed coins without a timely registration freeze with no end date. ES8 handles them without a freeze, which is where the two designs part ways.
+
+Where they could meet is the evidence. ES8 reserves E2 for PACT. A BQP registration is designed to follow the PACT construction with one added field, the second key, so a wallet could produce a standard PACT in the same step. That still has to be shown in a working prototype, and we don't assume it. Our prototype also can't register P2PK yet, because that needs BIP-322's full variant and it only produces the simple one.
+
+So one question on E2. ES8 lists it as reserved until the post-quantum recovery-key scheme is chosen. Is that tied to whatever scheme the new output type uses for E0, or could E2 accept an independently specified recovery key, such as SLH-DSA?
+
+If it could, I'd be glad to work on a common evidence format with you and the PACT authors, so holders prepare once and it counts under either design.
+
+-------------------------
+

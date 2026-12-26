@@ -86,3 +86,13 @@ Ken
 
 -------------------------
 
+joaozinhom | 2026-12-25 19:35:44 UTC | #4
+
+Is the repo for this optimized implementation public? I would love to take a look at how you structured it.
+I am currently working on a SHRINCS experiment on Krux (K210) as well. It is still in progress, and I plan to share my results here soon.
+I have some questions about the design choices:
+Caching the full public Merkle tree seems like a good idea for small trees (like depth 8 to 10, under 50 KB per key), since it holds no secret material and avoids recomputing the auth path. Are you keeping it only in RAM and rebuilding it when needed, or persisting it across reboots? Also, how do you see this working if a wallet has to manage many keys or larger trees?
+What is your approach for managing and maintaining the stateful leaf counter over time in your implementation? Specifically, how would you handle backups or multiple devices: do you see a way for other devices to share state and keep signing statefully, or would only the original device sign statefully while any restored or secondary device falls back to stateless-only?
+
+-------------------------
+

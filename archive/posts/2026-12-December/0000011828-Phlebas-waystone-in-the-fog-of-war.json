@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"shinobi\" data-post=\"48\" data-topic=\"3980\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/shinobi/48/1994_2.png\" class=\"avatar\"> shinobi:</div>\n<blockquote>\n<p>What on Earth are you talking about? If a key is crackable in 10 minutes, people would stop using those spending paths. That is literally the entire point of having optionality at spending time\u2026</p>\n</blockquote>\n</aside>\n<p>Of course they will stop using those spending paths, but by then Bitcoin will have lost all my trust. We will never agree on that, but that is the difference for me.</p>\n<p>It\u2019s the same point Greg made in the other <a href=\"https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/229\">thread</a>.</p>\n<p>Hashstone proponents seem to be OK with\n<strong>\u201csome small coins might get stolen, and I\u2019m OK with that.\u201d</strong>\nI am not, even if they are your coins and even if it would not affect the price.</p>",
   "post_number": 51,
   "post_type": 1,
-  "posts_count": 50,
+  "posts_count": 53,
   "updated_at": "2026-12-25T08:20:24.034Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": 48,
   "quote_count": 1,
   "incoming_link_count": 1,
-  "reads": 10,
-  "readers_count": 9,
-  "score": 7.0,
+  "reads": 36,
+  "readers_count": 35,
+  "score": 32.2,
   "yours": false,
   "topic_id": 3980,
   "topic_slug": "waystone-in-the-fog-of-war",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"shinobi, post:48, topic:3980\"]\n\nWhat on Earth are you talking about? If a key is crackable in 10 minutes, people would stop using those spending paths. That is literally the entire point of having optionality at spending time\u2026\n\n[/quote]\n\nOf course they will stop using those spending paths, but by then Bitcoin will have lost all my trust. We will never agree on that, but that is the difference for me.\n\nIt\u2019s the same point Greg made in the other [thread](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/229).\n\nHashstone proponents seem to be OK with \n**\u201csome small coins might get stolen, and I\u2019m OK with that.\u201d** \nI am not, even if they are your coins and even if it would not affect the price.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "Of course they will stop using those spending paths, but by then Bitcoin will have lost all my trust. We will never agree on that, but that is the difference for me. \nIt\u2019s the same point Greg made in the other <a href=\"https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/229\">thread</a>. \nHashstone proponents seem to be OK with\n\u201csome small coins might get stolen, and &hellip;",
   "truncated": true,
   "post_url": "/t/waystone-in-the-fog-of-war/3980/51",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

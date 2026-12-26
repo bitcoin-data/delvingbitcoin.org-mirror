@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"shinobi\" data-post=\"183\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/shinobi/48/1994_2.png\" class=\"avatar\"> shinobi:</div>\n<blockquote>\n<p>Yes, because that impacts <em><strong>a global security assumption</strong></em> of the system, i.e. the entire game theory assumptions underlying the core system property of censorship resistance.</p>\n</blockquote>\n</aside>\n<p>Why would a threat to censorship resistance constitute a systemic risk to Bitcoin, while a threat to the security of millions of users funds wouldn\u2019t?</p>\n<p>I think you\u2019re drawing the line based on what <em>you</em> consider fundamental to Bitcoin. I don\u2019t think that view is nearly as universal as you seem to suggest.</p>\n<p>If secp256k1 were to break, millions of users could lose their funds despite having followed every recommended security practice at the time.</p>\n<p>Dismissing those users as idiots and reducing the consequences to a price dump is precisely where I think we fundamentally disagree.</p>\n<p>What happens if that loss of confidence drives away businesses, merchants, institutions and developers who have spent years building infrastructure around Bitcoin?</p>\n<p>We could end up with a perfectly functioning blockchain and a fraction of the adoption and infrastructure we\u2019ve spent nearly two decades building. At that point, what differentiates Bitcoin from the thousands of other cryptocurrencies that produce valid blocks but are barely used anywhere?</p>\n<p>A widespread and potentially irreversible loss of confidence in Bitcoin ability to secure people savings is a systemic risk in my view, regardless of whether the network continues to produce valid blocks.</p>\n<p>That\u2019s precisely the risk Waystone is trying to minimise.</p>",
   "post_number": 188,
   "post_type": 1,
-  "posts_count": 228,
+  "posts_count": 246,
   "updated_at": "2026-12-24T17:17:02.741Z",
   "reply_count": 0,
   "reply_to_post_number": 183,
   "quote_count": 1,
   "incoming_link_count": 0,
-  "reads": 64,
-  "readers_count": 63,
-  "score": 27.8,
+  "reads": 79,
+  "readers_count": 78,
+  "score": 45.8,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

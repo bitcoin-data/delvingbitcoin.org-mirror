@@ -153,3 +153,53 @@ Not opposed to the idea, but in my humble opinion, Targeted Unvault Flow (with c
 
 -------------------------
 
+shesek | 2026-12-25 16:19:37 UTC | #6
+
+[quote="ajtowns, post:2, topic:3995"]
+Note that this structure also allows for related constructions, like “sibling pays for sibling” (a low fee tx is in the mempool and I want to boost it, so I post a tx referencing it with a higher fee)
+
+[/quote]
+
+Basically kind of like a more generalized version of [transaction sponsorship](https://gist.github.com/JeremyRubin/92a9fc4c6531817f66c2934282e71fdf) (also Jeremy's idea), only that you reference an outpoint instead of a txid, and that the condition is that it must still exists rather than created specifically in the same block.
+
+This seems like a generally useful construction... say, an honeypot UTXO that once stolen (for any reason, like a wrench attack, not necessarily a curve break) forces your main stash to go through a different spend path (slower, pre-designated destinations etc)
+
+-------------------------
+
+josh | 2026-12-25 16:52:56 UTC | #7
+
+My preference is a consensus rule that enforces a tripwire via a version bit (invalidating the transaction if the tripwire is tripped). If more than one tripwire is desirable, more than one bit can be given consensus meaning.
+
+This can then be enforced in script with a dedicated opcode or via generic `OP_VERSION` introspection.
+
+-------------------------
+
+0300dbdd1b | 2026-12-26 07:41:20 UTC | #8
+
+My main concern with both SCRAM and OP_UTXOEXISTS is non-monotonic transaction validity.   
+As I mentioned in [this post](https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/10), I think many of the objections raised against OP_BBV and OP_EXPIRE apply here as well.
+
+If the goal is cryptographic deprecation, I'd still favour an opt-in flag in CHECKSIG(MUX). We'd still have non-monotonic validity but at least it's a one-time event per signature scheme.
+
+For generic spending-path invalidation, I'd rather use a consuming approach such as the OP_TX construction I described here :
+
+[quote="0300dbdd1b, post:10, topic:3527"]
+```php-template
+Leaf A :
+    <revocation_token_input_index>
+    <outpoint_selector> OP_TX
+    <revocation_token_outpoint> OP_EQUALVERIFY
+    <ECC_pubkey> OP_CHECKSIG(MUX)
+
+Leaf B :
+    <PQC_pubkey> OP_CHECKSIG(MUX)
+
+```
+[/quote]
+
+Normal execution consumes the revocation token which limits its use cases, but invalidation is just an ordinary double spend. No new chain-state dependencies, no new intra-block ordering constraints.
+
+I don't think we can achieve non-consuming spending-path invalidation while preserving monotonic transaction validity. If that's the case, I'd rather stick to consuming mechanisms.
+
+-------------------------
+

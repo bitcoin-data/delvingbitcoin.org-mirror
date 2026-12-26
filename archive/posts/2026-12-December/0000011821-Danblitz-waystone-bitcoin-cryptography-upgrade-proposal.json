@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"xstoicunicornx\" data-post=\"226\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/x/f9ae1b/48.png\" class=\"avatar\"> xstoicunicornx:</div>\n<blockquote>\n<p>The only people who would use hashstone with exclusively secp256k1 spend paths would never have migrated under waystone anyway,</p>\n</blockquote>\n</aside>\n<p>That\u2019s bullshit, most people won\u2019t even knew what standalone secp256k1 is, they will pick the cheapest option, assume the devs are not insane an put an insure broken option</p>",
   "post_number": 228,
   "post_type": 1,
-  "posts_count": 228,
+  "posts_count": 246,
   "updated_at": "2026-12-25T00:00:58.121Z",
-  "reply_count": 2,
+  "reply_count": 3,
   "reply_to_post_number": 226,
   "quote_count": 1,
-  "incoming_link_count": 0,
-  "reads": 37,
-  "readers_count": 36,
-  "score": 32.2,
+  "incoming_link_count": 1,
+  "reads": 62,
+  "readers_count": 61,
+  "score": 62.2,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -61,13 +61,18 @@
   "post_url": "/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/228",
   "reactions": [
     {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    },
+    {
       "id": "heart",
       "type": "emoji",
       "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

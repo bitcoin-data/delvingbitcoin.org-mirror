@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"sipa\" data-post=\"170\" data-topic=\"3789\" data-full=\"true\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/sipa/48/1100_2.png\" class=\"avatar\"> sipa:</div>\n<blockquote>\n<p>This is low, even for you.</p>\n<p>There is no equivalence between proposing a new output type that people can use, and proposing to censor previously valid transactions.</p>\n</blockquote>\n</aside>\n<aside class=\"quote no-group\" data-username=\"MattCorallo\" data-post=\"171\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/m/e47c2d/48.png\" class=\"avatar\"> MattCorallo:</div>\n<blockquote>\n<p>I\u2019d go further and say this is a really lazy attempt at manipulation through natural human tribalism. Obviously it\u2019s not even remotely comparable, and I\u2019m really disappointed to see this kind of thing on delving let alone from someone who I would have expected to want to maintain a reputation for good discourse.</p>\n</blockquote>\n</aside>\n<p>No, it\u2019s a very snarky rhetorical demonstration of the line being crossed by arguing that a motivation of this proposal is \u201cwhat other people do with their own coins can affect the value of my coins.\u201d</p>\n<p>The technical mechanisms at contention, and the prescribed actions required by the proponents are very different, but the abstract motivation and problems are the exact same.</p>\n<p>People want to (or in the case of the Ordinals nonsense actually did) do something that they want to do with <em>their own money</em>. A number of other people took issue with what those people were doing <em>with their own money</em>. The reason they took issue with what those people were doing with their money was <em>the perception that what those people did with their own money could have systemic consequences that would impact the value of their own money</em>. Their concerns might have been more absurd, they might have had no where near the same grounding in reason that your concerns do, but they were nonetheless concerns rooted in <em>people\u2019s own sovereign actions with their own property creating an externality that the concerned users were fearful would negatively impact the value of THEIR money</em>.</p>\n<p>To ignore and deny that abstract similarity in these two situations is absurd. I want to clarify that even as someone who disagrees vehemently with both of you, I do not think in any way this comparison implies that your position or reasons for holding it are driven by the type of irrationality that BIP-110 people were.</p>\n<p>I see and understand the rationale, I understand the logic, it is not baseless. But I think it is absolutely unacceptable to use as motivation for informing the shape or nature of a consensus change. There is a <strong>very</strong> large difference from issues that cause a problem for individual users, and one that genuinely impacts the global integrity of the system as a whole. A user poorly securing their coins, even a lot of them, is not a systemic risk to Bitcoin as a whole. SHA256 breaking, and destroying the integrity of POW, of the entire blockchain history, of even being able to verify the integrity of past transaction records, <em>that</em> is a systemic risk to system integrity.</p>\n<p>I understand why you both reacted the way you did to <a class=\"mention\" href=\"/u/gmaxwell\">@gmaxwell</a>, but setting aside your inferred insinuation of character judgement (which I again explicitly reject as his intent, and I reject as a message I will not co-sign), these two situations are almost exactly equivalent in terms of motivating logic and the abstract shape of the situation.</p>\n<p>That is fundamentally an unacceptable development philosophy to me.</p>",
   "post_number": 172,
   "post_type": 1,
-  "posts_count": 228,
+  "posts_count": 246,
   "updated_at": "2026-12-24T16:49:39.508Z",
   "reply_count": 5,
   "reply_to_post_number": 170,
   "quote_count": 2,
   "incoming_link_count": 0,
-  "reads": 78,
-  "readers_count": 77,
-  "score": 115.6,
+  "reads": 91,
+  "readers_count": 90,
+  "score": 133.0,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 5
+      "count": 6
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 5
+      "count": 6
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 5,
+  "reaction_users_count": 6,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,
