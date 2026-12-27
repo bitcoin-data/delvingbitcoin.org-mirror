@@ -208,3 +208,17 @@ What matters is how secure is secp256k1, do you think NSA and all those companie
 
 -------------------------
 
+cykros | 2026-12-26 21:54:56 UTC | #12
+
+I think the frontier AI companies are trying to seem like their models are a danger in as many ways as they can so they can draw regulation so as to get themselves a moat if not outright nationalization.
+
+That's not to say we shouldn't do anything -- any single signing system is one math zero day away from breaking, and p2mr solves the single point of failure there. And there is a lot more ability to explore most things from many different angles now than before.
+
+We'd probably save ourselves from narrative issues by just deciding on a single path or two forward -- many people do prefer the ignorant comfort of doing things "the right way" as prescribed, and the idea of there being uncertainty could well make them consider the security worrisome. 
+
+But I'd rather an honest flexibility than the lie that people can just do what is recommended and be 100% safe. That sort of mentality is where you get things like the Coldcard fiasco.
+
+The world is full of uncertainty. No reason to pretend otherwise.
+
+-------------------------
+

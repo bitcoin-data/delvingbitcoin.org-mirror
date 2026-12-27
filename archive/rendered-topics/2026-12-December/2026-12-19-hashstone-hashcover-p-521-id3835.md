@@ -4360,3 +4360,105 @@ Not all usage is fee sensitive I can imagine that some will be using stateless s
 
 -------------------------
 
+rgrant | 2026-12-26 15:49:56 UTC | #250
+
+"Choose Protection" does not explain that choosing the tree branch to sign is done at spending time, not at address creation time, and is a reversible choice.
+
+Users are used to selecting different address types in their wallet up front and being committed to that.  This mockup looks like address selection but this decision is just "default fee selection at signing time" that can be overridden as events warrant.
+
+If the ECC mathpocalypse FUD turns out to be significant, a responsible wallet's upgrade path should nudge users who have lone secp256k1 signatures as their default setting onto the more expensive spends.
+
+If you believed that you had to pick your signature method ahead of time, then the Hashstone option that allows lone secp256k1 signatures would look like it was adding permenent risk to Bitcoin's ecosystem.
+
+-------------------------
+
+ekzyis | 2026-12-26 18:36:35 UTC | #251
+
+I have previously [expressed my support](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/24) for Hashstone. FWIW, I'm hereby withdrawing my objection to leaving out a standalone secp256k1 leaf because I'm concerned about bikeshedding.
+
+I agree with @jonasschnelli [here](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/17). I think what is most important is that users have a way to migrate to addresses which don't depend only on secp256k1 within the next 3-6 months (ideally next month). The discussion of adding an optional secp256k1 leaf is definitely worth having, but until we know more, it is reasonable to not include it *for now*. It is possible to include it later, but we won't be able to remove it when we know more.
+
+To me, it looks like both sides don't know how broken secp256k1 is, and arrived at different conclusions: remove it vs keep it. In uncertain times like these, I think it makes a lot of sense to err on the side of caution and consider secp256k1 no longer suitable for bitcoin on its own *until we know more*.
+
+Most of the discussion is now about this one leaf. Not supporting a proposal because we disagree about something that isn't the main goal is IMO the definition of bikeshedding.
+
+To give more context: I'm quite concerned about the pace at which AI has reshaped our world. Four years ago, I used ChatGPT as a joke to help me with a reverse engineering exercise at university. I thought surely this thing was just another dumb chatbot. It gave me a lot of guesses, but the correct guess about how to exploit the code (some side-channel attack) was in there. My mind was blown.
+
+Now, cryptographers like @real-or-random are [seriously considering the possibility](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588) that secp256k1 is broken. I don't think anyone would have believed a year ago that we would be in this position. I certainly would have laughed. I'm no longer laughing.
+
+Aren't we all agreeing on 99% of Waystone already? Like @jonasschnelli, I think consensus should come first. Can we get it behind Waystone and then discuss whether we should add a standalone secp256k1 leaf, so that we don't block an important migration over a detail? I think a spend path with P-521 + secp256k1 is good enough.
+
+-------------------------
+
+Danblitz | 2026-12-26 19:52:48 UTC | #252
+
+A post worth saving. While I argue for Waystone because safety first and fees are to low anyway for the network health, forking in January is what's truly matters.
+
+-------------------------
+
+KaixuanZ | 2026-12-26 22:14:17 UTC | #253
+
+Appreciate a lot for your thoughts. I completely agree that we should have a new post-quantum address soon and also be conservative.
+
+OpenAI and Anthropic models are about 6-12 months ahead of the open source models. We will likely know more about the ECC256 weakness in the coming year. I agree that we should adopt WayStone for safety purposes and discuss adding an ECC256 only spending path when we have more information.
+
+-------------------------
+
+shinobi | 2026-12-27 01:54:53 UTC | #254
+
+[quote="rgrant, post:250, topic:3835"]
+Choose Protection” does not explain that choosing the tree branch to sign is done at spending time, not at address creation time, and is a reversible choice.
+
+Users are used to selecting different address types in their wallet up front and being committed to that. This mockup looks like address selection but this decision is just “default fee selection at signing time” that can be overridden as events warrant.
+
+If the ECC mathpocalypse FUD turns out to be significant, a responsible wallet’s upgrade path should nudge users who have lone secp256k1 signatures as their default setting onto the more expensive spends.
+
+If you believed that you had to pick your signature method ahead of time, then the Hashstone option that allows lone secp256k1 signatures would look like it was adding permenent risk to Bitcoin’s ecosystem.
+
+[/quote]
+
+This is fundamentally no different than a Taproot address constructed using Miniscript, the user must during spend time...actually choose which path to spend with. 
+
+Ultimately your entire reply implicitly paints a narrative that users are incapable of learning or adapting to *anything* new in any way. If that is the framing that you are starting from then I don't see how any productive conversation is to be had, as literally any change requiring any shift of UX, user behavior, or steps a user must take to spend something, is unacceptable and for some reason beyond the mental capacity of the typical user.
+
+-------------------------
+
+uNetworkingAB | 2026-12-27 03:53:59 UTC | #255
+
+Don't you think a reasonable compromise could be to allow Waystone as first upgrade and then wait for information regarding the (highly suspected) weakening of secp256k1 and if that information is not detrimental, aim to add back standalone secp256k1 to bc1z wallets?
+
+That sounds very reasonable and makes Hashstone basically an add-on to Waystone that can be activated later on when we have more information?
+
+Surely, there will be further upgrades with more crypto algos added over time.
+
+-------------------------
+
+btchodler | 2026-12-27 08:34:12 UTC | #256
+
+How do you setup a multisig in the future P2MR output if ECC pubkeys are to be treated like secrets?
+
+
+Since we are already overloading the CHECKSIG(ADD) OP codes, we could add 31 byte pubkey hashes. Or it could be the full hash extended by one byte indicating which curve is used. That would allow us to determine what is a hashed pubkey and what isn't. The signature would then have to add the pubkeys.
+
+-------------------------
+
+AdamISZ | 2026-12-27 10:30:08 UTC | #257
+
+[quote="uNetworkingAB, post:255, topic:3835"]
+Don’t you think a reasonable compromise could be to allow Waystone as first upgrade and then wait for information regarding the (highly suspected) weakening of secp256k1 and if that information is not detrimental, aim to add back standalone secp256k1 to bc1z wallets?
+
+That sounds very reasonable and makes Hashstone basically an add-on to Waystone that can be activated later on when we have more information?
+[/quote]
+
+No, I don't think it sounds reasonable at all. Or perhaps more accurately: I don't think it sounds *plausible*.
+
+Hashstone is a superset of Waystone. Anyone who wants the latter, has it, in this proposal.
+
+The alternative is to vaguely wave hands and say 'oh we could add different leaf types later, or maybe different output types for other people's preferences'.
+
+This ignores the reality of consensus updates on Bitcoin: they are almost impossibly hard to get through, and for very good reason. This specific time is a very, very special time: almost no one is arguing that we can't or shouldn't make a soft fork update, now.
+
+It is deeply irrational imo to block this safety improving update in order to *prevent* some subset of people from using bare secp256k1 leaves in an upgraded-security output.
+
+-------------------------
+

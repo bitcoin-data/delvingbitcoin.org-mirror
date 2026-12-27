@@ -13,13 +13,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-12-17T22:16:02.504Z",
-  "last_posted_at": "2026-12-26T09:58:25.069Z",
-  "posts_count": 246,
-  "reply_count": 188,
-  "like_count": 660,
-  "views": 12882,
-  "participant_count": 70,
-  "word_count": 51177,
+  "last_posted_at": "2026-12-27T09:08:55.761Z",
+  "posts_count": 270,
+  "reply_count": 208,
+  "like_count": 696,
+  "views": 13802,
+  "participant_count": 73,
+  "word_count": 56722,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -39,10 +39,10 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/sipa/{size}/1100_2.png"
     },
     "last_poster": {
-      "id": 1842,
-      "username": "Phlebas",
+      "id": 2302,
+      "username": "hugomofn",
       "name": null,
-      "avatar_template": "/letter_avatar_proxy/v4/letter/p/5fc32e/{size}.png"
+      "avatar_template": "/letter_avatar_proxy/v4/letter/h/f0a364/{size}.png"
     },
     "participants": [
       {
@@ -53,25 +53,18 @@
         "post_count": 25
       },
       {
+        "id": 1989,
+        "username": "Danblitz",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/d/6bbea6/{size}.png",
+        "post_count": 19
+      },
+      {
         "id": 48,
         "username": "moonsettler",
         "name": "moonsettler",
         "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
         "post_count": 15
-      },
-      {
-        "id": 1989,
-        "username": "Danblitz",
-        "name": null,
-        "avatar_template": "/letter_avatar_proxy/v4/letter/d/6bbea6/{size}.png",
-        "post_count": 14
-      },
-      {
-        "id": 1153,
-        "username": "shinobi",
-        "name": "Shinobi",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/shinobi/{size}/1994_2.png",
-        "post_count": 13
       },
       {
         "id": 96,
@@ -81,11 +74,32 @@
         "post_count": 13
       },
       {
+        "id": 1153,
+        "username": "shinobi",
+        "name": "Shinobi",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/shinobi/{size}/1994_2.png",
+        "post_count": 13
+      },
+      {
+        "id": 2302,
+        "username": "hugomofn",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/h/f0a364/{size}.png",
+        "post_count": 12
+      },
+      {
         "id": 699,
         "username": "gmaxwell",
         "name": "",
         "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png",
         "post_count": 12
+      },
+      {
+        "id": 2286,
+        "username": "Franky",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/f/958977/{size}.png",
+        "post_count": 8
       },
       {
         "id": 1156,
@@ -102,32 +116,11 @@
         "post_count": 7
       },
       {
-        "id": 2286,
-        "username": "Franky",
-        "name": null,
-        "avatar_template": "/letter_avatar_proxy/v4/letter/f/958977/{size}.png",
-        "post_count": 6
-      },
-      {
         "id": 2142,
         "username": "conicalflask",
         "name": null,
         "avatar_template": "/letter_avatar_proxy/v4/letter/c/2bfe46/{size}.png",
         "post_count": 6
-      },
-      {
-        "id": 413,
-        "username": "shafemtol",
-        "name": null,
-        "avatar_template": "/letter_avatar_proxy/v4/letter/s/3bc359/{size}.png",
-        "post_count": 5
-      },
-      {
-        "id": 2302,
-        "username": "hugomofn",
-        "name": null,
-        "avatar_template": "/letter_avatar_proxy/v4/letter/h/f0a364/{size}.png",
-        "post_count": 5
       },
       {
         "id": 1962,
@@ -137,10 +130,31 @@
         "post_count": 5
       },
       {
+        "id": 413,
+        "username": "shafemtol",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/s/3bc359/{size}.png",
+        "post_count": 5
+      },
+      {
         "id": 758,
         "username": "Nuh",
         "name": "Nuh",
         "avatar_template": "/user_avatar/delvingbitcoin.org/nuh/{size}/1201_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 425,
+        "username": "ThomasV",
+        "name": "ThomasV",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/thomasv/{size}/2032_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 149,
+        "username": "neha",
+        "name": "Neha",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/neha/{size}/169_2.png",
         "post_count": 4
       },
       {
@@ -158,24 +172,10 @@
         "post_count": 4
       },
       {
-        "id": 425,
-        "username": "ThomasV",
-        "name": "ThomasV",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/thomasv/{size}/2032_2.png",
-        "post_count": 4
-      },
-      {
         "id": 1299,
         "username": "adam3us",
         "name": "Adam Back",
         "avatar_template": "/user_avatar/delvingbitcoin.org/adam3us/{size}/2161_2.png",
-        "post_count": 4
-      },
-      {
-        "id": 149,
-        "username": "neha",
-        "name": "Neha",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/neha/{size}/169_2.png",
         "post_count": 4
       },
       {
@@ -186,17 +186,10 @@
         "post_count": 3
       },
       {
-        "id": 333,
-        "username": "edil.medeiros",
-        "name": "Edil Medeiros",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/edil.medeiros/{size}/403_2.png",
-        "post_count": 3
-      },
-      {
-        "id": 1960,
-        "username": "darioAnongba",
-        "name": "Dario Nakamoto",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/darioanongba/{size}/2811_2.png",
+        "id": 50,
+        "username": "MattCorallo",
+        "name": "Matt Corallo",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/m/e47c2d/{size}.png",
         "post_count": 3
       },
       {
@@ -207,10 +200,17 @@
         "post_count": 3
       },
       {
-        "id": 2059,
-        "username": "mtnk2005",
-        "name": "Shan Huang",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/mtnk2005/{size}/2933_2.png",
+        "id": 333,
+        "username": "edil.medeiros",
+        "name": "Edil Medeiros",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/edil.medeiros/{size}/403_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 2155,
+        "username": "bruce-104",
+        "name": "Bruce",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/bruce-104/{size}/3081_2.png",
         "post_count": 3
       }
     ]

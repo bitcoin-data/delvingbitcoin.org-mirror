@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"ajtowns\" data-post=\"2\" data-topic=\"3995\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/ajtowns/48/417_2.png\" class=\"avatar\"> ajtowns:</div>\n<blockquote>\n<p>Note that this structure also allows for related constructions, like \u201csibling pays for sibling\u201d (a low fee tx is in the mempool and I want to boost it, so I post a tx referencing it with a higher fee)</p>\n</blockquote>\n</aside>\n<p>Basically kind of like a more generalized version of <a href=\"https://gist.github.com/JeremyRubin/92a9fc4c6531817f66c2934282e71fdf\" rel=\"noopener nofollow ugc\">transaction sponsorship</a> (also Jeremy\u2019s idea), only that you reference an outpoint instead of a txid, and that the condition is that it must still exists rather than created specifically in the same block.</p>\n<p>This seems like a generally useful construction\u2026 say, an honeypot UTXO that once stolen (for any reason, like a wrench attack, not necessarily a curve break) forces your main stash to go through a different spend path (slower, pre-designated destinations etc)</p>",
   "post_number": 6,
   "post_type": 1,
-  "posts_count": 8,
+  "posts_count": 13,
   "updated_at": "2026-12-25T16:19:37.717Z",
-  "reply_count": 0,
+  "reply_count": 2,
   "reply_to_post_number": 2,
   "quote_count": 1,
   "incoming_link_count": 2,
-  "reads": 21,
-  "readers_count": 20,
-  "score": 44.2,
+  "reads": 27,
+  "readers_count": 26,
+  "score": 70.4,
   "yours": false,
   "topic_id": 3995,
   "topic_slug": "implementing-opt-in-tripwire-via-utxo-existence-op-utxoexists-canary-outpoints",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

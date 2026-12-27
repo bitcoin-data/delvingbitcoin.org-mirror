@@ -1164,3 +1164,177 @@ I'm willing to believe you, but then show that it can work now. Can you get the 
 
 -------------------------
 
+AntoineP | 2026-12-26 14:17:26 UTC | #55
+
+[quote="shinobi, post:49, topic:3980"]
+This is either a fundamental misunderstanding of, or mischaracterization of, the entire Hashstone model. The entire point of having all spending paths hidden until spend time and doing the work to migrate wallets away from using public keys for balance querying *is so that you **do not** have to migrate on-chain immediately upon some scheme breaking*.
+[/quote]
+
+It's neither. What you describe requires treating public keys as cryptographic secrets. As i've said multiple times, this assumption may hold for a select few individuals in an emergency situation (though it's a lot harder to achieve than many people here and on X seem to realise), but it is not a reasonable assumption on which to rest confidence in a trillion-dollar system.
+
+-------------------------
+
+zkchesterton | 2026-12-26 14:36:36 UTC | #56
+
+If we had Waystone today, would you **really** be comfortable at this point in time making a public recommendation to all bitcoiners that address reuse and xpubs for 521r should be considered safe?
+
+If so how do you square this with the fact that the inclusion of SHRINCS explicitly assumes the possibility of a world where anyone who trusts you enough to act on this advice will be at extreme risk until they migrate yet again?
+
+-------------------------
+
+zkchesterton | 2026-12-26 14:40:38 UTC | #57
+
+[quote="AntoineP, post:55, topic:3980"]
+it is not a reasonable assumption on which to rest confidence in a trillion-dollar system.
+
+[/quote]
+
+a follow on to my above question: this assumption is actually implied by the existence of the SHRINCS path. If SHRINCS ever becomes strictly necessary, a large number of coins/users who did not take this assumption might as well have used p2pk.
+
+-------------------------
+
+AntoineP | 2026-12-26 14:58:37 UTC | #58
+
+[quote="AntoineP, post:55, topic:3980"]
+What you describe requires treating public keys as cryptographic secrets. [...] it is not a reasonable assumption on which to rest confidence in a trillion-dollar system.
+[/quote]
+
+[quote="zkchesterton, post:56, topic:3980"]
+If we had Waystone today, would you **really** be comfortable at this point in time making a public recommendation to all bitcoiners that address reuse and xpubs for 521r should be considered safe?
+[/quote]
+
+"I like pancakes"
+
+"So you hate waffles?"
+
+[quote="zkchesterton, post:57, topic:3980"]
+this assumption is actually implied by the existence of the SHRINCS path.
+[/quote]
+
+No. The motivation for including a SHRINCS signature scheme is to let users migrate to a SHRINCS-only spending policy without being blocked on yet another consensus change. I believe it is the right choice considering we still don't know about the specifics of the attack. For all we know it may threaten all EC and P-521 may itself become weak a few years down the road.
+
+-------------------------
+
+zkchesterton | 2026-12-26 15:10:42 UTC | #59
+
+[quote="AntoineP, post:58, topic:3980"]
+“I like pancakes”
+
+“So you hate waffles?”
+
+[/quote]
+
+Come on man...
+This is is a completely serious and sensible rhetorical question to ask in this discussion, and one that I might add I have yet to get a single person in Waystone camp to give a non-dodging answer to.
+
+It's a simple question: would you feel comfortable making that public recommendation and if so how can you justify that given the assumptions of the larger proposal?
+
+If you have a good answer to it I would greatly appreciate you telling me what it is.
+
+
+[quote="AntoineP, post:58, topic:3980"]
+For all we know it may threaten all EC and P-521 may itself become weak a few years down the road.
+
+[/quote]
+
+Would seem to imply you are at least somewhat sympathetic to the position of saying the maximally responsible thing to do is to assume all naked EC pubs as unsafe.
+
+-------------------------
+
+conicalflask | 2026-12-26 18:21:43 UTC | #60
+
+[quote="AntoineP, post:58, topic:3980"]
+No. The motivation for including a SHRINCS signature scheme is to let users migrate to a SHRINCS-only spending policy without being blocked on yet another consensus change. I believe it is the right choice considering we still don’t know about the specifics of the attack. For all we know it may threaten all EC and P-521 may itself become weak a few years down the road.
+
+[/quote]
+
+Both Waystone and Hashstone support migrating to a SHRINCS-only path without yet another consensus change. You're right that we don't yet know the specifics of the attack. You're right that it *could* be bad enough to threaten P521. That's the exact point being made by zkchesterton.
+
+The *only* practical difference between Waystone and Hashstone is that the former denies those who want to continue to use secp256k1 a fallback SHRINCS spend path. Maybe you *aren't* arguing for Waystone over Hashstone here. If that's the case, saying as much would probably end the arguments you're having immediately.
+
+It seems from the above (correct me if I'm wrong) that you want people to be using SHRINCS as their primary spend path, in which case I'd argue Waystone is worse than Hashstone. The entire argument for disallowing secp256k1-only spend paths on Waystone implies the available constructs (one of which is P521) on Waystone ought to be considered secure. Plenty of the people in these threads arguing for Waystone seem to believe as much, and seem to intend on using P521 without a care for exposed public keys.
+
+I'll be perfectly honest, I don't think such a goal is at all realistic under either Waystone or Hashstone. People will continue to use EC until they have absolutely no other choice. Stateless SHRINCS simply will not function as a primary signing mechanism for Bitcoin unless we massively increase the block size. Stateful SHRINCS is more plausible, but pretty much relies on the same mitigations as secp256k1 under a practical cube root attack, with additional implementational pitfalls for RBF; people aren't going to be rushing to use it without proof they need to.
+
+[quote="AntoineP, post:55, topic:3980"]
+As i’ve said multiple times, this assumption may hold for a select few individuals in an emergency situation (though it’s a lot harder to achieve than many people here and on X seem to realise)
+
+[/quote]
+
+Can you explain *why* you believe it's so hard to achieve? Because the vast majority of both coins and addresses are secured behind single-key spend paths for which using a JABOA watch-only wallet for the internet connected side of things is legitimately trivial. Nor is address reuse remotely as large an issue as people have been claiming it to be; the vast majority of addresses in Bitcoin's history were sent from exactly once, and the address-reuser set is dominated by institutions who absolutely *could* avoid address reuse, but have chosen not to (in part, I suspect, because they've been told time and time again that address reuse is purely a privacy concern, and they don't care about privacy).
+
+For single-party multisig, using a single airgapped general purpose computer as one of your signers makes it trivial to avoid ever needing to put your public keys on an internet connected computer. For timelocked recovery and inheritance spend paths, the security model relies on you rotating addresses before the timelock expires already, and in a taproot-like construction, does not require revealing standard spending paths.
+
+It **is** legitimately more difficult (sometimes, potentially even impossible) to avoid exposing public keys in multi-party multisig setups, but that it's difficult in a minority of cases says nothing about the majority. Those engaging in muti-party multisig can, under either Hashstone or Waystone, opt for a pure SHRINCS-only (or hybrid) construction, and *nobody* is telling them they can't. The same is true for simpler constructions for anyone who doesn't feel like they can avoid unnecessarily leaking public keys.
+
+Those supporting Hashstone want the ability to prepare for an EC break right now, regardless of how likely they think it is that secp256k1 will be attackable tomorrow. Waystone denies them that ability, unless they switch to a new EC path, with weak and self-contradictory arguments defending that decision.
+
+-------------------------
+
+shinobi | 2026-12-26 19:56:09 UTC | #61
+
+[quote="AntoineP, post:55, topic:3980"]
+It’s neither. What you describe requires treating public keys as cryptographic secrets. As i’ve said multiple times, this assumption may hold for a select few individuals in an emergency situation (though it’s a lot harder to achieve than many people here and on X seem to realise), but it is not a reasonable assumption on which to rest confidence in a trillion-dollar system.
+
+[/quote]
+
+Public keys are inherently no different than private keys in this discussion, they are a piece of material that must be handled a certain way. You are claiming that it is not possible "except for experts users". That is patently absurd, and destroys any logical consistency in your argument.
+
+Private keys must be treated as sensitive data, they must not be leaked or shared with others, they must be handled securely and software designed to make it as unlikely as possible a user mishandles them. ***This is a perfectly functional and tenable reality right now, as without it Bitcoin would have already completely failed***. 
+
+All of that is perfectly tenable, *because software was designed with that goal in mind and crafted the user experience accordingly*. You have not claimed here that the development time to build that is untenable, or a large amount of work (which ***ANY***  of these proposals requires regardless by introducing two new signatures schemes, one of which already inherently necessitates a large departure from the current user experience!!!!), you continue simply claiming *this is not a reasonable expectation for users*. 
+
+I reject that completely as utterly absurd. This fork, regardless of Waystone or Hashstone, already will require a large amount of work from software developers and retooling around a signature scheme that will *already* require a new user experience, a new interface, new behaviors for users to adapt to.
+
+Your line of where that is reasonable and then shifts into being unreasonable is totally arbitrary and ridiculous. 
+
+Through this entire debate, you and many other advocates of Waystone have continuously made inconsistent, logically self-contradictory, and arbitrary arguments like this.
+
+-------------------------
+
+Danblitz | 2026-12-26 20:12:59 UTC | #62
+
+[quote="shinobi, post:61, topic:3980"]
+I reject that completely as utterly absurd. This fork, regardless of Waystone or Hashstone, already will require a large amount of work from software developers and retooling around a signature scheme that will *already* require a new user experience, a new interface, new behaviors for users to adapt to.
+
+[/quote]
+
+That's not true, code is cheap now.
+
+[quote="shinobi, post:61, topic:3980"]
+Through this entire debate, you and many other advocates of Waystone have continuously made inconsistent, logically self-contradictory, and arbitrary arguments like this.
+
+[/quote]
+
+I don't even know what you are arguing for, but I do recognize the LLM self confident, self assured gaslighting tone.
+
+-------------------------
+
+cykros | 2026-12-26 22:08:27 UTC | #63
+
+[quote="7d5x9, post:1, topic:3980"]
+Said differently: consensus is not designed to police user entropy or script design. We do however entrust the protocol to supply us with primitives that can be used correctly. If one believes secp256k1 has seen a fundamental weakening, barring hybridization, it cannot be used “correctly.”
+
+[/quote]
+
+Valid enough. But there's a big "If" there that has not at all been satisfied. As well as what that fundamental weakening looks like. If we're talking about n/3, a secp256k1 leaf behind a private hash is plenty secure. If if is on the other hand an attack with an expensive pre-computation and then nearly free individual key attacks, it of course would be worth abandoning altogether.
+
+As of right now that has been no demonstrated relevant weakening at all let alone substantial weakening.
+
+Waystone may be a fine hypothetical response to a situation we imagine, but it is not an appropriate upgrade in the situation we find ourselves in.
+
+-------------------------
+
+Danblitz | 2026-12-26 23:49:26 UTC | #64
+
+[quote="cykros, post:63, topic:3980"]
+As of right now that has been no demonstrated relevant weakening at all let alone substantial weakening.
+
+Waystone may be a fine hypothetical response to a situation we imagine, but it is not an appropriate upgrade in the situation we find ourselves in.
+
+[/quote]
+
+Why don't we proceed with caution then, in a year open models with catch to frontier, we will find out the weakness, then we can add secp256k1 as a leaf for lower fees, especially if fees are high. But once you have it you cannot remove it.
+
+-------------------------
+

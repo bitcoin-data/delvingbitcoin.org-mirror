@@ -806,3 +806,22 @@ If it could, I'd be glad to work on a common evidence format with you and the PA
 
 -------------------------
 
+jonathanbulkeley | 2026-12-26 15:37:08 UTC | #34
+
+[quote="Ali.Mizani, post:33, topic:3834"]
+So one question on E2. ES8 lists it as reserved until the post-quantum recovery-key scheme is chosen. Is that tied to whatever scheme the new output type uses for E0, or could E2 accept an independently specified recovery key, such as SLH-DSA?
+
+If it could, I’d be glad to work on a common evidence format with you and the PACT authors, so holders prepare once and it counts under either design.
+
+[/quote]
+
+That's a fair statement of where the two designs part. ES8 doesn't freeze early P2PK coins, but that cost is stated openly in the spec. An undefended coin settles after the window to whoever can sign for it. ES8's open list also carries a time-graded share for exactly this case. An escrow without evidence pays its claimant only a share that rises with time since the trigger, and the rest is burned, so a thief who claims early gets little of a coin he could not have spent before the break.
+
+
+On E2, the answer is that it isn't tied to E0. ES8 specifies the E2 rule, a PACT anchored before the trigger whose recovery key signs the spend settles at once, and reserves its encoding until the recovery-key scheme is chosen. The carrier's SHRINCS check is a separate requirement, and nothing in the rules makes the recovery key use the same scheme. An independently specified key such as SLH-DSA fits as written. The cost is that consensus must verify it, so the fork would need an SLH-DSA verifier too, and its signatures, 7,856 bytes at the smallest standard parameter set, bear on ES8's open bundle size limit. Its statelessness suits a key that may sit unused for years, which is a real argument for it.
+
+
+A common evidence format, so holders prepare once and it counts under either design, would be worth the work, and ES8 would welcome joining it with you and Dan Robinson (if he's in contact), whose PACT construction both designs extend with a recovery key. Starting from that construction with BQP's second-key field, plus shared test vectors, seems the natural first step. Let me know how you want to proceed.
+
+-------------------------
+

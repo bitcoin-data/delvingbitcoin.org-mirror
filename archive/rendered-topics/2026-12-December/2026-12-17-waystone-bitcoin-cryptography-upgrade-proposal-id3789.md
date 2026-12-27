@@ -3855,7 +3855,7 @@ That doesn't look great at all, you blowing smoke. This is so frustrating, from 
 
 -------------------------
 
-hugomofn | 2026-12-25 17:44:23 UTC | #243
+hugomofn | 2026-12-26 23:14:26 UTC | #243
 
 [quote="Specter1, post:240, topic:3789"]
 Lower fees make an option more attractive, especially when the network is congested.
@@ -3870,7 +3870,7 @@ First, **the vast, vast majority of users go with wallet defaults.** Why do you 
 
 Second, think about how someone with meaningful savings in Bitcoin (say, $100k to $1M and above) actually behaves. Do they say, "Oh, this non-recommended wallet option looks attractive because I'll pay $0.30 instead of $0.40 per transaction, let's go with that"? Or do they start with the recommended defaults as a baseline and look for an extra margin of safety: cold storage, multisig, and inheritance planning to make sure their hard-earned savings reach their children? **If your answer is that large holders like to pinch pennies, you don't understand real-world user psychology.**
 
-Third, **users who prioritize minimizing fees above all else tend to be small holders (or L2 users) whose UTXOs are a few hundred to a few thousand dollars at most.** If cracking a pubkey carries a non-trivial compute cost, an attacker with state-sponsored hardware is not going to bother going after small-value UTXOs.
+Third, **users who prioritize minimizing fees above all else tend to be small holders (or L2 users) whose UTXOs are a few hundred to a few thousand dollars.** If cracking a pubkey carries a non-trivial compute cost, an attacker with state-sponsored hardware is not going to bother going after small-value UTXOs.
 
 Fourth, why assume a fee label is all the user sees when selecting a non-recommended option? Wallets regularly surface contextual warnings explaining trade-offs. For example, in Nunchuk, if a user switches their wallet type from the default Native SegWit to Taproot, we show two warnings upfront: that some exchanges and services may not support Taproot withdrawals, and that not all hardware signing devices support Taproot, so they should verify compatibility first. **There is no reason to assume Nunchuk, or other wallets, wouldn't give users clear context before letting them choose a non-recommended wallet choice.**
 
@@ -4062,14 +4062,14 @@ Having prototyped what a SHRINCS wallet looks like, I'm somewhat bearish on its 
 
 -------------------------
 
-hugomofn | 2026-12-26 07:53:58 UTC | #249
+hugomofn | 2026-12-27 05:06:35 UTC | #249
 
 [quote="Specter1, post:247, topic:3789"]
 But there’s a difference between a wallet defaulting to Native SegWit without asking the user to choose an address type and presenting three different security configurations during wallet creation, one of which is recommended and another explicitly advertised as being 25% cheaper.
 
 [/quote]
 
-There's very little difference. **Taproot wallets have been around for 5 years now and are frequently marketed as better than SegWit for various reasons (including *lower fees* and better privacy), yet very few people use them.** 
+There's very little difference. **Taproot wallets have been around for 5 years now and are frequently marketed as better than SegWit for various reasons (including *lower fees* and better privacy), yet very few people use them.**
 
 Less than 1% of BTC sits in Taproot today, and much of that is tied up in bridges, staking, and Ordinals rather than regular self-custody.
 
@@ -4093,7 +4093,7 @@ Here is what actually happens in the real world:
 
 1. **Most "$50 bitcoin owners" don't live on-chain.** They buy on Coinbase or Cash App and leave it there, or they use a custodial Lightning wallet. Their coins sit in big UTXOs run by exchanges and LN operators. Those services will move to safer addresses when needed. Most tiny UTXOs on-chain today are just leftover change or dust, not millions of people self-custodying $50.
 
-2. **The people who actually pick Single Protection are a much smaller group.** Most self-custody value sits in cold storage, where people will use Double or Triple Protection. Single Protection is for active spenders who keep a little money in a hot wallet while their real savings sit in cold storage, or for self-custodial Lightning and Ark users moving funds in and out of L2. These wallets use fresh addresses by default, keep balances small, and move coins often.
+2. **The people who actually pick Single Protection are a smaller group.** Most self-custody value sits in cold storage, where people will use Double or Triple Protection. Single Protection is for active spenders who keep a little money in a hot wallet while their real savings sit in cold storage, or for self-custodial Lightning and Ark users moving funds in and out of L2. These wallets use fresh addresses by default, keep balances small, and move coins often.
 
 3. **Banning the k1 branch in P2MR actually backfires on this group.** If you remove standalone secp256k1, fee-sensitive users and services won't suddenly pay more for P-521. They will just stay on Native SegWit or Taproot (with zero SHRINCS fallback), or stay with a custodian. Keeping k1 in P2MR at least brings them onto an output type that has a fallback.
 
@@ -4198,6 +4198,479 @@ I remember $100 fees for simple one input, one output transfers. If a P2MR spend
 If Bitcoin L1 succeeds as a global settlement layer, why are we counting on quiet fee periods like we have now? Those users will never be able to get their money out whatever curve.
 
 The whole world buying coffee on Bitcoin L1? That’s a block-space problem with either curve.
+
+-------------------------
+
+Danblitz | 2026-12-26 11:25:27 UTC | #252
+
+You have so many self assured assumption, do you even realize what you say is mostly made up bullshit that you imagine is true?
+
+[quote="hugomofn, post:249, topic:3789"]
+A complete nothingburger.
+
+[/quote]
+
+How do you know? Just because it comes from your brain? Goldcard hack shook confidence in btc, price dropped, headlines, and yet you brainfart statements like that with such confidence.
+
+[quote="hugomofn, post:249, topic:3789"]
+If people panic and sell bitcoin, let them sell.
+
+[/quote]
+
+Again, asspulled statements, I don't want people to sell on panic, btc is volatile enough, btc can disappear, interest is waning already and one of the reason is hacks and volatility. Past 5 years have been a shit medium of exchange and investment, there is so much arrogance in your post that is disgusting.
+
+We should make two forks, waystone and hashstone, let the market decide, and you shall see, how little is the lould, self assured, complacent minority, that don't care about price and security.
+
+**I'm surprised what kind of mental gymnastics Hashstone people do, to not realize that their position of, "some coins might get hacked and so what" is as confiscatory as freezing coins.**
+
+-------------------------
+
+sohibit | 2026-12-26 11:17:16 UTC | #253
+
+The only way I see forward is two address types. One for Hashstone, the other for Waystone. I buy into the ideas of Waystone myself, as I find the optics of keeping 256k1 deeply unserious through the lens of everyone but bitcoins little group. I'm convinced it will damage bitcoins reputation a lot. But that's just my opinion, and I know I'm not convincing any Hashstone supporters.
+
+Anyways: With two address types we could even go back to the Tripwire idea, since Waystone is a product of trying to compromise with a group that isn't buying into Waystone either way. And won't no matter how many comments are written here.
+
+-------------------------
+
+Danblitz | 2026-12-26 11:29:03 UTC | #254
+
+[quote="gmaxwell, post:245, topic:3789"]
+The waystone position is against detectable theft from users who *chose* to have less security in the face of speculative attacks in exchange for lower fees.
+
+[/quote]
+
+What makes you think will be **detectable**, could be detectable way to late, after everything is reaped. Everything you say follows this made up assumption.
+
+-------------------------
+
+hugomofn | 2026-12-26 11:39:04 UTC | #255
+
+[quote="Phlebas, post:251, topic:3789"]
+I see a lot of arguments here based on small UTXOs. Aren’t we fooling users if we give them the impression that keeping $100 on chain is a good idea, whatever curve we choose? Shouldn’t we express the minimum sensible UTXO size as a percentage of Bitcoin’s supply anyway?
+
+I remember $100 fees for simple one input, one output transfers. If a P2MR spend costs $100 using secp256k1, the same spend at the same fee rate costs about $119 using P521.
+
+If Bitcoin L1 succeeds as a global settlement layer, why are we counting on quiet fee periods like we have now? Those users will never be able to get their money out whatever curve.
+
+The whole world buying coffee on Bitcoin L1? That’s a block-space problem with either curve.
+
+[/quote]
+
+We actually agree on $100 UTXOs. That's too small today, and uncommon for real self-custodial wallets. That's why I pushed back on @Specter1's scenario of "2 million on-chain users owning $50 each" earlier, which is completely unrealistic. Anyone observing on-chain data can see it. It's 2026. No one sane is talking about making Roger Ver-style coffee payments on-chain anymore.
+
+For the Waystone vs. Hashstone debate, "small" is completely relative. Maybe not $50-100 UTXOs, but UTXOs worth a few thousand to tens of thousands of dollars are quite sensible and are still "small" today.
+
+Frequent small-value on-chain payments aren't realistic, but less frequent, higher-value on-chain movements from hot wallets still make total sense. And if fees rise higher, people will naturally shift more of that activity onto L2s like Lightning and Ark.
+
+So the point remains the same regardless of whether fees are $1 or $100. **Relatively "small" UTXOs will still exist to back hot, low-to-medium velocity on-chain transactions, as well as medium-to-high velocity L2 transactions (like Lightning channels or Ark pools).**
+
+Whatever the average fee rate evolves to be once we're deep into the fee era, these fee-sensitive use cases won't disappear. **The only thing that changes is the dollar definition of "small" and "large"** (especially once you account for fiat devaluation over the coming decades).
+
+-------------------------
+
+Franky | 2026-12-26 11:40:30 UTC | #256
+
+[quote="Phlebas, post:251, topic:3789"]
+I remember $100 fees for simple one input, one output transfers.
+
+[/quote]
+
+I remember a handful of days with "$100 average transaction fees", but this fee level simply never happened over a sustained time period historically. Simple Mining has data that supports this: https://www.simplemining.io/bitcoin-transaction-fees
+
+The site shows the average bitcoin fee over the last five years was $2.56, which is almost certainly an overestimate. I say this is clearly an overestimate because it also states the average fee over the last month was $0.44, yet I have been paying $0.01 or $0.02 per transaction (because I'm typically okay with getting into not the next block but typically have about a 1 hour to 6 hour tolerance window and fees are much lower if you are willing to wait a few hours!). 
+
+I recall even at the peaks, I achieved significantly lower fees by employing a similar strategy to simply wait out the fees (which was always a matter of at most days but usually hours). The "average $100 fee" paid by people rushing Ordinals into blocks was not reflective of fees paid by knowledgeable users who needed to move a small amount of BTC during that time period. 
+
+[quote="Phlebas, post:251, topic:3789"]
+Aren’t we fooling users if we give them the impression that keeping $100 on chain is a good idea, whatever curve we choose?
+
+[/quote]
+
+I can and do presently make use of numerous small on-chain tx's per month, and this has been possible throughout all of Bitcoin's history. 
+
+I assume you support pressuring services such as them to integrate Lightning. Nevertheless, at present, many privacy services, for example Proton Mail, accept on-chain BTC but not BTC Lightning. 
+
+If I'm making about 20-30 on-chain payments at around $5 to $15 per payment, I can reasonably estimate the fee environment for a small $100 UTXO (that will be depleted within a month at this spend rate). This has been possible throughout *all* of bitcoin's history. ***I*** absolutely think using my bitcoin this way is a good idea for both myself and likely many other knowledgeable users.*.. especially for services which ONLY accept on-chain BTC*. I think this despite that ***you*** don't think I should optimize the use of my money because you speculate my usage may cause some sort of social harm through fooling other users. 
+
+Fortunately(!!), the ethos of bitcoin so far has typically been to let people (like myself) do what they want with their money, so other people's opinions about speculative social harms like yours don't constrain me from doing what's reasonable for myself based on economic market forces.
+
+-------------------------
+
+rgrant | 2026-12-26 12:20:09 UTC | #257
+
+[quote="Specter1, post:218, topic:3789"]
+Imagine downloading a reputable wallet, selecting the new address type you’ve been told to migrate to and being offered a lower-fee option.
+
+[/quote]
+
+This argument doesn't work as written because accepting money at either proposal's addresses does not lock in which signature (which branch) is used to spend the bitcoin.
+
+What would happen is that during the ongoing fog of war, it would be rational for wallets to offer the cheaper spends, especially for small value payments, and indeed some users would flip the switch.  Then, when some news breaks, reputable wallets update so that their casual users get the news, and the cheaper spends are no longer offered by the wallet.
+
+-------------------------
+
+Danblitz | 2026-12-26 13:49:03 UTC | #258
+
+[quote="rgrant, post:257, topic:3789"]
+What would happen is that during the ongoing fog of war, it would be rational for wallets to offer the cheaper spends, especially for small value payments, and indeed some users would flip the switch. Then, when some news breaks, reputable wallets update so that their casual users get the news, and the cheaper spends are no longer offered by the wallet.
+
+[/quote]
+
+What makes you think the "news will break"? What will happen is that attackers will wait, and when a big wallet does an "everyday" spend and exposes their public key the attacker will sweep the remaining coins, if they can do it in the 10 minutes between blocks then is even worse, all the "everyday" spends in will have their wallets cleaned.
+
+-------------------------
+
+rgrant | 2026-12-26 13:54:54 UTC | #259
+
+[quote="Danblitz, post:225, topic:3789"]
+That many will use, 256 thinking is secure with the new “quantum”, address type, someone breaks lib 256, and there is some precomputation table that makes the attack cheap, and many many coins are stolen, faith in bitcoin is lost.
+
+[/quote]
+
+This scenatio assumes reuse of new Hashcover addresses, revealing their secp256k1 pubkey.  If they are not reused then they are safe on the chain and can be moved at a leisurly pace using a non-secp256k1 branch.
+
+-------------------------
+
+rgrant | 2026-12-26 14:14:39 UTC | #260
+
+> when a big wallet does an “everyday” spend \[...\] all the “everyday” spends
+
+First, you're claiming that one big wallet taking a risk on spending a Hashstone address using its secp256k1 branch, and having it sniped by someone who broke secp256k1 in under 10 minutes, is a systemic risk.  I consider that a personal choice.
+
+Second, you're saying that the moment this happens (a) the Bitcoin ecosystem will not hear loud complaints, and (b) all the other Hashstone addresses with a secp256k1 branch "will have their wallets cleaned".  What would happen is that the other addresses would mostly not be reused, and would not have revealed their pubkeys at all.  They would be perfectly safe on-chain.
+
+It's free to add a post-mathpocalypse branch to Hashstone addresses, even for people who believe that the new signatures are suspect, and we would expect wallets using such addresses to add those branches.  So - rejecting here premise (a) - the moment the news does get out, people decide that the larger signatures are worthwhile and just use the post-mathpocalypse branch of their existing addresses.
+
+-------------------------
+
+Danblitz | 2026-12-26 15:40:37 UTC | #261
+
+[quote="rgrant, post:260, topic:3789"]
+I consider that a personal choice.
+
+[/quote]
+
+Not if the wallet makes the choice / defaults to it.
+
+-------------------------
+
+Phlebas | 2026-12-26 16:54:04 UTC | #262
+
+[quote="hugomofn, post:255, topic:3789"]
+Maybe not $50-100 UTXOs, but UTXOs worth a few thousand to tens of thousands of dollars are quite sensible and are still “small” today.
+[/quote]
+
+Is the goal for Bitcoin L1 to play in the same economic range as gold? Or is it for people all over the world to buy coffee on L1?
+
+If it’s the former, we’re arguing over a fee difference between secp256k1 and P521 that’s very small relative to a $10000 settlement.
+
+[quote="Franky, post:256, topic:3789"]
+[…] the ethos of bitcoin so far has typically been to let people (like myself) do what they want with their money […]
+[/quote]
+
+Sure. You can choose how to hold your coins. When you want to move them, you still have to pay for block space. If Bitcoin approaches gold’s scale and L1 fees rise enough, some small UTXOs will become effectively frozen with either curve. And we’ve seen how suddenly fees can jump when demand for block space surges, whatever Bitcoin’s price is doing.
+
+So again, should we design it for the coffee use case if we know it is an illusion?
+
+-------------------------
+
+hugomofn | 2026-12-26 23:54:15 UTC | #263
+
+[quote="Phlebas, post:262, topic:3789"]
+Is the goal for Bitcoin L1 to play in the same economic range as gold? Or is it for people all over the world to buy coffee on L1?
+
+[/quote]
+
+No one here is talking about making coffee payments on-chain. Framing this as "gold vs. coffee" is a false binary and a strawman.
+
+In practice, one of the key disagreements between the Waystone and Hashstone proposals is how they treat "small" holders and fee-sensitive use cases. Most "large" holders are much less fee-sensitive and will likely adopt the wallet default at minimum, which in both cases will likely be a (secp256k1 + P-521) hybrid, combined with a SHRINCS fallback.
+
+"Small" here is relative. It means UTXOs used for more frequent on-chain spending, or backing medium-to-high velocity L2 setups like Lightning channels and Ark pools. That could be hundreds or thousands of dollars, or more. Even in a "Bitcoin as gold" world, those use cases are far more fee-sensitive than cold storage vaults that move once a decade.
+
+With Waystone, if these users want P2MR and a PQ fallback, they have to pay for standalone P-521 (\~15-20% higher fees per single-sig spend, and even more for multisig/multi-input) or hybrid secp256k1 + P-521 (\~30-40% higher). Otherwise they just stay on legacy SegWit or Taproot with no fallback at all.
+
+With Hashstone, these users can move to standalone secp256k1 in P2MR with an optional PQ fallback, avoiding that extra signature overhead in the normal case.
+
+I also want to caution here, before we get too deep into the fee-sensitivity rabbit hole, that the disagreement isn't strictly about fees. I'm guilty of over-focusing on fees in my earlier comments too.
+
+Users might not want P-521, at least on day one, for practical or philosophical reasons. Plenty of cautious users will reasonably want to hold off on new crypto primitives until freshly adapted P-521 implementations across Bitcoin software and hardware signers are battle-tested for bugs and robustness (which could take months or years). That's much less of a day-one risk for a SHRINCS fallback leaf alongside secp256k1: you aren't exercising new signing code on every routine spend, and if a wallet bug shows up in SHRINCS, you can still sweep out via the battle-tested k1 path (whereas a P-521 bug on your main path can break normal spending right away). Under Waystone, those users are left stuck on legacy addresses without a SHRINCS fallback as a last resort, slowing down migration to P2MR overall.
+
+-------------------------
+
+Danblitz | 2026-12-26 23:46:24 UTC | #264
+
+[quote="hugomofn, post:263, topic:3789"]
+Users might not want P-521, at least on day one, for practical or philosophical reasons.
+
+[/quote]
+
+I can understand this point, but there are ways to mitigate, we should't get stuck on this. use a cold address approach, where you stay behind a hash, and a hot address only for small amounts. Use a 256/512 hibrid address if you don't trust 512, What kind of bugs you see, test with a small amount first.
+
+-------------------------
+
+dbcpcbla | 2026-12-26 23:59:25 UTC | #265
+
+[quote="hugomofn, post:263, topic:3789"]
+It means UTXOs used for more frequent on-chain spending, or backing medium-to-high velocity L2 setups like Lightning channels and Ark pools.
+
+[/quote]
+
+Frequent on-chan spends already have to absorb the variance in the fee market which is regularly a 2-3x intraday.
+
+Also, active UTXOs like this can be the last to migrate. They're in a position to monitor the risk and sweep to P2MR as attacks become economically viable for their UTXO size.
+
+[quote="hugomofn, post:263, topic:3789"]
+With Hashstone, these users can move to standalone secp256k1 in P2MR with an optional PQ fallback, avoiding that extra signature overhead in the normal case.
+
+[/quote]
+
+Hashstone itself adds a fee overhead for the P2MR vs P2TR. If you're a fee-sensitive UTXO, why pay that?
+
+-------------------------
+
+Franky | 2026-12-27 00:06:39 UTC | #266
+
+[quote="Phlebas, post:262, topic:3789"]
+So again, should we design it for the coffee use case if we know it is an illusion?
+
+[/quote]
+
+I did not mention coffee. "Coffee" was your reductio, not my use case. The coffee use case you keep mentioning is not equivalent to the use case for people and organizations with a need for self-sovereign transactions that I bring up.
+
+In fact, waiting hours for a low-fee transaction to confirm (as the self-sovereign individual might) is incompatible with the coffee use case. (A coffee buyer could just pay a slightly higher fee to return their money to themselves rather than the coffee sender, so no coffee vendor would reasonably accept L1 payments even today.)
+
+In the case of Proton Mail, they state:
+
+> The Lightning Network is a layer 2 scaling solution that is secured by Bitcoin. The idea is to open payment channels between nodes that are likely to transact frequently. Only the opening and closing states of the channel need to be saved to the blockchain; other transactions between the nodes are saved offchain by each node and cryptographically signed to prevent cheating. Nodes can also forward payments for other nodes that are not directly connected and collect a routing fee.
+>
+> Lightning transactions have several advantages over onchain transactions. First, it allows for instant settlement instead of waiting for 10-minute blocks to confirm. Second, it is more private because transactions are not saved to the blockchain forever. Finally, it tends to have lower transaction fees by avoiding onchain network fees for most transactions. All these advantages make Lightning better for Bitcoin payments.
+>
+> The challenge with Lightning is that self-custodial wallets, where each user runs a node that has their BTC in payment channels, is quite complex to operate. It also requires each user to pay at least one onchain fee to open a channel and potentially more onchain fees later to add or remove funds from the channel. As onchain fees increase, self-custodial Lightning will also be unaffordable for more and more individuals.
+>
+> This is why most Lightning users are on custodial wallets and rely on centralized services to manage the complexity and fees with economies of scale. At this point, Lightning looks more suitable for custodial services to transact with each other and not for the masses to use in a self-sovereign way.
+
+There has been some progress on self-custodial lightning in the last few years, albeit largely limited to relatively niche products. Accordingly, in June 2026, Proton tweeted:
+
+> Thank you for your support. Lightning support faces major regulatory, cost, and UX hurdles that we plan on overcoming in the future.
+
+https://x.com/ProtonSupport/status/2066751673897292223
+
+In other words, there are still unresolved trade-offs between L1 usages and Lightning usage, and some market participants are still deciding L1 has a better risk portfolio for them.
+
+In my cited example, Proton Mail is a free speech email service, doesn't want to face regulatory scrutiny and potentially get shut down over their use of Lightning. That's relevant today but not in a world where every cup of coffee is bought on Lightning. Such widespread adoption will only happen in a regulatory environment where merchants don't feel they may be penalized, prosecuted, or shut down for money transmission.
+
+In the meantime, we shouldn't design Bitcoin with safety rails and mandate use of seat belts and holding the handrails because:
+
+[quote="Phlebas, post:251, topic:3789"]
+Aren’t we fooling users if we give them the impression that keeping $100 on chain is a good idea,
+
+[/quote]
+
+i.e. my economically reasonable choices are something you think is socially harmful because it "fools" other users
+
+[quote="Phlebas, post:262, topic:3789"]
+if we know it is an illusion?
+
+[/quote]
+
+"Illusion" is simply the wrong word. Never at any time in Bitcoin's history have I paid at the fee level you describe above. My experience is real.
+
+Imposing rules at the consensus level that dictate which economic trade-offs users and organizations should make with their own coins is poor design. Users and organizations understand their own use cases better than anyone else. 
+
+The decision to include a standalone secp256k1 leaf alongside other upgraded leafs is a user-specific trade-off. We should not impose a rule at consensus that is today actually economically rational for some users such as myself for many reason. 
+
+But your rationale in particular (that allowing users to economically optimize will fool users into believing illusions like that it will be economic for the whole world to buy coffee on L1) should be rejected as illogical.
+
+-------------------------
+
+hugomofn | 2026-12-27 00:35:55 UTC | #267
+
+[quote="dbcpcbla, post:265, topic:3789"]
+Frequent on-chan spends already have to absorb the variance in the fee market which is regularly a 2-3x intraday.
+
+[/quote]
+
+Fee variance actually *amplifies* the fee-sensitivity problem, it doesn't make it go away. Transaction weight multiplies with the fee rate, so carrying 15-40% extra signature weight hurts more during a 2-3x intraday spike, not less.
+
+[quote="dbcpcbla, post:265, topic:3789"]
+Also, active UTXOs like this can be the last to migrate. They’re in a position to monitor the risk and sweep to P2MR as attacks become economically viable for their UTXO size.
+
+[/quote]
+
+Waiting until attacks become economically viable is a bad plan. It pushes everyone into an emergency migration all at once during peak congestion. And L2 setups like Lightning channels or Ark pools aren't simple single-owner UTXOs you can just sweep overnight. Migrating them requires counterparty coordination and protocol upgrades.
+
+[quote="dbcpcbla, post:265, topic:3789"]
+Hashstone itself adds a fee overhead for the P2MR vs P2TR. If you’re a fee-sensitive UTXO, why pay that?
+
+[/quote]
+
+Because fee-sensitivity isn't all-or-nothing. They want a fallback option in the face of uncertainty if secp256k1/ECC gets broken classically or via quantum. Paying a modest overhead to get P2MR + a SHRINCS fallback is a very different trade-off than being forced onto standalone P-521 or a secp256k1 + P-521 hybrid.
+
+-------------------------
+
+dbcpcbla | 2026-12-27 01:28:11 UTC | #268
+
+[quote="hugomofn, post:267, topic:3789"]
+Fee variance actually *amplifies* the fee-sensitivity problem, it doesn’t make it go away.
+
+[/quote]
+
+I don't mean it makes it go away. I mean UTXOs (or use cases) which are that sensitive to fees have not been well catered for by Bitcoin.
+
+[quote="hugomofn, post:267, topic:3789"]
+Waiting until attacks become economically viable is a bad plan. It pushes everyone into an emergency migration all at once during peak congestion.
+
+[/quote]
+
+I'm talking narrowly about lower-value high velocity UTXOs which I believe the P2MR + bare secp256k1 fee argument is focused on. Not everyone :slight_smile:
+
+[quote="hugomofn, post:267, topic:3789"]
+And L2 setups like Lightning channels or Ark pools aren’t simple single-owner UTXOs you can just sweep overnight. Migrating them requires counterparty coordination and protocol upgrades.
+
+[/quote]
+
+Both of these protocols have exposed pubkeys AFAIK? P2MR + bare secp256k1 doesn't achieve any additional security unless you have high trust in your counterparties.
+
+-------------------------
+
+hugomofn | 2026-12-27 02:45:02 UTC | #269
+
+[quote="dbcpcbla, post:268, topic:3789"]
+I don’t mean it makes it go away. I mean UTXOs (or use cases) which are that sensitive to fees have not been well catered for by Bitcoin.
+
+[/quote]
+
+Fee-sensitive use cases have real demand today *despite* fee volatility. Using volatility as an excuse to make them permanently costlier makes no sense.
+
+> I'm talking narrowly about lower-value high velocity UTXOs which I believe the P2MR + bare secp256k1 fee argument is focused on. Not everyone :slight_smile:
+
+That's still backwards. Lower-value UTXOs are the ones that get priced out first during a panic fee spike, so telling them to wait until the last minute is a bad plan. (Telling anyone to wait until the last minute is just bad advice in general.)
+
+> Both of these protocols have exposed pubkeys AFAIK? P2MR + bare secp256k1 doesn't achieve any additional security unless you have high trust in your counterparties.
+
+I've seen Waystone proponents make this mistake everywhere, and it's a category error.
+
+Sharing pubkeys with known counterparties is a completely different risk model from exposing them permanently on-chain to the whole world (like Taproot or P2PK). On top of that, P2MR still gives those UTXOs a SHRINCS fallback leaf, so it *does* add security.
+
+-------------------------
+
+uNetworkingAB | 2026-12-27 03:57:40 UTC | #270
+
+What about you add a note in the Waystone spec. that secp256k1 could be added back as a standalone signature if information regarding its suspected weakening is released and deemed a non-issue, as a nod to Hashtone and a shot at reaching understanding?
+
+-------------------------
+
+hugomofn | 2026-12-27 07:55:21 UTC | #271
+
+[quote="hugomofn, post:249, topic:3789"]
+**Short-term price volatility does NOT matter. Confidence lost CAN be regained. What’s with the doomsday pessimism? I honestly don’t get it.**
+
+[/quote]
+
+I want to elaborate on this point a bit. There seems to be a deep, underlying fear among the Waystone proponents: **the mistaken idea that once confidence in a hard monetary asset is lost, it can never be regained.** That explains the fervent desire to "protect" Bitcoin at all costs, even if it harms some segments of Bitcoin users.
+
+Let's walk through the "worst case" scenario. Suppose a fraction of Bitcoin suddenly becomes vulnerable to theft. Millions of coins get stolen overnight and dumped on the open market.
+
+It doesn't even have to be standalone-secp256k1 users in P2MR who get targeted. In fact, that's very unlikely. As we debated above, most high-value UTXOs won't use standalone secp256k1 in P2MR even if something like Hashstone activates. The narrative that Bitcoin is inherently insecure because it allowed standalone secp256k1 doesn't hold up. The coins actually at risk would be a tiny fraction of total supply: just the standalone-secp256k1 users who leaked pubkeys or reused addresses (a minority within a minority). Meanwhile, much more secure options would already exist and be widely used.
+
+In reality, the coins most likely to cause this "disaster" are Satoshi's coins.
+
+In that scenario, people panic, exit Bitcoin, and the Bitcoin experiment is over.
+
+How realistic is this scenario?
+
+To answer this, we can look at gold, the other hard monetary asset. **Has gold ever suffered a major loss of confidence, where everyday people, markets, or states walked away from it, and what happened afterward?**
+
+* **1260s-1360s (Yuan Dynasty China):** Rulers mandated paper money and banned gold and silver coins. Once money printing caused hyperinflation, people rejected the paper and went back to hard metals.
+* **1716-1720 (France):** During John Law's boom, ordinary citizens lined up on their own to trade gold and silver for paper banknotes and shares, seeing metal as slow and outdated. When the bubble popped, the public rushed straight back to gold and silver.
+* **1850s (Western Europe):** The California and Australian gold rushes caused a huge supply surge. Economists warned gold was ruined as money, and Belgium and the Netherlands demonetized it. Within two decades, Europe reversed course onto the Classical Gold Standard.
+* **1920s-1974 (United States):** In the roaring 1920s, everyday Americans largely ignored gold in favor of booming stocks and bank credit, while Keynes mocked it as a "barbarous relic." After the 1929 crash, the public scrambled back into gold so hard that the government banned private ownership for 41 years. Once legalized again during 1970s inflation, demand came roaring back.
+* **1921-1991 (Soviet Union):** Lenin mocked gold as fit for "public toilets," and the state confiscated private holdings. Post-Soviet Russia later flipped into one of the world's largest central bank gold buyers.
+* **1950-2002 (China):** Private gold ownership was banned for half a century. After opening the Shanghai Gold Exchange in 2002, China quickly became the world's largest physical gold market.
+* **1963-1990 (India):** The government tightly restricted private gold ownership for nearly 30 years. After repealing the rules in 1990, legal demand surged back.
+* **1971-1976 (Global / US & IMF):** After Nixon cut the dollar's link to gold, the US Treasury and IMF auctioned off reserves to demonetize it, and gold dropped nearly 50%. Four years later it hit $850/oz.
+* **1980-2001 (Global):** Through a 20-year bear market (\~70% drop) and the 1990s tech boom, everyday investors ditched gold as a dead relic. Western central banks joined in: Canada sold almost everything, and the UK sold half at \~$275/oz. After 2008, both retail buyers and central banks poured back in.
+* **2013-2015 (Global):** After a \~45% crash from its 2011 peak, everyday and institutional investors dumped gold ETFs en masse while chasing stocks, declaring gold dead again. Within a decade, gold hit new all-time highs.
+
+Notice that the 1850s gold rushes, 1970s Treasury/IMF auctions, and 1990s central bank sell-offs are direct parallels to Satoshi's coins getting dumped on the open market. In each case, a huge, unexpected source of supply suddenly became available for sale, and gold still absorbed the shock and recovered. Once quantum-safe outputs exist and secure most of the value, a legacy ECC break is just a one-time supply shock, not a failure of the upgraded protocol.
+
+If anything, the events above show that **a "loss of confidence" is to be expected, not once but multiple times.** People will disregard a hard monetary asset on its way up, again and again and again. Trying to prevent it is futile.
+
+Monetary confidence is not a fragile spell that breaks once and dies forever. People return to hard money whenever its sound properties beat the alternatives.
+
+Protocol design requires a super long-term view of the network. Price shocks and "loss of confidence" episodes will happen either way. Better to zoom out, give users good options, and trust the market to figure it out.
+
+-------------------------
+
+panicfarm | 2026-12-27 07:45:58 UTC | #272
+
+[quote="hugomofn, post:271, topic:3789"]
+* trade gold and silver for paper banknotes and shares, seeing metal as slow and outdated.
+[/quote]
+
+The equivalent of a cryptography compromise of Bitcoin would be if gold suddenly started to rust or chemically decay. This cannot happen.
+
+-------------------------
+
+hugomofn | 2026-12-27 08:12:09 UTC | #273
+
+[quote="panicfarm, post:272, topic:3789"]
+The equivalent of a cryptography compromise of Bitcoin would be if gold suddenly started to rust or chemically decay. This cannot happen.
+
+[/quote]
+
+False equivalence. Gold cannot upgrade. Because Bitcoin can upgrade to stronger cryptography, a legacy signature scheme breaking is equivalent to a one-time supply shock (the coins left behind get stolen and sold), not the asset itself decaying.
+
+The true equivalent to “gold rusting” would be something like proving P = NP: showing there is no such thing as a one-way function, so neither digital signatures nor [Proof-of-Work](https://medium.com/bitcoin-tech-talk/the-anatomy-of-proof-of-work-98c85b6f6667) can exist (Proof-of-Work collapsing to No Work). Thankfully, that doesn't seem to be true.
+
+-------------------------
+
+Phlebas | 2026-12-27 08:35:34 UTC | #274
+
+[quote="hugomofn, post:263, topic:3789"]
+Most “large” holders are much less fee-sensitive
+[/quote]
+
+Well, that’s exactly my point. We’ve known since the early days of Bitcoin that L1 can’t scale to handle everyone’s small payments.
+
+> […] as a reserve currency for banks that issue their own digital cash. Most Bitcoin transactions will occur between banks, to settle net transfers.
+
+[Hal Finney, December 30, 2010](https://bitcointalk.org/index.php?topic=2500.msg34211#msg34211)
+
+[quote="Franky, post:266, topic:3789"]
+The decision to include a standalone secp256k1 leaf alongside other upgraded leafs is a user-specific trade-off.
+[/quote]
+
+I’d say it’s a use case specific trade off. Cheap self sovereign L1 spends can make sense when block space is cheap but the curve is not your enemy. It is just that Bitcoin cannot scale for this use case. So now we’re going to actively lower the security floor of the new output type to accommodate that?
+
+-------------------------
+
+hugomofn | 2026-12-27 09:08:55 UTC | #275
+
+[quote="Phlebas, post:274, topic:3789"]
+We’ve known since the early days of Bitcoin that L1 can’t scale to handle everyone’s small payments.
+
+[/quote]
+
+You keep arguing against a strawman. Nobody here is saying the base layer is used for buying coffee or can scale for everyone's small payments.
+
+"Small" is relative, and this isn't just about cheap on-chain payments. Even if Bitcoin is mostly a settlement layer, higher fees still hurt L2s.
+
+Reposting my point from above:
+
+> "Small" here is relative. It means UTXOs used for more frequent on-chain spending, or backing medium-to-high velocity L2 setups like Lightning channels and Ark pools. That could be hundreds or thousands of dollars, or more. Even in a "Bitcoin as gold" world, those use cases are far more fee-sensitive than cold storage vaults that move once a decade.
+
+—-
+
+[quote="Phlebas, post:274, topic:3789"]
+So now we’re going to actively lower the security floor of the new output type to accommodate that?
+
+[/quote]
+
+It's actually the opposite. You are forcing a bad choice: stay on legacy addresses with no PQ fallback, including Taproot with its naked pubkeys, or migrate to costlier, more complex hybrids in P2MR. Instead of letting users match their setup to their UTXO size and risk profile, you end up pushing more people into worse security setups.
+
+Also, "security floor" is a misnomer. Waystone isn’t actually enforcing security at the protocol layer. If people plug in dummy or hot keys for their hybrids (for example, on hardware that doesn't support the new curve), you can't stop them. All you do is add unnecessary complexity and cost to the network.
 
 -------------------------
 

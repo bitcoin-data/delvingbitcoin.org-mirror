@@ -203,3 +203,57 @@ I don't think we can achieve non-consuming spending-path invalidation while pres
 
 -------------------------
 
+conicalflask | 2026-12-26 11:59:57 UTC | #9
+
+I'm a fan of the concept, just as an aside, it seems such a construct could enable universal opt-in replay protection [previously discussed](https://delvingbitcoin.org/t/universal-opt-in-replay-protection/2792/), by predicating that OP_UTXOEXISTS on a chain-exclusive coinbase UTXO `100 (preferably much lower)>N>=6` blocks deep, at the cost of an intermediate UTXO with different spend paths for each chain (and one without such a condition, for safety).
+
+-------------------------
+
+JeremyRubin | 2026-12-26 17:10:02 UTC | #10
+
+It doesn't really break monotonicity, if implemented properly (e.g., verify semantic, with an Annex or OP_RETURN making the dependencies clear) any more than a reorg with an output getting spent differently breaks monotonicity.
+
+I think you can prove equivalence formally wrt monotonicity...
+
+Usually when we think about monotonicity, it's not that transactions cannot break given different sets of transactions (within 100 blocks given spendable coinbases...), it's that they don't automatically break. For example, expiring timelocks.
+
+-------------------------
+
+moonsettler | 2026-12-26 20:27:35 UTC | #11
+
+[quote="shesek, post:6, topic:3995"]
+This seems like a generally useful construction…
+[/quote]
+
+No doubt. But would you rely on it for the security of your coins?
+
+-------------------------
+
+shesek | 2026-12-27 02:36:00 UTC | #12
+
+[quote="shesek, post:6, topic:3995"]
+say, an honeypot UTXO that once stolen (for any reason, like a wrench attack, not necessarily a curve break) forces your main stash to go through a different spend path (slower, pre-designated destinations etc)
+
+[/quote]
+
+That example actually has some pretty terrible privacy properties: not only you'd be linking all your fast-path vault spends together, you'd also be tipping off attackers that the honeypot UTXO is (likely) being used as such
+
+[quote="moonsettler, post:11, topic:3995"]
+No doubt. But would you rely on it for the security of your coins?
+
+[/quote]
+
+Not sure I follow, you mean for revoking vault spend paths? Or as a NUMS tripwire? why wouldn't it be reliable?
+
+-------------------------
+
+moonsettler | 2026-12-27 03:00:04 UTC | #13
+
+[quote="shesek, post:12, topic:3995"]
+Not sure I follow, you mean for revoking vault spend paths? Or as a NUMS tripwire? why wouldn’t it be reliable?
+[/quote]
+
+I meant the second. If you control the UTXOs in question, then that's a whole different story.
+
+-------------------------
+
