@@ -18,13 +18,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-12-19T19:28:54.604Z",
-  "last_posted_at": "2026-12-22T17:57:21.628Z",
-  "posts_count": 4,
-  "reply_count": 1,
-  "like_count": 7,
-  "views": 275,
+  "last_posted_at": "2026-12-27T15:28:29.094Z",
+  "posts_count": 5,
+  "reply_count": 2,
+  "like_count": 8,
+  "views": 330,
   "participant_count": 2,
-  "word_count": 3292,
+  "word_count": 3565,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -55,7 +55,7 @@
         "username": "arbedout",
         "name": "arbedout",
         "avatar_template": "/user_avatar/delvingbitcoin.org/arbedout/{size}/2489_2.png",
-        "post_count": 3
+        "post_count": 4
       },
       {
         "id": 50,

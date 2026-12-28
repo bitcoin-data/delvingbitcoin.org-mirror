@@ -4674,3 +4674,306 @@ Also, "security floor" is a misnomer. Waystone isn’t actually enforcing securi
 
 -------------------------
 
+AdamISZ | 2026-12-27 10:48:12 UTC | #276
+
+I'm curious about the Waystone authors and proponents answer to this question:
+
+Are you concerned that there exists an attack vector, if the Waystone perspective wins out:
+
+Once the precedent has been established that a combination of large corporations (specifically but not only the AI frontier labs) with government three letter agencies' advice (not backed by any public information; just warnings/advice) is sufficient to *move away*[1] from a specific algorithm ... then it is entirely possible that that "pipeline" could be used to surreptitiously attack Bitcoin. Also it can be attacked in two different ways: by convincing it to use a backdoored algorithm, but also by crippling its functionality such that it will never be practically useful at large scales (uh, maybe; anyway insert your own variant).
+
+Obviously for this question to be meaningful I have to argue that Hashstone doesn't represent the same precedent, a claim that exists, but is weak. My reason for supporting the latter is I want this to be a hedge, not a fix, even if 'fix' seems more likely correct, partly because of the above and partly to make sure as many people as possible are onboard.
+
+[1] obviously a big chunk of what we've been arguing about is what this "move away" bit really means; so treat this more political question as mostly orthogonal to that argument.
+
+-------------------------
+
+panicfarm | 2026-12-27 13:29:46 UTC | #277
+
+I will make it more precise:
+
+Gold stored before the date X may rust and decay when left alone.
+
+You can optionally move it to a different storage, where it may or may not rust.
+
+Hashstone and removal of tripwire don't help this narrative.
+
+-------------------------
+
+Danblitz | 2026-12-27 15:58:06 UTC | #278
+
+In your historical situations it took 20 - 40 years for people to go back to gold.
+People can't wait 40 years for btc confidence to come back, they will follow the fork that is cryptographically secure. There is also the fairness issue, why reward a corporation billions when didn't participated with anything to the btc network, I don't want to be exit liquidity for the likes of Antropic and IBM, no matter how much history and principles you bullshit me with. 
+
+I would say if Satoshi wants to keep his coins he better be moving them, otherwise it means he doesn't care about btc, he moved on as he said he would.
+
+-------------------------
+
+KaixuanZ | 2026-12-27 17:13:11 UTC | #279
+
+I agree with your concerns. I think the reason is that there is limited information, and we made different assumptions and therefore had different conclusions.
+
+What about adding tripwire for the k1 only spending path? I would support hashstone with tripwire because it addresses your concerns and also provides incentives for PQC migration. If needed we can also add tripwire for p521. 
+
+To be honest I think tripwire is a great idea and we may reconsider adopting it. Now we are arguing “yes” or “no” on k1 only spending path, and tripwire can be a middle ground where both sides reach consensus
+
+-------------------------
+
+AntoineP | 2026-12-27 19:12:58 UTC | #280
+
+[quote="AdamISZ, post:276, topic:3789"]
+I’m curious about the Waystone authors and proponents answer to this question:
+[/quote]
+
+Speaking for myself, yes i do believe consensus malleability is a substantial concern.[^1] However as i [wrote in response to you](https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980/37) in the "fog of war" thread i also believe trust in the security of secp256k1 currently underpins long term trust in Bitcoin, and the erosion of that trust leaves us with only bad options on the table:
+
+[quote="AntoineP, post:37, topic:3980"]
+That being said, we need to keep in mind that there are no good options here. We have good reasons to believe the security of secp256k1 may already be severely weakened, or may be very soon. Rushing the economy to migrate to secp521r1 without definitive proof is far from ideal, but we cannot count on an attacker to kindly provide us with that proof while leaving us enough time to deploy a soft fork and have the vast majority of users migrate before confidence in the system collapses.
+
+One may argue we should stay on secp256k1, but i think @real-or-random made a compelling case against this in [his post](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588). Others may argue we should instead migrate to secp256k1+secp521r1, as discussed above. But ultimately, we need to pick *something*. Any option is a gamble, which is forced on us by external factors.
+
+I believe the worst outcome would be for Bitcoin to become systemically vulnerable to a break of *either* curve, whether through a persistently incomplete migration of economic activity or through a migration output type that encourages the creation of pseudo-migrated outputs vulnerable to either break. We would fail to address the existing systemic risk, and introduce a new one on top.
+[/quote]
+
+And this concern is not specific to Waystone. *Any* soft fork under these circumstances comes at some cost to confidence in the long-term stability of Bitcoin's consensus rules. Uncertainty truly is the enemy of consensus.
+
+[quote="AdamISZ, post:276, topic:3789"]
+Obviously for this question to be meaningful I have to argue that Hashstone doesn’t represent the same precedent, a claim that exists, but is weak. My reason for supporting the latter is I want this to be a hedge, not a fix, even if ‘fix’ seems more likely correct, partly because of the above and partly to make sure as many people as possible are onboard.
+[/quote]
+
+Far from being a hedge, i believe this approach increases the likelihood of the worst outcome i described above: Bitcoin becoming systemically vulnerable to a break of *either* curve.
+
+I believe our main point of contention really is whether the security of secp256k1 underpins long term trust in Bitcoin, i.e. whether erosion of the trust in that security is a systemic risk for Bitcoin.
+
+[^1]: I previously wrote in [this post](https://antoinep.com/posts/softforks/) "politically as much as technically, consensus is the most important feature of Bitcoin and we must be very careful in risking it". I still believe it, now more than ever.
+
+-------------------------
+
+dplusplus1024 | 2026-12-27 22:23:54 UTC | #281
+
+Yes I like the two tripwire idea, one for K1 and one for R1. Casey Rodamor [suggested this on X](https://x.com/rodarmor/status/2134521558463033724).
+
+-------------------------
+
+hugomofn | 2026-12-27 23:24:28 UTC | #282
+
+[quote="hugomofn, post:271, topic:3789"]
+Monetary confidence is not a fragile spell that breaks once and dies forever. People return to hard money whenever its sound properties beat the alternatives.
+
+[/quote]
+
+One more point: trying to prevent a "loss of confidence" assumes you can actually isolate *market causality*.
+
+Is the current price drop caused by fear of Bitcoin's cryptography breaking, or by excessive leverage and thin liquidity?
+
+Protocol devs playing macroeconomists is a terrible, terrible idea.
+
+-------------------------
+
+hugomofn | 2026-12-28 02:07:19 UTC | #283
+
+[quote="Danblitz, post:278, topic:3789"]
+In your historical situations it took 20 - 40 years for people to go back to gold. People can’t wait 40 years for btc confidence to come back
+
+[/quote]
+
+Thank you for publicly admitting your high-time-preference thinking. (Also, those 20 - 40 year stretches were government bans. Actual market shocks recovered much faster. E.g. after the 1970s Treasury/IMF auctions, gold recovered in 4 years.)
+
+[quote="Danblitz, post:278, topic:3789"]
+they will follow the fork that is cryptographically secure.
+
+[/quote]
+
+Waystone is not more "cryptographically secure" than Hashstone. Hashstone gives users the exact same upgraded security options, without the bans and mandates. Meanwhile, Waystone can neither force migration or hybrid usage at the protocol layer, nor stop Satoshi's coins from moving.
+
+What activating something like Waystone WILL signal is that (a) Bitcoin consensus can impose bans based on rumors, fear, and unverified timelines, and (b) protocol devs will bend consensus rules to manage market sentiment and short-term "loss of confidence" instead of focusing on the long term.
+
+Both are terrible precedents that show Bitcoin is weak and can be manipulated.
+
+[quote="panicfarm, post:277, topic:3789"]
+I will make it more precise:
+
+Gold stored before the date X may rust and decay when left alone.
+
+[/quote]
+
+That's still a flawed analogy. As I noted above, a legacy signature scheme breaking isn't equivalent to “gold rusting”, but more like a one-time supply shock, not permanent decay of the asset.
+
+Even if I grant your bad analogy for the sake of argument, "gold stored before date X may rust" already includes Satoshi's coins. Compared to that, the coins of standalone-secp256k1 P2MR users that could actually "rust" (leaked pubkeys or reused addresses) will be a minority within a minority.
+
+[quote="panicfarm, post:277, topic:3789"]
+You can optionally move it to a different storage, where it may or may not rust.
+
+[/quote]
+
+That doesn't hold up either. You can't enforce "cannot rust" at the protocol layer even with Waystone:
+
+(a) Migration is still optional. You can't force users off legacy addresses, nor can you force everyone onto a hybrid or PQ leaf even under Waystone.
+(b) Legacy coins that never move (including Satoshi's) remain exposed regardless.
+
+[quote="panicfarm, post:277, topic:3789"]
+Hashstone and removal of tripwire don’t help this narrative.
+
+[/quote]
+
+Managing a "narrative" is not the protocol's job, for the reasons stated above.
+
+-------------------------
+
+panicfarm | 2026-12-28 07:25:55 UTC | #284
+
+[quote="hugomofn, post:283, topic:3789"]
+but more like a one-time supply shock, not permanent decay of the asset.
+[/quote]
+
+You are conflating market supply with property rights and owners' expectations. Leaving old gold securely hidden does guarantee that it will not decay, very different from P2PK outputs with their private keys securely hidden: after an ECC break, they get stolen, even though the private key was secure. Without disabling ECC, the theft isn't a one-time closed historical event, any newly created standalone secp256k1 output stays vulnerable indefinitely.
+
+[quote="hugomofn, post:283, topic:3789"] Compared to that, the coins of standalone-secp256k1 P2MR users that could actually “rust” (leaked pubkeys or reused addresses) will be a minority within a minority. [/quote]
+
+It isn't limited to leaked pubkeys or reused addresses. If or when a mempool-speed ECC breaks exist (curve precomputation), *every* standalone-secp256k1 P2MR output is vulnerable the moment the owner tries to spend. *You* may think the ECC break does not exist, or it is not short-range (requires hours), I am of a different opinion about the security guarantees Bitcoin requires, before it can be called "digital gold".
+
+[quote="hugomofn, post:283, topic:3789"] You can’t enforce “cannot rust” at the protocol layer even with Waystone: (a) Migration is still optional. You can’t force users off legacy addresses, nor can you force everyone onto a hybrid or PQ leaf even under Waystone. (b) Legacy coins that never move (including Satoshi’s) remain exposed regardless. [/quote]
+
+I already wrote *"You can **optionally** move it to a different storage"* - nobody is talking about forcing Satoshi to migrate. The question is what guarantees the `bc1z` destination provides.
+
+P2MR can't check at output creation whether a Merkle tree contains a working SHRINCS leaf (new Waystone without Tripwire allows bare P-521 and even dummy-key secp256k1). The Tripwire still enforced two things Waystone and Hashstone throw away: 
+1. once ECC broke and triggered it, `bc1z` coins couldn't be **stolen** via ECC leaves
+2.  the threat of ECC leaf being disabled in the future forced wallets to actually ship a working SHRINCS backup path rather than shipping ECC-only `bc1z` indefinitely. 
+
+Without it (especially with Hashstone adding bare `secp256k1`) `bc1z` stops being post ECC safe indicator and turns into "maybe it rusts, maybe it doesn't."
+
+-------------------------
+
+Phlebas | 2026-12-28 08:10:26 UTC | #285
+
+[quote="hugomofn, post:275, topic:3789"]
+“Small” is relative, and this isn’t just about cheap on-chain payments. Even if Bitcoin is mostly a settlement layer, higher fees still hurt L2s.
+[/quote]
+
+Really, that 20% difference will hurt? What will hurt is **in-bounds theft** if `secp256k1` fails.
+And by the way I have not seen any L2s that are not centralized and will scale for these small payments. This stuff just doesn't scale, this has been known since the beginning. Anybody claiming otherwise is selling snake oil.
+
+[quote="hugomofn, post:275, topic:3789"]
+Also, “security floor” is a misnomer. Waystone isn’t actually enforcing security at the protocol layer. If people plug in dummy or hot keys for their hybrids (for example, on hardware that doesn’t support the new curve), you can’t stop them. All you do is add unnecessary complexity and cost to the network.
+[/quote]
+
+Really? If that is the "security floor" for you, I will leave it at that.
+
+-------------------------
+
+hugomofn | 2026-12-28 10:30:15 UTC | #286
+
+[quote="panicfarm, post:284, topic:3789"]
+You are conflating market supply with property rights and owners’ expectations.
+
+[/quote]
+
+A Tripwire supporter talking about defending property rights. You cannot make this stuff up.
+
+A Tripwire that invalidates previously valid spend paths WILL freeze some coins. So much for property rights.
+
+[quote="panicfarm, post:284, topic:3789"]
+Without disabling ECC, the theft isn’t a one-time closed historical event, any newly created standalone secp256k1 output stays vulnerable indefinitely.
+
+[/quote]
+
+[quote="panicfarm, post:284, topic:3789"]
+It isn’t limited to leaked pubkeys or reused addresses. If or when a mempool-speed ECC breaks exist (curve precomputation), *every* standalone-secp256k1 P2MR output is vulnerable the moment the owner tries to spend. *You* may think the ECC break does not exist, or it is not short-range (requires hours), I am of a different opinion about the security guarantees Bitcoin requires, before it can be called “digital gold”.
+
+[/quote]
+
+False.
+
+(a) As long as users don't reuse addresses or leak pubkeys, their secp256k1 pubkeys stay hidden behind a hash. No quantum computer can steal those coins unless the owner chooses to spend via the secp256k1 leaf.
+
+(b) **A mempool-speed quantum computer won't appear out of thin air**. There will be plenty of signs along the way (including *actually factoring 21*). Once signs of practicality show up, wallets and users will move away from standalone secp256k1 immediately and migrate via the SHRINCS fallback.
+
+(c) Before worrying about standalone secp256k1 users in P2MR (whose UTXOs are likely small value anyway), worry about Satoshi's coins. They are several orders of magnitude larger.
+
+[quote="panicfarm, post:284, topic:3789"]
+The Tripwire still enforced two things Waystone and Hashstone throw away
+
+[/quote]
+
+There's no use debating Tripwire here. It isn't part of Waystone, and this is the Waystone thread.
+
+-------------------------
+
+AdamISZ | 2026-12-28 10:34:16 UTC | #287
+
+[quote="AntoineP, post:280, topic:3789"]
+Far from being a hedge, i believe this approach increases the likelihood of the worst outcome i described above: Bitcoin becoming systemically vulnerable to a break of *either* curve.
+[/quote]
+
+But how does including a curve as an option in an output type make *Bitcoin* systemically vulnerable? It seems like we need to define terms. Let me take a stab at defining 'systemic risk':
+
+(1) 'systemic risk': a non-negligible probability event that causes very substantial damage to the system's ability to function
+
+(2) 'systemic risk': a non-negligible probability event that harms a plurality of its users
+
+I guess I could make other variants that emphasized a bit more quantitatively, somehow, because a change that adds 1 byte to everyone's signatures might 'damage' everyone but not be meaningful.
+
+Now it is already the case that people choose to use bitcoin today in many different ways. Some corner or subset of that usage might suddenly, unexpectedly be unsafe, which would be terrible. You *could* call that systemic risk but that probably isn't the right term if the damage is isolated to that fraction of users. I think this illustrates that "does it matter if the fraction of users is large or small?" depends on the dynamics of what introduces the risk:
+
+Suppose in 2020 some paper gets published that effectively proves that .. I don't know, p2sh addresses are uniquely weak for some bizarre reason. If as engineers we/you knew about that risk in advance, it would be correct to warn everyone to move off p2sh urgently. If everyone had been warned (bit problematic for coins at rest, suppose the risk is only active spending) and some *chose* not to heed the warning, that would not, in my view, have been a systemic risk. The option to be safe existed and was made abundantly clear. Those that chose to not follow it lost money, let's say. Price turbulence is possible but because the option for safety exists, systemic risk?: No.
+
+The same applies here. Suppose hashstone activates; suppose after 12 months the percentage of usages is 10% bare 256k1 and 90% everything else (though we won't be able to measure cleanly ofc).
+
+The fact that 10% (or if it helps the argument say 70%; it doesn't actually matter) get "hit", despite extensive and even aggressive warnings from the community that that output type is not safe is not, to me, a systemic risk [1].
+
+A good example to me of a properly systemic risk is: 1/ SHA2 break 2/ break of all ECC. [2]
+
+What is *your* definition of systemic risk? I just made up mine, because I wanted to actually investigate this idea.
+
+[1] Going off what @sipa has said in this thread and earlier mailing list threads etc. I can see that *he* thinks systemic risk can come from the instability of the pressure to freeze or somehow change consensus w.r.t. large amounts of stealing, so that this design is focused on preventing that. The main reason I doubt this logic is because by far the biggest chunk and most controversial "freeze debate" is the old bare p2pk coins. There seems to me zero chance of someone pushing a freeze type fork in an environment of people's coins getting stolen that were clearly advised not to use the less secure option (say a bare 256k1 in the new output type). Same honestly for taproot; anyone who cared could have moved off taproot already. All the existing p2pk coins mean that there is no avoiding a mass stealing event if the curve breaks; it's *going* to happen; the new P2MR coins will be a footnote. As I believe @ajtowns said somewhere in this morass of threads, this isn't really the job of consensus rules/ soft forks to figure out.
+
+[2] The second one is interesting because I think if bitcoin still works theoretically but is too costly to use at scale, then, admittedly it's a grey area, but it's nearly a full breaking of what bitcoin is according to my definition; and this categorization is wobbly because new crypto techniques might make other primitives more efficient. So, not clear cut.
+
+-------------------------
+
+panicfarm | 2026-12-28 10:48:22 UTC | #288
+
+Your argument stacks four best-case assumptions: 
+
+that `secp256k1` can only fall to slow, publicly visible quantum progress rather than a fast classical covert AI break (with a curve-wide precomputation, enabling mempool-speed recovery in the worst case); 
+
+that AI progress on asymmetric cryptography would stop at whatever has already been discovered; 
+
+that standalone-`secp256k1` P2MR outputs will all ship with a working SHRINCS fallback, 
+
+or that those UTXOs will somehow be "small value anyway."
+
+That isn't a risk model fit for digital gold.
+
+Separately, an opt-in spend rule on new outputs isn't confiscation at all - though agreed Tripwire is out of scope in this thread. I'll leave it there.
+
+-------------------------
+
+conicalflask | 2026-12-28 11:22:36 UTC | #289
+
+[quote="panicfarm, post:288, topic:3789"]
+that standalone-`secp256k1` P2MR outputs will all ship with a working SHRINCS fallback,
+
+[/quote]
+
+If you're concerned about people using p2mr with secp256k1-only spend paths without a SHRINCS fallback, preventing their use of secp256k1 on p2mr isn't going to get them to use p2mr with a SHRINCS fallback.
+
+**A SHRINCS fallback is only a real security feature if you're making the assumption that people will avoid leaking their main-path public keys.** If you need to exercise the fallback, your main spend path has been compromised. Whether that's P521 or 256k1 is irrelevant, and if your public keys are exposed in this scenario, you're in a race against the clock. If your public keys *aren't* exposed, it makes literally no difference how your main path was secured.
+
+[quote="panicfarm, post:288, topic:3789"]
+or that those UTXOs will somehow be “small value anyway.”
+
+That isn’t a risk model fit for digital gold.
+
+[/quote]
+
+It might not be a risk *you* are willing to take, but if it's a risk the people who actually own the Bitcoin in question are willing to take, it's *none of your business*. Bitcoin is not 'digital gold'. Bitcoin is more scarce than gold, but it's also programmable, highly liquid, permissionless *currency*. It's also easier to secure than any signficant amount of physical gold (yes, even if you occasionally might need to move it).
+
+Those who simply want to stack sats, and not spend, are barely relevant to this discussion. They'll be able to choose SHRINCS under Waystone or Hashstone (or any similar proposal we evenutally settle on). They might choose to incude a P521 (or even 256k1) spend path, but if they are overwhelmingly just receiving coins, and not transacting regularly SHRINCS on their main path (including stateful) becomes more attractive.
+
+Those who use Bitcoin as currency already make security tradeoffs for an improved experience using Bitcoin as currency. See: lightning. It's none of your business what security tradeoffs other people choose to take for their own coins and thankfully, we don't need your permission. That's the whole point.
+
+All for opt-in tripwires (or something which achieves roughly the same goals).
+
+-------------------------
+

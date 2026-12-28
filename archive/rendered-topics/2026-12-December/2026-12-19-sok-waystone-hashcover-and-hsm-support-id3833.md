@@ -174,3 +174,23 @@ My hunch is that the commercial demand for "post-quantum, post-AI" signature alg
 
 -------------------------
 
+arbedout | 2026-12-27 19:23:34 UTC | #5
+
+A Christmas update:
+
+I've had multiple engineers from large custodians reach out to discuss their employers tentative plans. None of them agreed to be mentioned publicly due to opsec concerns, so I'll summarize the responses here:
+
+1. Everyone that's reached out so far is using HSMs from Thales or Entrust.
+
+2. There's little to no hope amongst respondees of HSM manufacturer support for any non-ECDSA Bitcoin signing algorithms, as although billions of dollars of UTXOs are being secured by these HSMS, that doesn't translate to any increased revenues for the vendors, and thus there is no real way to incentivize or pressure them into supporting Bitcoin-specific signing algorithms
+
+3. Both Thales and Entrust have mechanisms for running custom code; Entrust has [CodeSafe](https://www.entrust.com/products/hsm/codesafe), a "secure application development toolkit that provides the capability to create and execute security-sensitive applications within the protected boundary of a... nShield HSM", while Thales has [Functionality Modules](https://thalesdocs.com/gphsm/luna/7/docs/network/Content/admin_hsm/fms/fms.htm), which "consist of your own custom-developed code, loaded and operating within the logical and physical security of an... HSM as part of the HSM firmware."
+
+4. Adding support for SHRINCS is anticipated to be significantly more complicated than adding support for a new set of SLH-DSA parameters.
+
+5. No agreement yet on whether they'll be working on adding support for Schnorr-based secp521r1 or SHRINCS, only that the mechanism they'll be using will be their manufacturers supported methods for loading custom code onto the HSM.
+
+6. No concerns about FIPS certification.
+
+-------------------------
+

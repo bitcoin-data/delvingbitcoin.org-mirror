@@ -13,9 +13,9 @@
   "reply_to_post_number": 61,
   "quote_count": 1,
   "incoming_link_count": 2,
-  "reads": 29,
-  "readers_count": 28,
-  "score": 15.8,
+  "reads": 41,
+  "readers_count": 40,
+  "score": 17.6,
   "yours": false,
   "topic_id": 3980,
   "topic_slug": "waystone-in-the-fog-of-war",
@@ -54,9 +54,15 @@
   "excerpt": "That\u2019s not true, code is cheap now. \n\nI don\u2019t even know what you are arguing for, but I do recognize the LLM self confident, self assured gaslighting tone.",
   "truncated": true,
   "post_url": "/t/waystone-in-the-fog-of-war/3980/62",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "-1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

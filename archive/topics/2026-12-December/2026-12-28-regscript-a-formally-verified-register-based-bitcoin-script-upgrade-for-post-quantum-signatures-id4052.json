@@ -1,0 +1,69 @@
+{
+  "id": 4052,
+  "title": "RegScript: A formally verified, register-based Bitcoin Script upgrade for post-quantum signatures",
+  "fancy_title": "RegScript: A formally verified, register-based Bitcoin Script upgrade for post-quantum signatures",
+  "slug": "regscript-a-formally-verified-register-based-bitcoin-script-upgrade-for-post-quantum-signatures",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-28T00:50:40.135Z",
+  "last_posted_at": "2026-12-28T01:04:05.481Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 8,
+  "views": 167,
+  "participant_count": 2,
+  "word_count": 1255,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 224,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 224,
+      "username": "JeremyRubin",
+      "name": "Jeremy Rubin",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png"
+    },
+    "last_poster": {
+      "id": 48,
+      "username": "moonsettler",
+      "name": "moonsettler",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+    },
+    "participants": [
+      {
+        "id": 48,
+        "username": "moonsettler",
+        "name": "moonsettler",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 224,
+        "username": "JeremyRubin",
+        "name": "Jeremy Rubin",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/jeremyrubin/{size}/264_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -4462,3 +4462,59 @@ It is deeply irrational imo to block this safety improving update in order to *p
 
 -------------------------
 
+rgrant | 2026-12-27 13:18:52 UTC | #258
+
+[quote="shinobi, post:254, topic:3835"]
+Ultimately your entire reply implicitly paints a narrative that users are incapable of learning or adapting to *anything* new in any way. If that is the framing that you are starting from then I don’t see how any productive conversation is to be had, as literally any change requiring any shift of UX, user behavior, or steps a user must take to spend something, is unacceptable and for some reason beyond the mental capacity of the typical user.
+
+[/quote]
+
+Okay, that's a lesson in defensive writing interpretations(!), when ironically my purpose was to point out the unclear instructions on the prototype, and how someone else's read of the situation could lead them to model the risks incorrectly (if they had not read the prior BIPs and the full proposals).
+
+I am saying yes, having unusable spend paths does not put the address at risk.  Users (through their wallets) do pick the branch at spend time.  As a result, adding a secp256k1 branch does not make the whole Merkle tree (ie. the address) a theft risk.  This is so obvious to most readers of Delving that I can see how you looked for another implicit point.
+
+I really meant my contribution to be purely productive conversation about improving technical writing - not outlining what is acceptable and unacceptable - so I would like to point out that your interpretation also suggests trust is going down and tensions are going up.
+
+I made a suggestion about how a Hashstone wallet "should" handle its UX if the ECC mathpocalypse turns out real, and I do think an informed nudge there is a no-brainer.  Maybe that was distracting from the point.
+
+Lastly, I took the shown screen to be a setup-time screen, rather than a spend-time screen.  I would expect the spend-time screen to have a "select non-default signature method" widget.
+
+-------------------------
+
+rgrant | 2026-12-27 13:27:01 UTC | #259
+
+[quote="ekzyis, post:251, topic:3835"]
+and then discuss whether we should add a standalone secp256k1 leaf
+
+[/quote]
+
+We could have tried this if we did a soft fork every 6 months for the last six years, which would have created trust that Bitcoin wants forward-thinking engineering.  But ossification means that only the most existential of forks are possible.
+
+In that interpretation, by saying "let's do this part later", you are merely saying, "I don't want to do this part at all".
+
+-------------------------
+
+gmaxwell | 2026-12-27 13:40:35 UTC | #260
+
+at the very least no one should be saying "do it later" without being precise about under which criteria they, themselves, would vigorously support it later.  Without that it's just a conflict avoidant way of telling the other party to jog off.
+
+-------------------------
+
+KaixuanZ | 2026-12-27 17:30:39 UTC | #261
+
+What if hashstone can give a criteria of disabling k1 only spending path in future? I would support hashstone if a criteria can be given.
+
+For example, hashstone plus tripwire for k1 only spending path. Or also add tripwire for p521 spending path if people are concerned about its safety. The tripwire can be either opt-out or opt-in
+
+-------------------------
+
+gmaxwell | 2026-12-28 04:20:48 UTC | #262
+
+I think most hashstone fans are okay with, even supportive of, opt in tripwires, but they have a lot more engineering surface and thus more political risk.  Like ... NUMS tripwire is obvious but arguably never trips, miner-does stuff tripwire just sounds like a terrible incentive to lobby sometimes-absentee miners to disable stuff for no good reason (with a minor potential conflict of interest in terms of driving up fee pressure).  
+
+A nums disable is at least evidence that the attack is somehow "worth it" for worthless outputs.  I think no one would advocate for K1 in the spec (even as a hybrid! though they might want a second unrelated curve as a hybrid!) if a nums break existed today for K1.  In any case, opt in is also about preserving confidence against sabotage and protecting middle ground usage (e.g. no "opt in" is likely desirable for k1 in a multifactor script where other factors already guarantee more secure cryptosystems)
+
+Once you're out of NUMS disabling... different users would rightfully have different key tolerances, if the security story becomes stable at 2^85 fully costed non-amortizable per key bitops that implies a certain energy cost so even though you could argue that it's "broken" with an attack at that level,  keys with a value a tiny fraction of that are as economically safe as anything else in Bitcoin.
+
+-------------------------
+

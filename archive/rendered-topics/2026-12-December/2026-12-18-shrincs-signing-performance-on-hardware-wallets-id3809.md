@@ -96,3 +96,24 @@ What is your approach for managing and maintaining the stateful leaf counter ove
 
 -------------------------
 
+FoundationKen | 2026-12-27 19:37:54 UTC | #5
+
+Hi, I am caching it persistently in flash storage (Passport has 64GB of total flash).  Because of the available space, multiple keys and larger trees are no issue for this device to store the caches.
+
+For managing state, we have a Magic Backup system that allows each app to save state to a specific folder in its private storage space and have that metadata encrypted and backed up to the cloud so that if you later restore it, the state will be restored.  This goes through our QuantumLink Bluetooth connection to your mobile device and to the Foundation servers.
+
+We haven't implemented this to full product level yet, of course, since all of these algos still proposals, but we will need to handle the possibility that a user restores a backup after making a new transaction, but before that new index metadata has been backed up.  A couple of ways to handle this:
+
+* On restore, always assume that the next n indexes are tainted and increment the index by n
+* Ignore the XMSS spend path on restore and require signing with SLH-DSA and suggest rotating to a new key so the user can go back to cheaper XMSS signatures.
+
+Multiple devices are really the biggest concern, and there is no bulletproof solution that I can see except forcing SLH-DSA on restore.  Even then, a user can just install the same seed on another wallet and accidentally reuse an index.  There is going to have to be education.
+
+I can put the repo up shortly to share the code.  It is preliminary, and mostly AI-generated just to see what was possible, but should give you the gist.
+
+We will reimplement once proposals are finalized.
+
+Ken
+
+-------------------------
+

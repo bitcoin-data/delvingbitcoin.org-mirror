@@ -7,15 +7,15 @@
   "cooked": "<p>What about you add a note in the Waystone spec. that secp256k1 could be added back as a standalone signature if information regarding its suspected weakening is released and deemed a non-issue, as a nod to Hashtone and a shot at reaching understanding?</p>",
   "post_number": 270,
   "post_type": 1,
-  "posts_count": 270,
+  "posts_count": 284,
   "updated_at": "2026-12-27T03:57:40.464Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 0,
-  "reads": 24,
-  "readers_count": 23,
-  "score": 4.8,
+  "incoming_link_count": 1,
+  "reads": 55,
+  "readers_count": 54,
+  "score": 31.0,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "What about you add a note in the Waystone spec. that secp256k1 could be added back as a standalone signature if information regarding its suspected weakening is released and deemed a non-issue, as a nod to Hashtone and a shot at reaching understanding?",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "What about you add a note in the Waystone spec. that secp256k1 could be added back as a standalone signature if information regarding its suspected weakening is released and deemed a non-issue, as a nod to Hashtone and a shot at reaching understanding?",
   "truncated": true,
   "post_url": "/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/270",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

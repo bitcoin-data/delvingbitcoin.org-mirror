@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"dbcpcbla\" data-post=\"268\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/dbcpcbla/48/3319_2.png\" class=\"avatar\"> dbcpcbla:</div>\n<blockquote>\n<p>I don\u2019t mean it makes it go away. I mean UTXOs (or use cases) which are that sensitive to fees have not been well catered for by Bitcoin.</p>\n</blockquote>\n</aside>\n<p>Fee-sensitive use cases have real demand today <em>despite</em> fee volatility. Using volatility as an excuse to make them permanently costlier makes no sense.</p>\n<blockquote>\n<p>I\u2019m talking narrowly about lower-value high velocity UTXOs which I believe the P2MR + bare secp256k1 fee argument is focused on. Not everyone <img src=\"https://delvingbitcoin.org/images/emoji/twitter/slight_smile.png?v=16\" title=\":slight_smile:\" class=\"emoji\" alt=\":slight_smile:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>\n</blockquote>\n<p>That\u2019s still backwards. Lower-value UTXOs are the ones that get priced out first during a panic fee spike, so telling them to wait until the last minute is a bad plan. (Telling anyone to wait until the last minute is just bad advice in general.)</p>\n<blockquote>\n<p>Both of these protocols have exposed pubkeys AFAIK? P2MR + bare secp256k1 doesn\u2019t achieve any additional security unless you have high trust in your counterparties.</p>\n</blockquote>\n<p>I\u2019ve seen Waystone proponents make this mistake everywhere, and it\u2019s a category error.</p>\n<p>Sharing pubkeys with known counterparties is a completely different risk model from exposing them permanently on-chain to the whole world (like Taproot or P2PK). On top of that, P2MR still gives those UTXOs a SHRINCS fallback leaf, so it <em>does</em> add security.</p>",
   "post_number": 269,
   "post_type": 1,
-  "posts_count": 270,
+  "posts_count": 284,
   "updated_at": "2026-12-27T02:45:02.093Z",
   "reply_count": 0,
   "reply_to_post_number": 268,
   "quote_count": 1,
-  "incoming_link_count": 3,
-  "reads": 26,
-  "readers_count": 25,
-  "score": 20.2,
+  "incoming_link_count": 4,
+  "reads": 56,
+  "readers_count": 55,
+  "score": 61.2,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"dbcpcbla, post:268, topic:3789\"]\nI don\u2019t mean it makes it go away. I mean UTXOs (or use cases) which are that sensitive to fees have not been well catered for by Bitcoin.\n\n[/quote]\n\nFee-sensitive use cases have real demand today *despite* fee volatility. Using volatility as an excuse to make them permanently costlier makes no sense.\n\n> I'm talking narrowly about lower-value high velocity UTXOs which I believe the P2MR + bare secp256k1 fee argument is focused on. Not everyone :slight_smile:\n\nThat's still backwards. Lower-value UTXOs are the ones that get priced out first during a panic fee spike, so telling them to wait until the last minute is a bad plan. (Telling anyone to wait until the last minute is just bad advice in general.)\n\n> Both of these protocols have exposed pubkeys AFAIK? P2MR + bare secp256k1 doesn't achieve any additional security unless you have high trust in your counterparties.\n\nI've seen Waystone proponents make this mistake everywhere, and it's a category error.\n\nSharing pubkeys with known counterparties is a completely different risk model from exposing them permanently on-chain to the whole world (like Taproot or P2PK). On top of that, P2MR still gives those UTXOs a SHRINCS fallback leaf, so it *does* add security.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "Fee-sensitive use cases have real demand today despite fee volatility. Using volatility as an excuse to make them permanently costlier makes no sense. \n\nI\u2019m talking narrowly about lower-value high velocity UTXOs which I believe the P2MR + bare secp256k1 fee argument is focused on. Not everyone &hellip;",
   "truncated": true,
   "post_url": "/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/269",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 2
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

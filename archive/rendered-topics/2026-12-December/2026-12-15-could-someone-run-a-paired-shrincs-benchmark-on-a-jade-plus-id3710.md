@@ -21,3 +21,9 @@ Bruce
 
 -------------------------
 
+nicholaslewis | 2026-12-27 21:54:45 UTC | #2
+
+Keeping the baseline and candidate on one Jade Plus unit is what would matter for me, since the cross-compiled stack frame numbers only tell us about code size, not real signing cost. I’m weighing a hardware wallet for personal use and came across [Trezor Safe 3 Solar Gold Review: Crypto Hardware Wallet with Secure Element](https://ratethepick.com/product/trezor-safe-3-crypto-hardware-wallet-solar-gold), but your benchmark is about timing discipline, not features. For the UXMSS comparison, will you reset the device between the checkpoint-on and checkpoint-off runs so the first signature after restart is measured the same way each time?
+
+-------------------------
+

@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"uNetworkingAB\" data-post=\"255\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/unetworkingab/48/3091_2.png\" class=\"avatar\"> uNetworkingAB:</div>\n<blockquote>\n<p>Don\u2019t you think a reasonable compromise could be to allow Waystone as first upgrade and then wait for information regarding the (highly suspected) weakening of secp256k1 and if that information is not detrimental, aim to add back standalone secp256k1 to bc1z wallets?</p>\n<p>That sounds very reasonable and makes Hashstone basically an add-on to Waystone that can be activated later on when we have more information?</p>\n</blockquote>\n</aside>\n<p>No, I don\u2019t think it sounds reasonable at all. Or perhaps more accurately: I don\u2019t think it sounds <em>plausible</em>.</p>\n<p>Hashstone is a superset of Waystone. Anyone who wants the latter, has it, in this proposal.</p>\n<p>The alternative is to vaguely wave hands and say \u2018oh we could add different leaf types later, or maybe different output types for other people\u2019s preferences\u2019.</p>\n<p>This ignores the reality of consensus updates on Bitcoin: they are almost impossibly hard to get through, and for very good reason. This specific time is a very, very special time: almost no one is arguing that we can\u2019t or shouldn\u2019t make a soft fork update, now.</p>\n<p>It is deeply irrational imo to block this safety improving update in order to <em>prevent</em> some subset of people from using bare secp256k1 leaves in an upgraded-security output.</p>",
   "post_number": 257,
   "post_type": 1,
-  "posts_count": 256,
+  "posts_count": 261,
   "updated_at": "2026-12-27T10:30:08.681Z",
   "reply_count": 0,
   "reply_to_post_number": 255,
   "quote_count": 1,
-  "incoming_link_count": 0,
-  "reads": 2,
-  "readers_count": 1,
-  "score": 0.4,
+  "incoming_link_count": 2,
+  "reads": 50,
+  "readers_count": 49,
+  "score": 65.0,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"uNetworkingAB, post:255, topic:3835\"]\nDon\u2019t you think a reasonable compromise could be to allow Waystone as first upgrade and then wait for information regarding the (highly suspected) weakening of secp256k1 and if that information is not detrimental, aim to add back standalone secp256k1 to bc1z wallets?\n\nThat sounds very reasonable and makes Hashstone basically an add-on to Waystone that can be activated later on when we have more information?\n[/quote]\n\nNo, I don't think it sounds reasonable at all. Or perhaps more accurately: I don't think it sounds *plausible*.\n\nHashstone is a superset of Waystone. Anyone who wants the latter, has it, in this proposal.\n\nThe alternative is to vaguely wave hands and say 'oh we could add different leaf types later, or maybe different output types for other people's preferences'.\n\nThis ignores the reality of consensus updates on Bitcoin: they are almost impossibly hard to get through, and for very good reason. This specific time is a very, very special time: almost no one is arguing that we can't or shouldn't make a soft fork update, now.\n\nIt is deeply irrational imo to block this safety improving update in order to *prevent* some subset of people from using bare secp256k1 leaves in an upgraded-security output.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 3
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,20 @@
   "excerpt": "No, I don\u2019t think it sounds reasonable at all. Or perhaps more accurately: I don\u2019t think it sounds plausible. \nHashstone is a superset of Waystone. Anyone who wants the latter, has it, in this proposal. \nThe alternative is to vaguely wave hands and say \u2018oh we could add different leaf types later, o&hellip;",
   "truncated": true,
   "post_url": "/t/hashstone-hashcover-p-521/3835/257",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 3
+    },
+    {
+      "id": "-1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

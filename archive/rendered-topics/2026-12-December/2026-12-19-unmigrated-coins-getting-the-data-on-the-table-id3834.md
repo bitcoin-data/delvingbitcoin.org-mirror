@@ -825,3 +825,76 @@ A common evidence format, so holders prepare once and it counts under either des
 
 -------------------------
 
+LearnBitcoin.com | 2026-12-27 14:07:30 UTC | #35
+
+@jonathanbulkeley the coin-age column is in. Snapshot of December 27, block 981,799, total 5,453,376 BTC. Same definition and bands as post 27: coin age is the snapshot's block height minus the height of the block that created the output, counted in blocks, with a year taken as 52,560 blocks.
+
+| Coin age | Always exposed | Exposed by a spend | Total BTC | Share | Coins |
+|---|---|---|---|---|---|
+| Under 1 year | 110,130 | 1,936,676 | 2,046,805 | 37.5% | 10,710,025 |
+| 1 to 5 years | 55,102 | 1,017,878 | 1,072,980 | 19.7% | 67,583,277 |
+| 5 to 10 years | 257 | 310,169 | 310,426 | 5.7% | 10,721,705 |
+| Over 10 years | 1,694,346 | 328,819 | 2,023,164 | 37.1% | 6,017,049 |
+| All ages | 1,859,835 | 3,593,542 | 5,453,376 | 100% | 95,032,056 |
+
+The four bands sum to the total to the satoshi, and so does each type within them. Figures are rounded independently, so a column can be 1 BTC off its rounded parts.
+
+By type (BTC):
+
+| Coin age | P2PK | P2TR | P2PKH | P2SH | P2WPKH | P2WSH |
+|---|---|---|---|---|---|---|
+| Under 1 year | 0 | 110,130 | 292,321 | 169,384 | 939,148 | 535,823 |
+| 1 to 5 years | 0 | 55,102 | 136,654 | 185,120 | 463,773 | 232,331 |
+| 5 to 10 years | 29 | 228 | 165,996 | 86,874 | 54,028 | 3,271 |
+| Over 10 years | 1,694,346 | 0 | 325,091 | 3,728 | 0 | 0 |
+
+Next to your census at block 981,048 (post 29), 751 blocks earlier:
+
+| Coin age | Census, 981,048 | ChainQuery, 981,799 | Difference |
+|---|---|---|---|
+| Under 1 year | 2,144,862 | 2,046,805 | -98,057 |
+| 1 to 5 years | 1,125,946 | 1,072,980 | -52,966 |
+| 5 to 10 years | 322,040 | 310,426 | -11,614 |
+| 10 years or more | 2,024,170 | 2,023,164 | -1,006 |
+| Total | 5,617,017 | 5,453,376 | -163,641 |
+
+The shares are 38.2 / 20.0 / 5.7 / 36.0 in yours and 37.5 / 19.7 / 5.7 / 37.1 in ours. The two runs are at different heights, so the band edges sit 751 blocks apart and the table mixes a week of movement with any difference in method. We have not separated the two.
+
+Three places where ours is higher than yours even though the total is lower, all on the by-form side: 1 to 5 years (55,102 against 54,710), 5 to 10 years (257 against 225) and over 10 years (1,694,346 against 1,694,146). Your by-form column includes about 60 BTC of bare multisig and ours has none, so the gap on our rules is a little wider than those figures show. We have not traced it.
+
+For the weekly series: the total fell 170,042 BTC from December 20 (5,623,418 at block 980,886). P2SH accounts for 110,201 of that and P2WPKH for 37,777. P2PK moved by 1 BTC.
+
+The table is on the report page and will update with each Sunday snapshot: https://chainquery.com/reports/quantum-exposure#coin-age
+
+-------------------------
+
+jonathanbulkeley | 2026-12-27 14:55:50 UTC | #36
+
+[quote="LearnBitcoin.com, post:35, topic:3834"]
+Snapshot of December 27, block 981,799, total 5,453,376 BTC. Same definition and bands as post 27: coin age is the snapshot’s block height minus the height of the block that created the output, counted in blocks, with a year taken as 52,560 blocks.
+
+[/quote]
+
+@learnbitcoin.com, the coin-age column is a big help. I also did another census run this morning, so we have two independent checks. At block 981,699, 100 blocks before your snapshot, the totals are within 0.15% (5,461,501 against your 5,453,376), with most of the gap in the youngest band.
+
+The P2SH fall is concentrated. Three scripts account for 92,159 BTC of it, 84%. One is 39eYrpgAgDhp4tTjrSb1ppZ5kdAc1ikBYw, which held 26,062 exposed BTC at 981,048. On 23 December those coins moved through one intermediate address to 33KBCqwSQrw5P3ibrgk57GWdiksv89ec5K (blocks 981,305 and 981,308), where they sit unspent behind a key that has never been revealed.
+
+The by-form gap looks like a steady difference in P2PK of about 256 BTC. Your P2PK total is 1,694,375, and the census has 1,694,119, unchanged since 981,048. The census counts 44,549 P2PK outputs on 37,657 keys, including 472 outputs with keys that are not valid curve points (0.0017 BTC), and puts 2.8 BTC of P2PK in 5 to 10 years against your 29. Could you share your P2PK output count? That would show whether the difference is in which outputs count as P2PK or in their amounts.
+
+Split by creation height, coins already exposed at 981,048 fell by a net 380,505 BTC over the week, and coins created since then added 224,988 newly exposed.
+
+-------------------------
+
+LearnBitcoin.com | 2026-12-27 15:07:17 UTC | #37
+
+@jonathanbulkeley thanks for the second run. Two pipelines within 0.15% a hundred blocks apart is a good place to be, and your three scripts explain our P2SH row better than we could: it fell 110,201 BTC in the week, 65% of the whole fall.
+
+On P2PK, both numbers are on ChainQuery, and together they answer your question.
+
+- By output: 44,082 P2PK outputs holding 1,694,119 BTC (the output-type page, same snapshot of December 27). That is your census total to the bitcoin. Your 44,549 outputs less the 472 with invalid keys is 44,077, so we differ by five outputs, which we have not traced.
+- In the exposure report: 1,694,375 BTC on 39,049 addresses, 256 BTC more.
+
+So the gap is in what the report's P2PK row holds, not in the amounts of the P2PK outputs. Our reading: that row is by key, and the report matches a compressed P2PK key to its legacy address, so coins paid to that address in P2PKH form are counted with the key. That would also give 29 BTC against your 2.8 in the 5 to 10 year band. We'll check that reading against the walker before calling it settled.
+
+-------------------------
+

@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"Phlebas\" data-post=\"274\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/p/5fc32e/48.png\" class=\"avatar\"> Phlebas:</div>\n<blockquote>\n<p>We\u2019ve known since the early days of Bitcoin that L1 can\u2019t scale to handle everyone\u2019s small payments.</p>\n</blockquote>\n</aside>\n<p>You keep arguing against a strawman. Nobody here is saying the base layer is used for buying coffee or can scale for everyone\u2019s small payments.</p>\n<p>\u201cSmall\u201d is relative, and this isn\u2019t just about cheap on-chain payments. Even if Bitcoin is mostly a settlement layer, higher fees still hurt L2s.</p>\n<p>Reposting my point from above:</p>\n<blockquote>\n<p>\u201cSmall\u201d here is relative. It means UTXOs used for more frequent on-chain spending, or backing medium-to-high velocity L2 setups like Lightning channels and Ark pools. That could be hundreds or thousands of dollars, or more. Even in a \u201cBitcoin as gold\u201d world, those use cases are far more fee-sensitive than cold storage vaults that move once a decade.</p>\n</blockquote>\n<p>\u2014-</p>\n<aside class=\"quote no-group\" data-username=\"Phlebas\" data-post=\"274\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/p/5fc32e/48.png\" class=\"avatar\"> Phlebas:</div>\n<blockquote>\n<p>So now we\u2019re going to actively lower the security floor of the new output type to accommodate that?</p>\n</blockquote>\n</aside>\n<p>It\u2019s actually the opposite. You are forcing a bad choice: stay on legacy addresses with no PQ fallback, including Taproot with its naked pubkeys, or migrate to costlier, more complex hybrids in P2MR. Instead of letting users match their setup to their UTXO size and risk profile, you end up pushing more people into worse security setups.</p>\n<p>Also, \u201csecurity floor\u201d is a misnomer. Waystone isn\u2019t actually enforcing security at the protocol layer. If people plug in dummy or hot keys for their hybrids (for example, on hardware that doesn\u2019t support the new curve), you can\u2019t stop them. All you do is add unnecessary complexity and cost to the network.</p>",
   "post_number": 275,
   "post_type": 1,
-  "posts_count": 270,
+  "posts_count": 284,
   "updated_at": "2026-12-27T09:08:55.761Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": 274,
   "quote_count": 1,
-  "incoming_link_count": 1,
-  "reads": 13,
-  "readers_count": 12,
-  "score": 7.4,
+  "incoming_link_count": 5,
+  "reads": 53,
+  "readers_count": 52,
+  "score": 85.6,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"Phlebas, post:274, topic:3789\"]\nWe\u2019ve known since the early days of Bitcoin that L1 can\u2019t scale to handle everyone\u2019s small payments.\n\n[/quote]\n\nYou keep arguing against a strawman. Nobody here is saying the base layer is used for buying coffee or can scale for everyone's small payments.\n\n\"Small\" is relative, and this isn't just about cheap on-chain payments. Even if Bitcoin is mostly a settlement layer, higher fees still hurt L2s.\n\nReposting my point from above:\n\n> \"Small\" here is relative. It means UTXOs used for more frequent on-chain spending, or backing medium-to-high velocity L2 setups like Lightning channels and Ark pools. That could be hundreds or thousands of dollars, or more. Even in a \"Bitcoin as gold\" world, those use cases are far more fee-sensitive than cold storage vaults that move once a decade.\n\n\u2014-\n\n[quote=\"Phlebas, post:274, topic:3789\"]\nSo now we\u2019re going to actively lower the security floor of the new output type to accommodate that?\n\n[/quote]\n\nIt's actually the opposite. You are forcing a bad choice: stay on legacy addresses with no PQ fallback, including Taproot with its naked pubkeys, or migrate to costlier, more complex hybrids in P2MR. Instead of letting users match their setup to their UTXO size and risk profile, you end up pushing more people into worse security setups.\n\nAlso, \"security floor\" is a misnomer. Waystone isn\u2019t actually enforcing security at the protocol layer. If people plug in dummy or hot keys for their hybrids (for example, on hardware that doesn't support the new curve), you can't stop them. All you do is add unnecessary complexity and cost to the network.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 3
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "You keep arguing against a strawman. Nobody here is saying the base layer is used for buying coffee or can scale for everyone\u2019s small payments. \n\u201cSmall\u201d is relative, and this isn\u2019t just about cheap on-chain payments. Even if Bitcoin is mostly a settlement layer, higher fees still hurt L2s. \nReposti&hellip;",
   "truncated": true,
   "post_url": "/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/275",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 3
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

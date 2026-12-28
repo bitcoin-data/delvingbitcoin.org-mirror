@@ -7,15 +7,15 @@
   "cooked": "<p>I think the frontier AI companies are trying to seem like their models are a danger in as many ways as they can so they can draw regulation so as to get themselves a moat if not outright nationalization.</p>\n<p>That\u2019s not to say we shouldn\u2019t do anything \u2013 any single signing system is one math zero day away from breaking, and p2mr solves the single point of failure there. And there is a lot more ability to explore most things from many different angles now than before.</p>\n<p>We\u2019d probably save ourselves from narrative issues by just deciding on a single path or two forward \u2013 many people do prefer the ignorant comfort of doing things \u201cthe right way\u201d as prescribed, and the idea of there being uncertainty could well make them consider the security worrisome.</p>\n<p>But I\u2019d rather an honest flexibility than the lie that people can just do what is recommended and be 100% safe. That sort of mentality is where you get things like the Coldcard fiasco.</p>\n<p>The world is full of uncertainty. No reason to pretend otherwise.</p>",
   "post_number": 12,
   "post_type": 1,
-  "posts_count": 12,
+  "posts_count": 13,
   "updated_at": "2026-12-26T21:54:56.723Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": 11,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 8,
-  "readers_count": 7,
-  "score": 1.6,
+  "reads": 16,
+  "readers_count": 15,
+  "score": 23.2,
   "yours": false,
   "topic_id": 3867,
   "topic_slug": "bitcoin-quantum-upgrade",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "I think the frontier AI companies are trying to seem like their models are a danger in as many ways as they can so they can draw regulation so as to get themselves a moat if not outright nationalization.\n\nThat's not to say we shouldn't do anything -- any single signing system is one math zero day away from breaking, and p2mr solves the single point of failure there. And there is a lot more ability to explore most things from many different angles now than before.\n\nWe'd probably save ourselves from narrative issues by just deciding on a single path or two forward -- many people do prefer the ignorant comfort of doing things \"the right way\" as prescribed, and the idea of there being uncertainty could well make them consider the security worrisome. \n\nBut I'd rather an honest flexibility than the lie that people can just do what is recommended and be 100% safe. That sort of mentality is where you get things like the Coldcard fiasco.\n\nThe world is full of uncertainty. No reason to pretend otherwise.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "I think the frontier AI companies are trying to seem like their models are a danger in as many ways as they can so they can draw regulation so as to get themselves a moat if not outright nationalization. \nThat\u2019s not to say we shouldn\u2019t do anything \u2013 any single signing system is one math zero day awa&hellip;",
   "truncated": true,
   "post_url": "/t/bitcoin-quantum-upgrade/3867/12",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

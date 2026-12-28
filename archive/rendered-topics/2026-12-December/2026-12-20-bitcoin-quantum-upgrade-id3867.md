@@ -222,3 +222,21 @@ The world is full of uncertainty. No reason to pretend otherwise.
 
 -------------------------
 
+Michael18 | 2026-12-27 17:37:53 UTC | #13
+
+Exactly. That "honest flexibility" framing is the whole point.
+
+Opt-in first, no preemptive segregation.
+
+We don't need a prescribed path or protocol-level borders to prepare for quantum:
+
+• Real defense vs. illusion: P-521 won't stop a quantum computer—it only diversifies against a classical zero-day. Only hash-based schemes (like SHRINCS) are actually PQ. What matters is having the P2MR rails ready so users can migrate voluntarily based on their own risk profile and fee tolerance.
+
+• The political risk of Waystone: Even without a freeze today, segregating old outputs sets a precedent and lays the groundwork for a future freeze under the guise of an emergency, hurting immutability and fungibility.
+
+• Satoshi's coins: Even under Waystone, moving them would be a massive market shock. The real goal is giving active users a tested exit ramp without breaking Bitcoin's social contract.
+
+Waiting for 'proof' is risky, but forcing adoption is too. Build the escape hatch now and leave the choice to users.
+
+-------------------------
+

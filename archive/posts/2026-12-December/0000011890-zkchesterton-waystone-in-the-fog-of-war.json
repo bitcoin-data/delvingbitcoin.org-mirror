@@ -13,9 +13,9 @@
   "reply_to_post_number": 58,
   "quote_count": 1,
   "incoming_link_count": 0,
-  "reads": 40,
-  "readers_count": 39,
-  "score": 8.0,
+  "reads": 44,
+  "readers_count": 43,
+  "score": 23.6,
   "yours": false,
   "topic_id": 3980,
   "topic_slug": "waystone-in-the-fog-of-war",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"AntoineP, post:58, topic:3980\"]\n\u201cI like pancakes\u201d\n\n\u201cSo you hate waffles?\u201d\n\n[/quote]\n\nCome on man...\nThis is is a completely serious and sensible rhetorical question to ask in this discussion, and one that I might add I have yet to get a single person in Waystone camp to give a non-dodging answer to.\n\nIt's a simple question: would you feel comfortable making that public recommendation and if so how can you justify that given the assumptions of the larger proposal?\n\nIf you have a good answer to it I would greatly appreciate you telling me what it is.\n\n\n[quote=\"AntoineP, post:58, topic:3980\"]\nFor all we know it may threaten all EC and P-521 may itself become weak a few years down the road.\n\n[/quote]\n\nWould seem to imply you are at least somewhat sympathetic to the position of saying the maximally responsible thing to do is to assume all naked EC pubs as unsafe.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "Come on man\u2026\nThis is is a completely serious and sensible rhetorical question to ask in this discussion, and one that I might add I have yet to get a single person in Waystone camp to give a non-dodging answer to. \nIt\u2019s a simple question: would you feel comfortable making that public recommendation&hellip;",
   "truncated": true,
   "post_url": "/t/waystone-in-the-fog-of-war/3980/59",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

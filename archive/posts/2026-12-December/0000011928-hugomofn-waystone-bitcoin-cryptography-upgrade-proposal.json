@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"hugomofn\" data-post=\"249\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/h/f0a364/48.png\" class=\"avatar\"> hugomofn:</div>\n<blockquote>\n<p><strong>Short-term price volatility does NOT matter. Confidence lost CAN be regained. What\u2019s with the doomsday pessimism? I honestly don\u2019t get it.</strong></p>\n</blockquote>\n</aside>\n<p>I want to elaborate on this point a bit. There seems to be a deep, underlying fear among the Waystone proponents: <strong>the mistaken idea that once confidence in a hard monetary asset is lost, it can never be regained.</strong> That explains the fervent desire to \u201cprotect\u201d Bitcoin at all costs, even if it harms some segments of Bitcoin users.</p>\n<p>Let\u2019s walk through the \u201cworst case\u201d scenario. Suppose a fraction of Bitcoin suddenly becomes vulnerable to theft. Millions of coins get stolen overnight and dumped on the open market.</p>\n<p>It doesn\u2019t even have to be standalone-secp256k1 users in P2MR who get targeted. In fact, that\u2019s very unlikely. As we debated above, most high-value UTXOs won\u2019t use standalone secp256k1 in P2MR even if something like Hashstone activates. The narrative that Bitcoin is inherently insecure because it allowed standalone secp256k1 doesn\u2019t hold up. The coins actually at risk would be a tiny fraction of total supply: just the standalone-secp256k1 users who leaked pubkeys or reused addresses (a minority within a minority). Meanwhile, much more secure options would already exist and be widely used.</p>\n<p>In reality, the coins most likely to cause this \u201cdisaster\u201d are Satoshi\u2019s coins.</p>\n<p>In that scenario, people panic, exit Bitcoin, and the Bitcoin experiment is over.</p>\n<p>How realistic is this scenario?</p>\n<p>To answer this, we can look at gold, the other hard monetary asset. <strong>Has gold ever suffered a major loss of confidence, where everyday people, markets, or states walked away from it, and what happened afterward?</strong></p>\n<ul>\n<li><strong>1260s-1360s (Yuan Dynasty China):</strong> Rulers mandated paper money and banned gold and silver coins. Once money printing caused hyperinflation, people rejected the paper and went back to hard metals.</li>\n<li><strong>1716-1720 (France):</strong> During John Law\u2019s boom, ordinary citizens lined up on their own to trade gold and silver for paper banknotes and shares, seeing metal as slow and outdated. When the bubble popped, the public rushed straight back to gold and silver.</li>\n<li><strong>1850s (Western Europe):</strong> The California and Australian gold rushes caused a huge supply surge. Economists warned gold was ruined as money, and Belgium and the Netherlands demonetized it. Within two decades, Europe reversed course onto the Classical Gold Standard.</li>\n<li><strong>1920s-1974 (United States):</strong> In the roaring 1920s, everyday Americans largely ignored gold in favor of booming stocks and bank credit, while Keynes mocked it as a \u201cbarbarous relic.\u201d After the 1929 crash, the public scrambled back into gold so hard that the government banned private ownership for 41 years. Once legalized again during 1970s inflation, demand came roaring back.</li>\n<li><strong>1921-1991 (Soviet Union):</strong> Lenin mocked gold as fit for \u201cpublic toilets,\u201d and the state confiscated private holdings. Post-Soviet Russia later flipped into one of the world\u2019s largest central bank gold buyers.</li>\n<li><strong>1950-2002 (China):</strong> Private gold ownership was banned for half a century. After opening the Shanghai Gold Exchange in 2002, China quickly became the world\u2019s largest physical gold market.</li>\n<li><strong>1963-1990 (India):</strong> The government tightly restricted private gold ownership for nearly 30 years. After repealing the rules in 1990, legal demand surged back.</li>\n<li><strong>1971-1976 (Global / US &amp; IMF):</strong> After Nixon cut the dollar\u2019s link to gold, the US Treasury and IMF auctioned off reserves to demonetize it, and gold dropped nearly 50%. Four years later it hit $850/oz.</li>\n<li><strong>1980-2001 (Global):</strong> Through a 20-year bear market (~70% drop) and the 1990s tech boom, everyday investors ditched gold as a dead relic. Western central banks joined in: Canada sold almost everything, and the UK sold half at ~$275/oz. After 2008, both retail buyers and central banks poured back in.</li>\n<li><strong>2013-2015 (Global):</strong> After a ~45% crash from its 2011 peak, everyday and institutional investors dumped gold ETFs en masse while chasing stocks, declaring gold dead again. Within a decade, gold hit new all-time highs.</li>\n</ul>\n<p>Notice that the 1850s gold rushes, 1970s Treasury/IMF auctions, and 1990s central bank sell-offs are direct parallels to Satoshi\u2019s coins getting dumped on the open market. In each case, a huge, unexpected source of supply suddenly became available for sale, and gold still absorbed the shock and recovered. Once quantum-safe outputs exist and secure most of the value, a legacy ECC break is just a one-time supply shock, not a failure of the upgraded protocol.</p>\n<p>If anything, the events above show that <strong>a \u201closs of confidence\u201d is to be expected, not once but multiple times.</strong> People will disregard a hard monetary asset on its way up, again and again and again. Trying to prevent it is futile.</p>\n<p>Monetary confidence is not a fragile spell that breaks once and dies forever. People return to hard money whenever its sound properties beat the alternatives.</p>\n<p>Protocol design requires a super long-term view of the network. Price shocks and \u201closs of confidence\u201d episodes will happen either way. Better to zoom out, give users good options, and trust the market to figure it out.</p>",
   "post_number": 271,
   "post_type": 1,
-  "posts_count": 270,
+  "posts_count": 284,
   "updated_at": "2026-12-27T07:55:21.907Z",
-  "reply_count": 1,
+  "reply_count": 3,
   "reply_to_post_number": 249,
   "quote_count": 1,
   "incoming_link_count": 2,
-  "reads": 25,
-  "readers_count": 24,
-  "score": 50.0,
+  "reads": 60,
+  "readers_count": 59,
+  "score": 112.0,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 5
     }
   ],
   "moderator": false,
@@ -63,11 +63,21 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 4
+    },
+    {
+      "id": "-1",
+      "type": "emoji",
+      "count": 1
+    },
+    {
+      "id": "clap",
+      "type": "emoji",
+      "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 6,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

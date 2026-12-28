@@ -206,3 +206,13 @@ If it were me, I'd keep tweaking at the approach with modest snapshot steps (30k
 
 -------------------------
 
+AlphaSparrow | 2026-12-27 15:55:36 UTC | #8
+
+>Alternatively/additionally, I guess switching to Flock or Binius64 where sha256 is faster could help?
+
+First time posting here, sorry if this has already been discussed. Is on-chain verification through `OP_CAT` in Tapscript still something you're considering, or is `chainproof verify-snapshot` meant to be strictly off-chain?
+
+I've been exploring M31 / QM31 arithmetic in Tapscript lately, and M31 (like Stwo uses) seems to has a nice advantage here, the elements fit directly into Script's 32-bit signed integers without needing `OP_MUL`, which could possibly make Script-level verification a lot more practical. Binius64 and Flock make a lot of sense from the SHA-256 proving side, so I was wondering which side matters more here...
+
+-------------------------
+

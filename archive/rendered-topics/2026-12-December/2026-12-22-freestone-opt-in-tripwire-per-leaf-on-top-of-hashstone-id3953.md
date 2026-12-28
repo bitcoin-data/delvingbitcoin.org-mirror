@@ -296,3 +296,81 @@ These tests don't settle what should fire a trigger, or whether this is worth th
 
 -------------------------
 
+MiguelMedeiros | 2026-12-27 15:30:34 UTC | #4
+
+I'm not good with words.
+Here is what it does:
+https://freestone.miguelmedeiros.dev
+
+https://freestone.miguelmedeiros.dev/media/tv/words.mp4?v=1
+
+-------------------------
+
+moonsettler | 2026-12-27 17:12:53 UTC | #5
+
+[quote="ChiliChilton, post:2, topic:3953"]
+1. Tripwire as something “only … a benign ECDLP breaker” would trigger. If a real attacker never triggers it, what does an opted-in leaf gain over simply not reusing addresses?
+[/quote]
+
+I think this is the biggest issue with the "Tripwire" idea. It's not that it couldn't be useful, but it is in a strict sense unreliable. And security assumptions building on unreliable blocks is just bad rock instead of bedrock.
+
+On the other hand, there is a way to provide [agency](https://delvingbitcoin.org/t/case-for-vault-in-the-post-quantum-migration-era/4041/4) to users to respond to real attacks involving their coins. Something that is useful **even** when secp256k1 is not meaningfully broken.
+
+So yes, opt-in tripwire is acceptable and not inherently wrong (contracts explicitly consent and handle it), but after a long deliberation I have to question the utility.
+
+-------------------------
+
+dplusplus1024 | 2026-12-27 22:42:15 UTC | #6
+
+Love it! I think the leaf-version level works well. Leaf version 0 has no tripwire. Leaf version 1 could have a k1 tripwire. And leaf version 2 could have both k1 + r1 tripwires.
+
+The tripwire doesn't get triggered by a NUMS-point attack, but by consensus. So ahead of time people need to define what consensus might roughly look like. That's the hard part.
+
+-------------------------
+
+0300dbdd1b | 2026-12-27 23:42:07 UTC | #7
+
+I'd favour an opt-in flag at the `CHECKSIG(MUX)` level as it would allow us to opt-in on a per-key basis rather than a per-leaf basis.
+
+With a leaf-version based approach, the number of leaf versions needed to cover all possible tripwire combinations grows exponentially with the number of supported signature schemes while still not offering the same granularity as a per-key flag.
+
+-------------------------
+
+moonsettler | 2026-12-28 00:54:59 UTC | #8
+
+[quote="dplusplus1024, post:6, topic:3953"]
+The tripwire doesn’t get triggered by a NUMS-point attack, but by consensus.
+[/quote]
+
+Agreed. We are most likely talking about a soft fork activation. That requires coordination even if the content is not controversial / pre-agreed upon. That takes time. There will be a disagreement over if it's truly necessary. This predicts a window of time where people relying on Tripwire are still very much vulnerable exactly like the people not opting in.
+
+-------------------------
+
+dplusplus1024 | 2026-12-28 03:43:31 UTC | #9
+
+I think it makes sense that a Tripwire user would be opting to err on the side of caution.
+
+If you want to be able to spend your UTXOs cheaply until the last minute, or even after a break, then you wouldn't be the right target audience for Tripwire at all.
+
+If you do want Tripwire, you're saying: yes, turn this off for me as soon as the attack is no longer galactic (i.e., able to be performed by a mere mortal, even if it requires a nation-state budget). Or if it's even headed in that direction - break glass.
+
+I think if that is the general vibe agreed upon now, then deciding when to trip the wires becomes a lot less contentious in the future. It could still be muddy, but in my view, it's worth at least planning for the happy path.
+
+-------------------------
+
+shafemtol | 2026-12-28 12:23:43 UTC | #10
+
+[quote="MiguelMedeiros, post:1, topic:3953"]
+3. Does an opt-in Tripwire still help if an attacker never triggers it?
+[/quote]
+
+As I pointed out in the Stonehedge [rationale](https://delvingbitcoin.org/t/stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire/3838#p-11028-why-trigger-from-a-separate-proof-and-not-automatically-from-a-transaction-with-an-exposed-nums-key-why-the-additional-tweak-value-7) and as originally [noted](https://gnusha.org/pi/bitcoindev/aj9SkwXqdRbuVZxH@erisian.com.au/) by @ajtowns, for 256k1, a tripwire mechanism based on a detached proof can also be triggered if an attacker targets Taproot coins with a disabled key path. It does require the victim to publish proof that the key path was based on a NUMS. The main effect is likely that attackers will spare Taproot addresses that they haven't seen a key-path spend from earlier. Similar traps could be made for P2PK outputs (although then the funds are unspendable until stolen by an attacker) and for P2MR where a leaf with a secretly-NUMS p256k1 key is somehow leaked.
+
+As others have pointed out, a tripwire activation may instead happen by a soft fork. Until then, the proof-based trigger establishes an expectation that the tripwire will _eventually_ activate once a practical attack on the curve is demonstrated. 
+
+One reason I haven't mentioned for Stonehedge over an explicit opt-in is that it reduces the wallet fingerprint: Whether you intend to use the override key or included one at all is not visible until the override mechanism is actually used.
+
+In its simplest form an override spend would require an extra ~8 vB, which some users may find unattractive if they don't want a tripwire at all. An override spend can be made just as cheap as a normal spend at the cost of some extra consensus code that would be shared with for example a [public key recovery](https://delvingbitcoin.org/t/public-key-recovery-for-ec-leaves-in-p2mr-bip-360/2603) mechanism.
+
+-------------------------
+

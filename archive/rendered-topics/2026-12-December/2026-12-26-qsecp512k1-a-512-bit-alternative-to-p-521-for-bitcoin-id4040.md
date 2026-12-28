@@ -79,3 +79,70 @@ If there are other parts wrong about my post, what are they?
 
 -------------------------
 
+gmaxwell | 2026-12-27 14:21:11 UTC | #6
+
+As predicted, all of the now disclosed subexpoential attacks benefit tremendously from the endomorphism.  These attacks are still galactic, to be clear, but it's a pretty good demonstration that the enormous increase in structure is useful for attacks.
+
+E.g. https://hexagonmath.org/2612.07001v1
+
+(don't believe concrete costs and crossovers, the accounting is dubious in all the recent papers.)
+
+[quote="kryptomacht, post:5, topic:4040"]
+it really means nothing in any case because it’s 1 bit of security
+[/quote]
+It's a bit over 1 bit of security loss used in the simplest way with a plain rho attack-- but if a rho attack were the attack of interest there would be nothing to discuss because a ~256 bit curve is not practical to attack with rho.  To be concerned with upgrading at all we have to be worried about something that isn't rho.
+
+To get that endomorphism the curve has to be a very special degenerate shape, which adds a lot of symmetry to it.
+
+There is another family of endomorphism which was popular in curves in decades past, the one in binary-field curves (also, confusingly, called Koblitz curves)-- which resulted in better-than-rho attacks that obliterated their security and we don't talk about those curves anymore, but those attacks don't work on prime field curves.  Similarly, curves over low degree extensions (popular in pairing crypto) have been subject to advancing attacks in recent years that have significantly eroded their security and necessitated bigger and bigger curves.
+
+So it's somewhat surprising that the special structure of CM curves hasn't been a problem before now, and not at all surprising that they make a big improvement in the recently made public subexponential attack.
+
+Will those attacks ever be made non-galactic and beat rho on k1?  No idea. But I can't fathom why someone would want to introduce a new GLV curve *now* when their security story has never been less clear. (or even generally introduce any new curve).
+
+[quote="kryptomacht, post:3, topic:4040"]
+he is advocating for trading away proven & known security for unknown & untested security
+[/quote]
+
+I'm what? No. the conservative thing to do us use k1+r1 hybrid.  Pulling some curve out of you AI's posterior is not an example of "proven and known".  521r1 is something like three decades old and has *extensive* academic analysis. And if you're using it along side k1 you're not worse off even if the current fire drill is an audacious sabotage attempt.
+
+Is it possible that there is something unknown-- sure that applies to anything. But it applies less to things that have been extensively studied, and applies more to something that is brand new.
+
+[quote="kryptomacht, post:3, topic:4040"]
+P-521(secp521r1) still has a GLV,
+[/quote]
+Its j-invariant is not 0 or 1728.  It's not a question of the endomorphism being there but not being known, the group lacks that symmetry so it isn't there at all.
+
+-------------------------
+
+moonsettler | 2026-12-27 16:17:37 UTC | #7
+
+What @gmaxwell is trying to say with too many words: nobody is going to take a closer look at your homecooked curve. This is a foolish endeavor and a waste of everyone's time.
+
+-------------------------
+
+HypnoKitty | 2026-12-27 19:49:29 UTC | #8
+
+[quote="kryptomacht, post:3, topic:4040"]
+I just think it’s prudent that the conservative side of Bitcoin that doesn’t want to take a risk on implementing a curve that allegedly has a NSA trap door be heard & now we have an alternate & viable solution.
+
+[/quote]
+
+Wondering if you're aware that Claude discovered the provenance of the NIST curve seeds (they were generated using a standard pseudorandom number generator initialized with Unix timestamps corresponding to the historical period during which the curves were developed) and that according to Filippo Valsorda, the guy who offered the bounty for finding the seeds' origin, this effectively rules out the possibility of introducing a backdoor: [Valsorda — The NIST Elliptic Curves Seeds Bounty Has Been Claimed](https://words.filippo.io/seeds-solved/?utm_source=chatgpt.com)
+
+-------------------------
+
+gmaxwell | 2026-12-28 04:26:26 UTC | #9
+
+[quote="moonsettler, post:7, topic:4040"]
+This is a foolish endeavor and a waste of everyone’s time
+[/quote]
+
+Exploration and learning is good!  Advocating people count on this? ... bad.
+
+Aside, failing to clearly publish the actual parameters and selection criteria basically guarantee that a large swath of experts certainly won't even glance at it.  They're not going to go dig it out of the code base, especially since it's become so easy to hide malicious stuff in build scripts.
+
+I saw in some tweets about this that the authors haven't even fully factored the quadratic twist -- I would have just gone and done it for the authors (don't send a laptop to do a cluster's job) but short of extracting the curve parameters from the code I didn't easily find them.  Their personal ECM failure is suggestive but not a proof, and at the 500 bit size there is just no need to depend on suggestions, I can just factor anything at this size.
+
+-------------------------
+
