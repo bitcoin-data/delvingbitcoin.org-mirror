@@ -1,0 +1,72 @@
+{
+  "id": 4061,
+  "title": "Completing Waystone (P2MR): Post-Quantum Non-Aggregation, Two TRUC Policy Cliffs, and a Pure-Hash Fix for OP_CCV",
+  "fancy_title": "Completing Waystone (P2MR): Post-Quantum Non-Aggregation, Two TRUC Policy Cliffs, and a Pure-Hash Fix for OP_CCV",
+  "slug": "completing-waystone-p2mr-post-quantum-non-aggregation-two-truc-policy-cliffs-and-a-pure-hash-fix-for-op-ccv",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 35,
+      "name": "covenants",
+      "slug": "covenants"
+    },
+    {
+      "id": 64,
+      "name": "vault",
+      "slug": "vault"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-28T15:42:35.855Z",
+  "last_posted_at": "2026-12-28T17:22:54.855Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 3,
+  "views": 86,
+  "participant_count": 1,
+  "word_count": 2573,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 2355,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2355,
+      "username": "antonyvo",
+      "name": "Antony Vo",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/antonyvo/{size}/3340_2.png"
+    },
+    "last_poster": {
+      "id": 2355,
+      "username": "antonyvo",
+      "name": "Antony Vo",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/antonyvo/{size}/3340_2.png"
+    },
+    "participants": [
+      {
+        "id": 2355,
+        "username": "antonyvo",
+        "name": "Antony Vo",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/antonyvo/{size}/3340_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

@@ -4518,3 +4518,92 @@ Once you're out of NUMS disabling... different users would rightfully have diffe
 
 -------------------------
 
+ekzyis | 2026-12-28 17:11:50 UTC | #263
+
+[quote="gmaxwell, post:260, topic:3835"]
+
+no one should be saying “do it later” without being precise about under which criteria they, themselves, would vigorously support it later
+
+[/quote]
+
+Fair point! There are no criteria because I’m already supporting Hashstone. I still stand by what I said [here](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/24).
+
+What I meant in my last reply is that I now *also* support Waystone:
+
+[quote="ekzyis, post:251, topic:3835"]
+
+I’m hereby withdrawing my objection to leaving out a standalone secp256k1 leaf because I’m concerned about bikeshedding.
+
+[/quote]
+
+My top priority is to secure my own coins with P-521 + secp256k1 as soon as possible, and that’s available in both proposals. I honestly don’t care how other people secure their coins.
+
+However, I should mention that I’m less aligned with *the people* who support Hashstone. They seem to care more about standalone secp256k1 than P-521 + secp256k1. Standalone secp256k1 is nowhere near as important as P-521 + secp256k1 to me.
+
+Maybe it would help if we all clarified what our priorities are, and on what timeline. Are Hashstone supporters ok with no migration for the next 6 months if that means standalone secp256k1 will be available in P2MR? Waiting 6 months is exactly what I’m trying to avoid. It’s not about Hashstone vs Waystone for me. It’s about the migration timeline. Framing the debate as Hashstone vs Waystone might be causing misunderstandings for others, too.
+
+Is there a way to activate Waystone with a forced activation of Hashstone in a few months? I can imagine that those who object to a standalone secp256k1 leaf would object less if it’s delayed, so that users wait for more information before making a decision. If that’s possible, could this work for everyone?
+
+Again, to clarify, I would be ok if we activated Hashstone tomorrow. I’m just trying to find a compromise between the two sides, because I seem to be caught in the middle of it with my desire to secure my coins additionally with P-521 as soon as possible.
+
+-------------------------
+
+Danblitz | 2026-12-28 17:45:33 UTC | #264
+
+[quote="ekzyis, post:263, topic:3835"]
+My top priority is to secure my own coins with P-521 + secp256k1 as soon as possible, and that’s available in both proposals. I honestly don’t care how other people secure their coins.
+
+[/quote]
+
+You should care because a flood of hacked coins will make yours worthless.
+
+-------------------------
+
+gmaxwell | 2026-12-28 18:55:29 UTC | #265
+
+[quote="Danblitz, post:264, topic:3835"]
+You should care because a flood of hacked coins will make yours worthless.
+[/quote]
+
+Even if we accept the speculative premise that there would ever be a bunch of hacked at once and not something retarded by per-key marginal costs, hashed pubkeys, and users migrating away from impending trouble:
+
+That's a comment which is inconsistent with both history and economics.   Enormous amounts, including million scale coins have been stolen before.
+
+The thieves are economic actors like the original owners, they will spend them or not spend them as they see fit and not just dump them. Historically thieves have been some of the best "hodlers" because going to prison is generally regarded as bad and spending stolen coins can sometimes cause that.  Were some clown-thief to exist that did just dump coins it would cause a short term disruption and phenomial profits for the brave bitcoin believers who bought them up.
+
+In short, people getting robbed *sucks* -- for them. It's a personal tragedy.  But economically it's not your concern.  A big even may generate news which may have an impact on how people value bitcoin (it's gone both directions on both good and bad news), but those effects have been transitory. And as much as you can argue for bad effects on perception it's also easy to argue for good: in particular this is something that people have fudded about since the start, and if it happens and people see bitcoin is still tick tock next block-- and that all those who followed known best practices were fine-- it will certainly increase confidence for many.
+
+And perhaps most of all: it's moot,  no matter what is done with the bc1z address type there will almost certainly be significant amounts of older coins exposed such that any more marginal k1 use in the new address will be a rounding error.  Any evidence and motivation that somehow eliminated that exposure would *also* eliminate it on the new address type.
+
+-------------------------
+
+Danblitz | 2026-12-28 21:03:07 UTC | #266
+
+But is not a thief from a legal point of view, is a cryptography hack, that won't stand in the court of law that is stealing, is like finding gold on the street. 
+
+About the economical impact, one of the reason the previous cycle was so stunted with an apathetic short lived high was because mt gox dumped, and that was much less than exposed coins, which are millions. 
+
+You can draw historical comparisons as you want, but this situation is unprecedented, not even mt gox hack was this bad and that crippled btc for years.
+
+-------------------------
+
+moonsettler | 2026-12-28 23:54:15 UTC | #267
+
+[quote="ekzyis, post:263, topic:3835"]
+I can imagine that those who object to a standalone secp256k1 leaf would object less if it’s delayed
+[/quote]
+
+Well the smart move would be to URSF Waystone at that point. Because this sounds like the most obvious bait and switch I have seen in a long time.
+
+-------------------------
+
+KaixuanZ | 2026-12-29 10:56:22 UTC | #268
+
+Thank you for these information. I want to propose another idea for potentially reaching consensus. As you pointed out k1+tripwire may have some issues. Then what about going back to a delayed k1 only spending leaf?
+
+For example say we activate hashstone, but k1-only spending leaf is forbidden for one year. After one year the k1-only leaf is activated, unless we reach another consensus that it is broken and should not be used.
+
+Several benefits of this idea: it provides us a reasonable time to estimate the risk, also can provide PQC address soon if we reach consensus. k1 is remained in the consensus level for the new address, but also gives a clear signal that k1 is at risk. Users still have options in new address: people who want p521 or shrincs will migrate immediately and people who prefer k1 can migrate slightly later. Also I hope this idea is easy to implement from engineering perspective.
+
+-------------------------
+

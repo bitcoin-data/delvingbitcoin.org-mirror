@@ -7,15 +7,15 @@
   "cooked": "<p>Your argument stacks four best-case assumptions:</p>\n<p>that <code>secp256k1</code> can only fall to slow, publicly visible quantum progress rather than a fast classical covert AI break (with a curve-wide precomputation, enabling mempool-speed recovery in the worst case);</p>\n<p>that AI progress on asymmetric cryptography would stop at whatever has already been discovered;</p>\n<p>that standalone-<code>secp256k1</code> P2MR outputs will all ship with a working SHRINCS fallback,</p>\n<p>or that those UTXOs will somehow be \u201csmall value anyway.\u201d</p>\n<p>That isn\u2019t a risk model fit for digital gold.</p>\n<p>Separately, an opt-in spend rule on new outputs isn\u2019t confiscation at all - though agreed Tripwire is out of scope in this thread. I\u2019ll leave it there.</p>",
   "post_number": 288,
   "post_type": 1,
-  "posts_count": 284,
+  "posts_count": 296,
   "updated_at": "2026-12-28T10:48:22.391Z",
   "reply_count": 1,
   "reply_to_post_number": 286,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 12,
-  "readers_count": 11,
-  "score": 12.2,
+  "reads": 51,
+  "readers_count": 50,
+  "score": 35.0,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "Your argument stacks four best-case assumptions: \n\nthat `secp256k1` can only fall to slow, publicly visible quantum progress rather than a fast classical covert AI break (with a curve-wide precomputation, enabling mempool-speed recovery in the worst case); \n\nthat AI progress on asymmetric cryptography would stop at whatever has already been discovered; \n\nthat standalone-`secp256k1` P2MR outputs will all ship with a working SHRINCS fallback, \n\nor that those UTXOs will somehow be \"small value anyway.\"\n\nThat isn't a risk model fit for digital gold.\n\nSeparately, an opt-in spend rule on new outputs isn't confiscation at all - though agreed Tripwire is out of scope in this thread. I'll leave it there.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "Your argument stacks four best-case assumptions: \nthat secp256k1 can only fall to slow, publicly visible quantum progress rather than a fast classical covert AI break (with a curve-wide precomputation, enabling mempool-speed recovery in the worst case); \nthat AI progress on asymmetric cryptography w&hellip;",
   "truncated": true,
   "post_url": "/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/288",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -4977,3 +4977,213 @@ All for opt-in tripwires (or something which achieves roughly the same goals).
 
 -------------------------
 
+moonsettler | 2026-12-28 14:03:03 UTC | #290
+
+[quote="conicalflask, post:289, topic:3789"]
+**A SHRINCS fallback is only a real security feature if you’re making the assumption that people will avoid leaking their main-path public keys.**
+[/quote]
+
+Categorically untrue.
+
+-------------------------
+
+conicalflask | 2026-12-28 14:12:13 UTC | #291
+
+Can you explain why?
+
+If you have an EC path as your main spending path, and a SHRINCS fallback to use in the event of an EC break, if I know your EC public key, I can attack your address using it. It doesn't matter that you can broadcast a SHRINCS-signed transaction to try to outbid me. You're only afforded protection if I *don't* know your EC public key.
+
+-------------------------
+
+moonsettler | 2026-12-28 14:19:29 UTC | #292
+
+[quote="conicalflask, post:291, topic:3789"]
+if I know your EC public key, I can attack your address using it
+[/quote]
+
+Even assuming you know the complete wallet construction and all public keys, and you got a powerful enough quantum computer, you still won't be able to. At least my wallet and at rest (important caveat). Obviously can't defend against theoretical short range attacks with EC only.
+
+-------------------------
+
+conicalflask | 2026-12-28 14:32:09 UTC | #293
+
+Again, I'll ask for elaboration. I can only assume a manual hashlock, if you're not going to explain? I can't see how this would be a material improvement over using your public key(s) for the hashlock. You're still not going to be able to rely on it for multi-party multisig.
+
+And the core point remains; that it makes no difference if you're using k1 vs r1 with a SHRINCS fallback. You need to secure your coins some other way (one option being keeping your public keys private) on the EC path for the fallback to provide real security.
+
+-------------------------
+
+moonsettler | 2026-12-28 14:32:06 UTC | #294
+
+[quote="conicalflask, post:293, topic:3789"]
+I can only assume a manual hashlock
+[/quote]
+
+That's one trivial way to do it yes. Been posting about it for a while.
+
+[quote="conicalflask, post:293, topic:3789"]
+You’re still not going to be able to rely on it for multi-party multisig.
+[/quote]
+
+You can still gate that spend path especially in case of an assisted self-custody solution. But it's not good for everything. Still your earlier statement is categorically untrue.
+
+-------------------------
+
+conicalflask | 2026-12-28 14:50:40 UTC | #295
+
+[quote="moonsettler, post:294, topic:3789"]
+You can still gate that spend path especially in case of an assisted self-custody solution. But it’s not good for everything.
+
+[/quote]
+
+And you could construct an assisted self-custody (or other multi-party multisig) solution committing to public key hashes. However you construct things, a fallback SHRINCS path requires additional protection on the main EC path. Using a hashlock on something other than the public key provides protection against a long-range attack, but applying that exact same hashlock on top of the public key (with a SHRINCS fallback) provides short-range protection too. It honestly seems like you're choosing a worse construction just so you can 'keep public keys public'.
+
+-------------------------
+
+moonsettler | 2026-12-28 14:56:48 UTC | #296
+
+[quote="conicalflask, post:295, topic:3789"]
+And you could construct an assisted self-custody (or other multi-party multisig) solution committing to public key hashes
+[/quote]
+
+What does that protect from?
+
+[quote="conicalflask, post:295, topic:3789"]
+Using a hashlock on something other than the public key provides protection against a long-range attack, but applying that exact same hashlock on top of the public key (with a SHRINCS fallback) provides short-range protection too.
+[/quote]
+
+Uhm... I don't think so. If your premise is that the pubkeys are known, their hashes are also known. Are we talking about a different signature type based on pubkey recovery here? Because then *unused* keys might remain unexposed for sure.
+
+-------------------------
+
+conicalflask | 2026-12-28 15:43:33 UTC | #297
+
+Yeah, maybe I'm not communicating clearly.
+
+My point is that a hash-based address scheme where you don't reveal the public keys until spend time *is* a hashlock (and a better one, at that).
+
+Not worrying about public key exposure prior to spend time, and introducing a hashlock in script just gives the attacker advance opportunity to attack the public keys. If you attempt to exercise the hashlocked EC path in an environment where long-range attacks are possible, you're just hoping the hashlock dissuaded attackers. If you'd treated your public key as the hashlock preimage it is, they wouldn't have had advance opportunity.
+
+A SHRINCS fallback does allow you to safely spend from either, on the assumption the preimage isn't revealed. But using a preimage other than the public key has all the same downsides as treating the public key as a hashlock preimage. Address reuse is still an issue, xpubs are still an issue, and now you have additional information to worry about at spend time.
+
+It's not at all clear to me why you'd prefer this setup, other than the fact we call a public key 'public' (which we do *only* because it must be public to verify the signature; until there's a signature to verify, it needn't be public).
+
+-------------------------
+
+moonsettler | 2026-12-28 15:48:55 UTC | #298
+
+[quote="conicalflask, post:297, topic:3789"]
+My point is that a hash-based address scheme where you don’t reveal the public keys until spend time *is* a hashlock (and a better one, at that).
+[/quote]
+
+Okay, I strongly disagree. Anything that is normally exposed to a "watch-only" wallet, is not information people should rely on staying secret for their security assumptions.
+
+This is why I very reluctantly arrived at the conclusion that explicit hash-locks are the only way to keep these assumptions with a somewhat comparable UX. Because they still gate, even if every detail the phone wallet has is leaked (which is always just one overnight exploit away).
+
+-------------------------
+
+rgrant | 2026-12-28 16:05:22 UTC | #299
+
+I'd like to speak about scope creep and this threat:
+
+[quote="AntoineP, post:37, topic:3980"]
+pseudo-migrated outputs
+
+[/quote]
+
+In case that reply-to link isn't obvious, this is Antoine quoting, in message https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/280 above, his writing in another thread: https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980/37.
+
+For readers just arriving, let us carefully define Pseudo-Migrated Outputs:
+
+* Hashstone addresses starting with `bc1z` that were created by wallet software fraudulently incapable of completing either a `secp521r1` or a `SHRINCS` spending path.
+
+The technical point above justifies for Antoine the following concern:
+
+[quote="AntoineP, post:280, topic:3789"]
+Far from being a hedge, i believe this approach increases the likelihood of the worst outcome i described above: Bitcoin becoming systemically vulnerable to a break of *either* curve.
+
+I believe our main point of contention really is whether the security of secp256k1 underpins long term trust in Bitcoin, i.e. whether erosion of the trust in that security is a systemic risk for Bitcoin.
+
+[/quote]
+
+And here is Pieter's take on that:
+
+[quote="sipa, post:1, topic:3789"]
+it is useful to be able to observe on chain what funds have actually moved to the stronger cryptographic assumptions. Specifically, it means that any address starting with “bc1z” will mean “safe against a weakened secp256k1”.
+
+[/quote]
+
+An here is Jonas Schnelli over in https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/34
+
+> Agreed that Hashstone doesn’t lower the ceiling (users can still construct the exact same P-521/SHRINCS outputs). What it lowers is the floor of what bc1z itself guarantees.
+>
+> Similar to TLS 1.3 intentionally dropping legacy ciphers even though TLS 1.2 was a superset,… the point isn’t denying capability, it’s establishing a clear minimum baseline for the new output type rather than relying on wallet defaults.
+
+Which I called a survillance argument in a reply: https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/37
+
+First, let's just brush aside the problem of knowing whether open source wallets are implementing this correctly or not.  They are going to get oversight.  Like, if you think @shinobi is coming in hot now, consider him in full attack mode:
+
+[quote="shinobi, post:193, topic:3789"]
+\[I'm confident the protocol layer is not the right layer to solve wallet implementation problems\] Because myself and \~all the other Hashstone proponents will tear the heads off of any team that doesn’t \[implement Hashstone with proper PQ exits\]. It will be my personal mission to drive out of business any hardware or software team that attempts to ship something that will push users into defaults like secp256k1 alone without ensuring the users know what they are opting into, and that the wallet is capable of ensuring (at least with basic on-chain wallets) that public keys are handled safely.
+
+[/quote]
+
+I also think it's "fighting the last war" to consider lazy/overworked wallet and custodian devs the adversaries this time around, because if you give a dev a clear protocol definition, their clankers :robot: will clank it out in a day.  And if they don't, our clankers will find them.
+
+We know that certain exchanges have been recalcitrant about optional upgrades in the past, and this makes an impetus for surveillance understandable.  Today there are larger entities holding more bitcoin than ever before, which also makes it understandable to consider this a higher risk.  However, I believe it's *scope creep* for bitcoin-devs to optimize consensus for even this benign surveillance.  You don't have to be the people to solve *that part* of this problem.  Large actors with fiduciary responsibility are responsive to their beneficial owners, even if that requires some harassment from the rest of the "economic majority".
+
+To be more clear about the downside of what I'm calling "scope creep", Bitcoin script has the opportunity to enable new capabilities in future upgrades, and I reject the idea that any Bitcoin script that could have a footgun should be ruled out.  (Thank goodness [`OP_TRUE`](https://blockstream.info/address/bc1qft5p2uhsdcdc3l2ua4ap5qqfg4pjaqlp250x7us7a8qqhrxrxfsq2gp3gp) sets the precedent here!)  It is legitimate for bitcoin-devs to consider the balance of incentives with new capabilities, but on that matter users are already well incentivized to care about their money and empowered to act; they have plenty of choices for open source software and reputable providers, exchanges, and custodians. For those that must rely on advice to steer clear of scams, the advice *will be plentiful* and it's harmful to set a precedent that advice comes only from the authority of devs whose BIPs are accepted.
+
+Consider also that no matter how perfect a migration new address types can offer, there are going to be about 2.3 million bitcoin with exposed `secp256k1` pubkeys that are going to linger on-chain.  That makes all the over-optimizing totally hollow.  Were a current catastrophic precomputation attack *or any later post-quantum attack* able to move UTXOs quickly, that amount of persistent float on the marketplace would not kill the operation of Bitcoin, but everyone alive in this generation should consider it about the same risk as losing the last ten years of market trust.  It's simply absurd to worry about some hypotherical criminally negligent custodian attacking 0.5% of helplessly under-informed users in the meantime.
+
+So I call on all the Waystone coauthors (and especially the brave souls participating here as quoted above) to publicly declare their agreement or disagrement with the following:
+
+* (a) Bitcoin script engineering MUST NOT optimize for surveillance of adoption;
+* (b) a consensus address format MUST NOT consider as "in-scope" the task of outsmarting recalcitrant exchanges and fradulent wallets; and
+* (c) it is sufficient that in a Hashstone `secp256k1`-optional setting, the rest of us (the "economic majority") MUST harass all wallet devs and custodians (exchanges, ETFs, public companies with bitcoin reserves, and banks) to prove to us that they implemented the spec correctly, by making `secp521r1` and `SHRINCS` outputs a *user's choice* to engage at any time, when not already the default.
+
+-------------------------
+
+Danblitz | 2026-12-28 17:37:40 UTC | #300
+
+[quote="hugomofn, post:283, topic:3789"]
+Thank you for publicly admitting your high-time-preference thinking.
+
+[/quote]
+
+So what, people have their own agency, in lack of a compromise and in case of competing forks they can use their own judgement, what's so surprising, that's consens after all, and you will be surprised to see how much of minority you are in. Why you take recovery for granted, In case of ETH classic, it never recovered and will never will. 
+
+[quote="hugomofn, post:283, topic:3789"]
+Waystone is not more “cryptographically secure” than Hashstone.
+
+[/quote]
+
+How is not, this thread exists because lib256 is plausible insure, and Hashtone wants to keep it.
+
+[quote="hugomofn, post:283, topic:3789"]
+What activating something like Waystone WILL signal is that (a) Bitcoin consensus can impose bans based on rumors, fear, and unverified timelines, and (b) protocol devs will bend consensus rules to manage market sentiment and short-term “loss of confidence” instead of focusing on the long term.
+
+[/quote]
+
+Btc ossification and complacency is the bigger issue, the AI future will require cryptographically agility. 
+
+[quote="hugomofn, post:283, topic:3789"]
+Migration is still optional
+
+[/quote]
+
+It shouldn't be, Satoshi himself said that people must migrate to better cryptography, why is Optional, just because you say so? Was in the white paper or what? Is a made up thing.
+
+-------------------------
+
+Danblitz | 2026-12-28 17:55:06 UTC | #301
+
+[quote="rgrant, post:299, topic:3789"]
+* (c) it is sufficient that in a Hashstone `secp256k1`-optional setting, the rest of us (the “economic majority”) MUST harass all wallet devs and custodians (exchanges, ETFs, public companies with bitcoin reserves, and banks) to prove to us that they implemented the spec correctly, by making `secp521r1` and `SHRINCS` outputs a *user’s choice* to engage at any time, when not already the default.
+
+[/quote]
+
+How naive are you to think that this can have any effect and anyone gives two shits about your "harassment" in the age of bots and agents. How this worked for Gold Card, there was a lot of talk about entropy and "no your keys not your coins" in the community, and it amounted to a big nothing.
+
+-------------------------
+

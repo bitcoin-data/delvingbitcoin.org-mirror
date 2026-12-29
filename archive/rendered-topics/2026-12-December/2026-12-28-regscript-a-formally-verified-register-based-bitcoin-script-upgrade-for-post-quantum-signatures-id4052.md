@@ -102,3 +102,9 @@ Bitcoin already should have restored script for years now and for an attempt at 
 
 -------------------------
 
+JackH | 2026-12-28 16:06:56 UTC | #3
+
+I new script language in a leaf sounds great, but, how does it deal with a large amount of new signature schemes? Wont this become a crowded space of rolling your own signature scheme and eventually having a number of competing UTXO's "living in different" curves. The issue only grows and we could potentially end up with competing leaf's of competing curves, or does the new script language take this into account?
+
+-------------------------
+

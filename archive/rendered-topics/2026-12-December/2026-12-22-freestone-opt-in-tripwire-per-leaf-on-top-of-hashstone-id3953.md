@@ -374,3 +374,23 @@ In its simplest form an override spend would require an extra ~8 vB, which some 
 
 -------------------------
 
+moonsettler | 2026-12-28 13:57:27 UTC | #11
+
+[quote="dplusplus1024, post:9, topic:3953"]
+I think it makes sense that a Tripwire user would be opting to err on the side of caution.
+[/quote]
+
+Agreed. Only, speaking for myself, erring on the side of caution would be adding a hash-lock gate to the EC only spends and avoid address reuse (or a covenant solution if available). Because that is what would minimize my exposure the most.
+
+I would assume people will get their xpubs and wallet details exposed without knowing. That alone makes the exposure to vulnerability way longer than what is "comfortable". Then factor in the possible delay in consensus activation of the Tripwire...
+
+The greatest possible benefit of a tripwire would have been the ability to retire support for deprecated signature schemes and clean up the code base. But that does not seem realistic anyhow, and also does not work with opt-in.
+
+-------------------------
+
+zkchesterton | 2026-12-28 19:41:09 UTC | #12
+
+As a concept I would support this over Waystone and I don't have any preference for / against this relative to Hashstone. If this is what it takes to reach consensus I'm game.
+
+-------------------------
+

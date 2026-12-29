@@ -146,3 +146,31 @@ I saw in some tweets about this that the authors haven't even fully factored the
 
 -------------------------
 
+moonsettler | 2026-12-28 13:39:05 UTC | #10
+
+[quote="gmaxwell, post:9, topic:4040"]
+Exploration and learning is good! Advocating people count on this? … bad.
+[/quote]
+
+Many others have attempted the same "exercise" but they figured out on their own what the problem is: If you can't even form a solid theory on how P-521 could be backdoored, then you can't possibly prove that your curve is more secure and it will never achieve comparable scrutiny.
+
+-------------------------
+
+kryptomacht | 2026-12-28 21:00:39 UTC | #11
+
+Hey Greg, long time no see, I appreciate your response & all the work you've done for Bitcoin over the years!
+
+Unfortunately the paper you linked does not mathematically work in the real world. The 32 Million gigabytes of RAM also could never work in the network/ data center configuration because of the memory bandwidth requirement along with the interconnection energy required to facilitate such a thing. But what if right? His paper uses 32 million gigabytes of RAM, a 10MW data center all to attack ***5 bit & 11 bit toy elliptic curves.*** That's what the paper is based around & then his main claim:
+
+1. ***"on $E_3/\\mathbb{F}\_{31}$ plus 5-curve ladder to 11 bits"***
+2. "***particularly the unproved analytic-continuity ($C_t$) hypothesis that is kept strictly separated*** from unconditional proved 4s Full-B bounds throughout."
+3. ***"predominantly AI-generated mathematical research that has been self-verified primarily by automated AI tooling with minimal human mathematical review and understanding."***
+
+I don't believe we ever spoke about how I made qsecp512k1, but it was not pulled from some "AI's posterior". It took me around 6 months from start to finish to make qsecp1024k1, but elliptic curves are not "rocket science". So porting that work over to qsecp512k1 is very easy at that point, but please throw everything you have at it. You won't be able to break it, just like nobody in the world despite trillions of tokens can break secp256k1. The problem here lies that there is no evidence of any of the claims made, only opposing evidence that proves that secp256k1 is actually very safe & reliable. If anybody wants to say the claim is against pair based curve, ok no problem but that's not secp256k1. Pair based curves by default sacrifice security in lieu of speed, so when you combine that with the "math optimization" of the sieve used, it's not some big revelation. BN254 & a few others, but those are mostly curves that Ethereum uses. 
+
+Lets set all of that aside though, because I want to be quite clear about something. I'm not against upgrading security if we NEED to do that, that's common sense, but nobody has proven their case for why we NEED to upgrade. Even then though, maybe some of the more exposed Bitcoiners want a little extra protection "just in case". I get that and understand that, but ultimately they should just sell their Bitcoin if they are worried about it. Remember this isn't about "offering different choices", this is about changing Bitcoin's entire cryptographic primitive for P-521(secp521r1). This is an elliptic curve that less than 1% of all companies in the entire world use, so I think I would push back on your claim that it's had "*extensive academic study"***.** The most important part here though is that not even the NSA uses P-521 and I don't even think they have EVER used P-521 because of the implementation nightmare that comes along with it. That of course is another massive piece of the pie that I just think Bitcoiners should understand, the seeds getting "proved out" by Zcash at Anthropic doesn't mean really much. All of the NIST curves are not really good for Bitcoin to use, very different for an American Tech company who already has to give the NSA data & info related to national security.
+
+I understand how all of this goes though and I'm thankful to be on the ride, but this move because of the implications it may or may not have is just mind boggling. Why take the risk? Nobody has made a compelling, nor reasonable enough argument for changing curves especially with the extreme lack of evidence and/or proof. SHRINCS? No problem at all, that makes perfect sense & I'm of the opinion that secp256k1+SHA256 in the form of SHRINCS would be a superior choice. I'm actually more surprised that more people aren't using SHRINCS today, it's a great piece of cryptography, hashes are really awesome.
+
+-------------------------
+

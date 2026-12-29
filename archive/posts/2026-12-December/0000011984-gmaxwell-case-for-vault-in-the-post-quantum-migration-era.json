@@ -7,15 +7,15 @@
   "cooked": "<p>Does the two phase structure wipe out the weight savings of just using the alternative more secure crypto all the time?  I suspect it does unless your alternative is stateless shrincs.  If its stateful shrincs, or any combination of 521r1, stateful, and/or k1, then two txn washes it out.</p>\n<p>(to be clear I\u2019m not saying that people shouldn\u2019t be able to do it even if its arguably not very useful,  but this new argument for it might not be so strong as it seems at first glance.)</p>\n<p>If not, a strawman cost accounting might clarify the gain!</p>",
   "post_number": 7,
   "post_type": 1,
-  "posts_count": 7,
+  "posts_count": 11,
   "updated_at": "2026-12-28T06:17:38.243Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": 6,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 13,
-  "readers_count": 12,
-  "score": 7.6,
+  "reads": 28,
+  "readers_count": 27,
+  "score": 30.6,
   "yours": false,
   "topic_id": 4041,
   "topic_slug": "case-for-vault-in-the-post-quantum-migration-era",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "Does the two phase structure wipe out the weight savings of just using the alternative more secure crypto all the time?  I suspect it does unless your alternative is stateless shrincs.  If its stateful shrincs, or any combination of 521r1, stateful, and/or k1, then two txn washes it out.\n\n(to be clear I'm not saying that people shouldn't be able to do it even if its arguably not very useful,  but this new argument for it might not be so strong as it seems at first glance.)\n\nIf not, a strawman cost accounting might clarify the gain!",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "Does the two phase structure wipe out the weight savings of just using the alternative more secure crypto all the time?  I suspect it does unless your alternative is stateless shrincs.  If its stateful shrincs, or any combination of 521r1, stateful, and/or k1, then two txn washes it out. \n(to be cle&hellip;",
   "truncated": true,
   "post_url": "/t/case-for-vault-in-the-post-quantum-migration-era/4041/7",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

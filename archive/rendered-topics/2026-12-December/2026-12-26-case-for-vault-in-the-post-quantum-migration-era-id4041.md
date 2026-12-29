@@ -1,12 +1,12 @@
 # Case for VAULT in the Post-Quantum migration era
 
-moonsettler | 2026-12-27 20:14:40 UTC | #1
+moonsettler | 2026-12-28 13:47:55 UTC | #1
 
 Some of the contention against [BIP-345](https://github.com/bitcoin/bips/blob/79c931ea252c154f3afee2e2ca2c174f329e97cc/bip-0345.mediawiki) was along the line "Okay, you recovered your funds into an other wallet, but your security hinges on keeping the keys for that a secret, just like the first one!"
 
 In light of recent developments, I would like people to reconsider that! We have Elliptic Curve Cryptography that is fairly economic with block space and very user friendly. Then we have huge hash based signatures like SHRINCS, that are assumed to be quantum hard, and definitely hold up post ECC, but have very nasty UX tradeoffs overall.
 
-One trivial way to stretch the useful life of ECC beyond what the most paranoid would consider is the "Targeted Unvault Flow". This means, that while in case the elliptic keys are compromised, the attacker has to commit on-chain to his attack, and a covenant locks the coins for a certain period of time, allowing for recovery to per-determined and immutable fixed path or paths.
+One trivial way to stretch the useful life of ECC beyond what the most paranoid would consider is the "Targeted Unvault Flow". This means, that while in case the elliptic keys are compromised, the attacker has to commit on-chain to his attack, and a covenant locks the coins for a certain period of time, allowing for recovery to pre-determined and immutable fixed path or paths.
 
 Vault <sup>1</sup> would commit to a time-locked final CTV (hash locked) distribution, if that is unrecognized by the user (or his wallet) then the recovery path can be instantly executed. After the first transaction confirms, the final destination can not be altered. This is good, because users usually watch their transactions confirm a few times, and any short range attack would set off the "alarms" immediately.
 
@@ -77,6 +77,46 @@ Does the two phase structure wipe out the weight savings of just using the alter
 (to be clear I'm not saying that people shouldn't be able to do it even if its arguably not very useful,  but this new argument for it might not be so strong as it seems at first glance.)
 
 If not, a strawman cost accounting might clarify the gain!
+
+-------------------------
+
+moonsettler | 2026-12-28 14:02:07 UTC | #8
+
+[quote="gmaxwell, post:7, topic:4041"]
+Does the two phase structure wipe out the weight savings of just using the alternative more secure crypto all the time?
+[/quote]
+
+It definitely does cost more than say secp256k1 + P-521 (about 246 vbytes compared to 171 vbytes, roughly, can change with transaction specifics). However I don't think the security assumptions are comparable, especially if we consider a quantum adversary popping up overnight. I was mainly thinking about SHRINCS when I said this would save us block space, especially stateless SHRINCS.
+
+The way I think about this is we should upgrade in a direction that is still useful and meaningful if secp256k1 remains practically secure. Until there is some evidence to the contrary... Also prefer individual agency and the ability to respond to an attack over paternalistic overreach (blanket kill switch on signature schemes).
+
+Reactive security definitely fits the bill. And it would work with the good old trusted curve even.
+
+-------------------------
+
+gmaxwell | 2026-12-28 16:23:50 UTC | #9
+
+oh. It could let you have a 'tripwire' that doesn't have the public hazard concerns.  damn, well it's annoying that it would still end up being bigger than a single transaction e.g. stateful shrincs + k1 (for state management snafu).
+
+-------------------------
+
+moonsettler | 2026-12-28 17:45:50 UTC | #10
+
+[quote="gmaxwell, post:9, topic:4041"]
+it’s annoying that it would still end up being bigger than a single transaction
+[/quote]
+
+What I like about Vaults most, is that the attacker is unable to hide from you when your clock starts ticking. This is fundamentally different from a lot of other schemes aimed at securing seed phrases. People trying to add passphrases as a sort of time-lock and such rely on that they notice the compromise of their seed backup in time. Same could be said about hardware wallets, they only really buy you an uncertain amount of time strictly speaking. Keeping public keys confidential has the same issue, you have to assume you will know when that fails, but why would you?
+
+-------------------------
+
+antonyvo | 2026-12-28 17:23:25 UTC | #11
+
+Quick quantitative data point relevant to `@reardencode`'s `BIP-448 + BIP-443` suggestion, `@josh`'s fee-war concern, and `@moonsettler`'s pinning edit above — we just published exact serialized `P2MR` + `BIP-363` `SHRINCS` weights and a reproducible stdlib benchmark in [`t/4061`](https://delvingbitcoin.org/t/completing-waystone-p2mr-post-quantum-non-aggregation-two-truc-policy-cliffs-and-a-pure-hash-fix-for-op-ccv/4061):
+
+1. **Reactive sweep congestion (`@josh`):** A keyless `P2MR + OP_TEMPLATEHASH` + `0-sat` `P2A` reactive clawback is **`501 WU` (`126 vB`, `7,984` sweeps/block)** vs `2,380–18,067 WU` for a `3-of-5` `SHRINCS` multisig clawback (`4.7×` stateful `q=1` / `35.9×` stateless seed-restore).
+2. **Pinning & `P2A` TRUC cliff (`@moonsettler`):** Using `v3` TRUC + `0-sat` `P2A` ephemeral dust makes keyless sweeps unpinnable (1P1C RBF), *except* `BIP-431`'s current `4,000 WU` `TRUC_CHILD_MAX_WEIGHT` hard-rejects `P2A` CPFP children from stateless `SHRINCS` seed restores (`6,378 WU` 1-in, `12,377 WU` 2-in; `6,576` / `12,773 WU` hybrid) as well as heavily reused `UXMSS` keys past `3,399 B` (`4,001..5,216 WU`) — so node policy needs a bump to `12,000–16,000 WU`.
+3. **`BIP-443` `OP_CCV` under Shor (`@reardencode`):** As drafted, `BIP-443` embeds contract state in a `P2TR` `secp256k1` tweak (`P_data = pk + sha256(pk || data)*G` + BIP-341 `TapTweak`), leaving key-path spends open to Shor even with `BIP341_NUMS_KEY`; re-anchoring it onto a pure-`SHA-256` `P2MR` root (`P2MR-CCV`, `3,188 WU`) fixes that cleanly.
 
 -------------------------
 

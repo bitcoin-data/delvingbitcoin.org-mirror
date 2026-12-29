@@ -1,34 +1,34 @@
 # Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)
 
-jonathanbulkeley | 2026-12-13 05:19:48 UTC | #1
+jonathanbulkeley | 2026-12-29 10:50:49 UTC | #1
 
-Update, 13 December: revision 8.5 changes one rule. E3 challenges now pay into a re-escrow instead of settling at once. Details in the reply below; the repo is tagged `v8.5-draft`.
+Update, 29 December. The current text is still revision 8.5, with vectors labelled 8.5.2, and no rule has changed since. §15 now has five open design questions, none of them rules: a time-graded settlement share, a per-block cap on escrow settlements, a trigger set by signaled vote, elliptic-curve-only spends of the new output type, and which on-chain event sets the canary. Two documents now pull these together. [docs/UNPROTECTED_COINS.md](https://github.com/jonathanbulkeley/pq-settlement/blob/main/docs/UNPROTECTED_COINS.md) is a position note on coins whose owners never act. [model/](https://github.com/jonathanbulkeley/pq-settlement/tree/main/model) holds a scenario model comparing ES8 with and without a share, a ceiling and a cap against a BIP-361-style freeze, with its code, tests and results.
 
 The current post-quantum work is rightly about adding signatures. This post is about the other half of the problem: what consensus does with coins whose elliptic-curve keys become breakable and whose owners never move them. The proposals on the table for that are freezes, either scheduled (BIP-361) or triggered by a canary (BitMEX Research). This is a design that does not freeze anything, with a byte-level specification and running code. Its cost is stated plainly: a coin nobody defends settles, after a challenge window, to whoever can sign for it, which may be an attacker.
 
-**The idea in four sentences.** After an on-chain trigger, every spend that relies on an elliptic-curve signature is classed by the evidence it carries. A spend backed by evidence anchored on-chain before the trigger (a pre-signed rescue) settles immediately. Any other such spend goes into an escrow output that settles to the spender after a window W, unless someone presents pre-trigger evidence for the same coin during the window, or a post-trigger commitment with a lower declared bound. Priority goes by what consensus can check, not by confirmation order. Nodes check all of this from the transaction, the UTXO set and block headers; there is no registry, no stored claims and no judgement of ownership, and coins nobody can claim settle to whoever spends them.
+The idea in four sentences. After an on-chain trigger, every spend that relies on an elliptic-curve signature is classed by the evidence it carries. A spend backed by evidence anchored on-chain before the trigger (a pre-signed rescue) settles immediately. Any other such spend goes into an escrow output that settles to the spender after a window W, unless someone presents pre-trigger evidence for the same coin during the window, or a post-trigger commitment with a lower declared bound. Priority goes by what consensus can check, not by confirmation order. Nodes check all of this from the transaction, the UTXO set and block headers; there is no registry, no stored claims and no judgement of ownership, and coins nobody can claim settle to whoever spends them.
 
-**Why it is a soft fork.** The evidence travels in a separate post-quantum "carrier" input, so legacy inputs keep their witnesses and scriptSigs exactly as today. The cost is that after the trigger every elliptic-curve spend needs a post-quantum input alongside it, which a sponsor can supply. An earlier layout that put evidence in the legacy witness would have split the chain; an unmodified Bitcoin Core v32.1 node rejects it. Every vector is checked against a model of today's script rules, and the main transaction types were also run on an unmodified Bitcoin Core v32.1 node on regtest, which accepted them all.
+Why it is a soft fork. The evidence travels in a separate post-quantum "carrier" input, so legacy inputs keep their witnesses and scriptSigs exactly as today. The cost is that after the trigger every elliptic-curve spend needs a post-quantum input alongside it, which a sponsor can supply. An earlier layout that put evidence in the legacy witness would have split the chain; an unmodified Bitcoin Core v32.1 node rejects it. Every vector is checked against a model of today's script rules, and the main transaction types were also run on an unmodified Bitcoin Core v32.1 node on regtest, which accepted them all.
 
-**What exists.**
+What exists.
 
-* A settlement specification and a byte-level specification (ES8, revision 8.4.4, frozen).
-* A Python prototype on real serialized transactions (P2WPKH, P2WSH, Taproot key path, legacy P2PKH): 187 tests, every rule mutation caught, BIP143/BIP341/Core sighash vectors reproduced.
-* 26 replayable scenarios with 59 attempts, including two attacks found during review and now closed: a forged carrier prevout that turned an owner's destination into fee, and an ambiguity over where escrow-shaped outputs may be created.
+* A settlement specification and a byte-level specification (ES8, revision 8.5, vectors labelled 8.5.2; still a draft).
+* A Python prototype on real serialized transactions (P2WPKH, P2WSH, Taproot key path, legacy P2PKH): 258 tests, every rule mutation caught, BIP143/BIP341/Core sighash vectors reproduced.
+* 32 replayable scenarios with 83 attempts, including two attacks found during review and now closed: a forged carrier prevout that turned an owner's destination into fee, and an ambiguity over where escrow-shaped outputs may be created.
 * A second implementation in Go written from the specification alone. It agrees with the prototype on every vector, and on every outcome and fee across about 56,000 mutated transactions.
 
-**What does not exist.** An implementation in Core, Taproot script-path coverage, the PACT (recovery-key) class, relay policy, and review by people. Both implementations, the specification and the documents were written with AI assistance, as the repository states. That is why review is the ask.
+What does not exist. An implementation in Core, Taproot script-path coverage, the PACT (recovery-key) class, relay policy, and review by people. Both implementations, the specification and the documents were written with AI assistance, as the repository states. That is why review is the ask.
 
-**Dependency.** The carrier needs the post-quantum output type to provide one unsigned witness slot after the signature (ES8 §14). That is a small request to make of BIP-360 or whichever output type is chosen, and it is better made now than after the format is fixed.
+Dependency. The carrier needs the post-quantum output type to provide one unsigned witness slot after the signature (ES8 §14). That is a small request to make of BIP-360 or whichever output type is chosen, and it is better made now than after the format is fixed.
 
-**Where review would help most:**
+Where review would help most:
 
-1. Is the carrier layout invisible to unmodified nodes in every case, beyond the kinds tested?
-2. Can anyone alter, replay or reattribute committed evidence in a way the commitment leaf does not bind?
-3. Does output matching leave any allocation a presenter can choose to their advantage?
-4. Are the trigger and depth rules safe under reorgs deeper than the vectors model?
+* Is the carrier layout invisible to unmodified nodes in every case, beyond the kinds tested?
+* Can anyone alter, replay or reattribute committed evidence in a way the commitment leaf does not bind?
+* Does output matching leave any allocation a presenter can choose to their advantage?
+* Are the trigger and depth rules safe under reorgs deeper than the vectors model?
 
-Repository, with a ten-minute reproduction guide (`REVIEWER.md`): https://github.com/jonathanbulkeley/pq-settlement
+Repository, with a ten-minute reproduction guide (REVIEWER.md): [GitHub - jonathanbulkeley/pq-settlement: Evidence-graded settlement for quantum-vulnerable Bitcoin outputs: strawman, spec, frozen byte-level rules, two implementations · GitHub](https://github.com/jonathanbulkeley/pq-settlement)
 
 Jonathan Bulkeley, Mycelia Signal
 
@@ -163,6 +163,20 @@ Listening to feedback, I've added an open design question that addresses this. A
 This builds on earlier ideas, including Nadav Ivgi's fixed split, Hourglass's rate limits and PWLR. The differences are that the share depends on time, the remainder is burned rather than paid to miners, and evidence exempts the owner. The details, including how the grading closes a wait-and-settle bypass, are in the note: https://github.com/jonathanbulkeley/pq-settlement/blob/a5025b892548f5687d5f25eb23b33c306dbb7fbf/docs/TIME_GRADED_SHARE.md
 
 The question I'd most like input on is the length of the ramp. A short one spares owners who have to move fast after a break; a long one keeps a patient attacker waiting longer. Where would you set it, and why?
+
+-------------------------
+
+jonathanbulkeley | 2026-12-29 10:53:40 UTC | #13
+
+An update on the open questions in §15, which now include a per-block cap on escrow settlements, following overdoingism's suggestion in [4062](https://delvingbitcoin.org/t/4062). To see how the options interact, a scenario model now compares ES8 with and without a time-graded share, a permanent ceiling and the cap against a BIP-361-style freeze. Code, tests and results are in [model/](https://github.com/jonathanbulkeley/pq-settlement/tree/main/model). Several results cut against ES8's own options, and they are reported as such.
+
+1. **The share defeats hurried or competing attackers but not a patient one.** A lone attacker who waits for the end of the ramp takes coins with no owner response in full. Only a permanent ceiling limits what he takes.
+2. **The starting share grades a prompt honest owner and a prompt thief identically.** With a share starting at zero, an unprepared owner who wins a prompt claim recovers about 1% of the coin. Exempting E3 claims does not help: an attacker who commits by E3 then takes everything.
+3. **Under a share, the attacker's best play depends on how many owners act on the trigger.** With some owners unaware, he spends nothing until the ramp ends, so they get no warning. With every owner aware, he commits as each key is broken and wins any later claim by challenge. The share recovers more for owners than ES8 without one only in between, with partial awareness and fast attackers: 14 of 45 settings in the wallet-level model. An owner who acts only after the trigger is protected only by committing before his key is broken, which leaves pre-trigger evidence as the reliable path.
+4. **A freeze protects unclaimed coins only if the trigger comes after its sunset.** Against owners, its advantage at long warnings depends on how many could recover by seed proof. At 25% that advantage is small.
+5. **The cap bounds release per block without changing who receives what.** For large escrows, a strict cap would need partial settlement.
+
+The populations and behaviors are assumptions, set out with the sensitivity runs in the repository. Mixed attacker strategies are being tested next. Review of the assumptions is the most useful help right now if anyone wants to dig in.
 
 -------------------------
 

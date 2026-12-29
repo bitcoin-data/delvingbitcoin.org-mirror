@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"panicfarm\" data-post=\"288\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/panicfarm/48/3105_2.png\" class=\"avatar\"> panicfarm:</div>\n<blockquote>\n<p>that standalone-<code>secp256k1</code> P2MR outputs will all ship with a working SHRINCS fallback,</p>\n</blockquote>\n</aside>\n<p>If you\u2019re concerned about people using p2mr with secp256k1-only spend paths without a SHRINCS fallback, preventing their use of secp256k1 on p2mr isn\u2019t going to get them to use p2mr with a SHRINCS fallback.</p>\n<p><strong>A SHRINCS fallback is only a real security feature if you\u2019re making the assumption that people will avoid leaking their main-path public keys.</strong> If you need to exercise the fallback, your main spend path has been compromised. Whether that\u2019s P521 or 256k1 is irrelevant, and if your public keys are exposed in this scenario, you\u2019re in a race against the clock. If your public keys <em>aren\u2019t</em> exposed, it makes literally no difference how your main path was secured.</p>\n<aside class=\"quote no-group\" data-username=\"panicfarm\" data-post=\"288\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/panicfarm/48/3105_2.png\" class=\"avatar\"> panicfarm:</div>\n<blockquote>\n<p>or that those UTXOs will somehow be \u201csmall value anyway.\u201d</p>\n<p>That isn\u2019t a risk model fit for digital gold.</p>\n</blockquote>\n</aside>\n<p>It might not be a risk <em>you</em> are willing to take, but if it\u2019s a risk the people who actually own the Bitcoin in question are willing to take, it\u2019s <em>none of your business</em>. Bitcoin is not \u2018digital gold\u2019. Bitcoin is more scarce than gold, but it\u2019s also programmable, highly liquid, permissionless <em>currency</em>. It\u2019s also easier to secure than any signficant amount of physical gold (yes, even if you occasionally might need to move it).</p>\n<p>Those who simply want to stack sats, and not spend, are barely relevant to this discussion. They\u2019ll be able to choose SHRINCS under Waystone or Hashstone (or any similar proposal we evenutally settle on). They might choose to incude a P521 (or even 256k1) spend path, but if they are overwhelmingly just receiving coins, and not transacting regularly SHRINCS on their main path (including stateful) becomes more attractive.</p>\n<p>Those who use Bitcoin as currency already make security tradeoffs for an improved experience using Bitcoin as currency. See: lightning. It\u2019s none of your business what security tradeoffs other people choose to take for their own coins and thankfully, we don\u2019t need your permission. That\u2019s the whole point.</p>\n<p>All for opt-in tripwires (or something which achieves roughly the same goals).</p>",
   "post_number": 289,
   "post_type": 1,
-  "posts_count": 284,
+  "posts_count": 296,
   "updated_at": "2026-12-28T11:22:36.652Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": 288,
   "quote_count": 1,
-  "incoming_link_count": 3,
-  "reads": 11,
-  "readers_count": 10,
-  "score": 47.0,
+  "incoming_link_count": 5,
+  "reads": 53,
+  "readers_count": 52,
+  "score": 100.4,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 4
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 4
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -1338,3 +1338,212 @@ Why don't we proceed with caution then, in a year open models with catch to fron
 
 -------------------------
 
+7d5x9 | 2026-12-29 02:13:44 UTC | #65
+
+Thank you all for the replies, I really appreciate the good faith engagement. I still have more replies to sort through and plan to do so in the coming days.
+
+> This is a great post, thank you.
+
+Thanks @real-or-random that means a lot. 
+
+> Putting a price tag on an attack and determining a reasonable safety margin is an incredibly hard problem. Then security is no longer a property of the design of the system itself.
+
+Very well said.
+
+cc @zkchesterton
+
+> I do not think it is responsible at this time in the fog of war to be promoting the assumption that 521r address reuse / xpubs should be considered safe for the forseeable future once we get this address type.
+
+This position has merit. I believe that Waystone is structurally weakened by the loss of a tripwire like construction (TLC).
+
+While TLCs are an imperfect tool, they can offer network participants a mechanism to manage this risk (and it can be used in-depth by those who wish the additional protection of the cover-of-hashes). I genuinely hope both camps reconsider the inclusion of a TLC. I do grant that better designs may very well emerge and I've been thinking about them myself (more below).
+
+> I will personally be recommending to anyone that will listen to consider address reuse / xpubs for both 256k AND 521r as an existential risk, and will be advocating for a ecosystem-wide migration to a set of practices and standards that help to minimize this behaviour.
+
+> As best I can tell, the reason why those people are loath to agree is something like...
+
+Well, I think there are at least two reasons.
+
+One that I didn't touch on is that flexibility of allowing pubkeys to "roam free" is a powerful primitive. It is what inspired taproot and enables many cool protocols. To drop them on the floor and sweep them under the rug would be a tragedy.
+
+I think we can find ways around some of the loss here, but others not. But in times of war, we may need to relinquish our luxuries.
+
+The second I feel reasonably confident in my OP. I believe we can shift our security posture around pubkey handling with enough time. But I think this part of the conversation misses the point: even if we had ecosystem-wide cover-of-hash behavior, it doesn't change the fact that introducing weak cryptosystems into new output types is a bad design decision. It's fine-enough to rely on in an emergency, but making it a required-by-default security posture is papering over the underlying problem. 
+
+That aside, if we were to operate in a security paradigm that depended on maintaining secrecy of our pubkey material until spend time, I believe it to be unreasonable to bundle in the behavior change with an emergency soft fork (lifeboat/recovery forks aside). 
+
+cc @AdamISZ
+
+> It’s not only about your assessment of probabilities, it’s also about your assessment of other people’s assessment (you can try to place that a bit lower but you shouldn’t ignore it, because we need consensus).
+
+Yes, exactly. That's why we're having this conversation!
+
+cc @Rob1Ham
+
+> With the information we have today, even if Hashstone & Waystone had equal guarantees of migration of funds, I’d still support Hashstone.
+
+> We could add standalone secp256k1 in a later soft fork. This introduces a problem though, because the position many on the Hashstone side make is that we have this functionality today, and it requires a higher standard prior to removal. Once it has been removed, this argument no longer holds.
+
+First, I think we need a proper framework for thinking about my proposal (which was admittedly under-specified). Let's put aside for a moment the complexity of designing a social contract around temporarily withholding standalone 256k1 support from a new output type.
+
+In the framework I am describing, a temporary hold on inclusion is **not** a removal.
+
+Consider three distinct scenarios in which we might be discussing the inclusion of some functionality in a future soft fork:
+
+* Functionality that has never existed in Bitcoin.
+* Functionality that previously existed in Bitcoin and was deliberately removed.
+* Functionality that exists in Bitcoin today, whose inclusion in a new output type we explicitly agreed to defer pending the resolution of some uncertainty.
+
+Scenario one we're all fairly familiar with. The second scenario is what you describe–we remove something with effectively no expected return of the functionality. If it is to be re-introduced, it has to go through significant consensus building (possibly similar to that of a novel primitive).
+
+Scenario three is unique. It's unique because it requires us to do some consensus discovery now (and not can-kicking the decision for a year).
+
+The question we have to answer is not: does bare 256k1 have a place in a new output type? It is, do we have enough information to carrying it forward at this moment? And if not, can we agree ahead of time on how to handle the cases where we do and do not get more information?
+
+> Further, what would reestablish confidence in it to allow it back?
+
+Let's start with the answer to the "easier" question: what would cause us to sufficiently lose confidence in 256k1 as to decide it is no longer fit for new output types?
+
+I say this is the easier question because we can rely on tangibles, for example:
+
+* A DLP proof of a NUMS point on the secp192k1 curve
+* A publication of the attack
+
+What troubles me, is that even if we got unequivocal proof, I have observed a number of individuals who have stated they would still argue for the preservation of 256k1 in a new output type. I know this is not your position, but I believe the Hashstone community needs to contend with this internal fracture in its support-base, as news of a weakening could arrive at any moment.
+
+I intend to write a longer treatment on this, but it's something worth note. And for what it's worth, these sort of internal divisions are common in many reactionary counter-fork proposals, and I daresay something you all should be quite careful navigating.
+
+That aside, I can imagine a construction that could codify this social contract in-protocol.
+
+Take tripwire. Tripwire is intentionally hard to trigger and is mostly meant to imply a social contract to disable a given cryptosystem in the future. An interesting (and novel) primitive.
+
+Here we want something a bit different, Not something meant to trip, but meant to **ring**. Like a bell. In this case, the bell is a coordination mechanism. Ringing it changes no protocol behavior.
+
+Call it Bellstone: a minimal bounty output anyone can fund, spent with a front-running-resistant DLP proof of a **secp192k1** NUMS point.
+
+If this bell was rung, we'd agree not to include 256k1 in a new output type. This bell can be extended to have other properties which I describe below. 
+
+I want to be clear, I am not suggesting we have dormant 256k1 code that is nuked by this bellstone. That sort of design has all sorts of footguns. This is a social contract, and nothing more. Also note something very different about this proposition than the classic tripwire: if we assume some cube root attack on 256 bit curves, attacking 192k1 is considerably cheaper to execute. We really want this to be rung if there is a meaningful reduction in security out there.
+
+> But going back to your question, what would re-establish confidence?
+
+One example is that we get details of the attack and it turns out to have galactic constants or be impractical for some reason. Obviously this would come with the cratering of the credibility of the institutions and companies that backed the statements. But, I don't discount that there is **some** possibility of this.
+
+> Is it a year with no change in the state of play?
+
+This seems exceedingly unlikely given the pace at which ACAs appear to be advancing.
+
+But let's entertain the possibility, as I think that teases out an interesting meta. For sake of conversation let's also assume CRQCs have made no noteworthy advancements in the given time frame.
+
+If a year has passed and we've received no affirmative clarity on the underlying security of 256 bit ECC curves, I would say that is in and of itself a meaningful signal. Specifically that the "fog of war" is really a new baseline of crypto-hardness-uncertainty that we need to contend with.
+
+To be specific, the question shifts from "how do we wait out the fog?" to "how do we design Bitcoin to operate inside it indefinitely?"
+
+So, let's say we agreed to the bellstone, activated it, and a year goes by with no new information. 
+
+What's interesting about this sequence is the baseline we've established with bellstone. If we were willing to forgo the activation of secp256k1 in the event the bell was rung, should we also be okay putting bare secp256k1 behind a tripwire with the same parameters? I think so.
+
+And, to boot, many have already shifted their behavior to the cover-of-hashes. 
+
+So this is the sort of framework I would use to think about an in-protocol social contract for a one-year stay on bare secp256k1 inclusion. Effectively a bellstone that evolves into a tripwire in the event it is not rung.
+
+> A fork with just this functionality on its own is weak, and many are opposed to omnibus fork proposals in the past, leaving this a tough one to put back in by my estimate.
+
+I disagree, if we regained confidence and could justify large fee and block-space savings, that is a big win. And, if the energy around this inclusion of bare 256k1 is any indication, people care about this a lot.
+
+RE HASH160 (cc @darioAnongba)
+
+> The cost tradeoff between the different approaches was known exactly.
+
+> The better security option was close to free.
+
+> This is also why the segwit HASH160 vs SHA256 comparison doesn’t hold, moving to SHA256 had near-zero capital replacement cost as the entire ecosystem already ran SHA256.
+
+Perhaps we are speaking from a different principle here. For me, I am operating under the assumption that Bitcoin does/should not carry forward known "critical-path" weakened cryptosystems in new output types.^[By critical-path I mean cryptographic primitives that authorize spends. If they fail or have reduced security, they enable unauthorized spends.] I think you probably agree with me on this.
+
+In the best of circumstances, maintaining this principle is easy. Thankfully, in the context of HASH160, we were offered a very graceful, clear, and low-cost path forward.
+
+If you agree with this principle, what you wrote takes the position: "we only choose to not-preserve known weakened critical-path cryptosystems when it is "sufficiently justified."" From the principle I described, the cryptosystem is either on a critical path or it's not. If it costs a lot to change, that sucks, but it is not something we have control over.
+
+> apprehensions of using only novel cryptography in this transitionary picture
+
+> be required to use P-521 if they want a smallest transaction overhead
+
+Agreed, this is one of the more unfortunate tradeoffs in the decision space. Short of including bare secp256k1, do you have any other ideas?
+
+> While I agree it is the nightmare scenario, it is the one in which I am personally assuming is in our not too distant future until shown otherwise.
+
+Yes, we should absolutely prepare for the worst.
+
+> the prescription in what to do to respond to a threat can be seen as this.
+
+Yes, I agree (as stated in what you quoted) that it is the decision of whether or not to include a given cryptosystem in a new output type can have paternalistic traits.
+
+I included this bit in my initial writeup because I felt the term was being used a rhetorical baton to dismiss Waystone without engaging with its underlying threat model.
+
+> I don’t think there is complacency.
+
+Agreed, that word doesn't capture the spirit of what I was trying to communicate.
+
+> I just don’t think my personal risk assessments should sit within consensus with the current information landscape present today.
+
+Can you explain what you mean by this? Both proposals make a risk assessment, so supporting one or the other (or neither), implies buy-in to the risk assessment.
+
+> First, I would not put the ETH DAO bug and introspection in the same category of problem.
+
+I think there is a minor misreading here. I said it is **not** like the ETH DAO bug. I brought it up mainly because it was such a massive incident at the time and was at the application layer as opposed to the protocol layer to clarify the distinction I was making.
+
+> The credibility of Bitcoin today is strictly a function of how long a new output type is available prior to some possible break of secp256k1 in the (maybe not so distant) future.
+
+I strongly disagree with this characterization. It lumps in speed with credibility. I don't think I need to clarify that of course we can make a bad but quick migration (ignoring any specific proposals in current discussion).
+
+> Under my own risk assessment, I have no extra reason to discern why P-521 is going to be secure in the medium/long term short of vibes everyone else is drawing their own risk assessment.
+
+Then you really should support a TLC!
+
+> ...no amount of putting up guardrails is going to prevent harm to users in all circumstances.
+
+I've made no such argument. I've carved out a very specific circumstance: a user who migrates, continues to use 256k1 in a way they previously considered "normal," and then loses funds to a break of 256k1.
+
+Consider the optics of this occurring at scale, in an output type introduced in large part in response to concerns surrounding the very cryptosystem responsible for those losses, and whose inclusion was the subject of considerable deliberation.
+
+I think Bitcoin would undoubtedly suffer a considerable loss of credibility as a system. In particular, I think it would call into question our collective ability to appropriately price systemic risk under conditions of uncertainty, and whether our otherwise healthy skepticism of institutional guidance can, at times, make us our own worst enemy.
+
+> I’d argue in some ways this is actively disenfranchising bitcoin users explicitly because of design decisions made by the Waystone proposal.
+
+To be clear, are you referring to users who are unwilling (or unable?) to migrate to Waystone, but who would otherwise migrate to Hashstone?
+
+> To distribute the risk making decisions to the individual end users enables the ability to let each person make their own risk calculus, which is a solution which scales much easier, with maximal flexibility going into the uncertain future we all face.
+
+I think this touches back on the distinction I drew earlier about using primitives incorrectly, and the primitives themselves being broken.
+
+I would argue that what you're describing here is not simply a preservation of individual responsibility in Bitcoin, but an expansion of its scope and, by extension, a shift in the security model of the network.
+
+I'll be spilling some more ink on this in my next post.
+
+> I wanted to get this post out before the holidays, excuse me if it takes me a couple days to step away and be with family before picking it back up.
+
+Thank you for replying, I really appreciate it! :smiling_face_with_three_hearts: 
+
+cc @hugomofn
+
+> One premise I want to challenge is the assumption that bad operational practices can’t be fixed. Address reuse is a good example.
+
+To be clear, I didn't say this. Maybe you're referring to the general public? But for what it's worth, please see my clarifications at the beginning of this reply for further elaboration on this point.
+
+-------------------------
+
+janb84 | 2026-12-29 10:11:09 UTC | #66
+
+What started as a honest, best intention effort to reconcile the differences between Hashstone and Waystone looks now more like the next attempt to show Hashstone supporters why they are wrong and why they should choose Waystone or a Waystone adjacent proposal. 
+
+**I would like to see some more consensus building not digging more trenches.** 
+
+Suggesting to maybe add something in the future if nothing comes to light is not the way to go. Although well intentioned, we both know that it's not going to be activated (look at the current discussion). Would you be convinced by this "offer" if you are on the other side?
+
+If time, and the possible lack of, is of importance, why is including a currently non-broken\** curve such a hard stop for people ? "but it is broken" well show me proof, there are only rumors. And i'm not trying to start a debate, I would like to find a way forward. 
+ 
+###### ** not worse than Pollards rho-algorithm.
+
+-------------------------
+

@@ -905,3 +905,60 @@ edit: without a key type meaning a unique key type, which depending on how the p
 
 -------------------------
 
+conduition | 2026-12-28 23:15:39 UTC | #9
+
+Hey @JeremyRubin, thank you for the investigation, Interesting and very encouraging break-even numbers. Regarding your suggestions:
+
+[quote="JeremyRubin, post:1, topic:3808"]
+### An SL-only key alongside SHRINCS
+
+One of the [arguments for bundling](https://github.com/SHRINCS/shrincs-bip/blob/72c56c18557e030ac49fe7ade8ba054685540d03/SHRINCS.md#why-combine-stateful-and-stateless-signatures) is that I can’t accidentally give myself an SF key with no way to recover. Ordinary `shrincs_keygen` gives me that protection. But the draft also [allows a key-generation variant to disable either component](https://github.com/SHRINCS/shrincs-bip/blob/72c56c18557e030ac49fe7ade8ba054685540d03/SHRINCS.md#disabling-a-signing-component). I can set `sl_root` to 16 zero bytes and give myself exactly the footgun we were trying to avoid. Requiring 48 bytes in Script doesn’t force me to have a working SL key.
+
+Now turn that around. If I’ve deliberately disabled SF by setting `sf_root` to 16 zero bytes, why do I have to send you the zeroes?
+[/quote]
+
+This would create complexities for the spec. Specifically this part:
+
+[quote="JeremyRubin, post:1, topic:3808"]
+For the short form I’d reject SF signatures and reconstruct the omitted SF root as a specified constant for message binding.
+[/quote]
+
+This would mean every stateless signature is valid under two distinct pubkeys: The regular SHRINCS key with `sf_root = zeros(16)`, and the 32-byte short form you propose. This breaks exclusive ownership (albeit, in a very trivial way). Fixing this ambiguity would demand some very awkward changes in the reference code and the security proof that I think would be best to avoid.
+
+I have a less complex suggestion. Removing the `sf_root` from the pubkey and replacing it in-code with `zeros(16)` makes SHRINCS signers and verifiers effectively identical to stock SLH-DSA, just with different parameters, and every message prefixed with 16 zero bytes. That seems out of scope as a modification to SHRINCS. We'd be better off deploying this modified form of SLH-DSA as a distinct standalone scheme, via CHECKSIGMUX, or a new opcode, etc. There's no need to fold this under the umbrella of SHRINCS, because SLH-DSA is already a separate standardized algorithm.
+
+[quote="JeremyRubin, post:1, topic:3808"]
+### One script path, two wallets
+
+Suppose I buy a hardware wallet A for stateful signing. I already have a perfectly good stateless wallet B which I’d like to use for recovery. I’d like to take a pubkey from each wallet and put them in *one* script path. Why should I have to set them up together?
+[/quote]
+
+I'm not sure i understand the point of this design. What you have here is a device (A) that can manage state, and a device (B) that cannot. Both bring their own keys to the party, and you want to marry the two sets of keys in a 1-of-2 multisig. Seems like that would be easy to do in a very privacy friendly way, using distinct leaves in P2MR, one for each SHRINCS key. This would be indistinguishable from a regular 1-of-1 wallet to on-chain observers. I think your table shows this as an option. 
+
+I don't see why merging two SHRINCS pubkeys keys together inside the SHRINCS scheme would have any benefit over this, or over the explicit scripted OP_IF design that you also mentioned. Indeed merging the keys seems worse, because if you lose both devices then the only way to recover is with the seed for device B. The stateless path for device A is disabled, so state loss is tantamount to a complete destruction of device A's signing path. With separate keys, both devices A and B can always sign statelessly (and the SL path can always be disabled if you want it to be for some odd reason). 
+
+[quote="JeremyRubin, post:1, topic:3808"]
+### Scoped Authorization Delegation
+
+I’d also propose we consider [Scoped Authorization Delegation](https://jeremyrubin.github.io/regscript/guide/text/scoped-authorization-delegation.html) independently of which signature schemes we adopt. This doesn’t require RegScript.
+
+Suppose I’m an exchange. I’d like to give every customer a different deposit address and sweep a bunch of them with one signature. I can make deposit i pay to
+
+```plaintext
+TapBranch(B, Delegate(0x00 || tag_i))
+
+```
+
+where `tag_i` is a fresh opaque 16-byte value. The selector requests the immediate sibling. The remaining bytes are committed to by the leaf and ignored by the selector.
+
+I spend the first deposit through B with a signature committing to all the inputs and outputs. Every subsequent deposit takes the delegation leaf and proves that its sibling is B. The earlier input actually has to have spent through B. Merely revealing B as a sibling somewhere else doesn’t cut it.
+[/quote]
+
+Neat idea, similar to this thread: https://groups.google.com/g/bitcoindev/c/oFbEQb_DB3I
+
+I like it for the throughput gains but am against it on privacy grounds. Aggregating/delegating in this way necessarily associates coins together on-chain as belonging to a common owner making chainalysis' job easier and worsening privacy for everyone. 
+
+Users can already do this by negligence today (reusing addresses), but there is no incentive to do so besides minor convenience. Going forward, address reuse will actually be _disincentivized_ when using the stateful component of SHRINCS, because of how UXMSS signatures grow with key reuse. Delegation would break this by strongly incentivizing users to reuse scripts, moving everyone closer to an ethereum-like account model where most transactions are easily linked.
+
+-------------------------
+

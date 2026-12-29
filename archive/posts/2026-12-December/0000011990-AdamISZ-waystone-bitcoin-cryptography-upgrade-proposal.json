@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"AntoineP\" data-post=\"280\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/antoinep/48/483_2.png\" class=\"avatar\"> AntoineP:</div>\n<blockquote>\n<p>Far from being a hedge, i believe this approach increases the likelihood of the worst outcome i described above: Bitcoin becoming systemically vulnerable to a break of <em>either</em> curve.</p>\n</blockquote>\n</aside>\n<p>But how does including a curve as an option in an output type make <em>Bitcoin</em> systemically vulnerable? It seems like we need to define terms. Let me take a stab at defining \u2018systemic risk\u2019:</p>\n<p>(1) \u2018systemic risk\u2019: a non-negligible probability event that causes very substantial damage to the system\u2019s ability to function</p>\n<p>(2) \u2018systemic risk\u2019: a non-negligible probability event that harms a plurality of its users</p>\n<p>I guess I could make other variants that emphasized a bit more quantitatively, somehow, because a change that adds 1 byte to everyone\u2019s signatures might \u2018damage\u2019 everyone but not be meaningful.</p>\n<p>Now it is already the case that people choose to use bitcoin today in many different ways. Some corner or subset of that usage might suddenly, unexpectedly be unsafe, which would be terrible. You <em>could</em> call that systemic risk but that probably isn\u2019t the right term if the damage is isolated to that fraction of users. I think this illustrates that \u201cdoes it matter if the fraction of users is large or small?\u201d depends on the dynamics of what introduces the risk:</p>\n<p>Suppose in 2020 some paper gets published that effectively proves that .. I don\u2019t know, p2sh addresses are uniquely weak for some bizarre reason. If as engineers we/you knew about that risk in advance, it would be correct to warn everyone to move off p2sh urgently. If everyone had been warned (bit problematic for coins at rest, suppose the risk is only active spending) and some <em>chose</em> not to heed the warning, that would not, in my view, have been a systemic risk. The option to be safe existed and was made abundantly clear. Those that chose to not follow it lost money, let\u2019s say. Price turbulence is possible but because the option for safety exists, systemic risk?: No.</p>\n<p>The same applies here. Suppose hashstone activates; suppose after 12 months the percentage of usages is 10% bare 256k1 and 90% everything else (though we won\u2019t be able to measure cleanly ofc).</p>\n<p>The fact that 10% (or if it helps the argument say 70%; it doesn\u2019t actually matter) get \u201chit\u201d, despite extensive and even aggressive warnings from the community that that output type is not safe is not, to me, a systemic risk [1].</p>\n<p>A good example to me of a properly systemic risk is: 1/ SHA2 break 2/ break of all ECC. [2]</p>\n<p>What is <em>your</em> definition of systemic risk? I just made up mine, because I wanted to actually investigate this idea.</p>\n<p>[1] Going off what <a class=\"mention\" href=\"/u/sipa\">@sipa</a> has said in this thread and earlier mailing list threads etc. I can see that <em>he</em> thinks systemic risk can come from the instability of the pressure to freeze or somehow change consensus w.r.t. large amounts of stealing, so that this design is focused on preventing that. The main reason I doubt this logic is because by far the biggest chunk and most controversial \u201cfreeze debate\u201d is the old bare p2pk coins. There seems to me zero chance of someone pushing a freeze type fork in an environment of people\u2019s coins getting stolen that were clearly advised not to use the less secure option (say a bare 256k1 in the new output type). Same honestly for taproot; anyone who cared could have moved off taproot already. All the existing p2pk coins mean that there is no avoiding a mass stealing event if the curve breaks; it\u2019s <em>going</em> to happen; the new P2MR coins will be a footnote. As I believe <a class=\"mention\" href=\"/u/ajtowns\">@ajtowns</a> said somewhere in this morass of threads, this isn\u2019t really the job of consensus rules/ soft forks to figure out.</p>\n<p>[2] The second one is interesting because I think if bitcoin still works theoretically but is too costly to use at scale, then, admittedly it\u2019s a grey area, but it\u2019s nearly a full breaking of what bitcoin is according to my definition; and this categorization is wobbly because new crypto techniques might make other primitives more efficient. So, not clear cut.</p>",
   "post_number": 287,
   "post_type": 1,
-  "posts_count": 284,
+  "posts_count": 296,
   "updated_at": "2026-12-28T10:34:16.598Z",
   "reply_count": 0,
   "reply_to_post_number": 280,
   "quote_count": 1,
-  "incoming_link_count": 1,
-  "reads": 13,
-  "readers_count": 12,
-  "score": 7.6,
+  "incoming_link_count": 2,
+  "reads": 52,
+  "readers_count": 51,
+  "score": 50.2,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"AntoineP, post:280, topic:3789\"]\nFar from being a hedge, i believe this approach increases the likelihood of the worst outcome i described above: Bitcoin becoming systemically vulnerable to a break of *either* curve.\n[/quote]\n\nBut how does including a curve as an option in an output type make *Bitcoin* systemically vulnerable? It seems like we need to define terms. Let me take a stab at defining 'systemic risk':\n\n(1) 'systemic risk': a non-negligible probability event that causes very substantial damage to the system's ability to function\n\n(2) 'systemic risk': a non-negligible probability event that harms a plurality of its users\n\nI guess I could make other variants that emphasized a bit more quantitatively, somehow, because a change that adds 1 byte to everyone's signatures might 'damage' everyone but not be meaningful.\n\nNow it is already the case that people choose to use bitcoin today in many different ways. Some corner or subset of that usage might suddenly, unexpectedly be unsafe, which would be terrible. You *could* call that systemic risk but that probably isn't the right term if the damage is isolated to that fraction of users. I think this illustrates that \"does it matter if the fraction of users is large or small?\" depends on the dynamics of what introduces the risk:\n\nSuppose in 2020 some paper gets published that effectively proves that .. I don't know, p2sh addresses are uniquely weak for some bizarre reason. If as engineers we/you knew about that risk in advance, it would be correct to warn everyone to move off p2sh urgently. If everyone had been warned (bit problematic for coins at rest, suppose the risk is only active spending) and some *chose* not to heed the warning, that would not, in my view, have been a systemic risk. The option to be safe existed and was made abundantly clear. Those that chose to not follow it lost money, let's say. Price turbulence is possible but because the option for safety exists, systemic risk?: No.\n\nThe same applies here. Suppose hashstone activates; suppose after 12 months the percentage of usages is 10% bare 256k1 and 90% everything else (though we won't be able to measure cleanly ofc).\n\nThe fact that 10% (or if it helps the argument say 70%; it doesn't actually matter) get \"hit\", despite extensive and even aggressive warnings from the community that that output type is not safe is not, to me, a systemic risk [1].\n\nA good example to me of a properly systemic risk is: 1/ SHA2 break 2/ break of all ECC. [2]\n\nWhat is *your* definition of systemic risk? I just made up mine, because I wanted to actually investigate this idea.\n\n[1] Going off what @sipa has said in this thread and earlier mailing list threads etc. I can see that *he* thinks systemic risk can come from the instability of the pressure to freeze or somehow change consensus w.r.t. large amounts of stealing, so that this design is focused on preventing that. The main reason I doubt this logic is because by far the biggest chunk and most controversial \"freeze debate\" is the old bare p2pk coins. There seems to me zero chance of someone pushing a freeze type fork in an environment of people's coins getting stolen that were clearly advised not to use the less secure option (say a bare 256k1 in the new output type). Same honestly for taproot; anyone who cared could have moved off taproot already. All the existing p2pk coins mean that there is no avoiding a mass stealing event if the curve breaks; it's *going* to happen; the new P2MR coins will be a footnote. As I believe @ajtowns said somewhere in this morass of threads, this isn't really the job of consensus rules/ soft forks to figure out.\n\n[2] The second one is interesting because I think if bitcoin still works theoretically but is too costly to use at scale, then, admittedly it's a grey area, but it's nearly a full breaking of what bitcoin is according to my definition; and this categorization is wobbly because new crypto techniques might make other primitives more efficient. So, not clear cut.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,20 @@
   "excerpt": "But how does including a curve as an option in an output type make Bitcoin systemically vulnerable? It seems like we need to define terms. Let me take a stab at defining \u2018systemic risk\u2019: \n(1) \u2018systemic risk\u2019: a non-negligible probability event that causes very substantial damage to the system\u2019s abi&hellip;",
   "truncated": true,
   "post_url": "/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/287",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    },
+    {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

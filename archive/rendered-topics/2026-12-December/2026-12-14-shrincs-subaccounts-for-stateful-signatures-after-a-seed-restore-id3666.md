@@ -452,3 +452,13 @@ For privacy reasons, I would prefer that wallets wouldn't scream "Recovery" via 
 
 -------------------------
 
+conduition | 2026-12-28 23:50:57 UTC | #29
+
+[quote="bruce-104, post:18, topic:3666"]
+Would you require an independent retirement record before allowing same-key stateful signing after a restore?
+[/quote]
+
+Not sure what this means. The sender has to delete their state (or otherwise mark the stateful path as unusable), and only once that deletion is permanently committed in durable storage, send the final ACK. If the durable storage fails (rolls back) security is compromised.
+
+-------------------------
+

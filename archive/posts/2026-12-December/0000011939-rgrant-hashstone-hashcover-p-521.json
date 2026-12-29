@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"ekzyis\" data-post=\"251\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/ekzyis/48/1694_2.png\" class=\"avatar\"> ekzyis:</div>\n<blockquote>\n<p>and then discuss whether we should add a standalone secp256k1 leaf</p>\n</blockquote>\n</aside>\n<p>We could have tried this if we did a soft fork every 6 months for the last six years, which would have created trust that Bitcoin wants forward-thinking engineering.  But ossification means that only the most existential of forks are possible.</p>\n<p>In that interpretation, by saying \u201clet\u2019s do this part later\u201d, you are merely saying, \u201cI don\u2019t want to do this part at all\u201d.</p>",
   "post_number": 259,
   "post_type": 1,
-  "posts_count": 261,
+  "posts_count": 267,
   "updated_at": "2026-12-27T13:27:01.984Z",
   "reply_count": 1,
   "reply_to_post_number": 251,
   "quote_count": 1,
-  "incoming_link_count": 3,
-  "reads": 51,
-  "readers_count": 50,
-  "score": 120.2,
+  "incoming_link_count": 4,
+  "reads": 69,
+  "readers_count": 68,
+  "score": 158.8,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 6
+      "count": 8
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 6
+      "count": 8
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 6,
+  "reaction_users_count": 8,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

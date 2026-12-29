@@ -7,15 +7,15 @@
   "cooked": "<p>Hi everyone,</p>\n<p>I\u2019ve been plugging away on RegScript, and I\u2019m excited to share an alpha of it here.</p>\n<aside class=\"onebox allowlistedgeneric\" data-onebox-src=\"https://jeremyrubin.github.io/regscript/index.html\">\n  <header class=\"source\">\n      <img src=\"https://delvingbitcoin.org/uploads/default/original/2X/c/c483d84e2a34d5fdb2e00f6b112730f1a0f47678.svg\" class=\"site-icon\" alt=\"\" data-dominant-color=\"\" width=\"40\" height=\"40\">\n\n      <a href=\"https://jeremyrubin.github.io/regscript/index.html\" target=\"_blank\" rel=\"noopener\">jeremyrubin.github.io</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    \n\n<h3><a href=\"https://jeremyrubin.github.io/regscript/index.html\" target=\"_blank\" rel=\"noopener\">Register Script \u00b7 Draft BIPs and runnable Bitcoin spends</a></h3>\n\n  <p>Run a Bitcoin spending program, explore post-quantum signature examples, and read the consensus and wallet draft BIPs.</p>\n\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n\n<p>I had a few central motivations behind RegScript:</p>\n<ul>\n<li>\n<p><strong>Cryptographic agility.</strong> Can we agree on a set of primitives that would allow wallet engineers to implement and standardize new signature schemes without requiring a consensus upgrade for each one?</p>\n</li>\n<li>\n<p><strong>Scaling.</strong> Especially if signatures might be taking up much more block space, we ought to help make Bitcoin scale better at the same time, and a better Scripting system is an important ingredient. I\u2019ve drawn a lot of inspiration from Great Script Restoration (GSR), Simplicity, and others.</p>\n</li>\n<li>\n<p><strong>Ease of review.</strong> It needs to pass review for inclusion in Bitcoin consensus. As much as I am inspired by Simplicity, I think its programming model presents a fairly steep learning curve for prospective reviewers. With GSR, I worry about adding complexity to an already fairly complex Bitcoin Script interpreter and reasoning about worst-case resource consumption.</p>\n<p>My hope is that anyone reasonably comfortable with C can sit down with the RegScript interpreter and convince themselves of how it works and what its resource requirements are, and grow comfortable that this could be in Bitcoin.</p>\n</li>\n</ul>\n<p>A key success metric for me was to support the recently discussed hash-based post-quantum signatures efficiently.</p>\n<p>A complete verifier for <strong>SHRINCS (BXMSS-8) fits in 193 bytes of RegScript</strong>, with a 660-byte signature and an 891-byte total witness. The stateless fallback fits in 197 bytes of RegScript, with a 5,777-byte signature and a 6,012-byte total witness. In theory these can get a bit smaller if we break perfect SHRINCS compatibility.</p>\n<p>Try them in the playground: <a href=\"https://jeremyrubin.github.io/regscript/playground.html?example=shrincs-stateful\">Stateful</a> \u00b7 <a href=\"https://jeremyrubin.github.io/regscript/playground.html?example=shrincs-stateless\">Stateless</a></p>\n<h2><a name=\"p-11976-programming-model-1\" class=\"anchor\" href=\"#p-11976-programming-model-1\" aria-label=\"Heading link\"></a>Programming model</h2>\n<p>I like to think of RegScript as a little microcontroller for Bitcoin. You have a fixed amount of working memory, a set of registers to store the data you\u2019re working on, and a set of opcodes to program with.</p>\n<p>RegScript takes a register-based approach to computation. Instructions explicitly name their inputs and destinations, which I think makes writing and reviewing scripts relatively straightforward, especially compared to calculating stack positions and using <code>OP_ROLL</code>.</p>\n<p>For example, here\u2019s a simple hashlock.</p>\n<pre><code class=\"lang-plaintext\">MAIN {\n  READ r0 7;\n  HASH r1 32 r0;\n  VERIFY_EQUAL r1 0x6b88c087247aa2f07ee1c5956b8e1a9f4c7f892a70e324f1bb3d161e05ca107b;\n}\n</code></pre>\n<p><a href=\"https://jeremyrubin.github.io/regscript/playground.html?example=hashlock\">Run this example</a>.</p>\n<p>Resources are tightly controlled.</p>\n<ul>\n<li>15 registers holding up to 520 bytes each.</li>\n<li>A 520,000-byte memory budget for declared storage.\n<ul>\n<li>Up to 64 memory regions with native support for arrays, stacks and queues.</li>\n</ul>\n</li>\n<li>Loops with statically bounded iteration counts and reusable routines.</li>\n<li>A compute budget shared across a transaction\u2019s RegScript inputs, with a block-wide limit.</li>\n</ul>\n<p>Programs can declare their memory layout up front. For example, the SLH-DSA verifier declares just 35 slots of 16 bytes each.</p>\n<p>The current proposal introduces RegScript as a new P2MR leaf version.</p>\n<h2><a name=\"p-11976-formal-verification-2\" class=\"anchor\" href=\"#p-11976-formal-verification-2\" aria-label=\"Heading link\"></a>Formal verification</h2>\n<p>One of Simplicity\u2019s strongest traits is its formal model and verifiability of programs. I\u2019ve also taken that as a priority for RegScript.</p>\n<p>RegScript has an executable specification in Lean 4 and a separate implementation that generates a C11 bytecode interpreter. You can build, link, and even review the interpreter without any Lean dependency. It\u2019s clean and simple C code, with the proof infrastructure grown around it (I built the generator to be able to exactly re-output the existing C code).</p>\n<p>There are several layers of formal verification. Under the documented assumptions, Lean proves that the C source model agrees with the specification on acceptance and resource accounting. A separate proof establishes those same results for a particular compiled RISC-V binary using the Sail processor model. I\u2019m working on carrying those proofs to x86 and ARM. There are also proofs covering specific memory safety properties. For example, Lean proves that a <code>BWRITE</code> targeting a live entry stays within its declared memory region, even when the queue wraps around.</p>\n<p>What I\u2019m particularly excited about is that I can specify what I want my script to do independently of RegScript itself, then prove that my script implements that specification. Suppose we subsequently discover a bug or inconsistency in RegScript\u2019s implemented semantics. Such a bug could look something like \u201cpushing to a full queue doesn\u2019t fail the script as per the BIP Specification. Instead, it silently drops data\u201d. Provided the proof\u2019s assumptions hold, I already know that the bug couldn\u2019t have caused my script to violate the particular properties I proved for that version of RegScript. Either my script is tolerant of the buggy behavior, or it doesn\u2019t hit it, provably. I can even carry those guarantees through to the machine instructions of the verified RISC-V binary.</p>\n<p>You can prove Miniscript-style properties around satisfiability, non-malleability, and resource consumption. Today, these proofs need to be written for each program, either by hand or with assistance from an LLM. Either way, Lean checks them.</p>\n<p>I\u2019ve written up an example following a timelocked hashlock through the entire process.</p>\n<ul>\n<li><a href=\"https://jeremyrubin.github.io/regscript/posts/checking-the-regscript-binary.html\">How Lean checks the RegScript binary</a></li>\n<li><a href=\"https://github.com/JeremyRubin/regscript/tree/main/lean\">Lean specification and proofs</a></li>\n<li><a href=\"https://github.com/JeremyRubin/regscript/tree/main/interpreter\">C interpreter</a></li>\n</ul>\n<h2><a name=\"p-11976-open-design-questions-3\" class=\"anchor\" href=\"#p-11976-open-design-questions-3\" aria-label=\"Heading link\"></a>Open design questions</h2>\n<p>There are still some open design questions for RegScript. In particular, I\u2019d love feedback on the following.</p>\n<ul>\n<li><strong>Memory.</strong> What\u2019s the right amount of working memory to allow? How should we weigh expressivity against the requirements of resource-constrained validators?</li>\n<li><strong>Compression.</strong> Should we support compressed programs? I\u2019ve developed a <a href=\"https://jeremyrubin.github.io/regscript/guide/text/p2mr-program-compression.html\">separate proposal for P2MR program compression</a>.</li>\n<li><strong>Decoding.</strong> Should validators be able to assume that an entire decoded program fits in memory? Is supporting bounded-memory streaming execution worth the additional complexity?</li>\n<li><strong>Instruction set.</strong> Which operations deserve dedicated opcodes? Which would be better expressed in RegScript itself? When are savings worth it? I made an effort to err on the side of simpler, although there were some operations (e.g. CHAIN, PATH, REDUCE) that work really nicely in practice and felt worth it.</li>\n</ul>\n<p>Efficient support for arbitrary higher-order programming or introspection hasn\u2019t been a design goal. I\u2019ve primarily focused on what I think Bitcoin will need from a scripting language over the coming years, particularly with respect to post-quantum cryptography. RegScript <em>does</em> work for this, but I haven\u2019t explicitly added support for e.g. <a href=\"https://jeremyrubin.github.io/regscript/guide/text/web/editor/introspection.html\">OP_TX</a> or <a href=\"https://jeremyrubin.github.io/regscript/posts/regscript-vs-simplicity.html\">Simplicity\u2019s disconnect</a>.</p>\n<p>I\u2019m releasing RegScript now because I think it\u2019s time to seriously consider whether this is the direction we want to take Bitcoin.</p>\n<p>My current priorities are to extend the proofs, evaluate feedback, audit the interpreter line-by-line, and clean up the documentation and rewrite anything confusing.</p>\n<p>Looking forward to your feedback and review!</p>",
   "post_number": 1,
   "post_type": 1,
-  "posts_count": 2,
+  "posts_count": 3,
   "updated_at": "2026-12-28T00:50:40.203Z",
   "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 106,
-  "reads": 28,
-  "readers_count": 27,
-  "score": 645.6,
+  "incoming_link_count": 235,
+  "reads": 47,
+  "readers_count": 46,
+  "score": 1329.4,
   "yours": false,
   "topic_id": 4052,
   "topic_slug": "regscript-a-formally-verified-register-based-bitcoin-script-upgrade-for-post-quantum-signatures",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 7
+      "count": 10
     }
   ],
   "moderator": false,
@@ -63,15 +63,15 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 4
-    },
-    {
-      "id": "eyes",
-      "type": "emoji",
-      "count": 1
+      "count": 6
     },
     {
       "id": "heart",
+      "type": "emoji",
+      "count": 2
+    },
+    {
+      "id": "eyes",
       "type": "emoji",
       "count": 1
     },
@@ -82,7 +82,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 7,
+  "reaction_users_count": 10,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,
