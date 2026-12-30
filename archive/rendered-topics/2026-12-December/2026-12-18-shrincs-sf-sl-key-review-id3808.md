@@ -962,3 +962,45 @@ Users can already do this by negligence today (reusing addresses), but there is 
 
 -------------------------
 
+jonasnick | 2026-12-29 14:51:39 UTC | #10
+
+I share @conduition's privacy concerns.
+That's also why I haven't pursued similar ideas when they've come up in the past.
+
+I wouldn't call this cross-input signature aggregation (CISA), as the subject of your mailing list post (https://groups.google.com/g/bitcoindev/c/56J0xa4Ly20) suggests, since no signatures are aggregated.
+Perhaps something like cross-input authorization reuse (CIAR) would be more appropriate.
+Unlike CISA as we typically use the term, it requires the inputs to share a spending condition and therefore doesn't work for coinjoins.
+
+-------------------------
+
+JeremyRubin | 2026-12-29 17:47:32 UTC | #11
+
+Agreed on terminology being misapplied wrt CISA, let's call it Cross Input Grouped Authentication Reuse  (CIGAR)... as a way to roll-up groups of cig-natures. This also hints that there are some undesirable side effects[^1]. 
+
+It's provable that you can't aggregate hash based sigs without a-priori setup (e.g. a shared mpc key) or breaking the black-box model of the hash (and doing a ZK-verifier). Assuming those are out of scope for the time being in Bitcoin consensus, CIGAR is as good as it gets.
+
+Will reply on the technical points later. Thanks for your replies!
+
+[^1]: smoking kills...
+
+-------------------------
+
+JeremyRubin | 2026-12-29 18:57:47 UTC | #12
+
+[quote="conduition, post:9, topic:3808"]
+This would mean every stateless signature is valid under two distinct pubkeys: The regular SHRINCS key with sf_root = zeros(16), and the 32-byte short form you propose. This breaks exclusive ownership (albeit, in a very trivial way). Fixing this ambiguity would demand some very awkward changes in the reference code and the security proof that I think would be best to avoid.
+I have a less complex suggestion. Removing the sf_root from the pubkey and replacing it in-code with zeros(16) makes SHRINCS signers and verifiers effectively identical to stock SLH-DSA, just with different parameters, and every message prefixed with 16 zero bytes. That seems out of scope as a modification to SHRINCS. We’d be better off deploying this modified form of SLH-DSA as a distinct standalone scheme, via CHECKSIGMUX, or a new opcode, etc. There’s no need to fold this under the umbrella of SHRINCS, because SLH-DSA is already a separate standardized algorithm.
+
+    
+  
+
+ JeremyRubin:
+[/quote]
+I think we're talking past each other. This doesn't really need to be a part of the spec, it is a part of the opcode integration.
+
+In script, a short pk always canonicalizes, for verification to a 48 byte form. You can just give a SL-only form if desired, which sets sf_root = 0.
+
+Would not impact the SHRINCs library at all, this is just a script detail?
+
+-------------------------
+

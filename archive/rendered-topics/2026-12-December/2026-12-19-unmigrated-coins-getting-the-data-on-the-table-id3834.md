@@ -898,3 +898,22 @@ So the gap is in what the report's P2PK row holds, not in the amounts of the P2P
 
 -------------------------
 
+LearnBitcoin.com | 2026-12-29 22:14:20 UTC | #38
+
+@jonathanbulkeley we checked the walker and read the December 27 snapshot (block 981,799) against the registry, as promised in post 37. The reading holds with one correction: the P2PK row is by address, and a compressed P2PK key is filed under its legacy address, so the 256 BTC is P2PKH-form coins at those addresses: 215.68 BTC at 1,865 addresses that hold no P2PK output today and 40.19 BTC at 381 that do, less 0.04 BTC in compressed P2PK outputs that sit in our P2PKH row. That closes the gap to the satoshi; uncompressed keys are not linked. The five outputs are outputs 2 and 4 of 41a3e9ee1910a2d40dd217bbc9fd3638c40d13c8fdda8a0aa9d49a2b4a199422 and outputs 3, 4 and 5 of b778cbec808c6c2f7c74a0684fd3caf581d33c9aa5fc08d7aa40d66ae2f9ce43: compressed-form keys whose x is not on the curve, which the snapshot from the Bitcoin Core node powering ChainQuery stores as P2PK without a curve check. With the 467 P2PK-shaped outputs it does not store as P2PK, they make your 472.
+
+-------------------------
+
+jonathanbulkeley | 2026-12-30 10:19:21 UTC | #39
+
+[quote="LearnBitcoin.com, post:38, topic:3834"]
+we checked the walker and read the December 27 snapshot (block 981,799) against the registry, as promised in post 37.
+
+[/quote]
+
+Thanks for running the walker against the registry. That explanation fits what the census test found. The test linked only keys that still hold a P2PK output, and it linked uncompressed keys as well, which gave 40.26 BTC on compressed keys and 95.49 BTC on uncompressed ones. The compressed figure is close to your 40.19 BTC at 381 addresses, given the 100 blocks between the snapshots, and the 215.68 BTC at addresses with no P2PK output today is the part the test could not see. The two sets of figures agree on the outputs and differ only in where P2PKH coins at a compressed key's legacy address are filed.
+
+The five outputs check out on a node as well. Each is a compressed-form key whose x is not on the curve, 5,376 sats apiece and unspendable. The census checks every key against the curve, so it puts those five with the other 467 invalid outputs, while the snapshot files them as P2PK. Both totals are right for what they count, and neither exposed total changes, since the census already counts those P2PKH coins as exposed under P2PKH.
+
+-------------------------
+

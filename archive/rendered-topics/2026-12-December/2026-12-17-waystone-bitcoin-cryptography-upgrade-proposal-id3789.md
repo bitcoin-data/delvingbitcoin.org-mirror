@@ -5176,14 +5176,3 @@ It shouldn't be, Satoshi himself said that people must migrate to better cryptog
 
 -------------------------
 
-Danblitz | 2026-12-28 17:55:06 UTC | #301
-
-[quote="rgrant, post:299, topic:3789"]
-* (c) it is sufficient that in a Hashstone `secp256k1`-optional setting, the rest of us (the “economic majority”) MUST harass all wallet devs and custodians (exchanges, ETFs, public companies with bitcoin reserves, and banks) to prove to us that they implemented the spec correctly, by making `secp521r1` and `SHRINCS` outputs a *user’s choice* to engage at any time, when not already the default.
-
-[/quote]
-
-How naive are you to think that this can have any effect and anyone gives two shits about your "harassment" in the age of bots and agents. How this worked for Gold Card, there was a lot of talk about entropy and "no your keys not your coins" in the community, and it amounted to a big nothing.
-
--------------------------
-

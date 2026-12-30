@@ -13,13 +13,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-12-19T19:39:52.481Z",
-  "last_posted_at": "2026-12-27T15:07:17.114Z",
-  "posts_count": 37,
-  "reply_count": 27,
+  "last_posted_at": "2026-12-30T10:19:21.129Z",
+  "posts_count": 39,
+  "reply_count": 28,
   "like_count": 19,
-  "views": 978,
+  "views": 1096,
   "participant_count": 9,
-  "word_count": 15683,
+  "word_count": 16070,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -39,10 +39,10 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/jonathanbulkeley/{size}/3078_2.png"
     },
     "last_poster": {
-      "id": 1532,
-      "username": "LearnBitcoin.com",
-      "name": "",
-      "avatar_template": "/user_avatar/delvingbitcoin.org/learnbitcoin.com/{size}/2480_2.png"
+      "id": 1889,
+      "username": "jonathanbulkeley",
+      "name": "Jonathan Bulkeley",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/jonathanbulkeley/{size}/3078_2.png"
     },
     "participants": [
       {
@@ -50,14 +50,14 @@
         "username": "jonathanbulkeley",
         "name": "Jonathan Bulkeley",
         "avatar_template": "/user_avatar/delvingbitcoin.org/jonathanbulkeley/{size}/3078_2.png",
-        "post_count": 19
+        "post_count": 20
       },
       {
         "id": 1532,
         "username": "LearnBitcoin.com",
         "name": "",
         "avatar_template": "/user_avatar/delvingbitcoin.org/learnbitcoin.com/{size}/2480_2.png",
-        "post_count": 5
+        "post_count": 6
       },
       {
         "id": 1974,

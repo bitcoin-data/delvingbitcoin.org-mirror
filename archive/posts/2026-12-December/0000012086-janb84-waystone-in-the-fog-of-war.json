@@ -7,15 +7,15 @@
   "cooked": "<p>What started as a honest, best intention effort to reconcile the differences between Hashstone and Waystone looks now more like the next attempt to show Hashstone supporters why they are wrong and why they should choose Waystone or a Waystone adjacent proposal.</p>\n<p><strong>I would like to see some more consensus building not digging more trenches.</strong></p>\n<p>Suggesting to maybe add something in the future if nothing comes to light is not the way to go. Although well intentioned, we both know that it\u2019s not going to be activated (look at the current discussion). Would you be convinced by this \u201coffer\u201d if you are on the other side?</p>\n<p>If time, and the possible lack of, is of importance, why is including a currently non-broken** curve such a hard stop for people ? \u201cbut it is broken\u201d well show me proof, there are only rumors. And i\u2019m not trying to start a debate, I would like to find a way forward.</p>\n<h6><a name=\"p-12086-not-worse-than-pollards-rho-algorithm-1\" class=\"anchor\" href=\"#p-12086-not-worse-than-pollards-rho-algorithm-1\" aria-label=\"Heading link\"></a>** not worse than Pollards rho-algorithm.</h6>",
   "post_number": 66,
   "post_type": 1,
-  "posts_count": 65,
+  "posts_count": 71,
   "updated_at": "2026-12-29T10:11:09.766Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": 65,
   "quote_count": 0,
-  "incoming_link_count": 2,
-  "reads": 11,
-  "readers_count": 10,
-  "score": 27.0,
+  "incoming_link_count": 3,
+  "reads": 45,
+  "readers_count": 44,
+  "score": 59.0,
   "yours": false,
   "topic_id": 3980,
   "topic_slug": "waystone-in-the-fog-of-war",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -70,10 +70,25 @@
       "id": "+1",
       "type": "emoji",
       "count": 1
+    },
+    {
+      "id": "-1",
+      "type": "emoji",
+      "count": 1
+    },
+    {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+    },
+    {
+      "id": "sob",
+      "type": "emoji",
+      "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

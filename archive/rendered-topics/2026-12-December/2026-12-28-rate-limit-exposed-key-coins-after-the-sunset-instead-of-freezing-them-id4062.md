@@ -257,3 +257,17 @@ For your proposal, a precise spec with explicit tests would be the natural next 
 
 -------------------------
 
+cykros | 2026-12-29 14:45:03 UTC | #16
+
+This does not even make sense. When you move a utxo, you move the whole utxo. You can't limit it to 0.1 BTC -- spending 0.1 BTC from a 50 BTC utxo means you create a change output of 49.9 BTC, as the whole 50 coins move.
+
+Rate limiting in general isn't something I'd ever get behind, but at the very least previous discussions of it have revolved around either transaction count per block or even number of outputs per block, which are the only realistic units that can be used.
+
+-------------------------
+
+overdoingism | 2026-12-29 14:56:13 UTC | #17
+
+Of course the whole UTXO moves. The change just has to go back to the same restricted script (see #11).
+
+-------------------------
+

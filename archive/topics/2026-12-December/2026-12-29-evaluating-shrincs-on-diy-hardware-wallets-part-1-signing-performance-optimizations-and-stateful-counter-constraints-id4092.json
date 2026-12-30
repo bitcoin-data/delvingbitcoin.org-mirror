@@ -1,0 +1,67 @@
+{
+  "id": 4092,
+  "title": "Evaluating SHRINCS on DIY Hardware Wallets (Part 1): Signing Performance, Optimizations, and Stateful Counter Constraints",
+  "fancy_title": "Evaluating SHRINCS on DIY Hardware Wallets (Part 1): Signing Performance, Optimizations, and Stateful Counter Constraints",
+  "slug": "evaluating-shrincs-on-diy-hardware-wallets-part-1-signing-performance-optimizations-and-stateful-counter-constraints",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    },
+    {
+      "id": 65,
+      "name": "signing-devices",
+      "slug": "signing-devices"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-29T22:09:08.972Z",
+  "last_posted_at": "2026-12-29T22:09:09.066Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 3,
+  "views": 86,
+  "participant_count": 1,
+  "word_count": 2098,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 1206,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 1206,
+      "username": "joaozinhom",
+      "name": "joaozinho.m",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/joaozinhom/{size}/2043_2.png"
+    },
+    "last_poster": {
+      "id": 1206,
+      "username": "joaozinhom",
+      "name": "joaozinho.m",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/joaozinhom/{size}/2043_2.png"
+    },
+    "participants": [
+      {
+        "id": 1206,
+        "username": "joaozinhom",
+        "name": "joaozinho.m",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/joaozinhom/{size}/2043_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -472,12 +472,6 @@ great rebuttal and contribution to the discussion, liking for visibility
 
 -------------------------
 
-Danblitz | 2026-12-23 21:05:00 UTC | #26
-
-Don't be a meat proxy.
-
--------------------------
-
 zkchesterton | 2026-12-23 22:02:31 UTC | #27
 
 [quote="pzafonte, post:16, topic:3980"]
@@ -1544,6 +1538,87 @@ Suggesting to maybe add something in the future if nothing comes to light is not
 If time, and the possible lack of, is of importance, why is including a currently non-broken\** curve such a hard stop for people ? "but it is broken" well show me proof, there are only rumors. And i'm not trying to start a debate, I would like to find a way forward. 
  
 ###### ** not worse than Pollards rho-algorithm.
+
+-------------------------
+
+cykros | 2026-12-29 14:47:12 UTC | #67
+
+So proceed with caution and don't include it on your wallet.
+
+Not sure why anyone thinks anyone else's wallet is their business.
+
+-------------------------
+
+zkchesterton | 2026-12-29 15:42:37 UTC | #68
+
+Thank you and much respect for carefully responding to all our points. I wish the rest of the discussion on this matter could be as productive as this thread’s.
+
+-------------------------
+
+andrewtoth | 2026-12-29 17:00:22 UTC | #69
+
+[quote="7d5x9, post:65, topic:3980"]
+One example is that we get details of the attack and it turns out to have galactic constants or be impractical for some reason. Obviously this would come with the cratering of the credibility of the institutions and companies that backed the statements.
+
+[/quote]
+
+I'm not sure the latter necessarily follows. Having read through the various public statements referenced in [Tim Ruffing's post](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588), my impression is that while some of them could reasonably be read as suggesting a practical attack, all of them appear consistent with the discovery of a genuine mathematical weakness that is currently impractical to exploit.
+
+The closest thing to an exception I'm aware of is the cost estimate attributed to Anthropic by the NYT, though that comes from anonymous sources who, by virtue of their anonymity, have little public reputational capital at stake.
+
+-------------------------
+
+AdamISZ | 2026-12-29 22:54:17 UTC | #70
+
+Yes, and I'd add: that the sources are anonymous and therefore don't have reputation at stake is not the whole of it, there could easily be a Chinese whispers element combined with the journalist's desire for a scoop. Nobody has to have bad intentions.
+
+Additional points: the NSA does what it does and is by design not exposing all of its motivations. It won't suffer some kind of 'reputational damage', it has a million reasons for advising what it does I'm sure. As for the AI companies suffering reputational damage, I mean they literally did exactly this only a few days before this even w.r.t. an attack on lattice schemes. They are highly motivated, whether they admit it or not, to have the public and politicians guessing and believing that the consequences of the abilities their models demonstrate, is practically enormous. The Riemann Hypothesis doesn't do that, breaking all of the internet does. This relates to regulatory capture, something that their business model and quite possibly their ideology sees as essential.
+
+None of that means they didn't find a practical attack. It just means that hypothesizing they didn't isn't at all ridiculous.
+
+-------------------------
+
+ekzyis | 2026-12-30 03:01:07 UTC | #71
+
+[quote="janb84, post:66, topic:3980"]
+I would like to see some more consensus building not digging more trenches.
+[/quote]
+
+Yes, same!!
+
+This is why I suggested a single activation client that activates both at different block heights [here](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/263):
+
+[quote="ekzyis, post:263, topic:3835"]
+Is there a way to activate Waystone with a forced activation of Hashstone in a few months? I can imagine that those who object to a standalone secp256k1 leaf would object less if it’s delayed, so that users wait for more information before making a decision. If that’s possible, could this work for everyone?
+[/quote]
+
+Because of my lack of experience, I don't know if such an activation client is feasible, but I think we'd first have to know whether a _guaranteed_ delayed activation of Hashstone would be something both sides could agree on.
+
+-------------------------
+
+ajtowns | 2026-12-30 07:30:25 UTC | #72
+
+[quote="ajtowns, post:42, topic:3980"]
+[quote="AntoineP, post:35, topic:3980"]
+This is why i find baffling responses like “but i personally just want to keep using secp256k1”. Yes, that’s the point! We are all individually incentivized to do so, while having an interest in everyone else not doing so.
+[/quote]
+
+Huh? The incentive for personally not using secp256k1 is that your funds aren’t vulnerable to theft if it’s broken. Having the price of BTC stay high if all your BTC is stolen isn’t a winning situation.
+[/quote]
+
+[quote="AntoineP, post:47, topic:3980"]
+As for the snarky comment about the price: nobody here is concerned about “fixing the price”. Indeed the short term price may reflect the long term loss of confidence in the currency, but it’s merely a symptom, whereas we should concern ourselves here with the cause.
+[/quote]
+
+I don't know why you think that comment was snarky; it wasn't. Perhaps you find it less snarky in [sipa's phrasing](https://gnusha.org/pi/bitcoindev/fpr54OwSyhxOLkSM0ThB2HQN97XFCTL0c3oHbb9A-jmN0TiO6m38a-MqHYpHK9g4tokROwjJGFfFLjYtGluNRBg70PA4YThX9cMAiyw1B1k=@wuille.net/)?
+
+> For Bitcoin to relevant, it needs to have value. One important component of that is differentiation with competing monetary systems, which includes properties like a fixed inflation schedule and inviolable property rights. But not having market fear wipe out your coins' value, even if you keep them, is a component too.
+
+The two followup questions raised by concerns about secp256k1's security and their potential answers are:
+ * should I migrate away from secp256k1? Yes, because I'm worried about my coins being stolen.
+ * should I push everyone else to migrate away from secp256k1? Yes, because I'm worried about their coins being stolen and dumped in ways that reduce the value of my coins even after I secure them better.
+
+If you think there is substance to the concerns, then it doesn't make sense to care about everyone else migrating without also migrating your own coins.
 
 -------------------------
 

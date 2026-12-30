@@ -4607,3 +4607,96 @@ Several benefits of this idea: it provides us a reasonable time to estimate the 
 
 -------------------------
 
+Phlebas | 2026-12-29 14:00:36 UTC | #269
+
+[quote="gmaxwell, post:265, topic:3835"]
+That’s a comment which is inconsistent with both history and economics. Enormous amounts, including million scale coins have been stolen before.
+[/quote]
+
+But thefts like Mt. Gox were **out of bounds**. I don’t know of any comparable **in bounds** theft caused by Bitcoin’s signature scheme itself failing.
+
+In 2010, a consensus bug let someone create about 184 billion BTC in block 74,638. After the fix, the network did a 51 block reorg to a chain without that block. I fully support how that was handled. [Satoshi’s patch announcement](https://bitcointalk.org/index.php?topic=827.0)
+Whoever submitted the transaction was never publicly identified, and the reorg wiped out the coins the bug had created.
+
+If a quantum computer or some novel algorithm breaks the signature scheme and people lose coins even though they kept their private keys safe, I’d call that **in-bounds theft**. Also, we know about this risk in advance, so the community can decide how to respond before it happens.
+
+I agree the economic impact is hard to predict. But I don’t like thieves. If we can prevent the theft, we should.
+
+-------------------------
+
+ajtowns | 2026-12-29 17:31:45 UTC | #270
+
+[quote="gmaxwell, post:265, topic:3835"]
+The thieves are economic actors like the original owners, they will spend them or not spend them as they see fit and not just dump them.
+[/quote]
+
+In the event of a viable nation-state level attack against bitcoin's cryptographic primitives (that costs less to deploy and run than a 51% hashrate attack), shouldn't we expect the possibility of a non-economic attack from a currency provider who simply wants to push people back to fiat rails or cause significant disruption in competitor nations' economies?
+
+-------------------------
+
+gmaxwell | 2026-12-29 21:25:40 UTC | #271
+
+[quote="ajtowns, post:270, topic:3835"]
+In the event of a viable nation-state level attack against bitcoin’s cryptographic primitives (that costs less to deploy and run than a 51% hashrate attack), shouldn’t we expect the possibility of a non-economic attack from a currency provider who simply wants to push people back to fiat rails or cause significant disruption in competitor nations’ economies?
+[/quote]
+
+States are subject to economics no less than anyone else-- the 'less cost than a hashrate attack' assumption is itself a concession to that.  How do traditional bad actor states like Iran approach bitcoin? They're a major user!  How did the US approach stealing a huge number of Bitcoins from Iran? Not by dumping it.
+
+Nothing is impossible of course, but if you're going down that route a conjectured outside-of-economics attacker has a multitude of cheap attacks available already -- including taking a completely impractical abstract mathematical result with galactic constants and creating fear and paranoia over it and exploiting that to hobble bitcoin. To the extent that zombies, vampires, and attackers not ultimately directed by economics are ever a factor one simply has to deal with it if it ever happens.
+
+And that couldn't be more true here because, -- sorry to belabor it-- I don't think anyone is even arguing that bc1z lacking k1 would be more than a rounding error in aggregate k1 exposure even against a totally surprise attack.
+
+For the hypothetical destroy confidence attacker too they also have to contend with the very real possibility that their actions could have quite the opposite effect:  Steal bitcoin, dump on market to crash prices.  Lucky opportunists buy it up at bottom basement prices and a life long bugaboo is vanquished.  Unlike a hashpower attack or a social attack it's not something you can just do again when you feel like it-- that would create a temporary disruption and with it in the past it would, if anything, be a reason for greater confidence.   People have been predicting Bitcoin's death since the start and when it doesn't happen they have more reason to believe it won't.  I don't want any break powered theft to happen to happen, but I think it's credible, and even likely that in the long run it's confidence increasing.  The hypothetical attacker would have this concern too.
+
+What *isn't* confidence inspiring from my perspective is responding to the attack or anxieties about the potential attack with moves that erode Bitcoin's reasons for existing.  Bitcoin was created to be money where other people don't tell you how to use it, and not created to be money that's impossible to screw up.
+
+As far as the waystone advocates who have now turned to arguing that stealing coins via breaking cryptography is "in bounds" and otherwise not a crime-- that's plainly wrong. Among other reasons if it were true stealing it through a multitude of other mechanisms (e.g. practically every other attack through exploiting flaws in bitcoin software!) wouldn't be either and we can already see that isn't the case-- but in any case, the fact that it is a crime is only a reason why bitcoin thieves tend to be atypically "hodl", and it's not a necessary point for my argument as to why we don't need to worry too much about this in the long run.  Even if their actions were to not subject to criminal law, they're still subject to the 'law' of supply and demand.
+
+[Hard to not laugh at the image of a bike thief saying "no way man, the padlock was easy to shim, this bike is my property free and clear!"]
+
+-------------------------
+
+ekzyis | 2026-12-30 02:11:54 UTC | #272
+
+[quote="moonsettler, post:267, topic:3835"]
+this sounds like the most obvious bait and switch I have seen in a long time.
+[/quote]
+
+Why did you not include the sentence before that, where I considered someone saying exactly this? I could say your quote is the most obvious out-of-context quote I have seen in a long time.
+
+[quote="ekzyis, post:263, topic:3835"]
+Is there a way to activate Waystone with a forced activation of Hashstone in a few months?
+[/quote]
+
+I have never written an activation client before, so maybe I'm wrong, but I think it's possible to have one activation client that activates both at different block heights. Am I wrong, or would you still oppose that?
+
+-------------------------
+
+moonsettler | 2026-12-30 02:19:29 UTC | #273
+
+[quote="ekzyis, post:272, topic:3835"]
+Why did you not include the sentence before that, where I considered someone saying exactly this?
+[/quote]
+
+Don't take it personally! I was responding to the idea. (I'm not even in camp Hashstone strictly speaking. I think these reactionary code-minimalist forks are not the correct response to such massive uncertainty. But that is all besides the point.)
+
+[quote="ekzyis, post:272, topic:3835"]
+I have never written an activation client before, so maybe I’m wrong, but I think it’s possible to have one activation client that activates both at different block heights. Am I wrong, or would you still oppose that?
+[/quote]
+
+I mean we could debate that in the abstract. It sounds technically doable, but not everything technically doable is a good idea (see relying on pubkey secrecy for security!).
+
+-------------------------
+
+Phlebas | 2026-12-30 07:46:54 UTC | #274
+
+[quote="gmaxwell, post:271, topic:3835"]
+As far as the waystone advocates who have now turned to arguing that stealing coins via breaking cryptography is “in bounds” and otherwise not a crime-- that’s plainly wrong.
+[/quote]
+
+I haven’t seen anybody claim that. In-bounds or out-of-bounds, it’s theft either way.
+
+The question is whether Bitcoin’s consensus rules should do anything about it. For in-bounds theft, where Bitcoin’s own spending protections fail, I’d say yes. For out-of-bounds theft, I’d say no.
+
+-------------------------
+
