@@ -1004,3 +1004,19 @@ Would not impact the SHRINCs library at all, this is just a script detail?
 
 -------------------------
 
+conduition | 2026-12-30 23:00:42 UTC | #13
+
+[quote="JeremyRubin, post:12, topic:3808"]
+I think we’re talking past each other. This doesn’t really need to be a part of the spec, it is a part of the opcode integration.
+
+In script, a short pk always canonicalizes, for verification to a 48 byte form. You can just give a SL-only form if desired, which sets sf_root = 0.
+
+Would not impact the SHRINCs library at all, this is just a script detail?
+[/quote]
+
+Ah, my understanding was that you were suggesting to change the spec. Apologies, I was mistaken.
+
+Still, how one uses a cryptosystem affects the cryptographic properties of that system. SHRINCS comes with certain prescribed usage invariants, among them is the public key format. Breaking those invariants (e.g. by modifying the pubkey encoding under some special situations) breaks properties of the cryptosystem, often in unexpected ways. I don't feel comfortable encouraging that.
+
+-------------------------
+

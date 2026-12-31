@@ -27,3 +27,19 @@ Feedback welcome.
 
 -------------------------
 
+AntPower | 2026-12-30 14:34:05 UTC | #2
+
+Thanks for running that six-parser matrix. Seeing `btcd`, `rust-bitcoin`, and `libwally` try to parse the first Merkle sibling hash as a Taproot internal X-only key makes the case for separate `PSBT_IN_P2MR_LEAF_SCRIPT` and `PSBT_IN_P2MR_SCRIPT_SIG` fields pretty clear. From the BIP-174 v0 codec side, keeping them in dedicated new key types also lets existing strict parsers pass them through as unknown fields without colliding with BIP 341 control-block or Taproot sighash checks.
+
+On your open question about reusing BIP 371's tree and derivation fields versus giving P2MR its own:
+
+1. **`PSBT_OUT_TAP_TREE` on SegWit v2 outputs (verification behavior, not just parsing):**
+   Even though `PSBT_OUT_TAP_TREE` carries no internal key on the wire (`depth || leaf_version || compact_size || script`), output-verification and change-detection code in wallets and hardware signers often couples `PSBT_OUT_TAP_TREE` with `PSBT_OUT_TAP_INTERNAL_KEY` to recompute the tweaked Taproot output key. For `OP_2 <32B>` P2MR outputs there is no internal key and no tweak; the witness program is the raw Merkle root. It may be worth checking whether HWI / `walletprocesspsbt` / hardware signer change checks accept an `OP_2 <32B>` output carrying `PSBT_OUT_TAP_TREE` without `PSBT_OUT_TAP_INTERNAL_KEY`. If any of them reject or misclassify that combination, a dedicated `PSBT_OUT_P2MR_TREE` keeps the two verification state machines cleanly separated by key type.
+
+2. **`PSBT_IN_TAP_BIP32_DERIVATION` / `PSBT_OUT_TAP_BIP32_DERIVATION`:**
+   Reusing BIP 371 here looks fine for today's 32-byte X-only Tapscript keys and avoids duplicating fields prematurely, as long as the draft explicitly scopes that reuse to 32-byte X-only keys (so implementers do not assume BIP 371 derivation fields will stretch to longer or flag-prefixed keys once Waystone, Hashstone, or another PQ signature proposal settles).
+
+Overall, keeping the draft focused on BIP 360 as specified today and leaving longer PQ key encodings for a follow-up makes sense.
+
+-------------------------
+

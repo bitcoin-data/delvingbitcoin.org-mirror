@@ -18,3 +18,9 @@ We could easily commit, in a succinctly provable way, to a `Q` PQ-pubkey when we
 
 -------------------------
 
+adam3us | 2026-12-31 06:34:19 UTC | #2
+
+yes I proposed this also, what makes it complicated is musig, frost or MPC; and composed musig. in that scenario you would degrade from multisig to single sig, and/or have to expand the verification to support arbitrary composition matching the behind the scenes signers.
+
+-------------------------
+

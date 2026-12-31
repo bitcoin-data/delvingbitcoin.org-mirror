@@ -1,0 +1,57 @@
+{
+  "id": 4113,
+  "title": "Introducing SHRINCS-ZK: Post-Quantum Bitcoin Upgrade (BIP Draft & Reference Implementation)",
+  "fancy_title": "Introducing SHRINCS-ZK: Post-Quantum Bitcoin Upgrade (BIP Draft &amp; Reference Implementation)",
+  "slug": "introducing-shrincs-zk-post-quantum-bitcoin-upgrade-bip-draft-reference-implementation",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-30T21:31:46.334Z",
+  "last_posted_at": "2026-12-30T21:31:46.408Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 94,
+  "participant_count": 1,
+  "word_count": 303,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/2X/5/56d45f8a17f5078a20af9962c992ca4678450765.gif",
+  "user_id": 2371,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2371,
+      "username": "sku31",
+      "name": "Sku31",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sku31/{size}/3364_2.png"
+    },
+    "last_poster": {
+      "id": 2371,
+      "username": "sku31",
+      "name": "Sku31",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/sku31/{size}/3364_2.png"
+    },
+    "participants": [
+      {
+        "id": 2371,
+        "username": "sku31",
+        "name": "Sku31",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/sku31/{size}/3364_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

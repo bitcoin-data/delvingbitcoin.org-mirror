@@ -7,13 +7,13 @@
   "tags": [],
   "tags_descriptions": {},
   "created_at": "2026-12-14T12:31:17.118Z",
-  "last_posted_at": "2026-12-14T12:31:17.174Z",
-  "posts_count": 1,
+  "last_posted_at": "2026-12-31T06:34:19.944Z",
+  "posts_count": 2,
   "reply_count": 0,
   "like_count": 3,
-  "views": 95,
-  "participant_count": 1,
-  "word_count": 133,
+  "views": 143,
+  "participant_count": 2,
+  "word_count": 178,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -33,10 +33,10 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
     },
     "last_poster": {
-      "id": 48,
-      "username": "moonsettler",
-      "name": "moonsettler",
-      "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png"
+      "id": 1299,
+      "username": "adam3us",
+      "name": "Adam Back",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/adam3us/{size}/2161_2.png"
     },
     "participants": [
       {
@@ -44,6 +44,13 @@
         "username": "moonsettler",
         "name": "moonsettler",
         "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 1299,
+        "username": "adam3us",
+        "name": "Adam Back",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/adam3us/{size}/2161_2.png",
         "post_count": 1
       }
     ]

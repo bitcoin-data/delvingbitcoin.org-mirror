@@ -119,3 +119,9 @@ This post is only the first part of a broader, ongoing research effort. Beyond m
 
 -------------------------
 
+liamjackson | 2026-12-30 14:02:13 UTC | #2
+
+The minstret-based estimates make sense, though I'm curious how the CPI assumption holds up once mcycle capture lands. Tying stateful mode to one physical device is the part that keeps nagging at me, since a lost or dead unit seems hard to recover from. For comparison, I was looking at [Trezor Safe 3 Solar Gold Review: Crypto Hardware Wallet with Secure Element](https://ratethepick.com/product/trezor-safe-3-crypto-hardware-wallet-solar-gold) to see how kits with a secure element frame it.
+
+-------------------------
+

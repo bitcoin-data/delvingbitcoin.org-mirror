@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"7d5x9\" data-post=\"65\" data-topic=\"3980\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/7d5x9/48/1052_2.png\" class=\"avatar\"> 7d5x9:</div>\n<blockquote>\n<p>One example is that we get details of the attack and it turns out to have galactic constants or be impractical for some reason. Obviously this would come with the cratering of the credibility of the institutions and companies that backed the statements.</p>\n</blockquote>\n</aside>\n<p>I\u2019m not sure the latter necessarily follows. Having read through the various public statements referenced in <a href=\"https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588\">Tim Ruffing\u2019s post</a>, my impression is that while some of them could reasonably be read as suggesting a practical attack, all of them appear consistent with the discovery of a genuine mathematical weakness that is currently impractical to exploit.</p>\n<p>The closest thing to an exception I\u2019m aware of is the cost estimate attributed to Anthropic by the NYT, though that comes from anonymous sources who, by virtue of their anonymity, have little public reputational capital at stake.</p>",
   "post_number": 69,
   "post_type": 1,
-  "posts_count": 71,
+  "posts_count": 79,
   "updated_at": "2026-12-29T17:00:22.537Z",
   "reply_count": 1,
   "reply_to_post_number": 65,
   "quote_count": 1,
   "incoming_link_count": 3,
-  "reads": 34,
-  "readers_count": 33,
-  "score": 56.8,
+  "reads": 58,
+  "readers_count": 57,
+  "score": 76.6,
   "yours": false,
   "topic_id": 3980,
   "topic_slug": "waystone-in-the-fog-of-war",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

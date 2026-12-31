@@ -4700,3 +4700,207 @@ The question is whether Bitcoin’s consensus rules should do anything about it.
 
 -------------------------
 
+ChiliChilton | 2026-12-30 17:09:03 UTC | #275
+
+**Test results on the Hashstone drafts and code: SHRINCSnet, benchmarks, differential fuzzing**
+
+Caveat: I'm not a cryptographer or Core dev. I asked an AI research assistant to build, test and benchmark the current Hashstone drafts and implementations, and these are the results. Please verify them yourself. This is a step away from the tripwire and theft discussion: it's data on the shared layer (0xc2, SHRINCS, P-521) that matters whichever way the standalone-k1 question goes.
+
+Versions tested: bips `8d59a4c3`, bitcoin-hashstone/bitcoin `05f4d622` (#7), rbitcoin #2769 (`bc7f1740d`), libbitcoin-system #2284 (`4bfaf4b`), SHRINCSnet binary `8067cc7` (checksum verified). Everything ran on a local machine or regtest. Nothing was broadcast.
+
+**1. Spec vs. code: SHRINCS charges (reproduced on SHRINCSnet)**
+
+I raised the code side on bitcoin-hashstone/bitcoin#7. The draft charges 250/1,000 since `1b9d8fa8`, but the code, all three implementations and SHRINCSnet still use 160/750 (BIP vectors #38 and #40 are still accepted by all three).
+
+* A node synced to SHRINCSnet height 4,204 enforces exactly 160/750. Exact-budget pairs pin it: 5 stateful checks pass at budget 800 and fail at 799, and 8 stateless checks pass at 6,000 and fail at 5,999.
+* Reusing one signature via `OP_2DUP OP_CHECKSIGVERIFY` costs only 2 witness bytes per extra check. With real signatures on regtest running the same binary, spends with 3-5 stateful checks or 6-8 stateless checks pass `testmempoolaccept` and get mined, but would fail under 250/1,000.
+* None of the \~252k 0xc2 spends on SHRINCSnet so far would violate 250/1,000, so nothing has been exploited. The test network just doesn't match the spec yet.
+
+**2. Benchmarks: is 250/1,000 right?**
+
+Measured in Core `05f4d622` code with the signature cache not storing entries, as in ConnectBlock. The machine was an 8-core Xeon with SHA-NI, loaded by other jobs, so runs were pinned to idle cores and the medians are reported.
+
+| Check | Ratio to BIP 340 | Implied charge (50 × ratio) | Code / spec |
+|----|----|----|----|
+| Stateful SHRINCS, depth 255, no SHA-NI | 3.61–3.67× | \~181–184 | 160 / 250 |
+| Stateful SHRINCS, depth 255, SHA-NI | 1.16× | \~58 | 160 / 250 |
+| Stateless SHRINCS, slowest of 30, no SHA-NI | 11.8–12.3× | \~591–616 | 750 / 1,000 |
+| P-521 (valid, invalid, R=P, R=-P) | 4.92–5.03× | \~246–251 | 201 / 201 |
+
+* Most of the stateful gap is the signature-cache key hashing the full 4.6 KB signature on every replayed check (+13.7%). That matches @jonatack's 3.57× figure. 160 undercharges by about 13–15% on CPUs without SHA-NI, and 250 leaves roughly 36% headroom. 1,000 is comfortable for stateless.
+* Full 4M-weight regtest blocks, validated single-threaded with no signature cache: max BIP 340 block 2.87 s; max P-521 block 3.80 s (+\~33%); stateful SHRINCS at 160: 1.07 s with SHA-NI (estimated \~1.15× the BIP 340 block without it).
+
+**3. P-521 at 201**
+
+As measured above, P-521 costs about 246–250, so a worst-case block is about a third slower to validate than today's worst case. I understand 201 is a deliberate cap so n-of-n P-521 scripts don't run out of budget. These numbers are just meant to put a measured figure on that trade-off. The equal/opposite-point cases showed no slowdown in libsecp521r1.
+
+**4. Large items: the 14 GB `OP_EQUAL` case**
+
+* Reproduced as the draft describes: three separate identical 6,000-byte items with `OP_3DUP` / `OP_EQUALVERIFY` force 14.31 GB of comparisons in one block.
+* In Core with glibc it validates in 0.47 s (vs 0.30 s when the items are shared), because vectorized `memcmp` runs at about 90 GB/s. With a byte-by-byte `memcmp` (like the musl case fixed in rbitcoin #2769), the same 14.31 GB takes about 4.8 s, about 1.7× the worst BIP 340 block.
+* Hashing is safe in Core: `SharedStackItem` caches hashes and `CastToBool` for items over 520 bytes, so repeated `OP_SHA256` on a shared 6,000-byte item was faster than uncached 520-byte hashing today. Trying to defeat the cache with distinct pushes topped out at 664 items.
+* So it isn't a DoS on Core today, but the protection depends on how each implementation is written, not on a consensus rule. Would a consensus limit (or a normative requirement in the BIP) be worth considering, so other implementations can't get it wrong?
+
+**5. Unknown key types (data for the earlier review thread on bips#4)**
+
+On regtest, outputs with 67- and 133-byte SEC1 P-521 keys, and with the 80/98/114-byte lengths a concatenated hybrid key would have, are spent with a 1-byte junk signature and mined. Only relay policy (`DISCOURAGE_UPGRADABLE_PUBKEYTYPE`) stops them. SHRINCSnet has zero unknown-length keys so far. I understand the upgradability argument; this just confirms that relay policy is the only protection, so wallet guidance on SEC1 encodings matters.
+
+**6. What looks solid**
+
+* Core: 952 unit tests and the full functional suite pass, including the five Hashstone/Taproot tests.
+* About 108k differential script cases ran through Core, rbitcoin and libbitcoin: all 200 BIP vectors, the 175 Core vectors, key/signature/push-size boundary cases, 286 real-signed BIP 340 / P-521 / SHRINCS spends, and 100k mutations. They found zero accept/reject disagreements under mainnet flags.
+* SHRINCS verifiers (BIP 363 Python, Core, rbitcoin, libbitcoin) agreed on 3,130 cases. P-521 verifiers agreed on 30,435 (Core vs libbitcoin) and 5,200 (Python vs libsecp521r1).
+* About 40M ASan/UBSan libFuzzer executions across seven targets (`tapscript_c2_shared_stack`, `shrincs_verify`, `p521_verify`, `script`, `script_flags`, `script_interpreter`, `eval_script`) found no crashes.
+
+**7. Minor**
+
+* libbitcoin-system applies P2MR rules only when Taproot rules are also on. With P2MR on and Taproot off, it accepts spends that Core and rbitcoin reject. That combination can't occur on mainnet.
+* Standalone libshrincs (`e33b4a6`) still uses 4-byte `GRIND_PAD` where BIP 363 uses 8 (since shrincs-bip `f004961`), and disagrees with the BIP Python in 551/2,000 WOTS+C cases. None of the node implementations uses it.
+
+**Suggestions**
+
+1. Update the reference code, tests and SHRINCSnet to 250/1,000 (the measurements support those numbers).
+2. Note the measured P-521 cost (\~246–250) next to the 201 cap in the rationale.
+3. Consider making the large-item sharing and caching assumption normative, or limiting it by consensus.
+4. Add wallet guidance on SEC1 P-521 encodings if unknown key types stay anyone-can-spend.
+
+I can share the scripts and raw results if useful. Just trying to help move this forward.
+
+-------------------------
+
+adam3us | 2026-12-30 20:07:28 UTC | #276
+
+[quote="hugomofn, post:213, topic:3835"]
+secp256k1 as too risky, while explicitly allowing standalone P-521 and giving it a vote of confidence. Yet by including SHRINCS, Waystone also admits P-521 will eventually fail.
+
+If you expect both curves to fail, banning one while blessing the other is inconsistent.
+
+[/quote]
+
+I don't think that's a correct comparison. Consider by analogy the 1999 logjam attack. 512-bit (non-elliptic) discrete log in export SSL ciphers become breakable in < 1minute (after parameter set shared pre-computation).  1024-bit more expensive but rightly considered at risk from a resourced attacker.  The solution was 3072bit keys for DL. That remains secure today 25 years later.
+
+Absent quantum computers, and it remains to be seen when if and when they materialize, there is fair scope for 521r1 to last the test of time.
+
+-------------------------
+
+yancy | 2026-12-30 23:54:06 UTC | #277
+
+[quote="adam3us, post:276, topic:3835"]
+there is fair scope for 521r1 to last the test of time.
+
+[/quote]
+
+NIST guidance gives about 2 years it looks like: https://csrc.nist.gov/projects/crypto-transitions
+
+-------------------------
+
+conicalflask | 2026-12-31 09:42:02 UTC | #278
+
+I don't think an inflation bug is a very good comparison. Bitcoin is a protocol executed by imperfect software. That there can be no more than 21 million Bitcoin is protocol consensus. If an implementation of the protocol contains a flaw which breaks consensus, the implementation needs to change; the protocol itself is unaffected.
+
+In Bitcoin's protocol, private keys sign for transfers. There's *absolutely nothing* we can do to defend against somebody stealing private keys (by any means) at the protocol level. The correct protocol level response in the event of widespread theft of private keys from people using the protocol in a standard manner is to adjust the protocol to allow those users to avoid theft wherever possible; recovery spend paths for hash-covered addresses, not rollbacks or freezes.
+
+A situation more comparable to the inflation bug would be an implementational flaw which allows people to sign for transactions *without* access to the correct private key (eg: some bug which caused a signature for one input to cause the acceptance of another, without a valid signature). In that case, we would (and should) implement a fix, which would likely *necessitate* a 'rollback' because the theft transactions would not be consensus valid (note the difference: the orphan blocks were *never* consensus valid, only accepted by a broken implementation).
+
+-------------------------
+
+jonathanbulkeley | 2026-12-31 09:37:00 UTC | #279
+
+[quote="gmaxwell, post:265, topic:3835"]
+That’s a comment which is inconsistent with both history and economics. Enormous amounts, including million scale coins have been stolen before.
+
+[/quote]
+
+With everyone rightly focused on the signature discussion these past few weeks, I've been thinking hard about the coins that never migrate. I hate the idea of thieves getting anything, but a freeze is a guaranteed loss of a different kind. I agree with @gmaxwell that history and economics point the same way here. No protocol choice will prevent theft entirely, and the market will absorb those risks, and any stolen coins, in fairly (dare I say it) "rational" ways. Where I land is leaving most of the theft question for later, while putting a few prudent mechanisms in place now for owners who are asleep or apathetic during this transition. 
+
+Several proposals for that next phase are starting to take shape and will likely be the next major thread for us to weigh in on. In the end, doing nothing may well carry the day. Let nature take its course, so to speak.
+
+-------------------------
+
+Phlebas | 2026-12-31 10:08:01 UTC | #280
+
+[quote="conicalflask, post:278, topic:3835"]
+I don’t think an inflation bug is a very good comparison.
+[/quote]
+
+I was just using that example because it actually happened.
+
+[quote="conicalflask, post:278, topic:3835"]
+There’s *absolutely nothing* we can do to defend against somebody stealing private keys (by any means) at the protocol level.
+[/quote]
+
+For me, using a novel algorithm or a quantum computer is in-bounds stealing. To me, that is also a bug in the Bitcoin system. The system is obviously not working as it was designed. And we can do something about it. You just wouldn't like it.
+
+For **out-of-bounds theft**, like an exchange hack, I agree that Bitcoin should not act. Definitely no rollback like the one CZ publicly discussed after the Binance hack. [CZ’s AMA](https://www.binance.com/en/blog/from-our-ceo/332782515450425344)
+
+
+[quote="conicalflask, post:278, topic:3835"]
+A situation more comparable to the inflation bug would be an implementational flaw which allows people to sign for transactions *without* access to the correct private key (eg: some bug which caused a signature for one input to cause the acceptance of another). In that case, we would (and should) implement a fix, which would likely *necessitate* a ‘rollback’
+[/quote]
+
+I’m glad to see we agree that Bitcoin should act in that case.
+
+-------------------------
+
+deuteragenie | 2026-12-31 10:14:38 UTC | #281
+
+[quote="Danblitz, post:266, topic:3835"]
+ut is not a thief from a legal point of view, is a cryptography hack, that won’t stand in the court of law that is stealing, is like finding gold on the street.
+
+[/quote]
+
+I believe this is still stealing.  If you leave the door of your home unlocked while on leave, and a thief enters and steals your preferred coffee machine, this is theft.
+
+-------------------------
+
+Franky | 2026-12-31 11:12:18 UTC | #282
+
+[quote="Danblitz, post:266, topic:3835"]
+But is not a thief from a legal point of view \[...\] is like finding gold on the street.
+
+[/quote]
+
+Other posters have already made good points that picking a lock does not make bike theft legal and walking into someone's unlocked property does not making theft of items located on the property legal.
+
+But even in your example of finding gold on the street, it is STILL legally theft if you decide to just keep it for yourself and deprive the rightful owner: https://legalclarity.org/is-it-stealing-if-you-find-something/
+
+Of course, @gmaxwell pointed out a much more relevant scenario that locked bikes are not legally fair game to take just because they have cheap locks that can be picked, and lost property law isn't particularly relevant here... but even if it was, you'd STILL be incorrect "from a legal point of view."
+
+(That site is specific to America, but I couldn't in five minutes of asking a modest AI find find ANY country where "finders keepers" is actually the law. Do you have a counterexample?)
+
+-------------------------
+
+jonathanbulkeley | 2026-12-31 11:22:05 UTC | #283
+
+[quote="Franky, post:282, topic:3835"]
+(That site is specific to America, but I couldn’t in five minutes of asking a modest AI find find ANY country where “finders keepers” is actually the law. Do you have a counterexample?)
+
+[/quote]
+
+This is a little "off topic" for the thread, but International Maritime Law is an interesting potential analogy. Here's a copy paste. I'm going to noodle on whether there is anything we could adapt (probably not, too complicated technically for Core). 
+
+**How Maritime Salvage Works**
+
+When you recover a drifting boat, maritime law treats you as a "salvor" rather than a new owner. To legally claim a reward, three main conditions usually must be met:
+
+* **Marine Peril:** The boat must be in actual danger (e.g., drifting unmanned into shipping lanes, heading toward rocks, or taking on water).
+* **Voluntary Action:** You must not have a pre-existing legal duty to save it (for example, Coast Guard personnel or the boat's own crew cannot claim salvage).
+* **Success:** You must successfully bring the vessel to a safe port or harbor.
+
+**What You Get Instead of the Boat**
+
+Once you bring the boat to safety, you must report it to local maritime authorities (such as the Coast Guard or, in Sweden, the Coast Guard / *Kustbevakningen* and Police).
+
+* **Financial Reward:** Instead of keeping the boat, you can file a salvage claim. A maritime court or arbitrator will determine a financial reward based on the boat's value, the level of danger involved, and the effort and expenses you incurred during the rescue.
+* **Maritime Lien:** While your claim is being processed, you have a legal claim (a lien) against the vessel, meaning the owner cannot simply take it back and sail away without settling the salvage fee.
+* **Unclaimed Vessels:** If authorities cannot locate the owner after a statutory waiting period (which varies by country, often several months to a year), the boat may be auctioned off to pay your salvage award, or ownership may eventually be transferred to you.
+
+**Important Exceptions**
+
+* **Sovereign Immunity:** Warships, government vessels, and military aircraft never lose their sovereign status, regardless of how long they have been drifting or abandoned. You cannot claim ownership over them.
+* **Inland vs. Open Waters:** Rules can differ slightly depending on whether the boat is found in international waters or within a specific country's territorial waters, where local "finders" or wreck laws apply.
+
+Interesting, eh?:smiley:
+
+-------------------------
+

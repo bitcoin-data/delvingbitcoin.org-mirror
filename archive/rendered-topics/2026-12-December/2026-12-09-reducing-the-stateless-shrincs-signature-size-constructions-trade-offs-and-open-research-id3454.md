@@ -360,3 +360,23 @@ People ofc can still provide [feedback](https://delvingbitcoin.org/t/shrincs-sf-
 
 -------------------------
 
+Faycal | 2026-12-30 20:17:00 UTC | #19
+
+@MikKud, I read the ITSR study and the reprogramming note in your 23 December release. I compared them against the coverage pages I had pushed on the 19th, and corrected those pages on the 25th. They now cite the study and say where we overlap. Notably, your Section 3.4 and my statement 9 are the same fact in two games, and your Theorem 2 is sharper than my statement 10 in the randomizer term.
+
+You ask whether the loss in $|\mathcal K|$ is inherent or an artifact of reprogramming. I claim it is an artifact, at every parameter set I have computed. For the game of your Definition 4 with quantum access, [the proofs page](https://github.com/FF-GardenFn/shrincs-plus-research/blob/497d30c7ec004aab43a741afcae91d0e02ea5be9/proposal/coverage-accounting/property/quantum/PROOFS.md) has a draft proof of
+
+$$P\le(2q+1)^2\,\bigl(1+2q/\sqrt{|\mathcal K|}\bigr)^{2k}\,\frac{\mathbb E[R^k]}{t^k},$$
+
+its equation (6), with $R$ binomial with $r$ trials and parameter $2^{-h}$, where the randomizer space enters as a factor and not as an added term. A recurrence over first matches, on [the page beside it](https://github.com/FF-GardenFn/shrincs-plus-research/blob/497d30c7ec004aab43a741afcae91d0e02ea5be9/proposal/coverage-accounting/property/quantum/DETAILS.md), then gives
+
+$$P\le c\,(2q+1)^2\,\Gamma_k(r)\quad\text{for every }q,$$
+
+with $c\le1.012$ at $h=45$, $k=10$, $t=2^{13}$, $r=2^{40}$, and $c\le1.85$, $1.09$ and $1.00012$ at SLH-DSA-128s, 128f and the four larger sets, with $r=2^{64}$ and a randomizer of the hash length.
+
+The difference is largest at the standard's small sets. At SLH-DSA-128s, Theorem 3 gives $2^{-41}$ at $2^{20}$ queries and is below 1 only up to $2^{61.9}$ queries, as you note. This gives $2^{-90.9}$ there and stays below 1 up to $2^{65.4}$. If the two steps hold, the conjectured order $(q+1)^2\Gamma$ is reached within a factor of 8 at every set of the standard.
+
+It is a draft and is not machine-checked. I would like your insight on equation (6), in sections 5 and 6 of the first page, and the recurrence, equations (10) to (13) of the second. What it does not give yet is a constant independent of the forest, or a matching lower bound.
+
+-------------------------
+

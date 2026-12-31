@@ -1,0 +1,97 @@
+{
+  "id": 12152,
+  "name": "Matt Corallo",
+  "username": "MattCorallo",
+  "avatar_template": "/letter_avatar_proxy/v4/letter/m/e47c2d/{size}.png",
+  "created_at": "2026-12-30T20:41:35.490Z",
+  "cooked": "<p>We are adding the option to use standalone secp256k1 in Waystone and publishing BIPs which describe the full set of consensus changes required for it.</p>\n<p>We previously proposed a new output type that both avoided relying on standalone secp256k1 while introducing more conservative cryptographic schemes. While there appears to be broad agreement about the latter, there remains disagreement over whether the current uncertainty about secp256k1 warrants avoiding it entirely.</p>\n<p>A consensus change needs broad agreement, and an output type that requires a stronger scheme in every leaf would not have it. We would rather build on the existing agreement to make stronger cryptography available, strongly recommending its use in every leaf.</p>\n<p>We believe it is time for Bitcoin to adopt more conservative cryptography due to rising uncertainty about the security of secp256k1. Not by freezing coins or disallowing transactions, which would fundamentally undermine Bitcoin\u2019s value proposition, but by using stronger cryptography exclusively in the infrastructure we build going forward.</p>\n<p>Not even a week after the <a href=\"https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588\">earlier discussion</a> on secp256k1\u2019s potential for weaknesses, there were claims of actual breakthroughs. While too recent to be certain, it seems plausible now that ECDLP algorithms in the subexponential <span class=\"math\">\\mathcal{O}(L_n[1/2,c])</span> complexity classes exist. This would be the first significant improvement beyond Pollard\u2019s rho\u2019s exponential class <span class=\"math\">\\mathcal{O}(n^{1/2})</span> since ECC was invented in 1985. If these had come outside of the recent flurry of AI-assisted cryptographic findings, and without warnings in the form of statements from security organizations and tech companies (which may or may not have been about a similar finding), this discovery would likely have been a huge shock.</p>\n<p>There is no need to panic here. Known algorithms do not beat the 128-bit security level for secp256k1 and thus have no practical impact, and it is certainly possible that never changes. Even better attacks within the same <span class=\"math\">L_n[1/2,2]</span> complexity classes are unlikely to be economically beneficial for an attacker, except possibly against high-value UTXOs. But this is pushing us into a shaky territory where we need to start caring about attacker incentives, rather than being able to rely on rock-solid computational hardness. Attacks only ever get better, and given the recent speed of discoveries we should not bet against the possibility that attacks on 256-bit EC eventually become practical.</p>\n<p>Bitcoin users need long-term confidence in its cryptography. Like P2WSH and Taproot migrated away from RIPEMD160, it is important that Bitcoin continues to use the best cryptography as new infrastructure is built. While Waystone will no longer move away from secp256k1 entirely in its new output type, we continue to strongly recommend wallets adopt cryptography with a larger safety margin.</p>\n<p>Three BIPs which describe the Waystone consensus changes can be found on GitHub: <a href=\"https://github.com/BitcoinWaystone/bips/pull/1\" rel=\"noopener nofollow ugc\">Wayscript</a>, <a href=\"https://github.com/BitcoinWaystone/bips/pull/2\" rel=\"noopener nofollow ugc\">Waystone</a>, and <a href=\"https://github.com/BitcoinWaystone/bips/pull/3\" rel=\"noopener nofollow ugc\">Schnorr Signatures for secp521r1</a>.</p>",
+  "post_number": 1,
+  "post_type": 1,
+  "posts_count": 21,
+  "updated_at": "2026-12-30T20:41:35.490Z",
+  "reply_count": 0,
+  "reply_to_post_number": null,
+  "quote_count": 0,
+  "incoming_link_count": 466,
+  "reads": 126,
+  "readers_count": 125,
+  "score": 3030.2,
+  "yours": false,
+  "topic_id": 4108,
+  "topic_slug": "waystone-updates",
+  "topic_title": "Waystone Updates",
+  "topic_html_title": "Waystone Updates",
+  "category_id": 7,
+  "display_username": "Matt Corallo",
+  "primary_group_name": null,
+  "flair_name": null,
+  "flair_url": null,
+  "flair_bg_color": null,
+  "flair_color": null,
+  "flair_group_id": null,
+  "badges_granted": [],
+  "version": 1,
+  "can_edit": false,
+  "can_delete": false,
+  "can_recover": false,
+  "can_see_hidden_post": false,
+  "can_wiki": false,
+  "user_title": null,
+  "bookmarked": false,
+  "raw": "We are adding the option to use standalone secp256k1 in Waystone and publishing BIPs which describe the full set of consensus changes required for it.\n\nWe previously proposed a new output type that both avoided relying on standalone secp256k1 while introducing more conservative cryptographic schemes. While there appears to be broad agreement about the latter, there remains disagreement over whether the current uncertainty about secp256k1 warrants avoiding it entirely.\n\nA consensus change needs broad agreement, and an output type that requires a stronger scheme in every leaf would not have it. We would rather build on the existing agreement to make stronger cryptography available, strongly recommending its use in every leaf. \n\nWe believe it is time for Bitcoin to adopt more conservative cryptography due to rising uncertainty about the security of secp256k1. Not by freezing coins or disallowing transactions, which would fundamentally undermine Bitcoin's value proposition, but by using stronger cryptography exclusively in the infrastructure we build going forward.\n\nNot even a week after the [earlier discussion](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588) on secp256k1's potential for weaknesses, there were claims of actual breakthroughs. While too recent to be certain, it seems plausible now that ECDLP algorithms in the subexponential $\\mathcal{O}(L_n[1/2,c])$ complexity classes exist. This would be the first significant improvement beyond Pollard's rho's exponential class $\\mathcal{O}(n^{1/2})$ since ECC was invented in 1985. If these had come outside of the recent flurry of AI-assisted cryptographic findings, and without warnings in the form of statements from security organizations and tech companies (which may or may not have been about a similar finding), this discovery would likely have been a huge shock.\n\nThere is no need to panic here. Known algorithms do not beat the 128-bit security level for secp256k1 and thus have no practical impact, and it is certainly possible that never changes. Even better attacks within the same $L_n[1/2,2]$ complexity classes are unlikely to be economically beneficial for an attacker, except possibly against high-value UTXOs. But this is pushing us into a shaky territory where we need to start caring about attacker incentives, rather than being able to rely on rock-solid computational hardness. Attacks only ever get better, and given the recent speed of discoveries we should not bet against the possibility that attacks on 256-bit EC eventually become practical.\n\nBitcoin users need long-term confidence in its cryptography. Like P2WSH and Taproot migrated away from RIPEMD160, it is important that Bitcoin continues to use the best cryptography as new infrastructure is built. While Waystone will no longer move away from secp256k1 entirely in its new output type, we continue to strongly recommend wallets adopt cryptography with a larger safety margin.\n\nThree BIPs which describe the Waystone consensus changes can be found on GitHub: [Wayscript](https://github.com/BitcoinWaystone/bips/pull/1), [Waystone](https://github.com/BitcoinWaystone/bips/pull/2), and [Schnorr Signatures for secp521r1](https://github.com/BitcoinWaystone/bips/pull/3).",
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 46
+    }
+  ],
+  "moderator": false,
+  "admin": false,
+  "staff": false,
+  "user_id": 50,
+  "hidden": false,
+  "trust_level": 2,
+  "deleted_at": null,
+  "user_deleted": false,
+  "edit_reason": null,
+  "can_view_edit_history": true,
+  "wiki": false,
+  "excerpt": "We are adding the option to use standalone secp256k1 in Waystone and publishing BIPs which describe the full set of consensus changes required for it. \nWe previously proposed a new output type that both avoided relying on standalone secp256k1 while introducing more conservative cryptographic schemes&hellip;",
+  "truncated": true,
+  "post_url": "/t/waystone-updates/4108/1",
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 29
+    },
+    {
+      "id": "heart",
+      "type": "emoji",
+      "count": 8
+    },
+    {
+      "id": "rocket",
+      "type": "emoji",
+      "count": 6
+    },
+    {
+      "id": "tada",
+      "type": "emoji",
+      "count": 2
+    },
+    {
+      "id": "eyes",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
+  "current_user_reaction": null,
+  "reaction_users_count": 46,
+  "current_user_used_main_reaction": false,
+  "can_accept_answer": false,
+  "can_unaccept_answer": false,
+  "accepted_answer": false,
+  "topic_accepted_answer": null,
+  "can_vote": false
+}

@@ -1622,3 +1622,122 @@ If you think there is substance to the concerns, then it doesn't make sense to c
 
 -------------------------
 
+moonsettler | 2026-12-30 11:53:23 UTC | #73
+
+[quote="ekzyis, post:71, topic:3980"]
+Because of my lack of experience, I don’t know if such an activation client is feasible
+[/quote]
+
+In theory feasible, if you assumed people played nice, but extremely prone to last minute backstabbing. A scenario where consensus solidifies around activation and then last minute the second part gets simply taken out from the activation client released, arguing that it should have it's own separate deployment for technical and ideological reasons is extremely likely. They will claim the first part had full consensus and no controversy and the second is more problematic.
+
+And let's face it, it is technically weird to "activate" a change that nobody can test at the time since the rules are not active. It's like a Schrödinger's change, either there or not there you wouldn't know until much later.
+
+It's also trivial to soft-fork disable secp256k1 sigcheck in P2MR (make it always fail) in the first activation client released to prevent a second or scheduled deployment from activating it neatly. This is what I meant when i warned people about the "last minute switcheroo".
+
+-------------------------
+
+l0rinc | 2026-12-30 15:13:34 UTC | #74
+
+Thanks for taking the time to write this up and make the underlying assumptions explicit. Having read through all the responses as well, I think I better understand where we disagree.
+
+I was under the impression that the goal was to *provide alternatives to secp256k1* in case any of our concerns about it turn out to be justified. *Migrating most economic activity away from secp256k1* seems like a different goal, one I'm not sure we've agreed on.
+
+I'm uncomfortable with the precedent we'd be setting by rushing consensus changes based on rumors, especially given how casually we're discussing this as the first of potentially many soft forks, after years of hearing about ossification.
+
+Having said that, I think we could take advantage of the current momentum. I've been advocating for dropping the **post-AI** and **post-quantum** framing altogether and addressing **3 protocol-level vulnerabilities in the same soft fork: timewarp, legacy poison blocks and our reliance on a single 256-bit curve.** We don't need proof of a break to establish that Bitcoin lacks an alternative to secp256k1 signatures. I think **all three are worth addressing even if every recent rumor turns out to be false**, and demonstrating that we can still adapt to address objectively **verifiable shortcomings would set a much better precedent**.
+
+What I'm struggling with is that we acknowledge we don't have enough information to independently reproduce the alleged break, yet we're sufficiently confident in our understanding of it to allow standalone secp521r1 while excluding standalone secp256k1. I understand the rationale behind introducing a larger curve as a hedge, but **I don't think we can selectively invoke unknown advances in mathematics when assessing the security of one curve and discount them when assessing the other.** If we're preparing for the worst, shouldn't we also consider the possibility that both curves suffer a similar fate, or even that **secp256k1 outlasts secp521r1**?
+
+Waystone already includes secp256k1 verification in its hybrids, so allow me to turn the question around: instead of asking what evidence would justify carrying secp256k1 forward, I'd ask *what evidence justifies restricting its standalone use and **what evidence justifies allowing standalone secp521r1***. I'd expect introducing new cryptographic assumptions and restrictions to require considerably more justification than preserving functionality we've relied on since day one.
+
+To me, **the antidote to uncertainty is optionality.** What I like about providing the underlying primitives is that it allows for *late binding*, i.e. deferring decisions as long as we safely can and leaving them to the people who will hopefully know more about the actual threat by then and certainly know more about their own circumstances than I do. I'd make the same argument for an opt-in tripwire. I see P2MR as an escape hatch, and I'd like as many people as possible to fit through it, including those who assess the risks differently.
+
+But to be fair, optionality isn't free. Cryptographic agility can itself be a centralizing force as it becomes increasingly difficult to implement and maintain independent wallets and clients. And I wouldn't go as far as saying that what other people do with their coins is none of my business. **I can opt out of using secp521r1, but I can't safely opt out of validating other people's signatures.** In my local benchmarks on a Raspberry Pi 5, naive P-521 prototypes took several minutes to validate certain blocks. Optimized ones will likely be faster, but I'm still concerned that the increased validation cost will push us towards relying even more on `assumevalid` during IBD. It's quite humbling how many surprises the clankers are still finding in decade-old code. I hope we can spend more time looking into the worst-case costs of both proposals and less time debating how to restrict standalone secp256k1.
+
+Regarding [Bellstone](https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980/65), I'd feel much more comfortable relying on our ability to change wallet recommendations than on our ability to activate another soft fork. And if we're counting on subsequent soft forks anyway, I'd argue that starting with the broader proposal would actually be more soft-fork friendly. I'd encourage Waystone proponents to propose the restriction separately, for P2MR outputs created after a cutoff, and see how much consensus there is for it on its own.
+
+I think the strongest objection to standalone secp256k1 is that it might become the path of least resistance within P2MR. But for many users, the path of least resistance might simply be to **stay on Taproot**. I can imagine people willing to [pay a premium over Taproot](https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980/42) for a hidden SHRINCS fallback provided they can keep using secp256k1 for everyday spends. **What makes us confident that excluding standalone secp256k1 will result in more people migrating away from it, rather than fewer people migrating to the new output type?** And if we expect most wallets to gravitate towards the cheapest available option, how comfortable are we with most of those who do migrate relying on secp521r1 alone?
+
+I quite like Alan Kay's principle that *"simple things should be simple, complex things should be possible."* I'd much rather push back on wallet developers advertising standalone secp256k1 as the cheapest option than prohibit it in consensus. Nunchuk has already [updated its mockup](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/193) after feedback.
+
+Given what we know today, I'd encourage wallet developers to hide standalone use of either curve behind advanced settings, alongside stateful SHRINCS. But I'd like us to be able to change wallet defaults as soon as new information becomes available, *without having to convince everyone else to soft fork every time we change our minds*.
+
+I'd like to see more discussion around [AJ's suggestion](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/143) of establishing wallet best practices, [D++'s suggestion](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/157) of using BIP numbers to indicate which policies wallets support, and making standalone secp256k1 an explicit opt-in, as [Specter1 suggested](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/198).
+
+As for the potential [loss of confidence in Bitcoin](https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980/35), much of my own confidence in it comes from having alternatives that work even when some of our assumptions turn out to be wrong. Given how little we currently know about which of those assumptions will hold up, **I'd prefer to be conservative about introducing new primitives into consensus and permissive about how people can combine the ones we've decided to support.**
+
+-------------------------
+
+btchodler | 2026-12-30 15:17:28 UTC | #75
+
+Antonio Sanso (asanso on X) from Ethereum Foundation now claims to have beaten rho for P-384 and P-521 but not yet for P-256. The crossover is dropping so fast that we shouldn't expect it stop before 256 bits.
+
+But even if they do deliver a ZK-proof of beating 256 bit rho by a decent margin, it's not like this is going to change anything. Plenty of hashstoners made it clear that they would still want to use secp256k1 even at 85 bits of security. After all the holy hash saves them! We would still be stuck with hashstone vs waystone debates.
+
+So the whole discussion about standalone k1 seems like a waste of time. Just give them their toy and let the rest move on to stronger curves/hybrids.
+
+-------------------------
+
+moonsettler | 2026-12-30 15:43:39 UTC | #76
+
+[quote="btchodler, post:75, topic:3980"]
+now claims to have beaten rho for P-384 and P-521
+[/quote]
+
+There is a lot of fame and glory waiting for anyone who could publish that. So why haven't they? It would still not impact "production systems" in crypto.
+
+[quote="btchodler, post:75, topic:3980"]
+So the whole discussion about standalone k1 seems like a waste of time.
+[/quote]
+
+For sure.
+
+-------------------------
+
+zkchesterton | 2026-12-30 15:52:37 UTC | #77
+
+[quote="l0rinc, post:74, topic:3980"]
+To me, **the antidote to uncertainty is optionality.**
+
+[/quote]
+
+hit the nail on the head.
+
+-------------------------
+
+btchodler | 2026-12-30 15:53:08 UTC | #78
+
+If you expect the attack to improve substantially then publishing the actual algorithm puts many systems at risk. We've seen how AI golf can rapidly improve on attacks.
+
+
+As to the proof, it looks like they no longer have access to frontier models and struggle to produce a zk-proof as a consequence. So all we're getting is hash of the pdf, I guess in case someone finds a similar result and publishes it.
+
+As to the fame and glory part, even the Anthropic guy proving GRH is being treated like a nothingburger.
+
+-------------------------
+
+cryptoquick | 2026-12-30 16:40:58 UTC | #79
+
+P2MR buys us algorithmic agility, spend time optionality, and elevates long exposure resistance of K-256 public keys without sacrificing the economic, privacy, and PQ security benefits of MAST.
+
+We still need to coordinate around specific spending rules and specs, how hybrid constructions can be safely done, and how wallets can all have a single consistent user-centric standard.
+
+It's best to not be too prescriptive or paternalistic right now. We must do what's best for Bitcoin, but not be overly coercive or confident in things that aren't thoroughly proven.
+
+-------------------------
+
+moonsettler | 2026-12-30 18:00:29 UTC | #80
+
+[quote="zkchesterton, post:77, topic:3980"]
+[quote="l0rinc, post:74, topic:3980"]
+To me, **the antidote to uncertainty is optionality.**
+
+[/quote]
+
+hit the nail on the head.
+[/quote]
+
+Antidote is slightly too strong. The way I like to put it: "The human response to uncertainty is to seek optionality. In this case, spend time optionality." Uncertainty does not disappear just because you suddenly have options. Your anxiety will lessen, because you know how to mitigate.
+
+-------------------------
+
