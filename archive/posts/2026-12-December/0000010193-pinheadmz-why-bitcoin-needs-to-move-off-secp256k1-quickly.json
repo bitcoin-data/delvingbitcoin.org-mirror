@@ -7,15 +7,15 @@
   "cooked": "<p>Tim what do you think about moving forward quickly with P521 and leaving open a future soft fork for PQ? The motivation would be optimizing for our community, addressing the most urgent threat as quickly as possible.</p>",
   "post_number": 8,
   "post_type": 1,
-  "posts_count": 82,
+  "posts_count": 85,
   "updated_at": "2026-12-12T15:27:21.549Z",
   "reply_count": 3,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 3,
-  "reads": 183,
-  "readers_count": 182,
-  "score": 111.6,
+  "incoming_link_count": 4,
+  "reads": 197,
+  "readers_count": 196,
+  "score": 134.4,
   "yours": false,
   "topic_id": 3588,
   "topic_slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 3
+      "count": 4
     }
   ],
   "moderator": false,
@@ -61,18 +61,18 @@
   "post_url": "/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/8",
   "reactions": [
     {
-      "id": "-1",
+      "id": "+1",
       "type": "emoji",
       "count": 4
     },
     {
-      "id": "+1",
+      "id": "-1",
       "type": "emoji",
-      "count": 3
+      "count": 4
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 7,
+  "reaction_users_count": 8,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

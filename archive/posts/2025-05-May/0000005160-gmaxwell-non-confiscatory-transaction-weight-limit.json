@@ -2,7 +2,7 @@
   "id": 5160,
   "name": "",
   "username": "gmaxwell",
-  "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+  "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png",
   "created_at": "2025-05-30T01:07:45.030Z",
   "cooked": "<p>Another tool for the non-confiscatory belt to consider is that the height of inputs is available at validation time.  So one could, for example, except txn where all inputs are below some height to reduce the risk of breaking something.</p>\n<p>One could also have a rule that sunsets and needs to be continually renewed to be maintained if you\u2019re concerned about future risk.  E.g. have it expire N years out and resoftfork in an extension every N/2 years.  This does have some political risk from the repeated consensus changes but could still be superior if the alternative is doing nothing at all.</p>\n<p>As far as the actual objective, it\u2019s not clear to me that 1/10th is enough to make block construction sensible (though I\u2019d be open to hearing an argument otherwise). \u2026 and pretty clear to me that much smaller than that would be a non-starter, not just because of the historical behavior but also because big transactions can be encountered in ordinary usage.</p>",
   "post_number": 4,

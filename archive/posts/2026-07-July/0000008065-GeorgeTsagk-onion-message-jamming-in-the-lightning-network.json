@@ -1,8 +1,8 @@
 {
   "id": 8065,
-  "name": "George Tsagkarelis",
+  "name": "George",
   "username": "GeorgeTsagk",
-  "avatar_template": "/user_avatar/delvingbitcoin.org/georgetsagk/{size}/162_2.png",
+  "avatar_template": "/user_avatar/delvingbitcoin.org/georgetsagk/{size}/3303_2.png",
   "created_at": "2026-07-14T13:25:52.061Z",
   "cooked": "<aside class=\"quote no-group\" data-username=\"AdamISZ\" data-post=\"17\" data-topic=\"2414\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/adamisz/48/418_2.png\" class=\"avatar\"> AdamISZ:</div>\n<blockquote>\n<p>I agree with some of your caveats about ecash, but what are you saying here? The whole point of Chaumian ecash is to delink issuance from spending. If the spending is unwrapped per hop it shouldn\u2019t need to reveal the originator; that\u2019s the whole point of it, right?</p>\n</blockquote>\n</aside>\n<p>Yes I agree on your points about ecash. The above was a concern about forwarding passes, which uses consistent pseudonyms.</p>",
   "post_number": 18,
@@ -22,7 +22,7 @@
   "topic_title": "Onion Message Jamming in the Lightning Network",
   "topic_html_title": "Onion Message Jamming in the Lightning Network",
   "category_id": 7,
-  "display_username": "George Tsagkarelis",
+  "display_username": "George",
   "primary_group_name": null,
   "flair_name": null,
   "flair_url": null,
@@ -36,7 +36,7 @@
   "can_recover": false,
   "can_see_hidden_post": false,
   "can_wiki": false,
-  "user_title": null,
+  "user_title": "",
   "bookmarked": false,
   "raw": "\n[quote=\"AdamISZ, post:17, topic:2414\"]\nI agree with some of your caveats about ecash, but what are you saying here? The whole point of Chaumian ecash is to delink issuance from spending. If the spending is unwrapped per hop it shouldn\u2019t need to reveal the originator; that\u2019s the whole point of it, right?\n[/quote]\n\nYes I agree on your points about ecash. The above was a concern about forwarding passes, which uses consistent pseudonyms.",
   "actions_summary": [

@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": 3,
   "quote_count": 0,
-  "incoming_link_count": 2,
+  "incoming_link_count": 3,
   "reads": 61,
   "readers_count": 60,
-  "score": 22.2,
+  "score": 27.2,
   "yours": false,
   "topic_id": 249,
   "topic_slug": "this-is-a-shitpost-thread",
@@ -40,8 +40,8 @@
   "reply_to_user": {
     "id": 144,
     "username": "GeorgeTsagk",
-    "name": "George Tsagkarelis",
-    "avatar_template": "/user_avatar/delvingbitcoin.org/georgetsagk/{size}/162_2.png"
+    "name": "George",
+    "avatar_template": "/user_avatar/delvingbitcoin.org/georgetsagk/{size}/3303_2.png"
   },
   "bookmarked": false,
   "raw": "This is my replying directly to George on the UI \n\nHere's what the initial email looked like for me for the first reply (and my reply after that) \n\n![Screenshot 2023-12-04 at 3.23.46 PM|662x500](upload://6aE2IdJ3loHXQguwJW86W5kEfwt.png)",

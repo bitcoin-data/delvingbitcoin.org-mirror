@@ -7,15 +7,15 @@
   "cooked": "<p>I\u2019m sure some of you have seen this already, but this paper demonstrates a novel attack on ECDLP. <a href=\"https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">math/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026 at main \u00b7 kzoacn/math \u00b7 GitHub</a></p>\n<p>While it is still galactic, as expected from first proofs, a ~30 min session with an unnamed LLM has improved on this substantially.</p>\n<p>More concerning: <strong>secp256k1 is more vulnerable and worse to this class of attack than P-256.</strong> secp256k1 has automorphism (j-invariant of 0), and unlocks the GLV optimization.</p>\n<p>I will personally refrain from commenting further here, however hopefully this is enough for folks to realize secp256k1 and similar curves are deeply problematic, and why we need to switch to P-521.</p>",
   "post_number": 61,
   "post_type": 1,
-  "posts_count": 82,
+  "posts_count": 85,
   "updated_at": "2026-12-16T13:48:03.718Z",
   "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 2,
-  "reads": 71,
-  "readers_count": 70,
-  "score": 59.2,
+  "incoming_link_count": 3,
+  "reads": 88,
+  "readers_count": 87,
+  "score": 77.2,
   "yours": false,
   "topic_id": 3588,
   "topic_slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     },
     {
       "id": "eyes",
@@ -72,7 +72,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

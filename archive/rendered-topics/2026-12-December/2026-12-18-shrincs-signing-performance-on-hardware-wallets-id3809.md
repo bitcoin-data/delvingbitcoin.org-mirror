@@ -117,3 +117,13 @@ Ken
 
 -------------------------
 
+FoundationKen | 2026-12-31 18:38:33 UTC | #6
+
+The repo is up: https://github.com/Foundation-Devices/shrincs-signer (MIT). It has the ARM NEON code, the raw device timings and the Lean proofs, with the limits of the proofs noted.
+
+The \~4.65 s SLH-DSA figure is the default build.
+
+It's a preliminary benchmark, not a production signer. @joaozinhom, I'd like to compare numbers when your Krux results are ready.
+
+-------------------------
+

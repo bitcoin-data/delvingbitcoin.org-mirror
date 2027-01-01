@@ -11,14 +11,14 @@
       "slug": "cryptography"
     },
     {
-      "id": 66,
-      "name": "developer-tools",
-      "slug": "developer-tools"
-    },
-    {
       "id": 65,
       "name": "signing-devices",
       "slug": "signing-devices"
+    },
+    {
+      "id": 66,
+      "name": "developer-tools",
+      "slug": "developer-tools"
     }
   ],
   "tags_descriptions": {},
@@ -27,7 +27,7 @@
   "posts_count": 1,
   "reply_count": 0,
   "like_count": 10,
-  "views": 369,
+  "views": 378,
   "participant_count": 1,
   "word_count": 1261,
   "archetype": "regular",

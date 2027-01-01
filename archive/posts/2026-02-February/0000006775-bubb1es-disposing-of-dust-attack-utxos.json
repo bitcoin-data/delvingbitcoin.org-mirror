@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": 15,
   "quote_count": 0,
-  "incoming_link_count": 7,
+  "incoming_link_count": 8,
   "reads": 63,
   "readers_count": 62,
-  "score": 62.6,
+  "score": 67.6,
   "yours": false,
   "topic_id": 2215,
   "topic_slug": "disposing-of-dust-attack-utxos",
@@ -41,7 +41,7 @@
     "id": 699,
     "username": "gmaxwell",
     "name": "",
-    "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png"
+    "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png"
   },
   "bookmarked": false,
   "raw": "Wow this is great prior work and supports the axiom there are no new ideas in bitcoin! or at least the obvious ones were written about in the first epoch.\n\nI see some pros and cons to Peter\u2019s approach. It\u2019s certainly more efficient and avoids making timing data publicly available by consolidating and broadcasting dust spend transactions through his server. But even if you connect via Tor it could be logging and collecting timing data to associate your dust. And having multiple people running these servers doesn\u2019t help since you wouldn\u2019t know which are run by the same entity.\n\nI prefer my proposed approach of leaving it up to the users to privately broadcast via their nodes and possibly coordinate grouping adhoc by finding others in the mempool you can spend with.  Wallet software should be able to put in some safeguards to prevent disposing of multiple dust UTXOs at the same time.\n\nThank you for sharing this and I\u2019ll dig a bit more into his implementation to see if I\u2019ve missed anything.",

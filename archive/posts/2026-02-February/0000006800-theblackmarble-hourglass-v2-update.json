@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": 2,
   "quote_count": 0,
-  "incoming_link_count": 15,
-  "reads": 33,
-  "readers_count": 32,
-  "score": 111.6,
+  "incoming_link_count": 16,
+  "reads": 35,
+  "readers_count": 34,
+  "score": 132.0,
   "yours": false,
   "topic_id": 2246,
   "topic_slug": "hourglass-v2-update",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -69,11 +69,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

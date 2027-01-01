@@ -11,7 +11,7 @@
   "posts_count": 7,
   "reply_count": 2,
   "like_count": 1,
-  "views": 422,
+  "views": 455,
   "participant_count": 4,
   "word_count": 3497,
   "archetype": "regular",
@@ -49,8 +49,8 @@
       {
         "id": 1819,
         "username": "Vincent",
-        "name": null,
-        "avatar_template": "/letter_avatar_proxy/v4/letter/v/e9bcb4/{size}.png",
+        "name": "Vincent Nijjar",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/vincent/{size}/3333_2.png",
         "post_count": 2
       },
       {

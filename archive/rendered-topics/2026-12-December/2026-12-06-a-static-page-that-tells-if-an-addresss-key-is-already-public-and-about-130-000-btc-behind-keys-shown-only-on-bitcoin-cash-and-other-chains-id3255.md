@@ -232,7 +232,7 @@ The first 3… gap doesn't need old spends. For 3,936 of the 4,126 (530.87 of 54
 
 -------------------------
 
-shridlock | 2026-12-13 04:20:57 UTC | #14
+shridlock | 2026-12-22 13:19:18 UTC | #14
 
 thanks for running it at the same block. your 1,042,848 own-spent 3… from full history is the same as mine from the dataset, i couldn't check that from my node
 
@@ -252,7 +252,7 @@ the last two lines i think you don't have. your key addresses are 6,283 over min
 
 my first line has 1,180 more than yours. of the whole line 112 come through an x-only key. from the rest i checked the 20 largest and 80 at random. of the 80, 63 are like your 3,936, a spend from the key's own 1… or short bc1q… address showed it. in 14 the key is only an item on the witness stack of a script spend, its own 1… and short bc1q… addresses were never spent from. one example is c697a09a583142e134c4fd7955cffedf91200f073194645b6a85fcccdfd0362f in block 970,707. the input is P2SH-P2WSH, the script holds hashes of keys, two keys come on the stack, and the third output pays 693 sat to the 3… that wraps the first key. 14 in 80 would be about 900 of mine, and in yours 190 are not from the key's own address. so i think your key table doesn't read the witness stack of script spends, and most of the 750 above come from there too. of the other 3, two keys sit inside a script and one was published in 65 bytes while the 3… wraps the 33. one of the 20 largest is like that last one, 14.84 BTC
 
-the 2 P2WSH between us are probably two of mine, 19,000 and 15,000 sat, never spent from. they have been on my list since an earlier build. the dataset, my node and the pass don't show their script
+the 2 P2WSH between us are probably two of mine, 19,000 and 15,000 sat, never spent from. each is the P2WSH of a 22-byte script, `00 14` and a key hash, and that script is the redeem script of a 3… address that was spent from, in blocks 742,180 and 770,955. my other-forms rule takes it as the same script spent behind a 3… address, so they are in the list. the pass doesn't count them, for it such a redeem script is a nested witness program and not a script. (edited, i first wrote that the dataset doesn't show their script. it does, through that 3… address)
 
 on the 3… rule you're right both times. for new blocks the code that reads them (list/keytool.c) writes the 1… and short bc1q… fingerprints of a key and not the 3… one. i changed that on my node today. for old blocks the pass did it in place of the dataset. but the pass only holds addresses that had coins at block 979,179, and new ones keep coming: 133 of the 13,205 got their first coins in the 1,008 blocks before it, 36 of them 3… with 5.34 of the 6.53 BTC. a 3… fingerprint for every key hash the dataset names, the way you describe it, wouldn't have that limit. i haven't built that set
 

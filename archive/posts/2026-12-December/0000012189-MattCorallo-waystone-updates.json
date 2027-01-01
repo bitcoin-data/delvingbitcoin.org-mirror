@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"Specter1\" data-post=\"11\" data-topic=\"4108\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/specter1/48/3098_2.png\" class=\"avatar\"> Specter1:</div>\n<blockquote>\n<p>Given today\u2019s <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/\" rel=\"noopener nofollow ugc\">joint statement from ODNI, ONCD, NSA, CISA and NIST</a>, which explicitly recommends an accelerated migration away from elliptic curves other than P-384 and P-521, does this additional guidance change anyone\u2019s assessment of the current Waystone proposal?</p>\n</blockquote>\n</aside>\n<p>I have personally always been operating under the assumption that 256-bit EC has been materially weakened. This statement just continues to add more to the mountain of evidence that that is the case. I continue to think that developing new wallets today which secure coins solely with 256-bit EC would be a significant mistake, but that is a different question from whether to include a 256k1-only option in P2MR today.</p>",
   "post_number": 14,
   "post_type": 1,
-  "posts_count": 21,
+  "posts_count": 49,
   "updated_at": "2026-12-30T23:31:26.605Z",
   "reply_count": 1,
   "reply_to_post_number": 11,
   "quote_count": 1,
-  "incoming_link_count": 13,
-  "reads": 69,
-  "readers_count": 68,
-  "score": 143.8,
+  "incoming_link_count": 21,
+  "reads": 102,
+  "readers_count": 101,
+  "score": 205.4,
   "yours": false,
   "topic_id": 4108,
   "topic_slug": "waystone-updates",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 4
+      "count": 5
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 3
+      "count": 4
     },
     {
       "id": "heart",
@@ -72,7 +72,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 4,
+  "reaction_users_count": 5,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

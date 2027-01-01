@@ -41,7 +41,7 @@
     "id": 699,
     "username": "gmaxwell",
     "name": "",
-    "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png"
+    "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png"
   },
   "bookmarked": false,
   "raw": "Thanks for the clarification.\n\nI agree that in practice today, most of the small amount of leftover space we\nobserve is explained by GBT/coinbase sizing and template construction details.\nThat\u2019s a well-known limitation of the current interface, and not something the\npost was meant to dispute.\n\nThe point I was trying to make is a narrower one: leftover space, *by itself*,\nis not sufficient evidence of non-optimal miner behavior, because block\nassembly is driven by marginal trade-offs. That statement is logical rather\nthan empirical, and remains true regardless of the specific implementation\ndetails that dominate in practice today.\n\nIf that distinction wasn\u2019t clear, that\u2019s on me.",

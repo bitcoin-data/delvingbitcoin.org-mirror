@@ -7,15 +7,15 @@
   "cooked": "<p>Trying to sell a concept here, not a specific BIP. The whole \u201cTripwire\u201d saga is nothing but exhausting. But we obviously want to keep using secp256k1 until it\u2019s very obvious we can no longer use it.</p>\n<p>The notions about keeping public keys secret are also tiresome. You can try, but failure can have catastrophic consequences with no recourse available to you. Not so with reactive security! We could completely change this game to \u201cYeah you can try to steal but it\u2019s unlikely that you gonna succeed (and you need confidential information to even begin!)\u201d.</p>",
   "post_number": 3,
   "post_type": 1,
-  "posts_count": 7,
+  "posts_count": 11,
   "updated_at": "2026-12-26T23:03:08.027Z",
   "reply_count": 1,
   "reply_to_post_number": 2,
   "quote_count": 0,
   "incoming_link_count": 44,
-  "reads": 36,
-  "readers_count": 35,
-  "score": 232.2,
+  "reads": 46,
+  "readers_count": 45,
+  "score": 248.2,
   "yours": false,
   "topic_id": 4041,
   "topic_slug": "case-for-vault-in-the-post-quantum-migration-era",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "Trying to sell a concept here, not a specific BIP. The whole \"Tripwire\" saga is nothing but exhausting. But we obviously want to keep using secp256k1 until it's very obvious we can no longer use it.\n\nThe notions about keeping public keys secret are also tiresome. You can try, but failure can have catastrophic consequences with no recourse available to you. Not so with reactive security! We could completely change this game to \"Yeah you can try to steal but it's unlikely that you gonna succeed (and you need confidential information to even begin!)\".",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -62,13 +67,18 @@
   "post_url": "/t/case-for-vault-in-the-post-quantum-migration-era/4041/3",
   "reactions": [
     {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    },
+    {
       "id": "-1",
       "type": "emoji",
       "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

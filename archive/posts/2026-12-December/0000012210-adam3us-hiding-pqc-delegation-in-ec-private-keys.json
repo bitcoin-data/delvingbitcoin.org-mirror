@@ -7,15 +7,15 @@
   "cooked": "<p>yes I proposed this also, what makes it complicated is musig, frost or MPC; and composed musig. in that scenario you would degrade from multisig to single sig, and/or have to expand the verification to support arbitrary composition matching the behind the scenes signers.</p>",
   "post_number": 2,
   "post_type": 1,
-  "posts_count": 2,
+  "posts_count": 3,
   "updated_at": "2026-12-31T06:34:19.944Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 5,
-  "readers_count": 4,
-  "score": 6.0,
+  "reads": 12,
+  "readers_count": 11,
+  "score": 27.4,
   "yours": false,
   "topic_id": 3665,
   "topic_slug": "hiding-pqc-delegation-in-ec-private-keys",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "yes I proposed this also, what makes it complicated is musig, frost or MPC; and composed musig. in that scenario you would degrade from multisig to single sig, and/or have to expand the verification to support arbitrary composition matching the behind the scenes signers.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "yes I proposed this also, what makes it complicated is musig, frost or MPC; and composed musig. in that scenario you would degrade from multisig to single sig, and/or have to expand the verification to support arbitrary composition matching the behind the scenes signers.",
   "truncated": true,
   "post_url": "/t/hiding-pqc-delegation-in-ec-private-keys/3665/2",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

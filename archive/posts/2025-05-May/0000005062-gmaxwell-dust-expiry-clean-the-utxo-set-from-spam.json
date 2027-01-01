@@ -2,7 +2,7 @@
   "id": 5062,
   "name": "",
   "username": "gmaxwell",
-  "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+  "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png",
   "created_at": "2025-05-20T23:44:48.509Z",
   "cooked": "<p>There is no need for any kind of \u201cdeterrent\u201d as a freestanding goal, particularly in this context where the proposal reduces the cost of utxo bloat to essentially whatever it cost to track the (un)spentness.</p>\n<p>From the perspective of the consensus rules it mostly doesn\u2019t matter who constructs the proofs.  From a security and autonomy perspective it must be realistic for the owners of the coin to do so on their own.</p>\n<p>This proposal has the advantage the the proofs are static, so they\u2019re basically free to construct-- the Bitcoin wallet even used to store exactly the txo proofs this proposal assumes though the behavior was removed because it wasn\u2019t used for anything.  (I point out above why sadly I think standard SPV proofs aren\u2019t great but if this were adopted using them sufficiently old wallets even already have the required proofs, how cool is that?)</p>\n<p>Of course you could also have other parties providing the proofs, \u2013 anyone who wants to,  miners might well find it attractive since they collect the fees on the spend.   But I think this question is mostly outside the scope of the consensus rules themselves.</p>",
   "post_number": 20,

@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 19,
-  "reads": 39,
-  "readers_count": 38,
-  "score": 102.8,
+  "incoming_link_count": 20,
+  "reads": 40,
+  "readers_count": 39,
+  "score": 107.8,
   "yours": false,
   "topic_id": 3027,
   "topic_slug": "direct-messages-dms",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "Everyone should keep their sats :slight_smile:",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,

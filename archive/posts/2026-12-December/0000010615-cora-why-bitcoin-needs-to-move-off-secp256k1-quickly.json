@@ -7,15 +7,15 @@
   "cooked": "<p>In short, this proves that we can cut Zhang\u2019s sub-exponential exponent from <strong>\u221a12</strong> (general curves) down to <strong>\u221a6</strong> for secp256k1 and all other Koblitz curves.</p>\n<p>None of the NIST P-curves (P-256, P521, etc) are vulnerable to this GLV speedup.</p>\n<p>Please do not under-estimate the degree of improvement that is possible on the fixed factors that\u2019s currently making this galactic.</p>\n<p>I am not sharing other improvements, and real-world crossover candidates (including some specific to Koblitz curves) I\u2019m exploring, outside of this; but unfortunately, yes, just like <a class=\"mention\" href=\"/u/gmaxwell\">@gmaxwell</a> has been saying, Koblitz curves are considerably more vulnerable than NIST P-curves.</p>\n<p>Additionally, pairing friendly curves are even more problematic.</p>",
   "post_number": 66,
   "post_type": 1,
-  "posts_count": 82,
+  "posts_count": 85,
   "updated_at": "2026-12-16T14:23:34.263Z",
   "reply_count": 3,
   "reply_to_post_number": 64,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 69,
-  "readers_count": 68,
-  "score": 48.8,
+  "reads": 87,
+  "readers_count": 86,
+  "score": 67.2,
   "yours": false,
   "topic_id": 3588,
   "topic_slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -67,13 +67,18 @@
   "post_url": "/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/66",
   "reactions": [
     {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    },
+    {
       "id": "thinking",
       "type": "emoji",
       "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

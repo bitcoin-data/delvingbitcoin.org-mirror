@@ -1,8 +1,8 @@
 {
   "id": 8349,
-  "name": "George Tsagkarelis",
+  "name": "George",
   "username": "GeorgeTsagk",
-  "avatar_template": "/user_avatar/delvingbitcoin.org/georgetsagk/{size}/162_2.png",
+  "avatar_template": "/user_avatar/delvingbitcoin.org/georgetsagk/{size}/3303_2.png",
   "created_at": "2026-08-19T08:41:45.630Z",
   "cooked": "<p>Hi <a class=\"mention\" href=\"/u/ademan\">@ademan</a></p>\n<p>Doesn\u2019t this secure all OOR vtxos? they don\u2019t have to fund an OOR channel necessarily</p>",
   "post_number": 2,
@@ -22,7 +22,7 @@
   "topic_title": "Improving the Security of lArk OOR Channels with Equivocation Bonds",
   "topic_html_title": "Improving the Security of lArk OOR Channels with Equivocation Bonds",
   "category_id": 7,
-  "display_username": "George Tsagkarelis",
+  "display_username": "George",
   "primary_group_name": null,
   "flair_name": null,
   "flair_url": null,
@@ -36,7 +36,7 @@
   "can_recover": false,
   "can_see_hidden_post": false,
   "can_wiki": false,
-  "user_title": null,
+  "user_title": "",
   "bookmarked": false,
   "raw": "Hi @ademan \n\nDoesn't this secure all OOR vtxos? they don't have to fund an OOR channel necessarily",
   "actions_summary": [

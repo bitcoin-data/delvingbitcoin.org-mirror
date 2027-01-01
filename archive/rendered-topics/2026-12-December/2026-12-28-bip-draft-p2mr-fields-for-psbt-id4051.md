@@ -1,8 +1,8 @@
 # [BIP Draft] P2MR fields for PSBT
 
-jeanpablojp | 2026-12-28 00:17:08 UTC | #1
+jeanpablojp | 2026-12-31 19:04:08 UTC | #1
 
-BIP 360 doesn't say how a PSBT carries a P2MR input or output, so I started a draft BIP for that: [bip-p2mr-psbt.mediawiki](https://github.com/jeanpablojp/bips/blob/00c46952accbf8228766054ecb7c7bf4f3bf8a46/bip-p2mr-psbt.mediawiki). It only has the fields and the rationale so far.
+BIP 360 doesn't say how a PSBT carries a P2MR input or output, so I started a draft BIP for that: [bip-p2mr-psbt.mediawiki](https://github.com/jeanpablojp/bips/blob/00c46952accbf8228766054ecb7c7bf4f3bf8a46/bip-p2mr-psbt.mediawiki)  (**my latest reply has the current version**). It only has the fields and the rationale so far.
 
 It adds two input fields, `PSBT_IN_P2MR_LEAF_SCRIPT` and `PSBT_IN_P2MR_SCRIPT_SIG`, and reuses BIP 371 for the derivations of X-only keys and for the output tree.
 
@@ -40,6 +40,30 @@ On your open question about reusing BIP 371's tree and derivation fields versus 
    Reusing BIP 371 here looks fine for today's 32-byte X-only Tapscript keys and avoids duplicating fields prematurely, as long as the draft explicitly scopes that reuse to 32-byte X-only keys (so implementers do not assume BIP 371 derivation fields will stretch to longer or flag-prefixed keys once Waystone, Hashstone, or another PQ signature proposal settles).
 
 Overall, keeping the draft focused on BIP 360 as specified today and leaving longer PQ key encodings for a follow-up makes sense.
+
+-------------------------
+
+jeanpablojp | 2026-12-31 18:58:00 UTC | #3
+
+I've updated the draft: [bip-p2mr-psbt.mediawiki](https://github.com/jeanpablojp/bips/blob/890fc5e0d56cad3b6e07f474624387738a92e2ea/bip-p2mr-psbt.mediawiki).
+
+It now has five fields of its own, with proposed type numbers, and reuses none from BIP 371. I think that's a better design than my first version, because software that doesn't know P2MR can act on the BIP 371 fields, while it ignores the new ones. BIP 376 also chose new fields over existing ones for silent payments, derivation path included.
+
+Before signing, the Signer must now check that the leaf belongs to the output, as BIP 174 asks for a witnessScript. The draft also covers the MuSig2 fields of BIP 373 and the sighash types. Test vectors and a reference implementation come in the next version.
+
+I haven't added fields for SHRINCS or other new schemes. No merged BIP specifies them for leaf scripts yet, and I don't want to make up values. When one of them settles, I'll add its fields. The leaf and tree fields already work with any P2MR leaf, so only the key and signature fields would be new.
+
+AntPower, thanks for the review. On the tree, `walletprocesspsbt` accepts a P2MR output with `PSBT_OUT_TAP_TREE` and no internal key. I also read how eight hardware signers handle outputs, and none of them rebuilds one from the tree. I still gave it its own field, because a P2MR tree is checked against the output without an internal key, as you said.
+
+The derivation paths do cause a problem when the signer owns the key in the P2MR leaf, which my first post didn't cover. With the path in `PSBT_IN_TAP_BIP32_DERIVATION`, embit writes an ECDSA signature on the P2MR input and libwally returns an error. Both leave the input alone when the path is in a field type they don't know.
+
+-------------------------
+
+AntPower | 2027-01-01 06:46:48 UTC | #4
+
+That `embit` finding is a nasty catch. Silently writing an ECDSA signature onto a P2MR input is much worse than an error, and it pretty much settles the case for five clean P2MR-only fields with no BIP 371 reuse.
+
+Requiring the Signer to check leaf membership against the output script before signing makes sense too, matching the witnessScript rule in BIP 174. Once you post the test vectors in the next revision, I can run them through our Rust BIP 174 v0 codec and report back if anything trips up.
 
 -------------------------
 

@@ -7,15 +7,15 @@
   "cooked": "<p>I would suggest to call it <a href=\"https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/218\">2-step transaction</a>.</p>",
   "post_number": 12,
   "post_type": 1,
-  "posts_count": 12,
+  "posts_count": 13,
   "updated_at": "2026-12-25T12:25:20.605Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": 10,
   "quote_count": 0,
   "incoming_link_count": 5,
-  "reads": 9,
-  "readers_count": 8,
-  "score": 26.6,
+  "reads": 13,
+  "readers_count": 12,
+  "score": 47.6,
   "yours": false,
   "topic_id": 3758,
   "topic_slug": "bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "I would suggest to call it [2-step transaction](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/218).",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "I would suggest to call it <a href=\"https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/218\">2-step transaction</a>.",
   "truncated": true,
   "post_url": "/t/bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor/3758/12",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

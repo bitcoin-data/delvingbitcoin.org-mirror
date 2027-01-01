@@ -2,7 +2,7 @@
   "id": 5052,
   "name": "",
   "username": "gmaxwell",
-  "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+  "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png",
   "created_at": "2025-05-20T11:09:21.905Z",
   "cooked": "<p>It\u2019s my view that it does today, yes.  I\u2019ll happily agree with you that in a long enough view the costs work themselves out \u2013 log() scaling things in particular because log() is essentially a constant beyond a certain size.  But it\u2019s no surprise that the optimal construction may differ at different parts of Bitcoin\u2019s life.</p>\n<p>Sync things aside (which have security model impacts)-- I don\u2019t think Bitcoin is currently at a point where the utxo set <em>size</em> is dominating the costs of running a node:  Consider how few nodes run node-limited  (though I admit that\u2019s a biased sample because of course it excludes anyone who just didn\u2019t run it at all).</p>\n<p>In any case, an insight to be skimmed here I think is that limiting commitments to coins that are unlikely to be spent might change the tradeoff surface-- cause for those you get the space reduction without as much overheads.</p>",
   "post_number": 14,

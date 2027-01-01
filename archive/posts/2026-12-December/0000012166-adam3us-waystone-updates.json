@@ -7,15 +7,15 @@
   "cooked": "<p>I still think a flag and recognizable address which does not include 256k1 would be a useful communication tool.</p>",
   "post_number": 7,
   "post_type": 1,
-  "posts_count": 21,
+  "posts_count": 49,
   "updated_at": "2026-12-30T21:54:48.828Z",
   "reply_count": 2,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 5,
-  "reads": 95,
-  "readers_count": 94,
-  "score": 99.0,
+  "reads": 124,
+  "readers_count": 123,
+  "score": 134.8,
   "yours": false,
   "topic_id": 4108,
   "topic_slug": "waystone-updates",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 3
+      "count": 5
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 3
+      "count": 5
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 3,
+  "reaction_users_count": 5,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

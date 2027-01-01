@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 963,
-  "reads": 109,
-  "readers_count": 108,
-  "score": 4921.8,
+  "incoming_link_count": 976,
+  "reads": 110,
+  "readers_count": 109,
+  "score": 4996.8,
   "yours": false,
   "topic_id": 2170,
   "topic_slug": "major-bip-360-update",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 7
+      "count": 8
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 5
+      "count": 6
     },
     {
       "id": "rocket",
@@ -72,7 +72,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 7,
+  "reaction_users_count": 8,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

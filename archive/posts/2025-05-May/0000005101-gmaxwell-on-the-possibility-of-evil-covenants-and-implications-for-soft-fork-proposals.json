@@ -2,7 +2,7 @@
   "id": 5101,
   "name": "",
   "username": "gmaxwell",
-  "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+  "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png",
   "created_at": "2025-05-23T15:45:07.582Z",
   "cooked": "<p>CLTV wasn\u2019t created for lightning, and it was in fact \u201cpre-emulated\u201d with nLocktime and had in fact shown its worth in that form.</p>\n<p>It\u2019s fine that it isn\u2019t appropriate for some things, as I said \u201cshould explain\u201d.</p>\n<p>As an aside, turning every discussion into another opportunity to rail about vaults has been destroying your reputation and creating a hostile environment around you.  Please reconsider your approach.</p>",
   "post_number": 4,

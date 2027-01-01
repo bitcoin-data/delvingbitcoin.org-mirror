@@ -22,7 +22,7 @@
   "posts_count": 3,
   "reply_count": 0,
   "like_count": 0,
-  "views": 198,
+  "views": 224,
   "participant_count": 3,
   "word_count": 536,
   "archetype": "regular",
@@ -46,8 +46,8 @@
     "last_poster": {
       "id": 1819,
       "username": "Vincent",
-      "name": null,
-      "avatar_template": "/letter_avatar_proxy/v4/letter/v/e9bcb4/{size}.png"
+      "name": "Vincent Nijjar",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/vincent/{size}/3333_2.png"
     },
     "participants": [
       {
@@ -67,8 +67,8 @@
       {
         "id": 1819,
         "username": "Vincent",
-        "name": null,
-        "avatar_template": "/letter_avatar_proxy/v4/letter/v/e9bcb4/{size}.png",
+        "name": "Vincent Nijjar",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/vincent/{size}/3333_2.png",
         "post_count": 1
       }
     ]

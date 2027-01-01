@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"gmaxwell\" data-post=\"265\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/gmaxwell/48/3298_2.png\" class=\"avatar\"> gmaxwell:</div>\n<blockquote>\n<p>That\u2019s a comment which is inconsistent with both history and economics. Enormous amounts, including million scale coins have been stolen before.</p>\n</blockquote>\n</aside>\n<p>With everyone rightly focused on the signature discussion these past few weeks, I\u2019ve been thinking hard about the coins that never migrate. I hate the idea of thieves getting anything, but a freeze is a guaranteed loss of a different kind. I agree with <a class=\"mention\" href=\"/u/gmaxwell\">@gmaxwell</a> that history and economics point the same way here. No protocol choice will prevent theft entirely, and the market will absorb those risks, and any stolen coins, in fairly (dare I say it) \u201crational\u201d ways. Where I land is leaving most of the theft question for later, while putting a few prudent mechanisms in place now for owners who are asleep or apathetic during this transition.</p>\n<p>Several proposals for that next phase are starting to take shape and will likely be the next major thread for us to weigh in on. In the end, doing nothing may well carry the day. Let nature take its course, so to speak.</p>",
   "post_number": 279,
   "post_type": 1,
-  "posts_count": 282,
+  "posts_count": 285,
   "updated_at": "2026-12-31T09:37:00.129Z",
   "reply_count": 0,
   "reply_to_post_number": 265,
   "quote_count": 1,
-  "incoming_link_count": 1,
-  "reads": 25,
-  "readers_count": 24,
-  "score": 25.0,
+  "incoming_link_count": 2,
+  "reads": 53,
+  "readers_count": 52,
+  "score": 50.6,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

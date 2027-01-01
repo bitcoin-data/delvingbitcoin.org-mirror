@@ -7,15 +7,15 @@
   "cooked": "<p>Thank you all for your comments. We\u2019ve made some significant changes to the proposal, and have started a new thread for it: <a href=\"https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789\" class=\"inline-onebox\">Waystone: Bitcoin cryptography upgrade proposal</a></p>",
   "post_number": 235,
   "post_type": 1,
-  "posts_count": 233,
+  "posts_count": 235,
   "updated_at": "2026-12-17T22:19:42.960Z",
   "reply_count": 0,
   "reply_to_post_number": 234,
   "quote_count": 0,
-  "incoming_link_count": 10,
-  "reads": 50,
-  "readers_count": 49,
-  "score": 78.8,
+  "incoming_link_count": 15,
+  "reads": 76,
+  "readers_count": 75,
+  "score": 109.4,
   "yours": false,
   "topic_id": 3338,
   "topic_slug": "design-for-a-bitcoin-cryptography-upgrade",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -69,7 +69,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     },
     {
       "id": "rocket",
@@ -78,7 +78,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

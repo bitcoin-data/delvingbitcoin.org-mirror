@@ -13,9 +13,9 @@
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 4,
-  "reads": 33,
-  "readers_count": 32,
-  "score": 21.4,
+  "reads": 34,
+  "readers_count": 33,
+  "score": 26.6,
   "yours": false,
   "topic_id": 3122,
   "topic_slug": "a-bitcoin-quantum-roadmap-combining-bip-361-and-pacts-to-preserve-ownership-rights",
@@ -39,7 +39,12 @@
   "user_title": "",
   "bookmarked": false,
   "raw": "My general view is that it's a decent start, but insufficient.\n\n1. I'm generally skeptical of any scheme that requires bitcoin holders to take action prior to a migration in order to claim ownership of funds after a deprecation of ECDSA. Not because I think it's a bad proposal, but because I expect very few users will actually take advantage of the functionality.\n\n2. I believe it will be desirable to have as many post-ECDSA deprecation funds recovery options available as we can stomach supporting so that as few users as possible end up in a situation where their funds are permanently frozen.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "My general view is that it\u2019s a decent start, but insufficient. \n\n\nI\u2019m generally skeptical of any scheme that requires bitcoin holders to take action prior to a migration in order to claim ownership of funds after a deprecation of ECDSA. Not because I think it\u2019s a bad proposal, but because I expect v&hellip;",
   "truncated": true,
   "post_url": "/t/a-bitcoin-quantum-roadmap-combining-bip-361-and-pacts-to-preserve-ownership-rights/3122/2",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

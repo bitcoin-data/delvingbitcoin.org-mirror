@@ -13,13 +13,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-12-22T16:42:03.092Z",
-  "last_posted_at": "2026-12-28T19:41:09.897Z",
-  "posts_count": 12,
-  "reply_count": 4,
+  "last_posted_at": "2026-12-31T18:36:50.872Z",
+  "posts_count": 13,
+  "reply_count": 5,
   "like_count": 11,
-  "views": 476,
+  "views": 532,
   "participant_count": 7,
-  "word_count": 3592,
+  "word_count": 3672,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -39,10 +39,10 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/miguelmedeiros/{size}/80_2.png"
     },
     "last_poster": {
-      "id": 1979,
-      "username": "zkchesterton",
-      "name": null,
-      "avatar_template": "/user_avatar/delvingbitcoin.org/zkchesterton/{size}/2833_2.png"
+      "id": 90,
+      "username": "MiguelMedeiros",
+      "name": "Miguel Medeiros",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/miguelmedeiros/{size}/80_2.png"
     },
     "participants": [
       {
@@ -50,7 +50,7 @@
         "username": "MiguelMedeiros",
         "name": "Miguel Medeiros",
         "avatar_template": "/user_avatar/delvingbitcoin.org/miguelmedeiros/{size}/80_2.png",
-        "post_count": 3
+        "post_count": 4
       },
       {
         "id": 48,

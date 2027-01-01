@@ -15,7 +15,7 @@
   "incoming_link_count": 1,
   "reads": 22,
   "readers_count": 21,
-  "score": 29.2,
+  "score": 29.4,
   "yours": false,
   "topic_id": 3225,
   "topic_slug": "missing-a-migration-deadline-should-not-cost-you-your-bitcoin",
@@ -40,8 +40,8 @@
   "reply_to_user": {
     "id": 1819,
     "username": "Vincent",
-    "name": null,
-    "avatar_template": "/letter_avatar_proxy/v4/letter/v/e9bcb4/{size}.png"
+    "name": "Vincent Nijjar",
+    "avatar_template": "/user_avatar/delvingbitcoin.org/vincent/{size}/3333_2.png"
   },
   "bookmarked": false,
   "raw": "the last line of your second post is where [my P2PK thread](https://delvingbitcoin.org/t/2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026/3199) starts. when the key is on chain and there is no seed behind it, there is no secret left, and no proof can tell the owner from a thief. the 2009 coins are all like that, they are older than seeds. so the rule can't ask them for a proof, and you don't want a freeze. what is left is time. they leave through a line under a cap",
@@ -56,7 +56,7 @@
   "staff": false,
   "user_id": 1824,
   "hidden": false,
-  "trust_level": 1,
+  "trust_level": 2,
   "deleted_at": null,
   "user_deleted": false,
   "edit_reason": null,

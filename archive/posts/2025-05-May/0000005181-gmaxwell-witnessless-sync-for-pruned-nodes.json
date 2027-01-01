@@ -2,7 +2,7 @@
   "id": 5181,
   "name": "",
   "username": "gmaxwell",
-  "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+  "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png",
   "created_at": "2025-05-31T20:19:40.088Z",
   "cooked": "<p>More interesting if other optimizations move bandwidth to being decisively the limit for more nodes-- there are recent proposals that seem to.</p>\n<p>Also more interesting if the number of limited-only nodes wasn\u2019t so tiny, but perhaps that\u2019s a bit chicken and egg with reducing the bandwidth.</p>\n<p>FWIW just using a more efficient serialization for transactions can reduce bandwidth (and storage, if you use it there too) on the order of 1/3rd.</p>",
   "post_number": 2,

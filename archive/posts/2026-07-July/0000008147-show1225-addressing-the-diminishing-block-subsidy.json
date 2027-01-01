@@ -13,9 +13,9 @@
   "reply_to_post_number": 22,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 36,
-  "readers_count": 35,
-  "score": 6.8,
+  "reads": 37,
+  "readers_count": 36,
+  "score": 7.4,
   "yours": false,
   "topic_id": 2640,
   "topic_slug": "addressing-the-diminishing-block-subsidy",
@@ -41,7 +41,7 @@
     "id": 699,
     "username": "gmaxwell",
     "name": "",
-    "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png"
+    "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png"
   },
   "bookmarked": false,
   "raw": "Dear Greg,\n\nI agree that Bitcoin has been over-secured until today and will be so for a few more halvings. However, I am not confident after 2040 halving (less than tenth of today's budget if fee market stays the same).\n\nThere might not be a single correct value of security budget, but there should be a point where we start to see the network does not work as it has been (e.g. a major double-spend attack, more confirmation time than now etc.). \n\nToday's block subsidy mechanism which we are relying on is also neither optimal nor presenting correct value of security (yes the network is over secured now). We are in the journey where we discover minimum security budget the network needs.\n\n> when you inflate the supply of money you enrich the recipients (and those economically proximal to them) at the expense of everyone else.\n\nI feel it is natural that holders (everyone) pay some small price for security while spenders contribute to less (hopefully net-zero or negative) inflation through the fee burning mechanism.\n\nI also agree with an opinion that such a drastic change in the protocol should not precede with softer proposals such as the adaptive block size proposal by Jameson while I still think my proposal is the surest way to settle the issue. In that sense, we should start working on it earlier so that we can possibly try a few non-inflationary proposals to build a healthier fee market.",

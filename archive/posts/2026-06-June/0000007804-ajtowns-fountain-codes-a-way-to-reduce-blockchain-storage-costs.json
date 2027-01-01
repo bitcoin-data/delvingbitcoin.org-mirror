@@ -13,8 +13,8 @@
   "reply_to_post_number": 5,
   "quote_count": 0,
   "incoming_link_count": 4,
-  "reads": 49,
-  "readers_count": 48,
+  "reads": 50,
+  "readers_count": 49,
   "score": 39.8,
   "yours": false,
   "topic_id": 2624,
@@ -41,7 +41,7 @@
     "id": 699,
     "username": "gmaxwell",
     "name": "",
-    "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png"
+    "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png"
   },
   "bookmarked": false,
   "raw": "Presumably that only works if you have N anonymity groups, but only need to connect to $rN$ groups, with $r < 1$ (and you need a code to achieve that)? Then you need to DoS every node in $(1-r)N+1$ groups instead of just 1 group; though in either case you also need to DoS all the remaining full archival nodes as well, assuming there are any.",

@@ -11,14 +11,14 @@
       "slug": "p2p"
     },
     {
-      "id": 32,
-      "name": "erlay",
-      "slug": "erlay"
-    },
-    {
       "id": 34,
       "name": "simulation",
       "slug": "simulation"
+    },
+    {
+      "id": 32,
+      "name": "erlay",
+      "slug": "erlay"
     }
   ],
   "tags_descriptions": {},
@@ -27,7 +27,7 @@
   "posts_count": 1,
   "reply_count": 0,
   "like_count": 1,
-  "views": 155,
+  "views": 162,
   "participant_count": 1,
   "word_count": 1192,
   "archetype": "regular",

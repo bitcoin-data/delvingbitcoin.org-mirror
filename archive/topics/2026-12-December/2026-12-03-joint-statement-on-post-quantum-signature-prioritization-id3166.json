@@ -10,8 +10,8 @@
   "last_posted_at": "2026-12-22T12:20:51.582Z",
   "posts_count": 9,
   "reply_count": 1,
-  "like_count": 51,
-  "views": 10494,
+  "like_count": 52,
+  "views": 11183,
   "participant_count": 8,
   "word_count": 785,
   "archetype": "regular",
@@ -36,7 +36,7 @@
       "id": 1945,
       "username": "qiucai6",
       "name": "JIANHUI ZHU",
-      "avatar_template": "/user_avatar/delvingbitcoin.org/qiucai6/{size}/2796_2.png"
+      "avatar_template": "/user_avatar/delvingbitcoin.org/qiucai6/{size}/3320_2.png"
     },
     "participants": [
       {
@@ -92,7 +92,7 @@
         "id": 1945,
         "username": "qiucai6",
         "name": "JIANHUI ZHU",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/qiucai6/{size}/2796_2.png",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/qiucai6/{size}/3320_2.png",
         "post_count": 1
       }
     ]

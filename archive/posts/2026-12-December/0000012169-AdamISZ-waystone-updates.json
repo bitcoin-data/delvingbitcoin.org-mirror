@@ -7,15 +7,15 @@
   "cooked": "<p>Obviously that\u2019s a cACK from me, too.</p>\n<p>Thanks <a class=\"mention\" href=\"/u/mattcorallo\">@MattCorallo</a> I believe your summary there is good.</p>\n<p>And thanks to everyone involved in taking this so seriously. Including all the Waystone proponents and the Hashstone proposers too.</p>\n<aside class=\"quote no-group\" data-username=\"adam3us\" data-post=\"7\" data-topic=\"4108\" data-full=\"true\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/adam3us/48/2161_2.png\" class=\"avatar\"> adam3us:</div>\n<blockquote>\n<p>I still think a flag and recognizable address which does not include 256k1 would be a useful communication tool.</p>\n</blockquote>\n</aside>\n<p>Wouldn\u2019t you say though, that for a scenario like: a corporate or institutional mandate for PQAI security requiring &gt; 256 bit curve security, that the same kind of argument as is used with confidential transactions (or encrypted outputs generally) can be applied: an auditor can always be supplied with the necessary information to prove it. For self-custody, no need for such things (one can argue against it for privacy reasons, too, though that argument is less strong than it appears at first imo).</p>",
   "post_number": 8,
   "post_type": 1,
-  "posts_count": 21,
+  "posts_count": 49,
   "updated_at": "2026-12-30T22:32:27.610Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 1,
-  "incoming_link_count": 1,
-  "reads": 86,
-  "readers_count": 85,
-  "score": 22.2,
+  "incoming_link_count": 3,
+  "reads": 114,
+  "readers_count": 113,
+  "score": 67.8,
   "yours": false,
   "topic_id": 4108,
   "topic_slug": "waystone-updates",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "Obviously that's a cACK from me, too.\n\nThanks @MattCorallo I believe your summary there is good.\n\nAnd thanks to everyone involved in taking this so seriously. Including all the Waystone proponents and the Hashstone proposers too.\n\n[quote=\"adam3us, post:7, topic:4108, full:true\"]\nI still think a flag and recognizable address which does not include 256k1 would be a useful communication tool.\n[/quote]\n\nWouldn't you say though, that for a scenario like: a corporate or institutional mandate for PQAI security requiring > 256 bit curve security, that the same kind of argument as is used with confidential transactions (or encrypted outputs generally) can be applied: an auditor can always be supplied with the necessary information to prove it. For self-custody, no need for such things (one can argue against it for privacy reasons, too, though that argument is less strong than it appears at first imo).",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "Obviously that\u2019s a cACK from me, too. \nThanks <a class=\"mention\" href=\"/u/mattcorallo\">@MattCorallo</a> I believe your summary there is good. \nAnd thanks to everyone involved in taking this so seriously. Including all the Waystone proponents and the Hashstone proposers too. \n\nWouldn\u2019t you say though, that for a scenario like: a corporate or in&hellip;",
   "truncated": true,
   "post_url": "/t/waystone-updates/4108/8",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 2
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

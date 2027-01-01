@@ -7,7 +7,7 @@
   "cooked": "<p>Thanks for sharing your study here \u2014 two numbers in your table jump out immediately when set beside our earlier benchmarks:</p>\n<ol>\n<li><strong>Stateless hash-based parity with <code>ML-DSA-65</code></strong>: At <code>5,131 B</code> (<code>693</code> payments/block), the mixed-layer stateless fallback actually nudges slightly ahead of <code>ML-DSA-65</code> (<code>683</code> payments/block) in block-space throughput while verifying faster than a full P2TR block even without SHA-NI (<code>5,544</code> vs <code>6,493</code> Schnorr-equivalents).</li>\n<li><strong>Multi-input consolidation (<code>704 B</code> shared per added input)</strong>: This directly connects to Open Question 1 in the OP about multi-input UTXO sweeps (e.g., 5-in-1-out / 20-in-1-out consolidation) \u2014 same-key sharing could meaningfully change migration fee budgets for wallets consolidating exposed UTXOs.</li>\n</ol>\n<p>I\u2019ll read through your <em>Reducing the stateless SHRINCS signature size</em> topic in detail. When we extend <code>qw-btc-cli benchmark</code> with multi-input consolidation and SHRINCS variants, I\u2019ll make sure any non-FIPS-205 research variants are clearly labeled alongside their classical-only security accounting caveat.</p>",
   "post_number": 7,
   "post_type": 1,
-  "posts_count": 28,
+  "posts_count": 29,
   "updated_at": "2026-12-10T11:18:04.477Z",
   "reply_count": 1,
   "reply_to_post_number": 4,

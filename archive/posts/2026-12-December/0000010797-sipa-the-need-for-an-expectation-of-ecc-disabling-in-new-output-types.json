@@ -7,15 +7,15 @@
   "cooked": "<p>We have dropped expected disabling from our latest proposal, see <a href=\"https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789\" class=\"inline-onebox\">Waystone: Bitcoin cryptography upgrade proposal</a></p>\n<p>Opt-in constructions are still possible, but can be added/discussed separately.</p>",
   "post_number": 103,
   "post_type": 1,
-  "posts_count": 104,
+  "posts_count": 105,
   "updated_at": "2026-12-17T22:33:33.688Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": 102,
   "quote_count": 0,
   "incoming_link_count": 3,
-  "reads": 47,
-  "readers_count": 46,
-  "score": 69.4,
+  "reads": 60,
+  "readers_count": 59,
+  "score": 76.4,
   "yours": false,
   "topic_id": 3485,
   "topic_slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 3
+      "count": 4
     }
   ],
   "moderator": false,
@@ -69,7 +69,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 3
     },
     {
       "id": "rocket",
@@ -78,7 +78,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 3,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

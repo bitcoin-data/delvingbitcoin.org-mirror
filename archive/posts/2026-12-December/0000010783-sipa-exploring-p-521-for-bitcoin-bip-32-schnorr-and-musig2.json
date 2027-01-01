@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"aphanley\" data-post=\"13\" data-topic=\"3723\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/aphanley/48/2622_2.png\" class=\"avatar\"> aphanley:</div>\n<blockquote>\n<p>One severe limitation of BIP32 that might be worth addressing as part of this is that hardened derivation requires access to the full secret key to include in the hash.</p>\n</blockquote>\n</aside>\n<p>Trust me, if we could, we would! But it does not appear possible to avoid this, without pairing-based cryptography. And we\u2019re certainly not going to adopt that.</p>",
   "post_number": 14,
   "post_type": 1,
-  "posts_count": 16,
+  "posts_count": 18,
   "updated_at": "2026-12-17T20:18:51.311Z",
   "reply_count": 0,
   "reply_to_post_number": 13,
   "quote_count": 1,
-  "incoming_link_count": 1,
-  "reads": 47,
-  "readers_count": 46,
-  "score": 44.4,
+  "incoming_link_count": 2,
+  "reads": 63,
+  "readers_count": 62,
+  "score": 52.0,
   "yours": false,
   "topic_id": 3723,
   "topic_slug": "exploring-p-521-for-bitcoin-bip-32-schnorr-and-musig2",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

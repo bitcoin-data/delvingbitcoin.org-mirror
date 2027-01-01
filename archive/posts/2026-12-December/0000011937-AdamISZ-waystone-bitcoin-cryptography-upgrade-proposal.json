@@ -7,15 +7,15 @@
   "cooked": "<p>I\u2019m curious about the Waystone authors and proponents answer to this question:</p>\n<p>Are you concerned that there exists an attack vector, if the Waystone perspective wins out:</p>\n<p>Once the precedent has been established that a combination of large corporations (specifically but not only the AI frontier labs) with government three letter agencies\u2019 advice (not backed by any public information; just warnings/advice) is sufficient to <em>move away</em>[1] from a specific algorithm \u2026 then it is entirely possible that that \u201cpipeline\u201d could be used to surreptitiously attack Bitcoin. Also it can be attacked in two different ways: by convincing it to use a backdoored algorithm, but also by crippling its functionality such that it will never be practically useful at large scales (uh, maybe; anyway insert your own variant).</p>\n<p>Obviously for this question to be meaningful I have to argue that Hashstone doesn\u2019t represent the same precedent, a claim that exists, but is weak. My reason for supporting the latter is I want this to be a hedge, not a fix, even if \u2018fix\u2019 seems more likely correct, partly because of the above and partly to make sure as many people as possible are onboard.</p>\n<p>[1] obviously a big chunk of what we\u2019ve been arguing about is what this \u201cmove away\u201d bit really means; so treat this more political question as mostly orthogonal to that argument.</p>",
   "post_number": 276,
   "post_type": 1,
-  "posts_count": 284,
+  "posts_count": 296,
   "updated_at": "2026-12-27T10:48:12.979Z",
   "reply_count": 2,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 22,
-  "reads": 53,
-  "readers_count": 52,
-  "score": 175.6,
+  "incoming_link_count": 24,
+  "reads": 79,
+  "readers_count": 78,
+  "score": 205.8,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 3
+      "count": 4
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 3
+      "count": 4
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 3,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

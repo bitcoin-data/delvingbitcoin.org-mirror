@@ -12,10 +12,10 @@
   "reply_count": 3,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 31,
-  "reads": 134,
-  "readers_count": 133,
-  "score": 271.4,
+  "incoming_link_count": 35,
+  "reads": 138,
+  "readers_count": 137,
+  "score": 287.4,
   "yours": false,
   "topic_id": 2749,
   "topic_slug": "pqc-output-type-discussion",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 5
+      "count": 6
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 5
+      "count": 6
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 5,
+  "reaction_users_count": 6,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

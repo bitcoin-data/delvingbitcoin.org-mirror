@@ -11,7 +11,7 @@
   "posts_count": 7,
   "reply_count": 3,
   "like_count": 2,
-  "views": 834,
+  "views": 854,
   "participant_count": 4,
   "word_count": 170,
   "archetype": "regular",
@@ -63,8 +63,8 @@
       {
         "id": 144,
         "username": "GeorgeTsagk",
-        "name": "George Tsagkarelis",
-        "avatar_template": "/user_avatar/delvingbitcoin.org/georgetsagk/{size}/162_2.png",
+        "name": "George",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/georgetsagk/{size}/3303_2.png",
         "post_count": 1
       }
     ]

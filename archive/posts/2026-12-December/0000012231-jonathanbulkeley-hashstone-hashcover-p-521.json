@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"Franky\" data-post=\"282\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/f/958977/48.png\" class=\"avatar\"> Franky:</div>\n<blockquote>\n<p>(That site is specific to America, but I couldn\u2019t in five minutes of asking a modest AI find find ANY country where \u201cfinders keepers\u201d is actually the law. Do you have a counterexample?)</p>\n</blockquote>\n</aside>\n<p>This is a little \u201coff topic\u201d for the thread, but International Maritime Law is an interesting potential analogy. Here\u2019s a copy paste. I\u2019m going to noodle on whether there is anything we could adapt (probably not, too complicated technically for Core).</p>\n<p><strong>How Maritime Salvage Works</strong></p>\n<p>When you recover a drifting boat, maritime law treats you as a \u201csalvor\u201d rather than a new owner. To legally claim a reward, three main conditions usually must be met:</p>\n<ul>\n<li><strong>Marine Peril:</strong> The boat must be in actual danger (e.g., drifting unmanned into shipping lanes, heading toward rocks, or taking on water).</li>\n<li><strong>Voluntary Action:</strong> You must not have a pre-existing legal duty to save it (for example, Coast Guard personnel or the boat\u2019s own crew cannot claim salvage).</li>\n<li><strong>Success:</strong> You must successfully bring the vessel to a safe port or harbor.</li>\n</ul>\n<p><strong>What You Get Instead of the Boat</strong></p>\n<p>Once you bring the boat to safety, you must report it to local maritime authorities (such as the Coast Guard or, in Sweden, the Coast Guard / <em>Kustbevakningen</em> and Police).</p>\n<ul>\n<li><strong>Financial Reward:</strong> Instead of keeping the boat, you can file a salvage claim. A maritime court or arbitrator will determine a financial reward based on the boat\u2019s value, the level of danger involved, and the effort and expenses you incurred during the rescue.</li>\n<li><strong>Maritime Lien:</strong> While your claim is being processed, you have a legal claim (a lien) against the vessel, meaning the owner cannot simply take it back and sail away without settling the salvage fee.</li>\n<li><strong>Unclaimed Vessels:</strong> If authorities cannot locate the owner after a statutory waiting period (which varies by country, often several months to a year), the boat may be auctioned off to pay your salvage award, or ownership may eventually be transferred to you.</li>\n</ul>\n<p><strong>Important Exceptions</strong></p>\n<ul>\n<li><strong>Sovereign Immunity:</strong> Warships, government vessels, and military aircraft never lose their sovereign status, regardless of how long they have been drifting or abandoned. You cannot claim ownership over them.</li>\n<li><strong>Inland vs. Open Waters:</strong> Rules can differ slightly depending on whether the boat is found in international waters or within a specific country\u2019s territorial waters, where local \u201cfinders\u201d or wreck laws apply.</li>\n</ul>\n<p>Interesting, eh?<img src=\"https://delvingbitcoin.org/images/emoji/twitter/smiley.png?v=16\" title=\":smiley:\" class=\"emoji\" alt=\":smiley:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>",
   "post_number": 283,
   "post_type": 1,
-  "posts_count": 282,
+  "posts_count": 285,
   "updated_at": "2026-12-31T11:22:05.289Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": 282,
   "quote_count": 1,
-  "incoming_link_count": 0,
-  "reads": 4,
-  "readers_count": 3,
-  "score": 0.8,
+  "incoming_link_count": 1,
+  "reads": 48,
+  "readers_count": 47,
+  "score": 49.6,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -39,7 +39,12 @@
   "user_title": "",
   "bookmarked": false,
   "raw": "[quote=\"Franky, post:282, topic:3835\"]\n(That site is specific to America, but I couldn\u2019t in five minutes of asking a modest AI find find ANY country where \u201cfinders keepers\u201d is actually the law. Do you have a counterexample?)\n\n[/quote]\n\nThis is a little \"off topic\" for the thread, but International Maritime Law is an interesting potential analogy. Here's a copy paste. I'm going to noodle on whether there is anything we could adapt (probably not, too complicated technically for Core). \n\n**How Maritime Salvage Works**\n\nWhen you recover a drifting boat, maritime law treats you as a \"salvor\" rather than a new owner. To legally claim a reward, three main conditions usually must be met:\n\n* **Marine Peril:** The boat must be in actual danger (e.g., drifting unmanned into shipping lanes, heading toward rocks, or taking on water).\n* **Voluntary Action:** You must not have a pre-existing legal duty to save it (for example, Coast Guard personnel or the boat's own crew cannot claim salvage).\n* **Success:** You must successfully bring the vessel to a safe port or harbor.\n\n**What You Get Instead of the Boat**\n\nOnce you bring the boat to safety, you must report it to local maritime authorities (such as the Coast Guard or, in Sweden, the Coast Guard / *Kustbevakningen* and Police).\n\n* **Financial Reward:** Instead of keeping the boat, you can file a salvage claim. A maritime court or arbitrator will determine a financial reward based on the boat's value, the level of danger involved, and the effort and expenses you incurred during the rescue.\n* **Maritime Lien:** While your claim is being processed, you have a legal claim (a lien) against the vessel, meaning the owner cannot simply take it back and sail away without settling the salvage fee.\n* **Unclaimed Vessels:** If authorities cannot locate the owner after a statutory waiting period (which varies by country, often several months to a year), the boat may be auctioned off to pay your salvage award, or ownership may eventually be transferred to you.\n\n**Important Exceptions**\n\n* **Sovereign Immunity:** Warships, government vessels, and military aircraft never lose their sovereign status, regardless of how long they have been drifting or abandoned. You cannot claim ownership over them.\n* **Inland vs. Open Waters:** Rules can differ slightly depending on whether the boat is found in international waters or within a specific country's territorial waters, where local \"finders\" or wreck laws apply.\n\nInteresting, eh?:smiley:",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "This is a little \u201coff topic\u201d for the thread, but International Maritime Law is an interesting potential analogy. Here\u2019s a copy paste. I\u2019m going to noodle on whether there is anything we could adapt (probably not, too complicated technically for Core). \nHow Maritime Salvage Works \nWhen you recover a&hellip;",
   "truncated": true,
   "post_url": "/t/hashstone-hashcover-p-521/3835/283",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 2
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

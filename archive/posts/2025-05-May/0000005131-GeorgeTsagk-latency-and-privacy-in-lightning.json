@@ -1,8 +1,8 @@
 {
   "id": 5131,
-  "name": "George Tsagkarelis",
+  "name": "George",
   "username": "GeorgeTsagk",
-  "avatar_template": "/user_avatar/delvingbitcoin.org/georgetsagk/{size}/162_2.png",
+  "avatar_template": "/user_avatar/delvingbitcoin.org/georgetsagk/{size}/3303_2.png",
   "created_at": "2025-05-27T13:35:39.174Z",
   "cooked": "<blockquote>\n<p>If we now report exact hold times of each intermediate hop to the sender, it might allow them to re-identify the receiver, breaking the BOLT12 privacy gains we just finally introduced. But of course, if we consider this case, we\u2019d also need to think about mitigations for the onion message parts of the protocol.</p>\n</blockquote>\n<p>For the blinded part of the path we don\u2019t have to report hold times (the forwarding node knows if it\u2019s part of one). Also the sender does not know which nodes make up the blinded path, so cannot assign blame / penalties anyway.</p>",
   "post_number": 7,
@@ -22,7 +22,7 @@
   "topic_title": "Latency and Privacy in Lightning",
   "topic_html_title": "Latency and Privacy in Lightning",
   "category_id": 7,
-  "display_username": "George Tsagkarelis",
+  "display_username": "George",
   "primary_group_name": null,
   "flair_name": null,
   "flair_url": null,
@@ -36,7 +36,7 @@
   "can_recover": false,
   "can_see_hidden_post": false,
   "can_wiki": false,
-  "user_title": null,
+  "user_title": "",
   "reply_to_user": {
     "id": 145,
     "username": "tnull",

@@ -22,3 +22,15 @@ Comments on the field, the fingerprint encoding, and the wallet-side check are w
 
 -------------------------
 
+AntPower | 2027-01-01 06:50:37 UTC | #2
+
+This is a real footgun for single-device setups once a spend needs more than one signature method. A few small things after reading the draft:
+
+On fingerprint scope: BIP 32 origin fields assume one 4-byte master fingerprint from the secp256k1 root. If a device derives P-521 or SHRINCS keys from a separate root, they will not share the same 4-byte fingerprint, so listing one fingerprint will not tie those methods together. Worth clarifying whether the rule only binds methods under the same fingerprint, or how a coordinator should handle a device that exposes more than one.
+
+For the value encoding, if multiple 4-byte fingerprints are concatenated (`4 * k` bytes), rejecting empty values and duplicates (and maybe specifying a canonical order) would save Combiners from pointless mismatches.
+
+The wallet-side check is clearly the load-bearing part since older firmware will just ignore a new global key and return partial sigs. One small edge case there: if a multi-input PSBT already has some signatures from that fingerprint from an earlier pass, the wallet should check completeness against the full set of expected signatures on the returned PSBT, not just what was added in the last round-trip.
+
+-------------------------
+

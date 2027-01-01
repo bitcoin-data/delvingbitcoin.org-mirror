@@ -7,15 +7,15 @@
   "cooked": "<p>Yeah, if you are going to sit here and try to tell <em>me</em> what thought processes are going through <em>my head</em> informing my decision making, I am completely dismissing everything you have to say from this point forward as totally unserious.</p>",
   "post_number": 20,
   "post_type": 1,
-  "posts_count": 50,
+  "posts_count": 79,
   "updated_at": "2026-12-23T19:22:59.484Z",
   "reply_count": 0,
   "reply_to_post_number": 19,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 84,
-  "readers_count": 83,
-  "score": 16.8,
+  "reads": 93,
+  "readers_count": 92,
+  "score": 33.6,
   "yours": false,
   "topic_id": 3980,
   "topic_slug": "waystone-in-the-fog-of-war",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "Yeah, if you are going to sit here and try to tell *me* what thought processes are going through *my head* informing my decision making, I am completely dismissing everything you have to say from this point forward as totally unserious.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "Yeah, if you are going to sit here and try to tell me what thought processes are going through my head informing my decision making, I am completely dismissing everything you have to say from this point forward as totally unserious.",
   "truncated": true,
   "post_url": "/t/waystone-in-the-fog-of-war/3980/20",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

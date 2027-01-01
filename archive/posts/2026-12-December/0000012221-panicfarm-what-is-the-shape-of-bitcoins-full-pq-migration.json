@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 0,
-  "reads": 4,
-  "readers_count": 3,
-  "score": 0.8,
+  "incoming_link_count": 1,
+  "reads": 13,
+  "readers_count": 12,
+  "score": 22.6,
   "yours": false,
   "topic_id": 4135,
   "topic_slug": "what-is-the-shape-of-bitcoins-full-pq-migration",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "It's been sitting unanswered for 6 hours, while two contradictory things happened today:\n\n1. Waystone was modified to include standalone secp256k1 leaves.\n2. [NIST declared](https://csrc.nist.gov/projects/crypto-transitions) 256-bit curves deprecated effective immediately and disallowed one year from now (*\"[NIST recommends migrating off these curves now](https://csrc.nist.gov/projects/crypto-transitions#:~:text=NIST%20recommends%20migrating%20off%20these%20curves%20now.)\"*).",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "It\u2019s been sitting unanswered for 6 hours, while two contradictory things happened today: \n\nWaystone was modified to include standalone secp256k1 leaves.\n<a href=\"https://csrc.nist.gov/projects/crypto-transitions\" rel=\"noopener nofollow ugc\">NIST declared</a> 256-bit curves deprecated effective immediately and disallowed one year from now (\u201c<a href=\"https://csrc.nist.gov/projects/crypto-transitions#:~:text=NIST%20recommends%20migrating%20off%20these%20curves%20now.\" rel=\"noopener nofollow ugc\">NIST recommends migrating off these curves now</a>\u201d).",
   "truncated": true,
   "post_url": "/t/what-is-the-shape-of-bitcoins-full-pq-migration/4135/2",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

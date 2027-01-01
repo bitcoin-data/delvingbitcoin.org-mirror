@@ -7,15 +7,15 @@
   "cooked": "<p>I\u2019m going to put it in here too: The stateless fallback block space cost should be cut in half the very least! 2^20 signature budget is enough for a thousand lifetimes for the vast majority of bitcoin users. It\u2019s not a super bad idea to keep a 2^40 option open, in case anyone needs it. People like to scream \u201cDon\u2019t cook your own crypto!\u201d But Bitcoin has very specific needs and resource constraints, schemes developed for the world wide web, don\u2019t necessarily make sense to adopt straight up. I think optimized structures for the 20 and 40 bits sig budgets make total sense.</p>\n<p>Additionally decoupling the stateful and stateless components of SHRINCS will also help marginally reduce the size. The Script tree is a perfectly fine substitute to the stateful part given a simple WOTS+C primitive in script.</p>",
   "post_number": 3,
   "post_type": 1,
-  "posts_count": 16,
+  "posts_count": 19,
   "updated_at": "2026-12-11T12:16:59.838Z",
   "reply_count": 1,
   "reply_to_post_number": 2,
   "quote_count": 0,
-  "incoming_link_count": 2,
-  "reads": 51,
-  "readers_count": 50,
-  "score": 25.0,
+  "incoming_link_count": 3,
+  "reads": 59,
+  "readers_count": 58,
+  "score": 46.8,
   "yours": false,
   "topic_id": 3454,
   "topic_slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "I'm going to put it in here too: The stateless fallback block space cost should be cut in half the very least! 2^20 signature budget is enough for a thousand lifetimes for the vast majority of bitcoin users. It's not a super bad idea to keep a 2^40 option open, in case anyone needs it. People like to scream \"Don't cook your own crypto!\" But Bitcoin has very specific needs and resource constraints, schemes developed for the world wide web, don't necessarily make sense to adopt straight up. I think optimized structures for the 20 and 40 bits sig budgets make total sense.\n\nAdditionally decoupling the stateful and stateless components of SHRINCS will also help marginally reduce the size. The Script tree is a perfectly fine substitute to the stateful part given a simple WOTS+C primitive in script.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "I\u2019m going to put it in here too: The stateless fallback block space cost should be cut in half the very least! 2^20 signature budget is enough for a thousand lifetimes for the vast majority of bitcoin users. It\u2019s not a super bad idea to keep a 2^40 option open, in case anyone needs it. People like t&hellip;",
   "truncated": true,
   "post_url": "/t/reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research/3454/3",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

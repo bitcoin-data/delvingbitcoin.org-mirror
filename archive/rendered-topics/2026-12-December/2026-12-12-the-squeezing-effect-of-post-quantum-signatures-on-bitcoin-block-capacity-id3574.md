@@ -47,20 +47,3 @@ I suspect you have entirely misunderstood the BIP process.
 
 -------------------------
 
-ohyijia | 2026-12-12 06:21:49 UTC | #5
-
-Could you please elaborate? (my paper mainly focuses on measurement/calculation.)
-
--------------------------
-
-ohyijia | 2026-12-12 10:27:18 UTC | #6
-
-|||TPS I|TPS II|
-|---|---|---|---|
-|L1，q=2（340 B）|344 B|76.4% / 3.00|68.9% / 7.46|
-|L1，about 580 B|584 B|61.7% / 2.42|54.3% / 5.88|
-|L3，q=1（660 B）|664 B|57.9% / 2.27|50.7% / 5.49|
-|5,777 B|5,781 B|11.9% / 0.47|9.7% / 1.05|
-
--------------------------
-

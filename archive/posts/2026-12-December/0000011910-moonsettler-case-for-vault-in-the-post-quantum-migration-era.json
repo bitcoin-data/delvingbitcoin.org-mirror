@@ -4,18 +4,18 @@
   "username": "moonsettler",
   "avatar_template": "/user_avatar/delvingbitcoin.org/moonsettler/{size}/38_2.png",
   "created_at": "2026-12-26T22:55:56.814Z",
-  "cooked": "<p>Some of the contention against <a href=\"https://github.com/bitcoin/bips/blob/79c931ea252c154f3afee2e2ca2c174f329e97cc/bip-0345.mediawiki\" rel=\"noopener nofollow ugc\">BIP-345</a> was along the line \u201cOkay, you recovered your funds into an other wallet, but your security hinges on keeping the keys for that a secret, just like the first one!\u201d</p>\n<p>In light of recent developments, I would like people to reconsider that! We have Elliptic Curve Cryptography that is fairly economic with block space and very user friendly. Then we have huge hash based signatures like SHRINCS, that are assumed to be quantum hard, and definitely hold up post ECC, but have very nasty UX tradeoffs overall.</p>\n<p>One trivial way to stretch the useful life of ECC beyond what the most paranoid would consider is the \u201cTargeted Unvault Flow\u201d. This means, that while in case the elliptic keys are compromised, the attacker has to commit on-chain to his attack, and a covenant locks the coins for a certain period of time, allowing for recovery to per-determined and immutable fixed path or paths.</p>\n<p>Vault <sup>1</sup> would commit to a time-locked final CTV (hash locked) distribution, if that is unrecognized by the user (or his wallet) then the recovery path can be instantly executed. After the first transaction confirms, the final destination can not be altered. This is good, because users usually watch their transactions confirm a few times, and any short range attack would set off the \u201calarms\u201d immediately.</p>\n<p>The Vault <sup>1</sup> construct offers utility and increased security even in a world where ECC is standing strong and secure, but it also allows for individual \u201cQuantum Recovery\u201d (presupposing the existence of a PQ output type).</p>\n<p>Given the uncertainty around the timeline and even if secp256k1 will ever break, the enormous difference in signature sizes and associated total blockchain bandwidth, the uncertainty around what will be the economically attackable UTXO size and how that changes over time, or that any \u201cTripwire\u201d functionality can truly be relied upon for planning a robust security, I would like people to reconsider adding a covenant like OP_VAULT <sup>1</sup> alongside the new PQ signature scheme!</p>\n<p>In my personal assessment this is magnitudes more useful than \u201cTripwire\u201d schemes aimed at disabling signature types.</p>\n<p>Special thanks to: <a class=\"mention\" href=\"/u/jamesob\">@jamesob</a> and <a class=\"mention\" href=\"/u/jeremyrubin\">@JeremyRubin</a>, who\u2019s previous and largely unappreciated work this idea rests on!</p>\n<p><sup>1</sup> Assumption here is that OP_VAULT is adopted to P2MR instead of taproot.</p>",
+  "cooked": "<p>Some of the contention against <a href=\"https://github.com/bitcoin/bips/blob/79c931ea252c154f3afee2e2ca2c174f329e97cc/bip-0345.mediawiki\" rel=\"noopener nofollow ugc\">BIP-345</a> was along the line \u201cOkay, you recovered your funds into an other wallet, but your security hinges on keeping the keys for that a secret, just like the first one!\u201d</p>\n<p>In light of recent developments, I would like people to reconsider that! We have Elliptic Curve Cryptography that is fairly economic with block space and very user friendly. Then we have huge hash based signatures like SHRINCS, that are assumed to be quantum hard, and definitely hold up post ECC, but have very nasty UX tradeoffs overall.</p>\n<p>One trivial way to stretch the useful life of ECC beyond what the most paranoid would consider is the \u201cTargeted Unvault Flow\u201d. This means, that while in case the elliptic keys are compromised, the attacker has to commit on-chain to his attack, and a covenant locks the coins for a certain period of time, allowing for recovery to pre-determined and immutable fixed path or paths.</p>\n<p>Vault <sup>1</sup> would commit to a time-locked final CTV (hash locked) distribution, if that is unrecognized by the user (or his wallet) then the recovery path can be instantly executed. After the first transaction confirms, the final destination can not be altered. This is good, because users usually watch their transactions confirm a few times, and any short range attack would set off the \u201calarms\u201d immediately.</p>\n<p>The Vault <sup>1</sup> construct offers utility and increased security even in a world where ECC is standing strong and secure, but it also allows for individual \u201cQuantum Recovery\u201d (presupposing the existence of a PQ output type).</p>\n<p>Given the uncertainty around the timeline and even if secp256k1 will ever break, the enormous difference in signature sizes and associated total blockchain bandwidth, the uncertainty around what will be the economically attackable UTXO size and how that changes over time, or that any \u201cTripwire\u201d functionality can truly be relied upon for planning a robust security, I would like people to reconsider adding a covenant like OP_VAULT <sup>1</sup> alongside the new PQ signature scheme!</p>\n<p>In my personal assessment this is magnitudes more useful than \u201cTripwire\u201d schemes aimed at disabling signature types.</p>\n<p>Special thanks to: <a class=\"mention\" href=\"/u/jamesob\">@jamesob</a> and <a class=\"mention\" href=\"/u/jeremyrubin\">@JeremyRubin</a>, who\u2019s previous and largely unappreciated work this idea rests on!</p>\n<p><sup>1</sup> Assumption here is that OP_VAULT is adopted to P2MR instead of taproot.</p>",
   "post_number": 1,
   "post_type": 1,
-  "posts_count": 7,
-  "updated_at": "2026-12-27T20:14:40.258Z",
+  "posts_count": 11,
+  "updated_at": "2026-12-28T13:47:55.086Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 13,
-  "reads": 39,
-  "readers_count": 38,
-  "score": 117.8,
+  "incoming_link_count": 27,
+  "reads": 53,
+  "readers_count": 52,
+  "score": 174.6,
   "yours": false,
   "topic_id": 4041,
   "topic_slug": "case-for-vault-in-the-post-quantum-migration-era",
@@ -30,7 +30,7 @@
   "flair_color": null,
   "flair_group_id": null,
   "badges_granted": [],
-  "version": 3,
+  "version": 4,
   "can_edit": false,
   "can_delete": false,
   "can_recover": false,
@@ -38,11 +38,11 @@
   "can_wiki": false,
   "user_title": null,
   "bookmarked": false,
-  "raw": "Some of the contention against [BIP-345](https://github.com/bitcoin/bips/blob/79c931ea252c154f3afee2e2ca2c174f329e97cc/bip-0345.mediawiki) was along the line \"Okay, you recovered your funds into an other wallet, but your security hinges on keeping the keys for that a secret, just like the first one!\"\n\nIn light of recent developments, I would like people to reconsider that! We have Elliptic Curve Cryptography that is fairly economic with block space and very user friendly. Then we have huge hash based signatures like SHRINCS, that are assumed to be quantum hard, and definitely hold up post ECC, but have very nasty UX tradeoffs overall.\n\nOne trivial way to stretch the useful life of ECC beyond what the most paranoid would consider is the \"Targeted Unvault Flow\". This means, that while in case the elliptic keys are compromised, the attacker has to commit on-chain to his attack, and a covenant locks the coins for a certain period of time, allowing for recovery to per-determined and immutable fixed path or paths.\n\nVault <sup>1</sup> would commit to a time-locked final CTV (hash locked) distribution, if that is unrecognized by the user (or his wallet) then the recovery path can be instantly executed. After the first transaction confirms, the final destination can not be altered. This is good, because users usually watch their transactions confirm a few times, and any short range attack would set off the \"alarms\" immediately.\n\nThe Vault <sup>1</sup> construct offers utility and increased security even in a world where ECC is standing strong and secure, but it also allows for individual \"Quantum Recovery\" (presupposing the existence of a PQ output type).\n\nGiven the uncertainty around the timeline and even if secp256k1 will ever break, the enormous difference in signature sizes and associated total blockchain bandwidth, the uncertainty around what will be the economically attackable UTXO size and how that changes over time, or that any \"Tripwire\" functionality can truly be relied upon for planning a robust security, I would like people to reconsider adding a covenant like OP_VAULT <sup>1</sup> alongside the new PQ signature scheme!\n\nIn my personal assessment this is magnitudes more useful than \"Tripwire\" schemes aimed at disabling signature types.\n\nSpecial thanks to: @jamesob and @JeremyRubin, who's previous and largely unappreciated work this idea rests on!\n\n<sup>1</sup> Assumption here is that OP_VAULT is adopted to P2MR instead of taproot.",
+  "raw": "Some of the contention against [BIP-345](https://github.com/bitcoin/bips/blob/79c931ea252c154f3afee2e2ca2c174f329e97cc/bip-0345.mediawiki) was along the line \"Okay, you recovered your funds into an other wallet, but your security hinges on keeping the keys for that a secret, just like the first one!\"\n\nIn light of recent developments, I would like people to reconsider that! We have Elliptic Curve Cryptography that is fairly economic with block space and very user friendly. Then we have huge hash based signatures like SHRINCS, that are assumed to be quantum hard, and definitely hold up post ECC, but have very nasty UX tradeoffs overall.\n\nOne trivial way to stretch the useful life of ECC beyond what the most paranoid would consider is the \"Targeted Unvault Flow\". This means, that while in case the elliptic keys are compromised, the attacker has to commit on-chain to his attack, and a covenant locks the coins for a certain period of time, allowing for recovery to pre-determined and immutable fixed path or paths.\n\nVault <sup>1</sup> would commit to a time-locked final CTV (hash locked) distribution, if that is unrecognized by the user (or his wallet) then the recovery path can be instantly executed. After the first transaction confirms, the final destination can not be altered. This is good, because users usually watch their transactions confirm a few times, and any short range attack would set off the \"alarms\" immediately.\n\nThe Vault <sup>1</sup> construct offers utility and increased security even in a world where ECC is standing strong and secure, but it also allows for individual \"Quantum Recovery\" (presupposing the existence of a PQ output type).\n\nGiven the uncertainty around the timeline and even if secp256k1 will ever break, the enormous difference in signature sizes and associated total blockchain bandwidth, the uncertainty around what will be the economically attackable UTXO size and how that changes over time, or that any \"Tripwire\" functionality can truly be relied upon for planning a robust security, I would like people to reconsider adding a covenant like OP_VAULT <sup>1</sup> alongside the new PQ signature scheme!\n\nIn my personal assessment this is magnitudes more useful than \"Tripwire\" schemes aimed at disabling signature types.\n\nSpecial thanks to: @jamesob and @JeremyRubin, who's previous and largely unappreciated work this idea rests on!\n\n<sup>1</sup> Assumption here is that OP_VAULT is adopted to P2MR instead of taproot.",
   "actions_summary": [
     {
       "id": 2,
-      "count": 3
+      "count": 5
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 3
+      "count": 5
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 3,
+  "reaction_users_count": 5,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

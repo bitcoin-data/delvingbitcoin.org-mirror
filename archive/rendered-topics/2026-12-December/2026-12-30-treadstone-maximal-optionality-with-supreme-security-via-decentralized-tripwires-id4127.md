@@ -1,6 +1,6 @@
 # TREADSTONE - Maximal optionality with supreme security via decentralized tripwires!
 
-kryptomacht | 2026-12-30 23:21:28 UTC | #1
+kryptomacht | 2026-12-31 12:26:33 UTC | #1
 
 # TREADSTONE | Decentralized Cryptographic Tripwires
 
@@ -10,7 +10,9 @@ I believe Bitcoin Core should remain neutral regarding which supported cryptogra
 
 Another issue with a centralized tripwire is the rapid advancement of AI, it is becoming increasingly easy to be fooled by convincing mathematical arguments that are fundamentally flawed. I don't believe it would be possible to safely or fairly implement a centralized tripwire that determines when an entire network should abandon a particular cryptographic system. The ability for a person to control their own destiny is extremely important in the Bitcoin world and something we can never lose sight of. I'm also proposing that **Hashstone be merged into TREADSTONE**, combining cryptographic optionality with independently controlled revocation mechanisms.
 
-**TREADSTONE would be strictly OPT-IN. Nobody would be required to use these features and could continue using their Bitcoin the same way they have always used it!**
+UPDATE:
+
+**TREADSTONE decentralized trip wires have to be soft fork, but SHRINCS+P-521 are OPT-IN only. We removed qsecp512k1, but will be submitting this as a BIP by the end of the week. This is the best solution for everybody because it gives everybody the option in a very interesting way to protect their own keys.**
 
 ## How would it work?
 
@@ -20,11 +22,11 @@ Users could configure independent tripwires when creating their wallets.
 |----|----|
 | A | Disable secp256k1 |
 | B | Disable P-521 |
-| C | Disable qsecp512k1 |
-| D | Disable SHRINCS |
-| E | Disable all elliptic curve cryptography |
-| F | Disable all ordinary spending |
-| G | Revoke custodian spending authority |
+|  |  |
+| C | Disable SHRINCS |
+| D | Disable all elliptic curve cryptography |
+| E | Disable all ordinary spending |
+| F | Revoke custodian spending authority |
 
 Each tripwire could be controlled by a separate revocation key, an implementation would involve creating a small, dedicated UTXO for each tripwire. Spending that UTXO would permanently disable the associated spending paths across every output previously linked to it.
 
@@ -36,7 +38,7 @@ Suppose I have 10 BTC secured by three independent spending paths and have becom
 |----|----|----|
 | secp256k1 | Valid | Valid |
 | P-521 | Valid | Disabled |
-| qsecp512k1 | Valid | Valid |
+|  |  |  |
 | SHRINCS | Valid | Valid |
 | Balance | 10 BTC | 10 BTC |
 
@@ -61,9 +63,9 @@ Every Bitcoin user has a different risk tolerance. Someone may have sufficient r
 
 -------------------------
 
-kryptomacht | 2026-12-31 04:48:49 UTC | #2
+kryptomacht | 2026-12-31 13:02:32 UTC | #3
 
-(post deleted by author)
+![image|690x422](upload://mWyT7aS35aoiYXGlz8R6YeSGfq0.png)
 
 -------------------------
 

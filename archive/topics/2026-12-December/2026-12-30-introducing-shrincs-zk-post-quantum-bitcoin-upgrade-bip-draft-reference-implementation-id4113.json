@@ -13,13 +13,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-12-30T21:31:46.334Z",
-  "last_posted_at": "2026-12-30T21:31:46.408Z",
-  "posts_count": 1,
+  "last_posted_at": "2027-01-01T11:46:36.114Z",
+  "posts_count": 2,
   "reply_count": 0,
   "like_count": 0,
-  "views": 94,
-  "participant_count": 1,
-  "word_count": 303,
+  "views": 132,
+  "participant_count": 2,
+  "word_count": 319,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -39,10 +39,10 @@
       "avatar_template": "/user_avatar/delvingbitcoin.org/sku31/{size}/3364_2.png"
     },
     "last_poster": {
-      "id": 2371,
-      "username": "sku31",
-      "name": "Sku31",
-      "avatar_template": "/user_avatar/delvingbitcoin.org/sku31/{size}/3364_2.png"
+      "id": 2407,
+      "username": "Satoshi1-lang",
+      "name": "Satoshi Nakamoto ",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/satoshi1-lang/{size}/3391_2.png"
     },
     "participants": [
       {
@@ -50,6 +50,13 @@
         "username": "sku31",
         "name": "Sku31",
         "avatar_template": "/user_avatar/delvingbitcoin.org/sku31/{size}/3364_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 2407,
+        "username": "Satoshi1-lang",
+        "name": "Satoshi Nakamoto ",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/satoshi1-lang/{size}/3391_2.png",
         "post_count": 1
       }
     ]

@@ -7,15 +7,15 @@
   "cooked": "<p>at the very least no one should be saying \u201cdo it later\u201d without being precise about under which criteria they, themselves, would vigorously support it later.  Without that it\u2019s just a conflict avoidant way of telling the other party to jog off.</p>",
   "post_number": 260,
   "post_type": 1,
-  "posts_count": 267,
+  "posts_count": 285,
   "updated_at": "2026-12-27T13:40:35.810Z",
   "reply_count": 2,
   "reply_to_post_number": 259,
   "quote_count": 0,
-  "incoming_link_count": 5,
-  "reads": 70,
-  "readers_count": 69,
-  "score": 168.8,
+  "incoming_link_count": 7,
+  "reads": 86,
+  "readers_count": 85,
+  "score": 197.2,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 8
+      "count": 9
     }
   ],
   "moderator": false,
@@ -69,7 +69,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 6
+      "count": 7
     },
     {
       "id": "clap",
@@ -83,7 +83,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 8,
+  "reaction_users_count": 9,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -13,9 +13,9 @@
   "reply_to_post_number": 2,
   "quote_count": 0,
   "incoming_link_count": 2,
-  "reads": 12,
-  "readers_count": 11,
-  "score": 12.4,
+  "reads": 15,
+  "readers_count": 14,
+  "score": 12.6,
   "yours": false,
   "topic_id": 3958,
   "topic_slug": "bitcoin-quantum-parachute-bqp-a-dormant-emergency-plan-for-the-quantum-transition",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "Thanks for reading it this closely. Taking the four in order:\n\n1. Graded settlement instead of an open-ended lock. Only partly. The paper lists rate-limiting (Hourglass V2) among existing proposals and follows BIP-361's freeze. It does not weigh an escrow with a challenge window, and I have not modelled thread 3615, or its 20 December time-graded share, against BQP. I should. As I read it, the two designs agree wherever pre-break evidence exists: a BQP registration is evidence of the same kind, anchored on the chain before the break, and the spend goes through. They differ only for a coin with none. There, settlement pays whoever can sign after the window, a time-graded share burns part of it, and BQP locks it. Of those three outcomes the lock is the only one a later rule can still undo, though undoing it needs a consensus change. The price is the one you name: a live owner who missed the window waits for a proof that does not exist yet. If the evidence formats were aligned, a holder could prepare once and be covered under either rule. I would like to look at that with the author of 3615.\n\n2. Miner signalling for permanence. Yes. Of the three candidates in the paper it is the one I find most promising, and on the pool path a rule that miners will not signal for is one they will not enforce anyway. Three things need solving first. The hold is 432 blocks, too short for signalling, so it would have to run for a retarget period or two, which raises the cost of a false alarm. Signalling is concentrated too: a handful of pools carry most of the hashrate. And a majority that withholds its signal can let the hold lapse during a real break, which leaves the canary as the only unconditional trigger. I will write this variant up for review as an alternative, in the version 2.\n\n3. How many coins a hidden break could reach. Yes, v1 should say it. Today it only says that the window limits when a forgery can be made, not how many coins it covers. Two bounds apply. By value, it is every exposed coin whose owner has not moved it or announced a registration first: at most the roughly 6.8 million BTC with a visible key as of March 2026. By work, each forged registration costs one key break, so the count is the machine time inside the window divided by the time per key. Even at ten minutes a key, one machine forges about 52,000 in twelve months. Since the largest exposed coins would be taken first, the value bound is the one that matters. The same machine could also spend those coins directly before activation. What forging adds is that it is invisible, and that the forger's coin does not freeze afterwards. I will add this to the limits.\n\n4. The safe, locked and lost table. Yes. The window is twelve months and cannot be extended, so holders of channels and vaults need that table before the clock starts, not during it. In v1 it is a next step and not a launch condition. I will make it one: no launch block is named until the table is published and reviewed by Lightning and vault implementers. What is already clear is in the limits: a unilateral close pre-signed with the old signature is invalid after activation, a vault whose key was deleted stays locked unless it is unwound first, and no exemption is possible because a thief would use it.\n\nIf you have a view on the pause length in 2, or on a fair ramp in 1, I would like to hear it.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "Thanks for reading it this closely. Taking the four in order: \n\n\nGraded settlement instead of an open-ended lock. Only partly. The paper lists rate-limiting (Hourglass V2) among existing proposals and follows BIP-361\u2019s freeze. It does not weigh an escrow with a challenge window, and I have not model&hellip;",
   "truncated": true,
   "post_url": "/t/bitcoin-quantum-parachute-bqp-a-dormant-emergency-plan-for-the-quantum-transition/3958/3",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

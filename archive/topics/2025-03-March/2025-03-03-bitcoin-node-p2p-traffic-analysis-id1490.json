@@ -11,7 +11,7 @@
   "posts_count": 5,
   "reply_count": 1,
   "like_count": 7,
-  "views": 837,
+  "views": 850,
   "participant_count": 4,
   "word_count": 2357,
   "archetype": "regular",
@@ -36,14 +36,14 @@
       "id": 699,
       "username": "gmaxwell",
       "name": "",
-      "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png"
+      "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png"
     },
     "participants": [
       {
         "id": 699,
         "username": "gmaxwell",
         "name": "",
-        "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png",
         "post_count": 2
       },
       {

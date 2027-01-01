@@ -12,10 +12,10 @@
   "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 6,
-  "reads": 22,
-  "readers_count": 21,
-  "score": 39.4,
+  "incoming_link_count": 9,
+  "reads": 28,
+  "readers_count": 27,
+  "score": 65.2,
   "yours": false,
   "topic_id": 4107,
   "topic_slug": "should-p2mr-support-odd-valued-leaf-versions",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "## TLDR \nP2MR uses the same leaf mask as P2TR, reducing the maximum number of leaf versions by ~50%, despite P2MR having no need for a parity bit.\n\nGiven recent discussions around using leaf versions to implement tripwires, it seems prudent to maximize the number of available upgrade paths.\n\n***Should P2MR remove the leaf mask and support odd-valued leaf versions?***\n\n### BIP justification\n> *Why set the last bit of c\\[0\\] to one?* Consider a faulty implementation that deserializes the *leaf version* as c\\[0\\] rather than c\\[0\\] & 0xfe for both P2TR and P2MR. If they test against P2MR outputs and require that last bit is 1, this deserialization bug will cause an immediate error.\n\nI have a hard time supporting [this rationale](https://github.com/bitcoin/bips/blob/c050b5afcd11571f65e0d3b7cf6a6e5b735c6d79/bip-0360.mediawiki#cite_note-5) for cutting the available leaf versions by 50%.\n\nConsensus implementation is always difficult, but protocol decisions should really be centered around what is best for the protocol. Ultimately, it is the responsibility of the developer to implement the BIP correctly.\n\nAre there any other arguments for using the same leaf mask across P2TR and P2MR?",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "<a name=\"p-12151-tldr-1\" class=\"anchor\" href=\"#p-12151-tldr-1\" aria-label=\"Heading link\"></a>TLDR\nP2MR uses the same leaf mask as P2TR, reducing the maximum number of leaf versions by ~50%, despite P2MR having no need for a parity bit. \nGiven recent discussions around using leaf versions to implement tripwires, it seems prudent to maximize the number of available upgrade paths. \nShould P2MR&hellip;",
   "truncated": true,
   "post_url": "/t/should-p2mr-support-odd-valued-leaf-versions/4107/1",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 2
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

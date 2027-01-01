@@ -47,3 +47,15 @@ the security of predicated SHRINCS is additive - it's strictly better than the a
 
 -------------------------
 
+moonsettler | 2026-12-31 14:16:24 UTC | #4
+
+[quote="adam3us, post:3, topic:4111"]
+the alternatives have similar or worse problems
+[/quote]
+
+I disagree here. Hiding the SHRINCS pub in an EC key has several advantages. Fingerprinting resistance for example pre-tripwire. The EC internal key can be bip-32 derived and will naturally mask the reuse of SHRINCS pub which can not be xpub derived similarly until there is a need to actually use it.
+
+It is also additive in security when both keys are used and fairly easy to ensure that the SHRINCS sig can not be omitted by committing to the secret commitment pieces revealed in the extended/hybrid sig in the EC envelope.
+
+-------------------------
+

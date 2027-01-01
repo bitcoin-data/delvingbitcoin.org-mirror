@@ -44,3 +44,9 @@ Phone: [+213 771 68 83 49](tel:+213%20771%2068%2083%2049)
 
 -------------------------
 
+Satoshi1-lang | 2027-01-01 11:46:36 UTC | #2
+
+I'll look into it I'll have to see how it fit's into it
+
+-------------------------
+

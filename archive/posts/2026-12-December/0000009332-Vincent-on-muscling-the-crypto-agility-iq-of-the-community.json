@@ -1,8 +1,8 @@
 {
   "id": 9332,
-  "name": null,
+  "name": "Vincent Nijjar",
   "username": "Vincent",
-  "avatar_template": "/letter_avatar_proxy/v4/letter/v/e9bcb4/{size}.png",
+  "avatar_template": "/user_avatar/delvingbitcoin.org/vincent/{size}/3333_2.png",
   "created_at": "2026-12-05T19:07:54.939Z",
   "cooked": "<p>Liam, you\u2019re right. I left out what the deadline actually changes. Missing an announcement does nothing to a coin. In my test, the cutoff was a block height. From that height onward, the modified node required two things to spend the Taproot coin I\u2019d selected: a valid signature and a seed proof bound to the exact payment.</p>\n<p>I treated someone else being able to sign as a separate assumption. To test what that would let them do, I changed the destination, signed again, and kept the original proof. Stock Bitcoin Core accepted the changed payment. The modified node rejected it.</p>\n<p>Your distinction gives me a better drill. Give each holder exactly the backup their wallet told them to keep. Run it once with the new signature scheme available and the old spending rules still in force. Then run it again with an explicit cutoff that requires the extra proof. Who could spend in the first run and lost that ability in the second? What would their wallet have had to tell them to keep?</p>",
   "post_number": 4,
@@ -22,7 +22,7 @@
   "topic_title": "On muscling the crypto-agility IQ of the community",
   "topic_html_title": "On muscling the crypto-agility IQ of the community",
   "category_id": 5,
-  "display_username": null,
+  "display_username": "Vincent Nijjar",
   "primary_group_name": null,
   "flair_name": null,
   "flair_url": null,
@@ -36,7 +36,7 @@
   "can_recover": false,
   "can_see_hidden_post": false,
   "can_wiki": false,
-  "user_title": null,
+  "user_title": "",
   "reply_to_user": {
     "id": 1782,
     "username": "liamjackson",

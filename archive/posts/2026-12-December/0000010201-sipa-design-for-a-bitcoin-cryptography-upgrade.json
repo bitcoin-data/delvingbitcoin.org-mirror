@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"Crypt-iQ\" data-post=\"214\" data-topic=\"3338\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/crypt-iq/48/306_2.png\" class=\"avatar\"> Crypt-iQ:</div>\n<blockquote>\n<p>use the same private key for both SHRINCS, P-521, and secp256k1,</p>\n</blockquote>\n</aside>\n<p>You cannot ever reuse private keys across different schemes. Even absent reuse, using a 256-bit private key for a 521-bit curve would likely introduce a vulnerability.</p>\n<p>What is possible however is using the same seed for all schemes, as long as there is a hash step in between the seed and the actual key used.</p>",
   "post_number": 215,
   "post_type": 1,
-  "posts_count": 233,
+  "posts_count": 235,
   "updated_at": "2026-12-12T16:07:58.619Z",
   "reply_count": 0,
   "reply_to_post_number": 214,
   "quote_count": 1,
-  "incoming_link_count": 16,
-  "reads": 113,
-  "readers_count": 112,
-  "score": 147.6,
+  "incoming_link_count": 18,
+  "reads": 120,
+  "readers_count": 119,
+  "score": 174.0,
   "yours": false,
   "topic_id": 3338,
   "topic_slug": "design-for-a-bitcoin-cryptography-upgrade",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 3
+      "count": 4
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 3
+      "count": 4
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 3,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -41,7 +41,7 @@
     "id": 699,
     "username": "gmaxwell",
     "name": "",
-    "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png"
+    "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png"
   },
   "bookmarked": false,
   "raw": "I was thinking about IBD / initial sync done via Utreexo style accumulators in memory. This ofc requires aid from nodes that can serve the blocks in that enriched form. However this just means the blockchain is validated in memory without involving IO not that you absolutely have to prune it. It becomes a smooth download and write to disk once kind of experience.\n\nOnce the node synced, it can switch to a standalone full archiving node or even Utreexo server depending on configuration. It can also just hang on to the Utreexo forest roots and header chain (few hundred megabytes). The point is the size of the UTXO set no longer would be a detriment to low powered node hardware to do full validating initial sync.\n\nOfc we can also decide that the UTXO set was a premature optimization that backfired and go with an alternative node design like libbitcoin. That has it's own tradeoffs again.",

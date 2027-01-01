@@ -23,13 +23,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-12-28T00:12:01.644Z",
-  "last_posted_at": "2026-12-30T14:34:05.892Z",
-  "posts_count": 2,
-  "reply_count": 0,
-  "like_count": 0,
-  "views": 273,
+  "last_posted_at": "2027-01-01T06:46:48.058Z",
+  "posts_count": 4,
+  "reply_count": 2,
+  "like_count": 1,
+  "views": 347,
   "participant_count": 2,
-  "word_count": 713,
+  "word_count": 1121,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -60,14 +60,14 @@
         "username": "jeanpablojp",
         "name": "JP",
         "avatar_template": "/user_avatar/delvingbitcoin.org/jeanpablojp/{size}/2279_2.png",
-        "post_count": 1
+        "post_count": 2
       },
       {
         "id": 1974,
         "username": "AntPower",
         "name": "antPower",
         "avatar_template": "/user_avatar/delvingbitcoin.org/antpower/{size}/2828_2.png",
-        "post_count": 1
+        "post_count": 2
       }
     ]
   }

@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"ZmnSCPxj\" data-post=\"38\" data-topic=\"3338\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/z/ee7513/48.png\" class=\"avatar\"> ZmnSCPxj:</div>\n<blockquote>\n<p>history is effectively rewriteable in a SHA256 break, meaning Bitcoin disappears completely as a technology</p>\n</blockquote>\n</aside>\n<p>Nah. A new bitcoin will come along with a different hashing algo.</p>",
   "post_number": 139,
   "post_type": 1,
-  "posts_count": 233,
+  "posts_count": 235,
   "updated_at": "2026-12-10T10:26:38.701Z",
   "reply_count": 0,
   "reply_to_post_number": 38,
   "quote_count": 1,
-  "incoming_link_count": 4,
-  "reads": 109,
-  "readers_count": 108,
-  "score": 56.8,
+  "incoming_link_count": 5,
+  "reads": 110,
+  "readers_count": 109,
+  "score": 77.0,
   "yours": false,
   "topic_id": 3338,
   "topic_slug": "design-for-a-bitcoin-cryptography-upgrade",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

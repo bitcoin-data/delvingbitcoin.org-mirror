@@ -7,15 +7,15 @@
   "cooked": "<p>BIP 445 (FROST signing) has nothing on PSBTs, so I wrote a draft BIP with the fields for it: <a href=\"https://github.com/jeanpablojp/bips/blob/11a3e024a56ee2caa7b8e903c3a77a3e78dbbe46/bip-frost-psbt.mediawiki\" rel=\"noopener nofollow ugc\">bip-frost-psbt.mediawiki</a>. It\u2019s also on the <a href=\"https://groups.google.com/g/bitcoindev/c/oNNtHhP3X58\" rel=\"noopener nofollow ugc\">mailing list</a>.</p>\n<p>It adds a field for the signers the updater selects, and follows BIP 373 for the public nonce and the partial signature. Those two are keyed by the key after the tweaks, as <a href=\"https://github.com/bitcoin/bitcoin/blob/65800c81b1aa85d1e5f4b0a9d515891d38cc1d15/src/script/sign.cpp#L357\" rel=\"noopener nofollow ugc\">Bitcoin Core</a>, <a href=\"https://github.com/LedgerHQ/app-bitcoin-new/blob/4a81b95bf4b21294173283eef705487824e5821d/doc/musig.md\" rel=\"noopener nofollow ugc\">Ledger</a> and <a href=\"https://github.com/Coldcard/firmware/blob/825ab7d7837f6466012b37155d99b0009a9d9033/shared/psbt.py#L2776-L2783\" rel=\"noopener nofollow ugc\">Coldcard</a> key the MuSig2 ones. A regtest Bitcoin Core node accepts the transactions the reference implementation signs.</p>\n<p><a class=\"mention\" href=\"/u/jarolrod\">@jarolrod</a>, would these fields work for RoundTable\u2019s FROST sessions? I saw standard PSBT fields among its <a href=\"https://delvingbitcoin.org/t/roundtable-a-protocol-for-multisig-coordination-over-public-nostr-relays/3451\">open questions</a>.</p>\n<p><a class=\"mention\" href=\"/u/salvatoshi\">@salvatoshi</a> <a class=\"mention\" href=\"/u/llfourn\">@LLFourn</a>, would the signer\u2019s rules fit a hardware signer like yours?</p>\n<p>Feedback welcome.</p>",
   "post_number": 1,
   "post_type": 1,
-  "posts_count": 1,
+  "posts_count": 4,
   "updated_at": "2026-12-15T19:18:27.723Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 41,
-  "reads": 20,
-  "readers_count": 19,
-  "score": 68.0,
+  "incoming_link_count": 58,
+  "reads": 29,
+  "readers_count": 28,
+  "score": 280.8,
   "yours": false,
   "topic_id": 3720,
   "topic_slug": "bip-draft-psbt-fields-for-bip-445-frost-signing",
@@ -39,7 +39,12 @@
   "user_title": "",
   "bookmarked": false,
   "raw": "BIP 445 (FROST signing) has nothing on PSBTs, so I wrote a draft BIP with the fields for it: [bip-frost-psbt.mediawiki](https://github.com/jeanpablojp/bips/blob/11a3e024a56ee2caa7b8e903c3a77a3e78dbbe46/bip-frost-psbt.mediawiki). It's also on the [mailing list](https://groups.google.com/g/bitcoindev/c/oNNtHhP3X58).\n\nIt adds a field for the signers the updater selects, and follows BIP 373 for the public nonce and the partial signature. Those two are keyed by the key after the tweaks, as [Bitcoin Core](https://github.com/bitcoin/bitcoin/blob/65800c81b1aa85d1e5f4b0a9d515891d38cc1d15/src/script/sign.cpp#L357), [Ledger](https://github.com/LedgerHQ/app-bitcoin-new/blob/4a81b95bf4b21294173283eef705487824e5821d/doc/musig.md) and [Coldcard](https://github.com/Coldcard/firmware/blob/825ab7d7837f6466012b37155d99b0009a9d9033/shared/psbt.py#L2776-L2783) key the MuSig2 ones. A regtest Bitcoin Core node accepts the transactions the reference implementation signs.\n\n@jarolrod, would these fields work for RoundTable's FROST sessions? I saw standard PSBT fields among its [open questions](https://delvingbitcoin.org/t/roundtable-a-protocol-for-multisig-coordination-over-public-nostr-relays/3451).\n\n@salvatoshi @LLFourn, would the signer's rules fit a hardware signer like yours?\n\nFeedback welcome.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "BIP 445 (FROST signing) has nothing on PSBTs, so I wrote a draft BIP with the fields for it: <a href=\"https://github.com/jeanpablojp/bips/blob/11a3e024a56ee2caa7b8e903c3a77a3e78dbbe46/bip-frost-psbt.mediawiki\" rel=\"noopener nofollow ugc\">bip-frost-psbt.mediawiki</a>. It\u2019s also on the <a href=\"https://groups.google.com/g/bitcoindev/c/oNNtHhP3X58\" rel=\"noopener nofollow ugc\">mailing list</a>. \nIt adds a field for the signers the updater selects, and follows BIP 373 for the public nonce and the partial signature. Those two are keyed by the k&hellip;",
   "truncated": true,
   "post_url": "/t/bip-draft-psbt-fields-for-bip-445-frost-signing/3720/1",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

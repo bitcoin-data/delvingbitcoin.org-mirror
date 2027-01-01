@@ -41,7 +41,7 @@
     "id": 699,
     "username": "gmaxwell",
     "name": "",
-    "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png"
+    "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png"
   },
   "bookmarked": false,
   "raw": "Compiling that example from the SimplicityHL repo, it gives me what I think would amount to 447WU for the program, without witness data.\n\nNot a SimplicityHL question per se but one question I\u2019ve had is how much the serialization of the Simplicity code itself can be compressed without violating the actual costing of the underlying JET operations, since f.e. [output amount](https://docs.rs/simfony-as-rust/latest/simfony_as_rust/jet/transaction/fn.output_amount.html) is only 298mWU but the serialized version of that script will be a couple order of magnitudes larger (15WU if I\u2019m doing this right).",

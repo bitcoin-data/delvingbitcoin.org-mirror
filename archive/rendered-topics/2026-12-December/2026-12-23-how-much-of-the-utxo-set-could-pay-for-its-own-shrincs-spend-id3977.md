@@ -1,10 +1,10 @@
 # How much of the UTXO set could pay for its own SHRINCS spend?
 
-Faycal | 2026-12-23 02:58:45 UTC | #1
+Faycal | 2026-12-25 23:43:02 UTC | #1
 
 In my [first topic](https://delvingbitcoin.org/t/reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research/3454) I asked how much of the stateless signature we could save. In the [second](https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637/3) I counted what was unspent at block 978,959. I wanted to put those questions together. For someone coming back with a backup and one output to spend, how much difference would a smaller signature actually make?
 
-I had a round design target of 1,500 signature bytes in mind, from an early calculation in which I had picked an input of 100,000 sats and a 1% fee allowance myself. I went back to the output amounts and historical fees to see how much of that result survived.
+I had a round design target of 1,500 signature bytes in mind. An early calculation seemed to agree with it, but I had picked an input of 100,000 sats and a 1% fee allowance myself. I went back to the output amounts and historical fees to see how much of that result survived.
 
 **The most striking result was the difference between counting outputs and counting bitcoin.** With a hypothetical 1,500-byte signature, a fee limit of 1% and a requirement to fit on at least 54 of the 60 days studied, the range is **23.92–28.68% of outputs**, accounting for **99.948–99.985% of unspent value**. These are outputs. The number of owners is unknown.
 

@@ -7,15 +7,15 @@
   "cooked": "<p>We had these discussions back in the days of Bitcoin, prior to Segwit, when Segwit was happening and after Segwit too.</p>\n<p>We had these discussions with Grin as well, and we covered (a lot covered in <span class=\"hashtag-raw\">#bitcoin-wizards</span>) in all instances how stacking more and more signatures or hashing algorithms on top of each other is not a solution, but a larger attack surface. We are on top of that speculating that 256k1 is broken too?</p>\n<p>What seems to have changed is that we have no solution that is bulletproof, but stacking more curves as multiple locks or thinking a 512-bit curve is the solution takes us back from having a protocol, to a software stack with enough locks to keep out something we do not yet know and understand, which again might change in 6 months time.</p>\n<p>In Grin we solved it (the ASIC hash resistance) by hard forking every 6 months, in order to keep away the ASIC miners. The solutions passed about today, seem to be heading the same direction.</p>",
   "post_number": 21,
   "post_type": 1,
-  "posts_count": 82,
+  "posts_count": 85,
   "updated_at": "2026-12-12T18:31:30.119Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 1,
-  "reads": 135,
-  "readers_count": 134,
-  "score": 47.0,
+  "incoming_link_count": 3,
+  "reads": 149,
+  "readers_count": 148,
+  "score": 69.8,
   "yours": false,
   "topic_id": 3588,
   "topic_slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

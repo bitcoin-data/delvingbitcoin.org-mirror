@@ -7,15 +7,15 @@
   "cooked": "<p>I still think we should be pragmatically optimistic about and therefore optimize for:</p>\n<ol>\n<li>secp256k1 not being broken</li>\n<li>ECC not being categorically broken even when secp256k1 breaks</li>\n</ol>\n<p>(Until there is evidence otherwise)</p>\n<p>I believe this proposal meets the minimal requirements for most. I would still be mildly disappointed if this is how consensus goes. The 5,777-byte stateless signatures continue to be a questionable design choice to me.</p>",
   "post_number": 4,
   "post_type": 1,
-  "posts_count": 101,
+  "posts_count": 296,
   "updated_at": "2026-12-17T22:41:49.189Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 7,
-  "reads": 194,
-  "readers_count": 193,
-  "score": 103.8,
+  "incoming_link_count": 10,
+  "reads": 271,
+  "readers_count": 270,
+  "score": 149.2,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

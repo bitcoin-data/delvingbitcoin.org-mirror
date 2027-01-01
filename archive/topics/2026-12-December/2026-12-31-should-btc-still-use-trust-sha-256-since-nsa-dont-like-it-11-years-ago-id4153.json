@@ -1,0 +1,64 @@
+{
+  "id": 4153,
+  "title": "Should BTC still use/trust SHA-256 since NSA don't LIKE it 11 years ago\uff1f",
+  "fancy_title": "Should BTC still use/trust SHA-256 since NSA don&rsquo;t LIKE it 11 years ago\uff1f",
+  "slug": "should-btc-still-use-trust-sha-256-since-nsa-dont-like-it-11-years-ago",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-31T14:47:41.189Z",
+  "last_posted_at": "2026-12-31T16:39:20.250Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 109,
+  "participant_count": 2,
+  "word_count": 321,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://delvingbitcoin.org/uploads/default/original/2X/8/81906804497178bc5ccef67b5a3360b45e9e17a3.jpeg",
+  "user_id": 2401,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2401,
+      "username": "hitomi",
+      "name": "hitomi",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/h/bc79bd/{size}.png"
+    },
+    "last_poster": {
+      "id": 2403,
+      "username": "Jkk",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/j/b9bd4f/{size}.png"
+    },
+    "participants": [
+      {
+        "id": 2401,
+        "username": "hitomi",
+        "name": "hitomi",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/h/bc79bd/{size}.png",
+        "post_count": 1
+      },
+      {
+        "id": 2403,
+        "username": "Jkk",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/j/b9bd4f/{size}.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

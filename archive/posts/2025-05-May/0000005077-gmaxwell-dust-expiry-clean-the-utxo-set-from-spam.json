@@ -2,7 +2,7 @@
   "id": 5077,
   "name": "",
   "username": "gmaxwell",
-  "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+  "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png",
   "created_at": "2025-05-21T21:58:02.507Z",
   "cooked": "<p>Accumulator proofs that require updating though are problematic--  I think probably a lot worse than them costing weight even, particularly because they\u2019re quite expensive for anyone who just wants to track all of them (an \u201cindex node\u201d?).  The idea that coins can be excluded from them is a good one, though if the criteria is too complicated I think people will justifiably worry that their coins will fall into them and then they are even worse off because they didn\u2019t track the proofs.  That\u2019s why I was favoring a simple absolute limit: if your coins are above this value they\u2019ll won\u2019t get subjected to the accumulator.  Also the non accumulated utxo set size has a fixed upper limit when you do that, \u2013 number of coins divided by that limit.</p>\n<p>(Depending on how it\u2019s set one could even bite the bullet and preallocate the usage!)</p>\n<p>I wonder if it would be at all interesting to hybridize..  E.g. use a txout style proof that never changes for the coins identity and use a utxotree style proof for just the spentness bit.  The total proof size would be increased, but nodes that maintain spentness wouldn\u2019t need the spentness proof. (and probably the utxotree proof is smaller than you imagine since many spentness commitments could be stuffed under one leaf).</p>",
   "post_number": 25,

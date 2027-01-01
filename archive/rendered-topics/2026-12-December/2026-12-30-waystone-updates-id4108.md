@@ -224,3 +224,361 @@ I think a BIP/BIPs containing wallet implementation recommendations would be goo
 
 -------------------------
 
+zkchesterton | 2026-12-31 12:54:57 UTC | #22
+
+Something that I and a lot of people are curious about is what was it that finally tipped the table in the internal waystone group conversations behind the scene? Was it simply “so many people want this so we just need to do it even though we think it’s a bad choice” as this post seems to suggest in the greater context or was it that some of the opposing more first-principled arguments started to actually sway certain members?
+
+-------------------------
+
+conicalflask | 2026-12-31 13:22:12 UTC | #23
+
+cAck, appreciate all involved on both sides of the discussion.
+
+[quote="deuteragenie, post:21, topic:4108"]
+I think a BIP/BIPs containing wallet implementation recommendations would be good to have, based on the very useful suggestions that have been expressed in the previous weeks.
+
+[/quote]
+
+Seconded.
+
+One minor note, in BIP-Waystone:
+
+> Moreover, there has also been a growing concern about advances in quantum computing. Cryptographically relevant quantum computers (CRQCs) would be able to break ECC entirely, no matter the curve size. It is unclear when, or even whether, CRQCs will become available. This proposal makes a post-quantum signature scheme available today, so that wallets can move to outputs that rely on it alone without waiting for another soft fork, should that become necessary. An ecosystem-wide migration to PQC is beyond the scope of this proposal.
+
+SHRINCS is valuable for *any* general break of ECC, with CRQCs being only the most conceivable given current understanding for larger curves; it may be worth tweaking this wording very slightly to make clear that CRQCs are *one* example, so as to encourage inclusion of a SHRINCS path for people who aren't concerned about CRQCs.
+
+-------------------------
+
+jonathanbulkeley | 2026-12-31 13:17:01 UTC | #24
+
+@AdamISZ 's auditor argument covers the institutional case well. What it doesn't cover is the protocol itself. If a later soft fork ever needs to treat outputs that can't be spent with 256k1 differently (for example in recovery or settlement rules after a break) consensus can only rely on what it enforces. That seems to me like a reason to prefer your consensus-enforced bit over a convention, even if few wallets set it at first. It would also give @adam3us the recognizable address he asked for, one that means the same thing to users and to consensus.
+
+-------------------------
+
+Phlebas | 2026-12-31 14:31:39 UTC | #25
+
+A bit sad you had to water it down so much, but the essence and timetable are of course more important and those remain intact.
+
+And as was said in the original proposal, Waystone, as the name implies, is in all likelihood only an interim step anyway.
+
+-------------------------
+
+optout | 2026-12-31 15:44:58 UTC | #26
+
+Thinking about an option to signal the commitment of forgoing the choice of secp256k1 in Waystone/Wayscript, I came up with the following concept.
+
+**Voluntary avoided-key-type marker in addresses**
+
+Motivation: The script-tree construct of the proposed P2MR hides the spending scripts, which is great for privacy, efficiency and flexibility. However, with the flexibility of the updated proposal the new address type (segwit version) tells nothing specific about the key types that can be used in a given UTXO. In some scenarios it may be useful to be able to make decisions based on the possible spending key types before spending, based on the address only.
+
+Some concrete use cases:
+
+- An escrow address. The user can be sure before depositing that the escrow address is safe against an eventual secp256k1 attack.
+- A return address for an escrow, locked for a long time. The service provider may require that the return address is "PQ-safe". 
+- A service may require a "PQ-safe" withdrawal address.
+- In the event of a soft fork disabling secp256k1, it is easy to detect UTXOs with the marker, for data gathering or disabling.
+- An attacker able to break secp256k1 public keys can see that a certain UTXO can never be stolen with a secp256k1 private key, thus ignore them ;)
+
+Proposed solution: Allow a UTXO to voluntarily commit to avoiding spending a certain signature type. Include an "avoided key types" bitfield byte in the new segwit version witness program. There is a bit for the three key types defined in Wayscript, and a '1' bit means that the given key type CAN NOT be used in the script, a consensus-enforced rule. The default value of 0 means there is no restriction (all key types may be used). When the corresponding bit is set for secp256k1 (e.g. value 1 or 128, depending on bit choice), it means that secp256k1 signature can't be used. The other bits can also be used, e.g. to signal that only SCHRINCS is to be used.
+
+In another words, users have the key type choice deferred to spending time, but have the additional option to commit to a more restricted set in advance (at address creation). 
+
+If easy human detection is desired, bit 7 could be used as the avoid-secp256k1 marker, resulting in a specific 2nd letter in the address: it will be "s" only when the bit is set (prefix "bc1zs"). The default 0 value can be made optional (decision based on the witness program length, 32 or 33).
+
+Discussion. Cost. One extra byte in the witness program, that makes the addresses 1 character longer (63 from 62, unless 0 is used and omitted).
+
+Multi-address wallets. Within an HD wallet (addresses derived from the same master key), it is possible to switch to restricted addresses later, without the need to create a new wallet. (Technically addresses with different avoided key types may be mixed within a wallet, though it's cleaner to support one per wallet.)    
+
+Privacy: the default value 0 will have a large anonymity set. The secp256k1-forbidding value 1 may also have a large set, growing in case of a perceived threat of an attack.
+
+Potential for misuse, forced usage. Restrictions imposed by service providers may be perceived by some users as choice-infringing, however, such restrictions would by not even close to freezing or confiscating coins, and can be easily satisfied (by migrating to a new address), and ultimately should be driven by the free market.
+
+Alternative: The same effect could be achieved by an additional witness version (e.g. 3), that excludes the option for secp256k1 keys. However, this would be less flexible and more complex/clunky.
+
+-------------------------
+
+light | 2026-12-31 16:04:14 UTC | #27
+
+Hi @MattCorallo , for the avoidance of doubt: should people interpret the inclusion of bare secp256k1 as a political move rather than a technical move i.e. done to satisfy desires of some community members, rather than as a re-evaluation of the risk of using bare secp256k1? And relatedly, does the inclusion of bare secp256k1 imply a change in the perceived urgency of the Waystone WG's work regarding making stronger crypto available to bitcoin users on an unusually compressed timeline? I have seen some people interpreting this update as "the crypto weakness is not as bad as we initially feared" and thus there is no need for an urgent soft fork (ftr I don't share in this interpretation) so it would be helpful to understand where the WG now stands on this to clarify expectations regarding the pace of work going forward.
+
+-------------------------
+
+btchodler | 2026-12-31 16:08:07 UTC | #28
+
+I prefer the hybrid signatures with the bitmap over the simple CHECKSIG(ADD) overload from hashstone.
+One thing that I think would be useful is the option to use a hash instead of an amalgamation of pubkeys in the spending script. A bit could be used to indicate it's a hash. I proposed having a hash option in hashstone by further overloading the op codes, but the hybrid keys make it a lot simpler and more efficient.
+
+It could be used to save bytes on large keys in a multisig, especially something like shrincs+P-521. It would save a decent amount of bytes in a 2-of-3 'triple bag' multisig.
+
+And it would also allow constructing multisig addresses in a way that doesn't reveal ECC pubkeys to another party. I mostly have the multi-vendor multisig setup in mind. Currently the host manages xpubs in a multisig. You could reduce the trust to one HWW by implementing some encrypted channel between different HWWs using their trusted displays, having one HWW gather all xpubs and then share only the addresses with the host. But it would be so much simpler with only needing pubkey hashes to compute an address.
+
+-------------------------
+
+Jkk | 2026-12-31 16:50:22 UTC | #29
+
+[quote="light, post:27, topic:4108"]
+“the crypto weakness is not as bad as we initially feared”
+
+[/quote]
+
+I actually interpreted as the crypto weakness is worse that we feared and we have to make a political compromise to get consens.
+
+I didn't understood the technical arguments for secp256k1, except that some people really want it. Their solution of protecting uninformed users with strongly worded tweets to wallet devs won't work.
+
+The resistance to change of btc cuts both ways when you need to react.
+
+-------------------------
+
+MattCorallo | 2026-12-31 16:49:28 UTC | #30
+
+[quote="light, post:27, topic:4108"]
+does the inclusion of bare secp256k1 imply a change in the perceived urgency of the Waystone WG’s work regarding making stronger crypto available to bitcoin users on an unusually compressed timeline?
+
+[/quote]
+
+It does not. I do not believe any opinions have changed on the urgency of moving bitcoin away from secp256k1. The new NSA/NIST/CISA/etc statement only reemphasized what was obvious from the statements and actions of “those in the know”.
+
+-------------------------
+
+MattCorallo | 2026-12-31 16:52:17 UTC | #31
+
+[quote="zkchesterton, post:22, topic:4108"]
+Was it simply “so many people want this so we just need to do it even though we think it’s a bad choice” as this post seems to suggest in the greater context or was it that some of the opposing more first-principled arguments started to actually sway certain members?
+
+[/quote]
+
+I believe the arguments for and against a bare secp256k1 were pretty hashed out over the past two weeks. Most of them boil down to fundamental disagreements on the nature of systemic risk to Bitcoin from a large scale theft of active and “properly secured” funds (or other systemic breakdowns) resulting in loss of confidence in Bitcoin. I do not believe many opinions have shifted on that matter as it’s a fundamental philosophical question as to how you view bitcoin (which, of course, people involved in the conversation formed their views on over fifteen years) rather than something that can you can convince someone of otherwise in a few days of arguing.
+
+-------------------------
+
+rgrant | 2026-12-31 17:43:12 UTC | #32
+
+[quote="light, post:27, topic:4108"]
+a political move rather than a technical move
+
+[/quote]
+
+[In the opinion of myself and others](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/299), the scope creep to add a surveillance goal to Waystone's address format was the political move, and Waystone authors retreated from it.
+
+-------------------------
+
+in3rsha | 2026-12-31 18:55:19 UTC | #33
+
+Happy to see broad consensus for this upgrade.
+
+From a wallet implementation perspective, is there likely to be a *default* script tree structure? Something like:
+
+```
+leaf 1 = p-521
+leaf 2 = shrincs
+```
+
+I imagine having a default will be useful for those who just want a simple migration to the "post-quantum address type" to only have to backup their seed and wallet type without having to worry about descriptors.
+
+So if you import your seed in to a new wallet later on (and don't specify a descriptor or any other settings), the wallet will use the default script tree structure.
+
+It would also give wallets a simple target for implementing the bare minimum to be able to offer P2MR to users quickly.
+
+Also, for the more advanced options (e.g. including a standalone secp256k1 leaf, a secp256k1+p521 leaf, etc.), it seems like you could arrange the leaves in a few different ways. Will there be a defined set of standard script tree structures for the most common advanced options to help improve compatibility between wallets?
+
+-------------------------
+
+MattCorallo | 2026-12-31 19:04:52 UTC | #34
+
+[quote="in3rsha, post:33, topic:4108"]
+From a wallet implementation perspective, is there likely to be a *default* script tree structure?
+
+[/quote]
+
+There’s still things left to write but I cannot imagine the “recommended default” being anything other than a 521r1 leaf and a SHRINCS leaf. Maybe some wallets skip the SHRINCS leaf to save 8 vbytes but that seems excessive.
+
+[quote="in3rsha, post:33, topic:4108"]
+Also, for the more advanced options (e.g. including a standalone secp256k1 leaf, a secp256k1+p521 leaf, etc.), it seems like you could arrange the leaves in a few different ways. Will there be a defined set of standard script tree structures for the most common advanced options to help improve compatibility between wallets?
+
+[/quote]
+
+Specs for descriptors are the appropriate place for this, and I believe there is work to create them ongoing.
+
+-------------------------
+
+Jkk | 2026-12-31 19:26:09 UTC | #35
+
+[quote="MattCorallo, post:34, topic:4108"]
+I cannot imagine the “recommended default” being anything other than a 521r1 leaf and a SHRINCS leaf.
+
+[/quote]
+
+I can imagine, secp256k1 ending up the default since is the cheapest. The logic is being that if is not secure why include it as an option. That will be a hard argument to answer to someone who doesn't understand cryptography, if is doesn't work why even have it.
+
+-------------------------
+
+MattCorallo | 2026-12-31 19:26:05 UTC | #36
+
+[quote="Jkk, post:35, topic:4108"]
+The logic is being that if is not secure why even include it.
+
+[/quote]
+
+I hope that anyone paying even the slightest bit of attention over the past few weeks doesn’t think that. It’s of course possible that we learn more and the attacks only apply to 256r1 and not 256k1 and people thus feel comfortable using 256k1-solo, but I’m very skeptical that that is likely.
+
+-------------------------
+
+Jkk | 2026-12-31 19:29:16 UTC | #37
+
+[quote="MattCorallo, post:36, topic:4108"]
+I hope that anyone paying even the slightest bit of attention over the past few weeks doesn’t think that.
+
+[/quote]
+
+I'm talking about people who doesn't even know what a public key and private key is, for them btc is what the wallet shows, who won't even know that there was a debate.
+
+-------------------------
+
+MattCorallo | 2026-12-31 19:55:43 UTC | #38
+
+[quote="Jkk, post:37, topic:4108"]
+I’m talking about people who doesn’t even know what a public key and private key is, for them btc is what the wallet shows, who won’t even know that there was a debate.
+
+[/quote]
+
+Right, with the current proposal it’s all the more important that wallets use sensible defaults (ie not 256k1-solo) without clearly communicating risk and tradeoffs to their users. I expect most of the wallets that try a 256k1-only leaf approach or a public key hiding approach to spend quite some effort on communication and UX to reduce the risk of misunderstanding or mistakes.
+
+-------------------------
+
+conicalflask | 2026-12-31 20:23:46 UTC | #39
+
+A wallet catering to such a user ought to be conservative, and pick a construction which is least likely to end up with a bunch of angry people with lost Bitcoin. It's simply not true that wallets optimize for fees, or that users pick wallets according to fee rates. I've yet to see a wallet which doesn't overpay fees, and the ones which come the closest are *not* the ones your average Joe is using.
+
+There's an understandable UX argument for overpaying by default, in that Bob and Alice don't know, or want to have to know, about RBF, mind. But as someone who has to bid against Bob and Alice I'd prefer wallets educate them.
+
+-------------------------
+
+Jkk | 2026-12-31 20:26:48 UTC | #40
+
+Your expectations will fall short. Wallets are not in the business of educating users, why would they.  The community dumped that responsibility on them unfairly.
+Casual users will see this this wallet has cheaper fees and competition will make wallets well, compete. They may at best do a token effort but no wallet will want losing users over educating users.
+
+[quote="conicalflask, post:39, topic:4108"]
+A wallet catering to such a user ought to be conservative, and pick a construction which is least likely to end up with a bunch of angry people with lost Bitcoin
+
+[/quote]
+
+Wallets can always point to the bitcoin devs, as long as it is in the protocol is fair game. Is their fault for including unsafe primitives.
+
+-------------------------
+
+conicalflask | 2026-12-31 20:27:26 UTC | #41
+
+[quote="Jkk, post:40, topic:4108"]
+Wallets can always point to the bitcoin devs, as long as it is in the protocol is fair game. Is their fault for including unsafe primitives.
+
+[/quote]
+
+And Bitcoin devs can point at the recommendations they made; formal recommendations are hopefully on the way. There are a million things you *could* do within the bounds of the protocol which you absolutely should not do as a wallet developer catering to the average user.
+
+-------------------------
+
+Jkk | 2026-12-31 20:31:40 UTC | #42
+
+I'm sorry but btc doesn't have "formality" there's no authority to recommend something. There's no millions of things, the protocol is pretty simple. Wallets fucked up with the entropy but that's not a protocol issue.
+
+-------------------------
+
+AntoineP | 2026-12-31 20:33:56 UTC | #43
+
+[quote="MattCorallo, post:34, topic:4108"]
+There’s still things left to write but I cannot imagine the “recommended default” being anything other than a 521r1 leaf and a SHRINCS leaf. Maybe some wallets skip the SHRINCS leaf to save 8 vbytes but that seems excessive.
+[/quote]
+
+I can see two downsides to this, and i don't have a great solution to offer:
+- Presumably the SHRINCS leaf would contain a static public key, otherwise most users simply wouldn't be able to adopt it anytime soon. Matt and i (and others) discussed this before, but this would leave an obvious footprint making it able to correlate spends: the same sibling leaf hash for each spend from the 521 leaf, even if 521 public keys are never reused. That can be "fixed" by having the SHRINCS leaf one level down, next to an unspendable leaf a wallet would update on each new address generation. But :face_vomiting:.
+- More importantly, i am not sure this achieves anything of value. Since we dropped the narrow-disabling expectation / Tripwire, having a SHRINCS leaf does not make your coins PQ as long as you still have a standalone 521 spending path in there. (Unless you start treating public keys as secrets, but as the name implies that's a non-starter.) Therefore a reasonable protection against an EC break will require a further migration anyways (to a P2MR with only SHRINCS spending paths), so you might as well just add the SHRINCS leaf then and not get the privacy / vbyte hit before then.
+
+-------------------------
+
+conicalflask | 2026-12-31 20:57:58 UTC | #44
+
+[quote="Jkk, post:42, topic:4108"]
+I’m sorry but btc doesn’t have “formality”
+
+[/quote]
+
+Of course there is. A simple example is [standard](https://github.com/bitcoin/bips/blob/242abfcffd4c15bba17513ef707931063954bebb/bip-0044.mediawiki) [derivation](https://github.com/bitcoin/bips/blob/242abfcffd4c15bba17513ef707931063954bebb/bip-0084.mediawiki) [paths](https://github.com/bitcoin/bips/blob/242abfcffd4c15bba17513ef707931063954bebb/bip-0086.mediawiki).
+
+[quote="Jkk, post:42, topic:4108"]
+there’s no authority to recommend something.
+
+[/quote]
+
+There's no authority to *force* somebody to do something. There *is* advisory authority achieved by consensus around best practices. When users discover their wallet has quietly used a non-standard derivation path, people rightly blame the wallet developer.
+
+If you believe no advisory authority exists, which is a perfectly fine position to hold, then wallet developers 'pointing at Bitcoin devs' seems contradictory.
+
+-------------------------
+
+Jkk | 2026-12-31 20:45:07 UTC | #45
+
+I might be wrong that the fees matter when it comes to picking a wallet, but I think it depends, on how big the difference, double or triple, then the fees yeah will matter. No wallet will be incentivized.
+
+[quote="conicalflask, post:44, topic:4108"]
+authority achieved by consensus around best practices
+
+[/quote]
+
+As we saw even in the face of systemic risk btc can hardly achieve consensus, and then you talk about consensus around best practices.
+
+Wallets can't always point at the protocol. Devs can say, recommendation, but then a recommendation is just a recommendation, is now law. Also what recommendation, whos, a post on some forum?
+
+Anyway won't really matter, is not about who wins the argument, people will move on from btc with a bitter taste, confidence will be lost.
+
+-------------------------
+
+andrewtoth | 2026-12-31 20:59:49 UTC | #46
+
+Thank you all for your work on this proposal.
+
+I think a reasonable wallet default would be a P-521 leaf and a triple bag leaf. I've [drafted a BIP for this](https://github.com/mit-dci/P2MR-Wallet-Proposals/pull/13) inspired by BIP 86, although it depends on several other BIPs still in flight.
+
+The idea is to use P-521 as long as it is safe, with a fallback spend that allows migration to a wallet construction with only secure spending paths, without revealing the default P-521 public key.
+
+Using unhardened derivation for both ECC keys in the fallback would make the fallback leaf unique per address, even though a static SHRINCS key is shared across the account.
+
+However, I don't think we can safely recommend treating the default spending path's public key as public going forward, even with P-521.
+
+-------------------------
+
+Jkk | 2026-12-31 21:02:53 UTC | #47
+
+Can't a fork disable all spending paths except SHRINCS of existing P2MRs along with a block size increase in case of EC break? Can we get a softfork with an optional tripwire on P2MRs? The main argument for 256k1 was optionality after all.
+
+-------------------------
+
+MattCorallo | 2026-12-31 21:07:15 UTC | #48
+
+[quote="AntoineP, post:43, topic:4108"]
+* Presumably the SHRINCS leaf would contain a static public key, otherwise most users simply wouldn’t be able to adopt it anytime soon. Matt and i (and others) discussed this before, but this would leave an obvious footprint making it able to correlate spends: the same sibling leaf hash for each spend from the 521 leaf, even if 521 public keys are never reused. That can be “fixed” by having the SHRINCS leaf one level down, next to an unspendable leaf a wallet would update on each new address generation. But :face_vomiting:.
+
+[/quote]
+
+Oops, indeed, the appropriate solution would be a 521r1 leaf and a 521r1+SHRINCS hybrid leaf, providing privacy and also the option to be more aggressive with SHRINCS signing (ie do stateful signatures) by using the 521r1 signature as “at least not totally broken”, depending on the situation. Note that the 521r1 pubkeys would need to be different to avoid revealing the corresponding leaf when spending the SHRINCS leaf.
+
+[quote="AntoineP, post:43, topic:4108"]
+* More importantly, i am not sure this achieves anything of value. Since we dropped the narrow-disabling expectation / Tripwire, having a SHRINCS leaf does not make your coins PQ as long as you still have a standalone 521 spending path in there. (Unless you start treating public keys as secrets, but as the name implies that’s a non-starter.) Therefore a reasonable protection against an EC break will require a further migration anyways (to a P2MR with only SHRINCS spending paths), so you might as well just add the SHRINCS leaf then and not get the privacy / vbyte hit before then.
+
+[/quote]
+
+Its true, there is limited value in any SHRINCS-fallback (or, indeed, any better-security-fallback) option. But that doesn’t mean there is zero value. Given the cost is only 8 vbytes/input it’s quite limited, and having the ability to spend with SHRINCS for wallets that, by some luck, haven’t revealed their pubkey might take some pressure off a sudden further migration.
+
+-------------------------
+
+MattCorallo | 2026-12-31 21:10:28 UTC | #49
+
+[quote="andrewtoth, post:46, topic:4108"]
+However, I don’t think we can safely recommend treating the default spending path’s public key as public going forward, even with P-521.
+
+[/quote]
+
+Sadly there’s simply no world in which this is realistic with the ways people do, and want to, use Bitcoin today. I understand the desire to reach for it - it feels like it gives us the best of both worlds - cheaper transactions with 521r1 for now, and safety in the future should that ever go wrong. But just because an ideal solution appears to exist doesn’t mean that it can practically be adopted by a large portion of the community, and in that case we cannot design for the future assuming it. None of this means that no one can use such a model, certainly some wallets will and some will succeed at it, but we should never assume that it provides security in and of itself, only defense in depth for a minority of users.
+
+-------------------------
+

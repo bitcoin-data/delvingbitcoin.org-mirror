@@ -2,7 +2,7 @@
   "id": 5772,
   "name": "",
   "username": "gmaxwell",
-  "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+  "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png",
   "created_at": "2025-08-25T21:45:56.404Z",
   "cooked": "<p>Cute example!   Though if I consider it practically rather than just as an example: how big is the resulting compiled bytecode?   If it\u2019s not tiny the consequence is that you could just leave it out, and overpay the fee by the amount required for the auto-bumping code and come out ahead.</p>",
   "post_number": 6,

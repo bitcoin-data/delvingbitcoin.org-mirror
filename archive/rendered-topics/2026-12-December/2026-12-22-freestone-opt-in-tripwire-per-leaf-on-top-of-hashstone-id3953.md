@@ -394,3 +394,15 @@ As a concept I would support this over Waystone and I don't have any preference 
 
 -------------------------
 
+MiguelMedeiros | 2026-12-31 18:36:50 UTC | #13
+
+I got your hash-lock idea wrong in my last video, sorry about that. So I built it, to be sure I get it now: `[k1 + hash lock] | [k1 + SHRINCS]`
+
+Here is a spend on SHRINCSnet: https://mempool.shrincsnet.com/tx/e9f853c0c7aefed529ee95cf2e00a87a2edbc0a00b9dd6491eeabb078a1db36e
+
+With the k1 key but no preimage, the node refuses it. It adds 68 witness bytes with SHA256 and a 32-byte preimage. You wrote +52: did you have something smaller in mind?
+
+Is this what you meant?
+
+-------------------------
+

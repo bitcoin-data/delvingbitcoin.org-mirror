@@ -7,15 +7,15 @@
   "cooked": "<p>This doesn\u2019t logically make sense though, they can restrict themselves with hashstone. They decide what scripts to use for their bitcoin. This is purely for restricting it on other bitcoin users.</p>\n<p>I know you and everyone else understands this but the framing on restricting oneself is a non argument because you can always put arbitrary rules on yourself without consensus changes.</p>",
   "post_number": 167,
   "post_type": 1,
-  "posts_count": 228,
+  "posts_count": 296,
   "updated_at": "2026-12-24T00:08:01.699Z",
   "reply_count": 0,
   "reply_to_post_number": 151,
   "quote_count": 0,
   "incoming_link_count": 3,
-  "reads": 71,
-  "readers_count": 70,
-  "score": 59.2,
+  "reads": 90,
+  "readers_count": 89,
+  "score": 78.0,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -69,11 +69,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

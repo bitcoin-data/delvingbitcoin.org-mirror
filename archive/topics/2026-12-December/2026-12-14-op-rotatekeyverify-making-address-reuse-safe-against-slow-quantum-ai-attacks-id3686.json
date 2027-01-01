@@ -16,14 +16,14 @@
       "slug": "post-quantum"
     },
     {
-      "id": 11,
-      "name": "mempool",
-      "slug": "mempool"
-    },
-    {
       "id": 17,
       "name": "wallet",
       "slug": "wallet"
+    },
+    {
+      "id": 11,
+      "name": "mempool",
+      "slug": "mempool"
     }
   ],
   "tags_descriptions": {},
@@ -32,7 +32,7 @@
   "posts_count": 1,
   "reply_count": 0,
   "like_count": 1,
-  "views": 130,
+  "views": 154,
   "participant_count": 1,
   "word_count": 2643,
   "archetype": "regular",

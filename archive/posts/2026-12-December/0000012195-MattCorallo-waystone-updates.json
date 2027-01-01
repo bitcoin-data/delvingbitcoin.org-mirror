@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"Specter1\" data-post=\"15\" data-topic=\"4108\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/specter1/48/3098_2.png\" class=\"avatar\"> Specter1:</div>\n<blockquote>\n<p>That\u2019s why I sincerely hope wallet developers will make standalone secp256k1 an explicit, advanced opt-in, sufficiently removed from the default user experience that only those who genuinely understand and deliberately accept the risks will choose it.</p>\n</blockquote>\n</aside>\n<p>I have to imagine that, as we continue to learn more details of the claimed breakthroughs, wallets will be able to make a more fully informed decision. If, as seems to be heavily implied by the current disclosures and actions, the security level of 256-bit EC Is in the 80-90-bit range, I cannot imagine any remotely sensible wallet offering secp256k1-solo as an option at all.</p>",
   "post_number": 16,
   "post_type": 1,
-  "posts_count": 21,
+  "posts_count": 49,
   "updated_at": "2026-12-31T01:21:14.350Z",
   "reply_count": 1,
   "reply_to_post_number": 15,
   "quote_count": 1,
-  "incoming_link_count": 0,
-  "reads": 52,
-  "readers_count": 51,
-  "score": 30.4,
+  "incoming_link_count": 2,
+  "reads": 92,
+  "readers_count": 91,
+  "score": 78.4,
   "yours": false,
   "topic_id": 4108,
   "topic_slug": "waystone-updates",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 3
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 3
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

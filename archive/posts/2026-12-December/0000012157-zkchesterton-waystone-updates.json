@@ -7,15 +7,15 @@
   "cooked": "<p>Sincere thanks to the Waystone team for holding your nose and listening to what people wanted. I think looking back this debate and the side we landed on will mark a positive change in the philosophy for future capability-adding upgrades.</p>",
   "post_number": 3,
   "post_type": 1,
-  "posts_count": 21,
+  "posts_count": 49,
   "updated_at": "2026-12-30T21:07:59.885Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 1,
-  "reads": 113,
-  "readers_count": 112,
-  "score": 72.6,
+  "reads": 144,
+  "readers_count": 143,
+  "score": 93.8,
   "yours": false,
   "topic_id": 4108,
   "topic_slug": "waystone-updates",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 3
+      "count": 4
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 3
+      "count": 4
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 3,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

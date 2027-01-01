@@ -24,3 +24,13 @@ yes I proposed this also, what makes it complicated is musig, frost or MPC; and 
 
 -------------------------
 
+moonsettler | 2026-12-31 14:05:27 UTC | #3
+
+[quote="adam3us, post:2, topic:3665"]
+what makes it complicated is musig, frost or MPC; and composed musig
+[/quote]
+
+Depends on your assumption. Single guardian EC only MuSig/Frost, it's actually waaay simpler. Any kind of collaborative custody setup could use this and be simpler and more efficient. Multiparty escrow could not use this obviously, they would need to use CHECKSIGADD style multisig.
+
+-------------------------
+

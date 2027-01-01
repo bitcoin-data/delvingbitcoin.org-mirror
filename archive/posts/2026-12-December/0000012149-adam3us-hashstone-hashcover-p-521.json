@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"hugomofn\" data-post=\"213\" data-topic=\"3835\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/letter_avatar_proxy/v4/letter/h/f0a364/48.png\" class=\"avatar\"> hugomofn:</div>\n<blockquote>\n<p>secp256k1 as too risky, while explicitly allowing standalone P-521 and giving it a vote of confidence. Yet by including SHRINCS, Waystone also admits P-521 will eventually fail.</p>\n<p>If you expect both curves to fail, banning one while blessing the other is inconsistent.</p>\n</blockquote>\n</aside>\n<p>I don\u2019t think that\u2019s a correct comparison. Consider by analogy the 1999 logjam attack. 512-bit (non-elliptic) discrete log in export SSL ciphers become breakable in &lt; 1minute (after parameter set shared pre-computation).  1024-bit more expensive but rightly considered at risk from a resourced attacker.  The solution was 3072bit keys for DL. That remains secure today 25 years later.</p>\n<p>Absent quantum computers, and it remains to be seen when if and when they materialize, there is fair scope for 521r1 to last the test of time.</p>",
   "post_number": 276,
   "post_type": 1,
-  "posts_count": 282,
+  "posts_count": 285,
   "updated_at": "2026-12-30T20:07:28.065Z",
   "reply_count": 1,
   "reply_to_post_number": 213,
   "quote_count": 1,
-  "incoming_link_count": 7,
-  "reads": 54,
-  "readers_count": 53,
-  "score": 50.8,
+  "incoming_link_count": 8,
+  "reads": 66,
+  "readers_count": 65,
+  "score": 73.2,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"hugomofn, post:213, topic:3835\"]\nsecp256k1 as too risky, while explicitly allowing standalone P-521 and giving it a vote of confidence. Yet by including SHRINCS, Waystone also admits P-521 will eventually fail.\n\nIf you expect both curves to fail, banning one while blessing the other is inconsistent.\n\n[/quote]\n\nI don't think that's a correct comparison. Consider by analogy the 1999 logjam attack. 512-bit (non-elliptic) discrete log in export SSL ciphers become breakable in < 1minute (after parameter set shared pre-computation).  1024-bit more expensive but rightly considered at risk from a resourced attacker.  The solution was 3072bit keys for DL. That remains secure today 25 years later.\n\nAbsent quantum computers, and it remains to be seen when if and when they materialize, there is fair scope for 521r1 to last the test of time.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "I don\u2019t think that\u2019s a correct comparison. Consider by analogy the 1999 logjam attack. 512-bit (non-elliptic) discrete log in export SSL ciphers become breakable in &lt; 1minute (after parameter set shared pre-computation).  1024-bit more expensive but rightly considered at risk from a resourced attac&hellip;",
   "truncated": true,
   "post_url": "/t/hashstone-hashcover-p-521/3835/276",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -12,10 +12,10 @@
   "reply_count": 1,
   "reply_to_post_number": 4,
   "quote_count": 0,
-  "incoming_link_count": 3,
+  "incoming_link_count": 4,
   "reads": 25,
   "readers_count": 24,
-  "score": 25.0,
+  "score": 30.0,
   "yours": false,
   "topic_id": 1716,
   "topic_slug": "vextratxnforcompact-considered-useful",
@@ -41,7 +41,7 @@
     "id": 699,
     "username": "gmaxwell",
     "name": "",
-    "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png"
+    "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png"
   },
   "bookmarked": false,
   "raw": "Naturally. But the non-filtering node is, by design, not \"filtering more than others around it\", and yet vExtra was still pretty useful for it! Maybe not enough to justify such a large buffer, but a more modest increase might achieve similar results.",

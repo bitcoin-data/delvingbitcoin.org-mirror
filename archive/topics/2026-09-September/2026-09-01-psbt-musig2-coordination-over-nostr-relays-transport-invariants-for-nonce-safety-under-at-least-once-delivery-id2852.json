@@ -16,14 +16,14 @@
       "slug": "wallet"
     },
     {
-      "id": 7,
-      "name": "musig2",
-      "slug": "musig2"
-    },
-    {
       "id": 21,
       "name": "psbt",
       "slug": "psbt"
+    },
+    {
+      "id": 7,
+      "name": "musig2",
+      "slug": "musig2"
     }
   ],
   "tags_descriptions": {},
@@ -32,7 +32,7 @@
   "posts_count": 9,
   "reply_count": 3,
   "like_count": 4,
-  "views": 530,
+  "views": 559,
   "participant_count": 3,
   "word_count": 2253,
   "archetype": "regular",

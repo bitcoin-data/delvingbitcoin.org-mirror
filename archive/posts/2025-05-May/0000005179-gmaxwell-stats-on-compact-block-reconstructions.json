@@ -2,7 +2,7 @@
   "id": 5179,
   "name": "",
   "username": "gmaxwell",
-  "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+  "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png",
   "created_at": "2025-05-31T16:14:28.359Z",
   "cooked": "<p>There is no IP fragmentation involved in TCP transmissions (well, assuming PMTUD did its thing)\u2026 indeed, you\u2019re conflating IP reassembly with TCP reassembly.</p>",
   "post_number": 33,

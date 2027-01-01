@@ -11,7 +11,7 @@
   "posts_count": 25,
   "reply_count": 15,
   "like_count": 16,
-  "views": 1008,
+  "views": 1066,
   "participant_count": 9,
   "word_count": 2411,
   "archetype": "regular",
@@ -77,8 +77,8 @@
       {
         "id": 875,
         "username": "chris",
-        "name": null,
-        "avatar_template": "/letter_avatar_proxy/v4/letter/c/958977/{size}.png",
+        "name": "@coinjoined",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/chris/{size}/3212_2.png",
         "post_count": 1
       },
       {

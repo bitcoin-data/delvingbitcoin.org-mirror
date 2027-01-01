@@ -7,15 +7,15 @@
   "cooked": "<p>Yes. Good timing too, because that list nearly disappeared: the Linux Foundation took its archive down, and nobody mirrored it the way bitcoin-dev was mirrored. It survives in the Wayback Machine as the monthly files, May to December 2017, a bit under 700 messages.</p>\n<p>I\u2019m looking at adding it as its own list since it\u2019s small and uses the same archive format as lightning-dev.</p>",
   "post_number": 6,
   "post_type": 1,
-  "posts_count": 9,
+  "posts_count": 11,
   "updated_at": "2026-11-20T15:26:54.320Z",
   "reply_count": 1,
   "reply_to_post_number": 5,
   "quote_count": 0,
   "incoming_link_count": 4,
-  "reads": 26,
-  "readers_count": 25,
-  "score": 45.2,
+  "reads": 37,
+  "readers_count": 36,
+  "score": 62.2,
   "yours": false,
   "topic_id": 2985,
   "topic_slug": "we-made-the-bitcoin-dev-mailing-list-readable-15-years-24-699-messages",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -69,11 +69,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

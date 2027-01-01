@@ -7,15 +7,15 @@
   "cooked": "<p>Thank you for taking the time to write this, I agree entirely with the framing as it pertains to the risk itself and the potential cost to us in the worst case scenario. The only disagreement here is scoping decisions to respond to these risks differently.</p>\n<p>We know <em>nothing</em> in terms of facts, as you reiterated every step through your post (and I do thank you immensely for being repetitively clear about that). Trying to make a decision like this at the consensus layer, structured in the way the current proposal is where it creates a binary zero-sum choice, is inherently contentious.</p>\n<p>I consider myself a very informed person compared to most Bitcoin users, and even I am in a situation where I frankly don\u2019t know what to trust or not, and every single line of argumentation cutting both ways standing on equally speculative footing lacking in any empirical or factual foundations.</p>\n<p>That is the place that a lot of the pushback about tripwire + removal of secp256k1 from the new output type is coming from. <em>None of us</em> know anything that everyone else doesn\u2019t. In that environment, to many of us, the most prudent response, both from a purely technical point of view as well as the larger social/political context that all of this is and has to unfold in, is to additively provide maximal optionality, not subtractively remove options.</p>\n<p>Bitcoin is ultimately a system founded on voluntary association, and cryptographic verification of the results of those associations. This threat, whatever it is, whatever it\u2019s severity, presents a potential existential risk to that cryptographic verification of associations. But on the other hand, establishing a precedent like this, in an environment such as we are in with <em>zero</em> information that isn\u2019t speculation or inference, is at its core saying \u201cin a situation of maximal uncertainty just trust us.\u201d That is also, in a different scope, an existential threat to Bitcoin, to it\u2019s nature as a system of informed voluntary consent.</p>\n<p>No reasonable person in these discussions is downplaying the cryptographic risks here, but I think in a myopic fixation on the cryptographic/technical issues here many developers have completely lost sight of the social aspects of things. Bitcoin is a technological system, but those technological aspects of the system exist <em>solely</em> to facilitate the social aspects of the system.</p>",
   "post_number": 6,
   "post_type": 1,
-  "posts_count": 82,
+  "posts_count": 85,
   "updated_at": "2026-12-12T15:09:17.523Z",
   "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 357,
-  "reads": 204,
-  "readers_count": 203,
-  "score": 1980.8,
+  "incoming_link_count": 358,
+  "reads": 221,
+  "readers_count": 220,
+  "score": 2014.2,
   "yours": false,
   "topic_id": 3588,
   "topic_slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 10
+      "count": 12
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 10
+      "count": 12
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 10,
+  "reaction_users_count": 12,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

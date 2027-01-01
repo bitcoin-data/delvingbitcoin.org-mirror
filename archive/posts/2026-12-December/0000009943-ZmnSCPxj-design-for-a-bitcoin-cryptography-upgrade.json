@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"Lord_Adamus\" data-post=\"168\" data-topic=\"3338\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/lord_adamus/48/2932_2.png\" class=\"avatar\"> Lord_Adamus:</div>\n<blockquote>\n<p>Although I suspect you wrote this with the help of AI</p>\n</blockquote>\n</aside>\n<p><em><strong>FUCK NO</strong></em>.  I <em><strong>FUCKING HATE AI</strong></em>.  Every damn emdash in that writeup was lovingly crafted using hands made from ethically sourced human flesh.  <em><strong>FUCK AI</strong></em>.</p>\n<p>You want to know why AI sounds like me?  Because I am a prolific writer of crap on the mailing lists, and AI obviously slurped it up especially around Bitcoin topics.</p>\n<aside class=\"quote no-group\" data-username=\"Lord_Adamus\" data-post=\"168\" data-topic=\"3338\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/lord_adamus/48/2932_2.png\" class=\"avatar\"> Lord_Adamus:</div>\n<blockquote>\n<p>Nobody saw this AI driven paradigm shift coming.</p>\n</blockquote>\n</aside>\n<p>Yudkowsky did.  We should have listened to him harder.</p>",
   "post_number": 169,
   "post_type": 1,
-  "posts_count": 233,
+  "posts_count": 235,
   "updated_at": "2026-12-10T17:25:19.619Z",
   "reply_count": 1,
   "reply_to_post_number": 168,
   "quote_count": 1,
-  "incoming_link_count": 2,
-  "reads": 118,
-  "readers_count": 117,
-  "score": 68.6,
+  "incoming_link_count": 3,
+  "reads": 120,
+  "readers_count": 119,
+  "score": 84.0,
   "yours": false,
   "topic_id": 3338,
   "topic_slug": "design-for-a-bitcoin-cryptography-upgrade",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -63,7 +63,7 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     },
     {
       "id": "eyes",
@@ -72,7 +72,7 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

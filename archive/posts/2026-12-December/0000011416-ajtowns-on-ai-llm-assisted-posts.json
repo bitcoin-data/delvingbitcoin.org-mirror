@@ -13,9 +13,9 @@
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 53,
-  "readers_count": 52,
-  "score": 15.6,
+  "reads": 67,
+  "readers_count": 66,
+  "score": 17.8,
   "yours": false,
   "topic_id": 3925,
   "topic_slug": "on-ai-llm-assisted-posts",
@@ -58,11 +58,11 @@
     {
       "id": "robot",
       "type": "emoji",
-      "count": 3
+      "count": 4
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 3,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -4904,3 +4904,93 @@ Interesting, eh?:smiley:
 
 -------------------------
 
+Jkk | 2027-01-01 01:13:32 UTC | #284
+
+[quote="Franky, post:282, topic:3835"]
+Other posters have already made good points that picking a lock does not make bike theft legal and walking into someone’s unlocked property does not making theft of items located on the property legal.
+
+[/quote]
+
+There is no practical difference between cracking a key and finding one on a usb stick on the street. Without hacking that your can prove forensically, any cracked keys will be as found keys, and in most countries the coins will be found goods.
+
+The discussion is moot, as many countries don't see crypto as true property worth spending resources to defend, so they won't prosecute it. Then there is NK that will make it their mission to sweep any exposed keys. The law won't protect vulnerable keys.
+
+-------------------------
+
+Franky | 2027-01-01 06:06:25 UTC | #285
+
+[quote="Jkk, post:284, topic:3835"]
+There is no practical difference between cracking a key and finding one on a usb stick on the street. Without hacking that your can prove forensically, any cracked keys will be as found keys, and in most countries the coins will be found goods.
+
+The discussion is moot, as many countries don’t see crypto as real property so they won’t prosecute it. Then there is NK that will make it their mission to sweep any exposed keys. The law won’t protect vulnerable keys.
+
+[/quote]
+
+Bitcoin is personal property, even if not real property, in many(/most?) countries. Real property isn't the only property that can be stolen. Personal property is illegal to steal too. 
+
+Whether that theft will be *successfully* prosecuted or these laws will protect people from having their coins stolen (and potentially never recovered!) are separate questions, but these factors are not too different from other previous bitcoin thefts (which also are often not prosecuted or recovered).
+
+(EDIT: note this poster retroactively stealth edited to say "true property worth spending resources to defend" after I posted.)
+
+Fortunately, you don't have to just take my word that it's theft to crack someone's keys then take their Bitcoin. Here's a (UK) legal article on the "The Impact of Quantum Computing on Nakamoto's Investment":
+
+> This article focuses on one such question: What is the legal position of a third party who is unrelated to Nakamoto and who employs a quantum computer to derive the private keys corresponding to the Nakamoto public keys embedded in the Bitcoin blockchain, and who then uses those keys to transfer or liquidate the BTC?
+
+> The article concludes that no jurisdiction offers a clean legal basis for the third party to retain the BTC with impunity, that the bearer instrument analogy is legally untenable, that bona vacantia cannot easily apply to decentralised intangible assets, and that **the most likely legal characterisation involves theft or conversion accompanied by significant money laundering exposure — irrespective of whether any criminality was subjectively intended.**
+
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6671921
+
+Despite that this seems to be a popular position among some posters here on Delving, I can't find much serious legal debate over whether stealing bitcoin by cracking its cryptography with the intention to keep that bitcoin for yourself is theft. To the extent there are legal differences of opinion related to what happens after a quantum(/classical) attack, it seems to be over more nuanced legal arguments.
+
+[quote="jonathanbulkeley, post:283, topic:3835"]
+International Maritime Law is an interesting potential analogy
+
+[/quote]
+
+There's some interesting thought on the salvage idea from a relevant article published today by a Polish law firm that's attempting to tangle with legal implications that follow if the bitcoin community stops with the current proposals (i.e. add new signatures then leave old coins to their fate):
+
+> The authors of the Google paper start from the premise that introducing new signatures will not secure dormant coins: they will remain a sitting target. They therefore find a two-track approach coherent: states could legalize “digital salvage” as a legal backstop while advising the Bitcoin community to burn the coins that could be recovered that way.
+>
+> The first idea is more dangerous than it looks. The analogy fails at the outset: salvage rewards one who rescues another’s property from peril, while whoever computes someone else’s key rescues nothing and merely exploits a peril that he himself embodies. Even in maritime law the salvor is as a rule paid an award and does not keep the cargo. And if the recoverer handed the coins to the state, as under American unclaimed property laws, this would still be a compulsory taking of another’s property without proof of abandonment, by the decision of a single state.
+
+https://kancelaria-skarbiec.pl/en/bitcoin-quantum-computer-satoshi-coins-bip-361/
+
+The author concludes:
+
+> For almost eighteen years two questions in Bitcoin usually had the same answer. The protocol decided which transaction was valid, the law decided whose the coin was, and since as a rule only the owner had the key, few needed to tell the two apart. A machine that can compute a key, quantum or classical, will separate them on a scale not seen before. Taking coins with a key computed from another’s public key will be a crime under Polish law whatever the network accepts. A freeze would be an interference with property that nobody formally carries out and for which perhaps nobody will answer. The authors of the December 30 proposals want neither: they offer new signatures and leave old coins to their fate. If the community stops there, the choice will be made by whoever first unites key and title, most likely a state.
+
+(I personally support leaving the coins to their fate, but I find this article that attempts to imagine what that outcome looks like legally to be an interesting exploratory read at the least \[without endorsing any particular conclusion it makes about what that future holds, and I think I also disagree on some points like that few needed to tell the owner and key holder apart previously (bitcoin theft is quite common)\])
+
+Also, re: @Jkk 's thoughts that cracked keys are "found", this article also chimes in:
+
+> The intuition that this is found property, not stolen property, assumes that old coins belong to nobody. They do not.
+
+[quote="jonathanbulkeley, post:283, topic:3835"]
+This is a little “off topic” for the thread
+
+[/quote]
+
+:slight_smile: Thanks for the course correcting note. Hah!
+
+To tie back into the topic: Danblitz, arguing against including standalone secp256k1 leafs, argued we should care about a flood of hacked coins that would make yours worthless. Gmax responded that thieves have historically been relatively good hodlers because spending coins risks going to prison. Danblitz followed up by saying from a legal point of view, a cryptography hack won't stand in a court of law as stealing.
+
+I think any legal theory that allows someone who breaks the keys is likely much more complex than "it's safe to dump because it's a cryptography hack not theft", so dumping will be constrained either by whichever legal theory a good actor is trying to act under OR by the same constraints to dumping as any other large bitcoin coin theft is constrained by.
+
+Also on-topic: much appreciation to those who supported the concept behind Hashstone, whose inputs had a real impact on the Waystone proposal to include standalone secp256k1 leafs.
+
+-------------------------
+
+Jkk | 2027-01-01 01:59:11 UTC | #286
+
+If you look at who is buying now, is just Strategy and they are buying what is mined mostly. You don't need many coins to crash the price because there are no buyers. I think people will evaluate their "beliefs" about freezing coins if price goes to 10k-20k and stays there for months because there won't be buyers since no one will want to buy stolen/hacked coins.
+
+Everyone says it will only be temporary, it will recover but now we have 2 negative years, that never happened before, maybe we will get a third year. Of course there are people that say they don't care about the price, but without the price what is btc, is not a currency, the remaining use case is store of value.
+
+There is even the issue of fungibility, I will personally stop any buying in case of an ecc break or quantum because I might buy Statoshi's coins and when I try to deposit into coinbase to sell I'm banned because they might think I'm the hacker. I see no one addressing this point.
+
+My personal belief is that there will be two forks and let the market decide, the winning fork will probably be decided by the big guys, for example if Strategy buys on one fork and dumps on the other, or the miners on which fork mine.
+
+There is also a third option of a proactive action, like rate-limiting and hourglass, which don't sound bad as a compromise, but not sure will achieve consens. I think many in community will postpone and postpone until will be to late.
+
+-------------------------
+

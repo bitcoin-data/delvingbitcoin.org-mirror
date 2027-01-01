@@ -7,7 +7,7 @@
   "cooked": "<p>Thanks for sharing the p50/p95 measurements alongside the same depth-1 P2MR model (<code>172 vB</code> baseline matches right on). Agreed that benchmarking a native (Rust/C) SHRINCS verifier against the same\n<code>libsecp256k1</code> baseline is the key next step to separate Python overhead from real node verification cost. If you have a public link to the synthetic fixtures / replay harness, feel free to drop it here so\nwe can reference it when we expand <code>qw-btc-cli</code>\u2019s benchmark suite later.</p>",
   "post_number": 15,
   "post_type": 1,
-  "posts_count": 28,
+  "posts_count": 29,
   "updated_at": "2026-12-14T15:39:05.079Z",
   "reply_count": 0,
   "reply_to_post_number": 13,

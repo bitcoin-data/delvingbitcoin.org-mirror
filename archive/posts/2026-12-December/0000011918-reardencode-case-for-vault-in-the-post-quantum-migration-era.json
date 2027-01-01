@@ -7,15 +7,15 @@
   "cooked": "<p>Agreed.</p>\n<p>This whole question of Tripwire or disabling 256k1 wouldn\u2019t exist if we had reactive security vaults already deployed. Then it\u2019s just a matter of adding the primitives and letting people truly protect themselves.</p>",
   "post_number": 4,
   "post_type": 1,
-  "posts_count": 7,
+  "posts_count": 11,
   "updated_at": "2026-12-27T00:15:19.842Z",
   "reply_count": 0,
   "reply_to_post_number": 3,
   "quote_count": 0,
-  "incoming_link_count": 4,
-  "reads": 36,
-  "readers_count": 35,
-  "score": 42.2,
+  "incoming_link_count": 5,
+  "reads": 46,
+  "readers_count": 45,
+  "score": 58.2,
   "yours": false,
   "topic_id": 4041,
   "topic_slug": "case-for-vault-in-the-post-quantum-migration-era",
@@ -48,7 +48,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -69,11 +69,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

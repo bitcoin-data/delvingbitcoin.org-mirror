@@ -5144,35 +5144,45 @@ So I call on all the Waystone coauthors (and especially the brave souls particip
 
 -------------------------
 
-Danblitz | 2026-12-28 17:37:40 UTC | #300
+AntoineP | 2026-12-31 20:23:17 UTC | #302
 
-[quote="hugomofn, post:283, topic:3789"]
-Thank you for publicly admitting your high-time-preference thinking.
+Sorry for the late reply Adam, i was heads down working on getting our BIP drafts and https://delvingbitcoin.org/t/waystone-updates/4108 out. I think this topic is still worth exploring.
 
+[quote="AdamISZ, post:287, topic:3789"]
+What is *your* definition of systemic risk?
 [/quote]
 
-So what, people have their own agency, in lack of a compromise and in case of competing forks they can use their own judgement, what's so surprising, that's consens after all, and you will be surprised to see how much of minority you are in. Why you take recovery for granted, In case of ETH classic, it never recovered and will never will. 
+Pretty much the one you gave. A risk whose materialization threatens the viability of the system as a whole, rather than merely harming the individual participants directly exposed to it.
 
-[quote="hugomofn, post:283, topic:3789"]
-Waystone is not more “cryptographically secure” than Hashstone.
-
+[quote="AdamISZ, post:287, topic:3789"]
+The option to be safe existed and was made abundantly clear. Those that chose to not follow it lost money, let’s say. Price turbulence is possible but because the option for safety exists, systemic risk?: No.
 [/quote]
 
-How is not, this thread exists because lib256 is plausible insure, and Hashtone wants to keep it.
+I think your exploration focuses too much on the actual theft event. Unless the break is sudden and unexpected, i would expect an irreversible loss of confidence to materialize well before widespread theft occurs. If it actually comes to widespread theft, it is more likely than not we *already* are in a world in which the loss of confidence has not materialized.
 
-[quote="hugomofn, post:283, topic:3789"]
-What activating something like Waystone WILL signal is that (a) Bitcoin consensus can impose bans based on rumors, fear, and unverified timelines, and (b) protocol devs will bend consensus rules to manage market sentiment and short-term “loss of confidence” instead of focusing on the long term.
+The issue i perceive with the erosion of trust in the cryptography securing the vast majority of coins in a currency, and i believe Pieter has made this point before on the ML, is anticipation. Long before any theft has occurred, individuals may anticipate that others will become increasingly reluctant to hold the currency. And nobody wants to be the last to hold a currency, since its monetary value derives from others' willingness to accept it in exchange for goods and services.
 
+As individuals become less willing to hold the currency, it becomes less useful as a currency to everyone else, further reducing their willingness to hold it. This is the self-reinforcing loss of confidence i'm worried about.
+
+Now, clearly the lack of an alternative security mechanism reinforces that concern. And it may be that simply offering a secure alternative (as in, it being widely available to users, not merely present in consensus) is enough to reduce that systemic risk to the level of some others we can't influence. But i don't think it is, you also need the vast majority of users of the currency to stop relying on the weakening security mechanism.
+
+If a part of the Bitcoin userbase were to lose their savings due to a weakness in a fundamental security primitive of the system, it would cast significant doubts on Bitcoin's reliability as a currency. If the share of users affected is large enough (in number of individual users, not in units of the currency) i believe this loss of trust in the system will essentially relegate Bitcoin to the level of an altcoin. Something that may well have useful properties for a temporary use, but not something reliable enough to be a global monetary system.[^1] And there is no reason to assume that confidence would ever be recovered.
+
+This is what people would anticipate. As the prospect of widespread theft becomes more credible, actors would increasingly diversify away from Bitcoin. At some unknown and unpredictable threshold, this could turn into a spiraling loss of confidence in the system. Gradually, then suddenly, as they say. Unfortunately, that cuts both ways.
+
+I'm aware that's a more general point about trust in the Bitcoin system. That's not an exact science, and trust is affected by many factors outside our control: FUD, hacks, etc. Of course, nearly two decades of smear campaigns against Bitcoin have affected the general public's perception of its reliability, but i hope we can agree that people actually losing their savings would have a much greater impact. Similarly, with hacks, it's one thing for a group of users with a common characteristic (users of the same exchange, wallet or hardware signer) to lose money. It's qualitatively different when the theft is widespread and the only thing these users have in common is Bitcoin itself.
+
+It's also not a black and white thing. As a thought experiment let's consider an extreme scenario in which 1) a secure alternative exists and is widely available, 2) for some reason there is exactly one victim of the weakening cryptography per month. If these bounds on the attack were fully known in advance, i would be hard pressed to argue this may lead to trust in Bitcoin collapsing in anticipation.
+
+I don't think anybody can say for sure which realistic scenarios would result in an irreversible loss of confidence in Bitcoin. But given what is at stake, we shouldn't bet on it not happening, and make choices that minimize that systemic risk on every occasion we have.
+
+[quote="AdamISZ, post:287, topic:3789"]
+\[1\] Going off what @sipa has said in this thread and earlier mailing list threads etc. I can see that *he* thinks systemic risk can come from the instability of the pressure to freeze or somehow change consensus w.r.t. large amounts of stealing, so that this design is focused on preventing that. The main reason I doubt this logic is because by far the biggest chunk and most controversial “freeze debate” is the old bare p2pk coins.
 [/quote]
 
-Btc ossification and complacency is the bigger issue, the AI future will require cryptographically agility. 
+I'm not sure that quite captures Pieter's position, but i'll let him speak for himself.
 
-[quote="hugomofn, post:283, topic:3789"]
-Migration is still optional
-
-[/quote]
-
-It shouldn't be, Satoshi himself said that people must migrate to better cryptography, why is Optional, just because you say so? Was in the white paper or what? Is a made up thing.
+[^1]: Interestingly, i believe much the same would happen should a freezerfork win in the market. https://antoinep.com/posts/quantum_risk_mitigation/
 
 -------------------------
 

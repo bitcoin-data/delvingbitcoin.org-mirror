@@ -22,7 +22,7 @@
   "posts_count": 37,
   "reply_count": 29,
   "like_count": 46,
-  "views": 2551,
+  "views": 2631,
   "participant_count": 13,
   "word_count": 7450,
   "archetype": "regular",
@@ -54,7 +54,7 @@
         "id": 699,
         "username": "gmaxwell",
         "name": "",
-        "avatar_template": "/letter_avatar_proxy/v4/letter/g/fbc32d/{size}.png",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/gmaxwell/{size}/3298_2.png",
         "post_count": 10
       },
       {

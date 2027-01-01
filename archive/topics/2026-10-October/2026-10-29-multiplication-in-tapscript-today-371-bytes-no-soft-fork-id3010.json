@@ -11,14 +11,14 @@
       "slug": "bitcoin-core"
     },
     {
-      "id": 19,
-      "name": "announcement",
-      "slug": "announcement"
-    },
-    {
       "id": 8,
       "name": "taproot",
       "slug": "taproot"
+    },
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
     }
   ],
   "tags_descriptions": {},
@@ -27,7 +27,7 @@
   "posts_count": 1,
   "reply_count": 0,
   "like_count": 0,
-  "views": 221,
+  "views": 237,
   "participant_count": 1,
   "word_count": 1129,
   "archetype": "regular",

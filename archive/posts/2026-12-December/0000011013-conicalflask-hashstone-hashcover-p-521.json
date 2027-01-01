@@ -7,15 +7,15 @@
   "cooked": "<p>cAck. As I stated in the Waystone proposal, I\u2019d suggest the BIP require safe \u2018clueless user\u2019 defaults for implementations, for a wallet to be considered compliant.</p>\n<p>As to Matt\u2019s arguments:</p>\n<ol>\n<li>Deriving addresses ahead of time vs on demand is utterly trivial in effort (implementational, and user), but has a significantly different risk profile.</li>\n<li>xpubs are secret information. Their leakage destroys forward privacy (invisibly, where not done voluntarily), forever for that wallet, as well as reducing security in the event of any descendant private key being leaked, <em>as well</em> as scheme breakage, be it by classical or quantum computers.</li>\n<li>Multisig setups do not <em>need</em> to share xpubs.</li>\n<li>Single-party multisig is incredibly common.</li>\n<li>Multisig setups sharing xpubs for cost savings, and layer 2s are a genuinely worthwhile tradeoff to consider. This would be an argument against a proposal to <em>not</em> introduce additional signing schemes. That\u2019s not what this proposal is.</li>\n<li>Address reuse is bad practice, and not difficult to avoid.</li>\n<li>Address whitelisting does not require address reuse.</li>\n<li>Address whitelisting via xpub vs address lists is, like address derivation, trivial in implementational difference.</li>\n</ol>\n<p>That many people engage in bad practice does not mean bad practice is good practice. That many people engage in bad practice does not mean that good practice is impossible. It doesn\u2019t even mean that good practice is <em>difficult</em>.</p>\n<p>It is quite trivial to avoid public key exposure for the most common use-cases. The problem is that people have been told, repeatedly, that they shouldn\u2019t care. Your calling it snake-oil is actively encouraging bad practice.</p>",
   "post_number": 9,
   "post_type": 1,
-  "posts_count": 40,
+  "posts_count": 285,
   "updated_at": "2026-12-19T22:38:53.602Z",
   "reply_count": 3,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 1,
-  "reads": 74,
-  "readers_count": 73,
-  "score": 49.8,
+  "incoming_link_count": 2,
+  "reads": 137,
+  "readers_count": 136,
+  "score": 82.4,
   "yours": false,
   "topic_id": 3835,
   "topic_slug": "hashstone-hashcover-p-521",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -50,7 +50,7 @@
   "staff": false,
   "user_id": 2142,
   "hidden": false,
-  "trust_level": 1,
+  "trust_level": 2,
   "deleted_at": null,
   "user_deleted": false,
   "edit_reason": null,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

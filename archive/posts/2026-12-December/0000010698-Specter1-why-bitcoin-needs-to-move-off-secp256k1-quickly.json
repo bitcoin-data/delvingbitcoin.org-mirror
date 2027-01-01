@@ -7,15 +7,15 @@
   "cooked": "<p>I watched Dario Amodei\u2019s recent 60 Minutes interview and he seemed remarkably confident about what they had discovered.</p>\n<p>One could still argue that the NSA is using this as an opportunity to push everyone towards potentially backdoored curves. But as Amodei pointed out, he expects Chinese models, many of which are open-weight, to independently rediscover these weaknesses within 6 to 12 months. If he\u2019s right, we may get independent evidence relatively soon.</p>\n<p>What I find particularly striking is the speed and coordination of the response from the NSA and several of the world\u2019s largest technology companies. I have a hard time believing that companies of this scale would make significant changes to their cryptographic infrastructure on such short notice based on mere speculation.</p>\n<p>It\u2019s also worth noting how many of these changes specifically involve moving away from 256-bit elliptic curves, even if some companies are strengthening RSA as well.</p>\n<div class=\"md-table\">\n<table>\n<thead>\n<tr>\n<th>Organisation</th>\n<th>Recent changes</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><a href=\"https://blog.mozilla.org/en/mozilla/post-quantum-transition/\" rel=\"noopener nofollow ugc\">Mozilla</a></td>\n<td>Planning to prioritise P-384 over <strong>both X25519 and P-256</strong> when hybrid PQ key exchange is unavailable.</td>\n</tr>\n<tr>\n<td><a href=\"https://blog.cloudflare.com/pq-your-domain/\" rel=\"noopener nofollow ugc\">Cloudflare</a></td>\n<td>Moving individual certificate keys to P-384, explicitly going beyond browser requirements.</td>\n</tr>\n<tr>\n<td><a href=\"https://bugzilla.mozilla.org/show_bug.cgi?id=2104139#c1\" rel=\"noopener nofollow ugc\">Amazon / AWS</a></td>\n<td>Automatically replacing existing ACM-managed public P-256 certificates with P-384 certificates starting February 2027.</td>\n</tr>\n<tr>\n<td><a href=\"https://bugzilla.mozilla.org/show_bug.cgi?id=2104141#c1\" rel=\"noopener nofollow ugc\">Google Trust Services</a></td>\n<td>Replacing all P-256 issuing CAs with P-384 and most RSA-2048 CAs with RSA-4096.</td>\n</tr>\n<tr>\n<td><a href=\"https://bugzilla.mozilla.org/show_bug.cgi?id=2104140#c1\" rel=\"noopener nofollow ugc\">DigiCert</a></td>\n<td>Removed remaining exceptions allowing customers to use legacy P-256 issuing CAs on December 9.</td>\n</tr>\n<tr>\n<td><a href=\"https://planetscale.com/blog/retiring-p-256-post-quantum-tls\" rel=\"noopener nofollow ugc\">PlanetScale</a></td>\n<td>Working towards retiring P-256 across all systems, including internal infrastructure.</td>\n</tr>\n<tr>\n<td><a href=\"https://letsencrypt.org/2026/12/03/crypto-algorithms\" rel=\"noopener nofollow ugc\">Let\u2019s Encrypt</a></td>\n<td>Recommending P-384 and RSA-3072 as new defaults.</td>\n</tr>\n</tbody>\n</table>\n</div><p>I see two possible explanations here. Either the weakness primarily affects 256-bit curves and moving to larger curves provides a sufficient security margin, or larger curves are simply being used as a temporary measure until PQ authentication becomes widely available.</p>\n<p>Of course, none of this tells us exactly what was discovered. I doubt secp256k1 specifically was the target of their research. My impression is that this concerns elliptic curves more broadly, or at the very least P-256. Whether and to what extent secp256k1 is affected remains an open question.</p>\n<p>I\u2019ve become even less comfortable relying on secp256k1 over the past few days. Part of me would be happy to see it left out of the new output type altogether for now and reconsidered towards the end of 2027 if this all turns out to be a nothingburger. But I think removing secp256k1 entirely would be counterproductive. It would likely divide the community, and keeping it as part of a hybrid still provides an extra layer of security in case something goes wrong with the new P-521 implementation.</p>",
   "post_number": 78,
   "post_type": 1,
-  "posts_count": 82,
+  "posts_count": 85,
   "updated_at": "2026-12-17T03:22:07.703Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 1,
-  "reads": 64,
-  "readers_count": 63,
-  "score": 47.8,
+  "incoming_link_count": 6,
+  "reads": 89,
+  "readers_count": 88,
+  "score": 87.2,
   "yours": false,
   "topic_id": 3588,
   "topic_slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 3
     }
   ],
   "moderator": false,
@@ -50,7 +50,7 @@
   "staff": false,
   "user_id": 1926,
   "hidden": false,
-  "trust_level": 1,
+  "trust_level": 2,
   "deleted_at": null,
   "user_deleted": false,
   "edit_reason": null,
@@ -61,18 +61,18 @@
   "post_url": "/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/78",
   "reactions": [
     {
-      "id": "+1",
+      "id": "heart",
       "type": "emoji",
-      "count": 1
+      "count": 2
     },
     {
-      "id": "heart",
+      "id": "+1",
       "type": "emoji",
       "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

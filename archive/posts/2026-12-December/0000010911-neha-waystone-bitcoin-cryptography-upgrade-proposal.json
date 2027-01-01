@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"Specter1\" data-post=\"65\" data-topic=\"3789\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/specter1/48/3098_2.png\" class=\"avatar\"> Specter1:</div>\n<blockquote>\n<p>I don\u2019t see why we should expect this behaviour to change significantly with a new output type.</p>\n</blockquote>\n</aside>\n<p>Because the fundamental security of this new output type <em>depends</em> on you not engaging in this behavior, which wasn\u2019t true before (you couldn\u2019t lose money by revealing your public key in the wrong circumstances).</p>\n<p>I\u2019m not saying it will be easy to make people understand that (or if it\u2019s even possible at scale) but there is definitely a reason why we should expect the behavior to change!</p>",
   "post_number": 78,
   "post_type": 1,
-  "posts_count": 114,
+  "posts_count": 296,
   "updated_at": "2026-12-18T19:33:36.076Z",
   "reply_count": 1,
   "reply_to_post_number": 65,
   "quote_count": 1,
-  "incoming_link_count": 0,
-  "reads": 88,
-  "readers_count": 87,
-  "score": 52.6,
+  "incoming_link_count": 1,
+  "reads": 121,
+  "readers_count": 120,
+  "score": 94.2,
   "yours": false,
   "topic_id": 3789,
   "topic_slug": "waystone-bitcoin-cryptography-upgrade-proposal",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 4
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 4
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

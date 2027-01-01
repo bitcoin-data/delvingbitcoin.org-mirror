@@ -16,14 +16,14 @@
       "slug": "wallet"
     },
     {
-      "id": 42,
-      "name": "descriptors",
-      "slug": "descriptors"
-    },
-    {
       "id": 6,
       "name": "miniscript",
       "slug": "miniscript"
+    },
+    {
+      "id": 42,
+      "name": "descriptors",
+      "slug": "descriptors"
     }
   ],
   "tags_descriptions": {},
@@ -32,7 +32,7 @@
   "posts_count": 2,
   "reply_count": 0,
   "like_count": 4,
-  "views": 252,
+  "views": 265,
   "participant_count": 2,
   "word_count": 901,
   "archetype": "regular",
