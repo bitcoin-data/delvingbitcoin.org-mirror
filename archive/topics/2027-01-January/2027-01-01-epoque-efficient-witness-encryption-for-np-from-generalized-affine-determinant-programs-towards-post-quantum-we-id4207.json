@@ -1,0 +1,67 @@
+{
+  "id": 4207,
+  "title": "EPOQUE - Efficient Witness Encryption for NP from Generalized Affine Determinant Programs. Towards Post-Quantum WE",
+  "fancy_title": "EPOQUE - Efficient Witness Encryption for NP from Generalized Affine Determinant Programs. Towards Post-Quantum WE",
+  "slug": "epoque-efficient-witness-encryption-for-np-from-generalized-affine-determinant-programs-towards-post-quantum-we",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 25,
+      "name": "cryptography",
+      "slug": "cryptography"
+    },
+    {
+      "id": 35,
+      "name": "covenants",
+      "slug": "covenants"
+    },
+    {
+      "id": 31,
+      "name": "zkp",
+      "slug": "zkp"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2027-01-01T22:55:40.620Z",
+  "last_posted_at": "2027-01-01T22:55:40.701Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 0,
+  "views": 56,
+  "participant_count": 1,
+  "word_count": 1026,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 514,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 514,
+      "username": "nemothenoone",
+      "name": "Misha Komarov",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/nemothenoone/{size}/768_2.png"
+    },
+    "last_poster": {
+      "id": 514,
+      "username": "nemothenoone",
+      "name": "Misha Komarov",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/nemothenoone/{size}/768_2.png"
+    },
+    "participants": [
+      {
+        "id": 514,
+        "username": "nemothenoone",
+        "name": "Misha Komarov",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/nemothenoone/{size}/768_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

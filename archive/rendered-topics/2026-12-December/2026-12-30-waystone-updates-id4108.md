@@ -582,3 +582,33 @@ Sadly there’s simply no world in which this is realistic with the ways people 
 
 -------------------------
 
+mounirrquiba | 2027-01-01 17:12:34 UTC | #50
+
+> the appropriate solution would be a 521r1 leaf and a 521r1+SHRINCS hybrid leaf […] Note that the 521r1 pubkeys would need to be different
+
+This output can be tried today, in a branch of Bitcoin Core that follows the three drafts: a test (`test/functional/feature_waystone.py`) pays it twice on regtest, then spends it once by each leaf, with two different 521r1 keys, and neither spend shows the key of the other leaf. Checking a SHRINCS signature is proved by machine, in C and in Rust, in the portable code (the node uses faster instructions of the processor when there are some, and that code is tested); the new secp521r1 format passes all the vectors of its draft, and its proof is still to be done. The branch, the proofs, and 365 test spends that anyone can use without my code, are here: https://delvingbitcoin.org/t/how-can-bitcoin-add-new-signatures-without-splitting-the-chain-shrincs-and-p-521-verification-proved-in-c-and-in-rust/4187
+
+-------------------------
+
+jeanpablojp | 2027-01-01 21:41:58 UTC | #51
+
+[quote="MattCorallo, post:34, topic:4108"]
+Specs for descriptors are the appropriate place for this, and I believe there is work to create them ongoing.
+[/quote]
+
+I've written a draft for this: [mr() descriptors for Waystone](https://github.com/jeanpablojp/bips/blob/85a8613ce1ea8a600715a4ee9f029c5dab04f7b3/bip-mr-waystone.mediawiki). It takes a BIP 386 script tree and adds `secp521r1()`, `shrincs()` and `hybrid()` key expressions for the keys in Wayscript.
+
+I posted [a draft of mr() for BIP 360](https://groups.google.com/g/bitcoindev/c/4SIcEyQyOAM) to the mailing list last month. It left post-quantum keys for later, and my plan was to extend it once a scheme was specified. But Waystone is meant to replace BIP 360, so extending that draft doesn't make sense.
+
+Is someone else already writing descriptors for Waystone?
+
+-------------------------
+
+mounirrquiba | 2027-01-01 22:51:25 UTC | #52
+
+Your draft fits my branch: same type bytes, same key sizes, same leaf version. Your first example is the output that test/functional/feature_waystone.py already spends by each leaf.
+
+It still needed test vectors and a reference implementation, so here they are: https://github.com/jeanpablojp/bips/pull/1
+
+-------------------------
+

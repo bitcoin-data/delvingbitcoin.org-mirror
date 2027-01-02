@@ -5186,3 +5186,41 @@ I'm not sure that quite captures Pieter's position, but i'll let him speak for h
 
 -------------------------
 
+AdamISZ | 2027-01-01 14:40:53 UTC | #303
+
+[quote="AntoineP, post:302, topic:3789"]
+I think your exploration focuses too much on the actual theft event. Unless the break is sudden and unexpected, i would expect an irreversible loss of confidence to materialize well before widespread theft occurs. If it actually comes to widespread theft, it is more likely than not we *already* are in a world in which the loss of confidence has not materialized.
+
+The issue i perceive with the erosion of trust in the cryptography securing the vast majority of coins in a currency, and i believe Pieter has made this point before on the ML, is anticipation. Long before any theft has occurred, individuals may anticipate that others will become increasingly reluctant to hold the currency. And nobody wants to be the last to hold a currency, since its monetary value derives from others’ willingness to accept it in exchange for goods and services.
+
+As individuals become less willing to hold the currency, it becomes less useful as a currency to everyone else, further reducing their willingness to hold it. This is the self-reinforcing loss of confidence i’m worried about.
+[/quote]
+
+OK interesting. I always saw it in two ways: 1/ if there's nowhere reasonable to hide for normal users, then the system is fully broken and what you describe above is one important aspect of the way it's broken: a loss of trust that spreads further than the direct victims 2/ if there's somewhere reasonable to hide and an appreciable fraction of coins and/or users don't, *either* because they're dormant/dead etc, *or* because they assessed risk totally wrong and lost money because of it. This 2/ is where I think I disagree with both of you and some other people. This is an extremely turbulent scenario; *some* will lose confidence, sure, but people lose confidence for all sorts of reasons, but if there *is* somewhere to move to where the cryptographic primitives are not broken and your money can't get stolen, it's really quite different. There's no point worrying about that fraction of users who judged badly and lost coins due to not migrating too much as a systemic risk. This is **if** an upgrade was provided and they chose not to use it, and had some reasonable time to migrate[1].
+
+Maybe a concrete example illustrates our point of difference. Alice wants to pay Bob; Alice has 521 protected coins, but Bob's sPK is 256. Alice pays Bob; the transaction is safe, but Bob's coins get stolen. The argument is: 'well if I can't trust everyone else is using sound crypto then I can't use it as a currency properly' (and then the trust reverberations). It's true but the problem with that argument is that you're stretching too far in terms of what you can expect of the system. If I pay a p2sh i can't know if the script is safe. If a bunch of active users are choosing 256 and I don't think it's safe, I might not like that, at all, because i see a 'boom' event on the horizon, but ... it's something I can't control, how other people protect themselves, or not.
+
+In actual fact the beautiful thing about what we do is that these decisions get made in public: wallet developers set sPK choices and at best only offer users a couple of possibilities, because users can't understand this stuff in detail. And those wallet decisions are scrutinized, heavily. This is the right way to get the blend of user empowerment and user safety.
+
+[1] Just to expand a little: The case where there isn't enough time to migrate is kind of between 1/ and 2/ : there's no point pretending that that's anything other than a disaster that indeed, shatters confidence *generally* because if a disaster happens once, it can happen again. But the basic principle of 2/ is that the system still *exists* if there is a safe way to authorize transactions, even if a huge chunk of people for all kinds of reasons, didn't choose to start using it. You can call that scenario (2) still 'systemic' if you like, but I think it stretches it.
+
+-------------------------
+
+Jkk | 2027-01-01 15:02:55 UTC | #304
+
+[quote="AdamISZ, post:303, topic:3789"]
+In actual fact the beautiful thing about what we do is that these decisions get made in public: wallet developers set sPK choices and at best only offer users a couple of possibilities, because users can’t understand this stuff in detail. And those wallet decisions are scrutinized, heavily. This is the right way to get the blend of user empowerment and user safety.
+
+[/quote]
+
+Isn't this a just the old shoving the responsibility to someone else? Why the wallet devs should censor what the user can do with the protocol?
+
+[quote="AdamISZ, post:303, topic:3789"]
+but people lose confidence for all sorts of reasons,
+
+[/quote]
+
+This is whataboutism.
+
+-------------------------
+

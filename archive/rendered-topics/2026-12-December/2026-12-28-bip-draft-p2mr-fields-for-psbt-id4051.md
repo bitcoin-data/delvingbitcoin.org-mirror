@@ -67,3 +67,19 @@ Requiring the Signer to check leaf membership against the output script before s
 
 -------------------------
 
+duncan0k | 2027-01-01 14:52:02 UTC | #5
+
+I recomputed the test vectors in your `mr()` draft from the spec. All 23 scripts match, and the 11 invalid descriptors are rejected.
+
+While doing that I read both of your drafts next to the [Waystone draft](https://github.com/BitcoinWaystone/bips/pull/2). It uses the same witness version and address format, so the same tree gives the same address. But there the whole first byte of the control block is the leaf version, and only 0xc2 is defined.
+
+That matters for `mr(pk(KEY))`, because its leaf is 0xc0. Under BIP 360 a spend needs KEY's signature. Under Waystone that leaf has no rules, so anyone who knows KEY can spend it without one.
+
+As you wrote, the leaf and tree fields already work with any P2MR leaf, as far as their layout goes. What changes is the first byte of the control block: for a 0xc2 leaf, "as specified in BIP 360" gives `c3...`, and a Waystone node rejects that. It needs `c2...`.
+
+I don't think there's any need to choose between the two. Both drafts already say they follow BIP 360, so a short note that the same output has other leaf rules under Waystone should be enough to avoid confusion.
+
+The bytes for these four spends and a few `rawleaf(HEX,VER)` descriptors are [here](https://github.com/duncan0k/p2mr-wallet-checks/tree/main/mr-rawleaf). I tried the spends in regtest blocks on two nodes, one for each set of rules, and the results match the above. Feel free to use any of it for your test vectors.
+
+-------------------------
+

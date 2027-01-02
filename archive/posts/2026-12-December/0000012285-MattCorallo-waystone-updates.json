@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"andrewtoth\" data-post=\"46\" data-topic=\"4108\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://delvingbitcoin.org/user_avatar/delvingbitcoin.org/andrewtoth/48/576_2.png\" class=\"avatar\"> andrewtoth:</div>\n<blockquote>\n<p>However, I don\u2019t think we can safely recommend treating the default spending path\u2019s public key as public going forward, even with P-521.</p>\n</blockquote>\n</aside>\n<p>Sadly there\u2019s simply no world in which this is realistic with the ways people do, and want to, use Bitcoin today. I understand the desire to reach for it - it feels like it gives us the best of both worlds - cheaper transactions with 521r1 for now, and safety in the future should that ever go wrong. But just because an ideal solution appears to exist doesn\u2019t mean that it can practically be adopted by a large portion of the community, and in that case we cannot design for the future assuming it. None of this means that no one can use such a model, certainly some wallets will and some will succeed at it, but we should never assume that it provides security in and of itself, only defense in depth for a minority of users.</p>",
   "post_number": 49,
   "post_type": 1,
-  "posts_count": 49,
+  "posts_count": 52,
   "updated_at": "2026-12-31T21:10:28.030Z",
   "reply_count": 0,
   "reply_to_post_number": 46,
   "quote_count": 1,
-  "incoming_link_count": 9,
-  "reads": 36,
-  "readers_count": 35,
-  "score": 82.2,
+  "incoming_link_count": 12,
+  "reads": 63,
+  "readers_count": 62,
+  "score": 147.6,
   "yours": false,
   "topic_id": 4108,
   "topic_slug": "waystone-updates",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 5
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 2
+      "count": 5
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 5,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

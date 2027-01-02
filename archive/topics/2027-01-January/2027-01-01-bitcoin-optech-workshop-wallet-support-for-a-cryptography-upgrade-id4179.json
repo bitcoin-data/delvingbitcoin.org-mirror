@@ -1,0 +1,72 @@
+{
+  "id": 4179,
+  "title": "Bitcoin Optech Workshop: Wallet Support for a Cryptography Upgrade",
+  "fancy_title": "Bitcoin Optech Workshop: Wallet Support for a Cryptography Upgrade",
+  "slug": "bitcoin-optech-workshop-wallet-support-for-a-cryptography-upgrade",
+  "category_id": 8,
+  "tags": [
+    {
+      "id": 3,
+      "name": "softfork",
+      "slug": "softfork"
+    },
+    {
+      "id": 39,
+      "name": "post-quantum",
+      "slug": "post-quantum"
+    },
+    {
+      "id": 19,
+      "name": "announcement",
+      "slug": "announcement"
+    },
+    {
+      "id": 17,
+      "name": "wallet",
+      "slug": "wallet"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2027-01-01T13:01:24.080Z",
+  "last_posted_at": "2027-01-01T13:01:24.166Z",
+  "posts_count": 1,
+  "reply_count": 0,
+  "like_count": 3,
+  "views": 94,
+  "participant_count": 1,
+  "word_count": 133,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 99,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 99,
+      "username": "schmidty",
+      "name": "Mike Schmidt",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/schmidty/{size}/120_2.png"
+    },
+    "last_poster": {
+      "id": 99,
+      "username": "schmidty",
+      "name": "Mike Schmidt",
+      "avatar_template": "/user_avatar/delvingbitcoin.org/schmidty/{size}/120_2.png"
+    },
+    "participants": [
+      {
+        "id": 99,
+        "username": "schmidty",
+        "name": "Mike Schmidt",
+        "avatar_template": "/user_avatar/delvingbitcoin.org/schmidty/{size}/120_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}
